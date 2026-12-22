@@ -14,6 +14,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 ### 3. Hamshiralik kursining rasmiy nomi va bitiruvchi nima qilishga haqli?
 - Nega kerak: 120 soatlik kurs tibbiy ma'lumot o'rnini bosmaydi; nom va vakolat chegarasi aniq bo'lishi kerak.
 - Hozirgi taxmin: «Hamshiralik ishi asoslari (bemor parvarishi)» — parvarish ko'nikmalari; tibbiy muolajalar o'rgatilmaydi.
+- Taklif (2026-12-22): kurs nomini kasbiy standartdagi nomga moslash — «Parvarishlash xizmatlarini ko'rsatuvchi xodim» (MMK kodi 53220, 3-daraja, standart UZ-KS-2026-T1.0-0158). «Hamshira» so'zi 5-darajali, tibbiy ma'lumot talab qiladigan boshqa kasbga tegishli. Rozi bo'lsangiz, hamma hujjatda almashtiriladi.
 - Javob:
 
 ### 4. Sun'iy intellekt va ingliz tili kurslari (10 oylik): haftasiga necha marta va necha soatdan?
@@ -29,7 +30,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Javob:
 
 ### 7. Videomontaj bo'yicha malakani baholash: qaysi kasb kodi va daraja?
-- Hozirgi taxmin: ishchi MMK-2025 va kasbiy standartdan o'zi aniqlaydi; topilmasa shu yerga yozadi.
+- Hozirgi taxmin (2026-12-22, topildi): «Montajchi (o'rta malakali)», MMK kodi 35213003, 5-daraja. Kasbiy standarti hali loyiha holatida («Kino postprodakshn, subtitrlash va prokat ishlari»). B2 shu kod bilan yoziladi.
 - Javob:
 
 ### 8. Hujjatlarda litsenziya yoki guvohnoma rekvizitlari, STIR, telefon ko'rsatilsinmi?

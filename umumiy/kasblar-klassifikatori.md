@@ -18,7 +18,7 @@ Bu fayl 19 ta dasturni yozadigan ishchilar uchun ma'lumotnoma. Unda har kasbning
 
 ## Umumiy jadval
 
-Pasportga yoziladigan kasb «asosiy» deb belgilangan. Standart ustunida «bor» — reyestrda tasdiqlangan, «loyiha» — reyestrda «Jarayonda» turibdi, «topilmadi» — reyestrda yo'q. Hammasi 2026-12-22 holatiga.
+Pasportga yoziladigan kasb «asosiy» deb belgilangan. Standart ustunida «bor» — reyestrda tasdiqlangan, «loyiha» — reyestrda «Jarayonda» turibdi, «topilmadi» — reyestrda yo'q, «qidirilmadi» — hali tekshirilmagan. Hammasi 2026-12-22 holatiga.
 
 | Dastur | Kasb | MMK kodi | Rasmiy nomi | Daraja | Kasbiy standart | ISCO-08 | Manba |
 |---|---|---|---|---|---|---|---|
@@ -43,9 +43,10 @@ Pasportga yoziladigan kasb «asosiy» deb belgilangan. Standart ustunida «bor»
 | A9 — farqlash uchun | hamshira yordamchisi | 53210002 va yaqin kodlar | A9 bo'limida | topilmadi | topilmadi | 5321 | M14 |
 | A9 — farqlash uchun | tibbiyot hamshirasi | 32210007 | Umumiy amaliyot tibbiyot hamshirasi | 5 | bor: UZ-KS-2026-T1.0-0054 | 3221 | M28 |
 | C1 — yaqin | vizual kontent tayyorlovchi | 41320 | Kompyuter grafikasi operatori | 4 | bor: UZ-KS-2026-T1.0-0068 | 4132 | M30 |
+| C1 — yaqin | mijozlarni qo'llab-quvvatlash operatori | 42220003 | Call-markaz operatori | 3 | qidirilmadi | 4222, kodning birinchi 4 xonasi bo'yicha | M12 |
 | C1 — yaqin | texnik xizmat ko'rsatuvchi | 35130004 | Kompyuter tarmoqlari va tizimlariga xizmat ko'rsatish bo'yicha texnik | 5 | bor: UZ-KS-2026-T1.0-0066 | 3513 | M12, M29 |
 | C1 — yaqin | sayt yurituvchi | 35140008 | Veb-saytlar administratori | 5 | bor: UZ-KS-2026-T1.0-0068 | 3514 | M30 |
-| C1 — yaqin | sun'iy intellekt vositalariga xizmat ko'rsatuvchi | 25112 | Sun'iy intellekt qurilmalariga xizmat ko'rsatish bo'yicha mutaxassis | 5 | bor: UZ-KS-2026-T1.0-0072 | 2511 | M31 |
+| C1 — yaqin | sun'iy intellekt vositalariga xizmat ko'rsatuvchi | 25112 | Sun'iy intellekt qurilmalariga xizmat ko'rsatish bo'yicha mutaxassis | 5 | bor: UZ-KS-2026-T1.0-0072 | 2511, kodning birinchi 4 xonasi bo'yicha | M31 |
 
 ## Klassifikator, daraja va standart qanday bog'langan
 
@@ -95,7 +96,7 @@ Kasb-hunar kollejining diplomi o'rta professional ta'limga tenglashtiriladi (M1,
 
 - Imtihon nazariy va amaliy qismdan iborat, 100 ballik. O'tish bali 56 dan past bo'lmaydi, aniq chegarani tarmoq kengashi belgilaydi (M2, 29-band).
 - Razryad berish tartibini ham tarmoq kengashi tasdiqlaydi (M2, 9-band).
-- Pasportda «kurs falon kasbning 3-daraja funksiyalariga tayyorlaydi» deb yozing. «3-daraja beradi» yoki «razryad beradi» — noto'g'ri.
+- Pasportda shunday yozing: «Kurs Ayollar sartaroshi kasbining 3-daraja funksiyalariga tayyorlaydi». «3-daraja beradi» yoki «razryad beradi» — noto'g'ri.
 
 ### Kasbiy standartlar reyestri
 
@@ -113,9 +114,9 @@ Kasb-hunar kollejining diplomi o'rta professional ta'limga tenglashtiriladi (M1,
 | MMK kodi | Rasmiy nomi | Daraja | Ta'lim va tajriba (KS loyihasi bo'yicha) |
 |---|---|---|---|
 | 33130002 | Buxgalter yordamchisi | 3 | boshlang'ich professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim va norasmiy ta'lim yoki amaliy tajriba; staj so'ralmaydi |
-| 33130001 | Buxgalter (o'rta malakali) | 5 | o'rta maxsus professional ta'lim; yoki umumiy o'rta ta'lim va buxgalteriya bo'yicha qisqa kurs; yordamchidan past bo'lmagan lavozimda kamida 1 yil staj |
+| 33130001 | Buxgalter (o'rta malakali) | 5 | o'rta maxsus professional ta'lim; yoki umumiy o'rta ta'lim va buxgalteriya bo'yicha qisqa kurs; yoki boshlang'ich yoki o'rta professional ta'lim va norasmiy ta'lim yoki amaliy tajriba. Staj: yordamchidan past bo'lmagan lavozimda kamida 1 yil |
 
-Topshiriqdagi «5-daraja» tasdiqlandi: TMR da 33130001 kodi shu darajada turibdi (M11). Nomi ikki xil yozilgan: TMR da «o'rta malakali», standart loyihasida «o'rta ma'lumotli» (M16). Hujjatlarda TMR dagi nomni yozing.
+`TZ.md` dagi «5-daraja» tasdiqlandi: TMR da 33130001 kodi shu darajada turibdi (M11). Nomi ikki xil yozilgan: TMR da «o'rta malakali», standart loyihasida «o'rta ma'lumotli» (M16). Hujjatlarda TMR dagi nomni yozing.
 
 Yaqin kodlar (M11): 24112002 Buxgalter — 6-daraja; 12111002 bosh buxgalter — 7; 33130004 Buxgalter-kassir — 5; 42119007 Tashkilotlar kassiri — 4; 43111005 Hisob yurituvchi — 3. Xalqaro mos guruhlar: ISCO-08 3313 Accounting Associate Professionals, 2411 Accountants, 4311 Accounting and Bookkeeping Clerks (M32).
 
@@ -148,7 +149,7 @@ A harfli funksiyalar — 33130002 (17 vazifa), B harflilari — 33130001 (25 vaz
 - A1 pasportida asosiy kasb — 33130002 (3-daraja), keyingi bosqich — 33130001 (5-daraja). 5-daraja uchun loyihada bir yillik staj so'raladi, kurs esa uni bermaydi.
 - Mazmunni B1.5 va B2.5 gacha yetkazing: `TZ.md` bitiruvchidan kichik korxona hisobini mustaqil yuritishni kutadi.
 - B1 to'plami 33130001 bo'yicha tuziladi: har savol va topshiriq B1.5–B5.5 dagi bitta vazifaga bog'lanadi.
-- MBM baholash vositasini standart yoki malaka talabi asosida tuzadi (M2, 16-band). Hozir standart loyiha, shuning uchun akkreditatsiyaga topshirishdan oldin reyestrni qayta tekshiring.
+- MBM baholash vositasini kasbiy standart va malaka talablari asosida tuzadi (M2, 16-band). Hozir standart loyiha, shuning uchun akkreditatsiyaga topshirishdan oldin reyestrni qayta tekshiring.
 
 ### Chegaralar
 
@@ -170,7 +171,7 @@ MMK da «mobilograf» ham, «videomontajchi» ham topilmadi: yordamchi klassifik
 | 35212001 | Foto-video apparaturalar operatori | 5 | — | M18 |
 | 35212008 | Teleoperator | 4 | 18 yosh; kamera assistenti bo'lib kamida 1 yil | M18 |
 | 34310002 | Fotooperator | 3 | boshlang'ich professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim va norasmiy ta'lim yoki amaliy tajriba; portfolio | M18 |
-| 34350098 | Videomontaj assistenti | 5 | AKT tarmog'i ramkasida bor, standarti topilmadi | M12 |
+| 34350098 | Videomontaj assistenti | 5 | «Axborot texnologiyalari va aloqa» ramkasida bor, standarti topilmadi | M12 |
 
 Xalqaro mos guruhlar: ISCO-08 3521 Broadcasting and Audio-visual Technicians, 3431 Photographers, 2654 Film, Stage and Related Directors and Producers (M32).
 
@@ -207,8 +208,8 @@ Taklif: 35213003 «Montajchi (o'rta malakali)», 5-daraja.
 
 - A2 pasportida ochiq yozing: «mobilograf» kodi MMK da topilmadi, eng yaqini — 35212009 (suratga olish) va 35213003 (montaj), ikkalasi 5-daraja.
 - Fotooperatorning 3-darajali funksiyalari birinchi modullarga mos: kadr, yorug'lik, fayl bilan ishlash.
-- Yakuniy loyihani portfolio shaklida oling: Fotooperator standarti ham, montaj loyihasi ham malakani portfolio orqali ko'rsatishni nazarda tutadi.
-- Mualliflik huquqi va suratga olinayotgan odam roziligi alohida mavzu bo'lsin: ular montaj loyihasida shaxsiy talab sifatida yozilgan.
+- Yakuniy loyihani portfolio shaklida oling: Fotooperator standarti ham, montajchi standarti loyihasi ham malakani portfolio orqali ko'rsatishni nazarda tutadi.
+- Mualliflik huquqi va suratga olinayotgan odam roziligi alohida mavzu bo'lsin: ular montajchi standarti loyihasida shaxsiy talab sifatida yozilgan.
 
 ### Chegaralar
 
@@ -232,7 +233,7 @@ Xalqaro mos guruhlar: ISCO-08 4132 Data Entry Clerks, 4131 Typists and Word Proc
 
 ### Kasbiy standart
 
-- «Ma'lumotlarni kiritish operatorlari» — loyiha, axborot-kommunikatsiya texnologiyalari tarmoq kengashi (M19).
+- «Ma'lumotlarni kiritish operatorlari» — loyiha, axborot texnologiyalari va aloqa sohasi tarmoq kengashi (M19).
 - «Ish yurituvchi», UZ-KS-2026-T1.0-0146 — tasdiqlangan, reyestrda «Ish yurituvchilar (kotib)» deb turibdi. Tarmoq kengashining 2026-yil 6-iyuldagi 1-son bayoni, Institutning 2026-yil 20-apreldagi KS-0132-son xulosasi. Qayta ko'rish — 2031-yil 19-aprel. Ishlab chiquvchi — Kambag'allikni qisqartirish va bandlik vazirligi (M20).
 
 ### Mehnat funksiyalari
@@ -274,6 +275,10 @@ Xalqaro mos guruhlar: ISCO-08 4132 Data Entry Clerks, 4131 Typists and Word Proc
 | 52440001 | Internet orqali sotuvchi | 3 | — | M12 |
 
 «Targetolog» nomi MMK, TMR va standartlarda topilmadi. «SMM menejeri» faqat axborot texnologiyalari ramkasida bor va kodi shubhali: 2523 guruhi ISCO-08 da Computer Network Professionals, ya'ni tarmoq mutaxassislari (M32). [TEKSHIRILSIN: SMM menejerining MMK-2025 dagi kodi]
+
+- PQ-12 ning 12-ilovasida «Raqamli marketolog» kasbiy ko'nikmalar markazlarining yangi yo'nalishi sifatida yozilgan, kodi berilmagan (M9).
+- Loyiha holatidagi «Milliy axborot xizmatlari va matbuot» ramkasida Piarchi va Reklama agenti 3-darajada turibdi (M15).
+- Yordamchi klassifikatorda 24312005 «Reklama bo'yicha professional-mutaxassis» bor, darajasi topilmadi (M33). Davlat manbasi emas, pasportga yozmang.
 
 Xalqaro mos guruh: ISCO-08 2431 Advertising and Marketing Professionals (M32).
 
@@ -332,7 +337,7 @@ Staj so'ralmaydi, tibbiy ko'rik shart (M22). Xalqaro mos guruhlar: ISCO-08 7412 
 
 | Kasb | Kod | Mehnat funksiyasi | Ichida nima bor | Kursda (A5) |
 |---|---|---|---|---|
-| Elektrik, 3 | E1.3 | Elektr jihozlarining texnik holatini tekshirish va diagnostika qilish | 01 kuchlanish, tok, qarshilik va izolyatsiyani o'lchash; 02 uzilish, qisqa tutashuv, qizigan kontaktni topish; 03 almashtiriladigan qismlar ro'yxati | to'liq, o'quv sxemasida |
+| Elektrik, 3 | E1.3 | Elektr jihozlarining texnik holatini tekshirish va diagnostika qilish | 01 kuchlanish, tok, qarshilik va izolyatsiyani o'lchash; 02 uzilish, qisqa tutashuv, qizigan kontaktni topish; 03 almashtiriladigan qismlar ro'yxati | to'liq, o'quv sxemasida; megaommetrni o'qituvchi ko'rsatadi |
 | Elektrik, 3 | E2.3 | Elektr jihozlarini ta'mirlash va almashtirish | 01 nosoz qismni almashtirish; 02 ulanish va izolyatsiyani tiklash; 03 xavfsizlik qoidasi bilan qayta tekshirish | to'liq, kuchlanishsiz stendda |
 | Elektrik, 3 | E3.3 | Ta'mirlangan jihozlarni sinovdan o'tkazish va ishga tushirish | 01 sinov; 02 yuklama ostida tekshirish; 03 foydalanuvchiga topshirish | asosi, kuchlanishni faqat o'qituvchi beradi |
 | Elektromontyor, 4 | F1.4 | Elektr jihozlarining texnik holatini muntazam nazorat qilish | 01 kundalik va oylik tekshiruv; 02 kontakt, avtomat, kabel, izolyatsiya ko'rigi; 03 chetlanishni rahbarga aytish | asosi |
@@ -354,9 +359,9 @@ Bular uch alohida narsa. Kurs ularning hech birini bermaydi.
 | Razryad (standartda 1–7) | MBM: malaka pasporti; tartibini tarmoq kengashi tasdiqlaydi | M2, 3-, 8- va 9-bandlar |
 | Elektr xavfsizligi guruhi (I–V) | xodim ishlaydigan korxonaning komissiyasi: bilim sinovi va guvohnoma | M7, 1-ilova, 35- va 36-bandlar |
 
-- II–V guruh guvohnomasiz elektr qurilmasida ishlash mumkin emas (M7, 1-ilova, 24-band; M6, 10-band).
+- Elektr qurilmasida ishlaydigan xodimning guruhi va guvohnomasi bo'lishi shart (M7, 1-ilova, 24-band; M6, 10-band).
 - I guruh yo'l-yo'riq va jurnaldagi qayd bilan beriladi, guvohnoma kerak emas (M6, 1-ilova izohi).
-- O'rta ma'lumotli ta'mirlash xodimi II guruhga I guruhda kamida 1 oy, III guruhga II guruhda kamida 2 oy ishlab chiqadi (M6, 1-ilova).
+- O'rta ma'lumotli ta'mirlash xodimi II guruh olish uchun I guruhda kamida 1 oy, III guruh olish uchun II guruhda kamida 2 oy ishlagan bo'lishi kerak (M6, 1-ilova jadvali).
 - 18 yoshga to'lmagan odamga II dan yuqori guruh berilmaydi va u elektr qurilmasida mustaqil ishlamaydi (M6, 1-ilova izohi; M7, 1-ilova, 24- va 25-bandlar).
 - 1000 V gacha qurilmaga bir o'zi xizmat ko'rsatish uchun III guruh kerak (M6, 13-band).
 - M6 elektr energiyasini ishlab chiqaradigan, uzatadigan va taqsimlaydigan tashkilotlar hamda ularning pudratchilari uchun, M7 esa iste'molchilarning qurilmalari uchun yozilgan.
@@ -369,6 +374,7 @@ Bular uch alohida narsa. Kurs ularning hech birini bermaydi.
 - O'rgatilishi shart: elektr xavfsizligi, o'lchov asboblari, uzilish va qisqa tutashuvni topish, ulanish va izolyatsiyani tiklash, avtomat va himoya elementlari, yerga ulash, kalit va rozetka.
 - O'lchash mashqlari uchun xavfsiz past kuchlanishli o'quv sxemasi kerak. Kuchlanish qiymatini mutaxassis tasdiqlaydi.
 - Oxirgi modulda guruh olish yo'lini tushuntiring: ishga kirish, I guruh, staj, korxona komissiyasidagi sinov.
+- Yakka ishlamoqchi bo'lganlar uchun savol ochiq: guruhni ish joyidagi komissiya beradi, o'zini o'zi band qilish ro'yxati esa ruxsat talab qiladi. [TEKSHIRILSIN: o'zini o'zi band qilgan elektrik guruh guvohnomasini qayerdan oladi]
 
 ### Chegaralar
 
@@ -376,7 +382,7 @@ Bular uch alohida narsa. Kurs ularning hech birini bermaydi.
 |---|---|---|
 | kuchlanish ostida ishlash | bu maxsus ish: guvohnomada alohida yozuv bo'lishi kerak | M6, 11-band |
 | guruhi va guvohnomasi bo'lmasa, elektr qurilmasiga xizmat ko'rsatish | guvohnoma ish vaqtida yonida turishi shart | M6, 10-band; M7, 1-ilova, 24-band |
-| 1000 V dan yuqori qurilmalarda ishlash | kurs mazmuniga kirmaydi, IV guruh talablari boshlanadi | M6, 13-band |
+| 1000 V dan yuqori qurilmalarda ishlash | kursga kirmaydi; bir o'zi xizmat ko'rsatish uchun IV guruh kerak | M6, 13-band |
 | megaommetr bilan izolyatsiyani bir o'zi o'lchash | III guruh kerak; kursda faqat o'qituvchi ko'rsatadi | M6, 410-band |
 | ruxsatsiz uylarda elektr montaj xizmati ko'rsatish | o'zini o'zi band qilish ro'yxatida bu ish «elektr xavfsizligi bo'yicha ruxsati bo'lganda» deb yozilgan | M5, ilova, 9-raqam |
 
@@ -522,7 +528,7 @@ Standart yana shularni talab qiladi: joy va asbob dezinfeksiyasi; gigiyena, dezi
 
 ### Kod va malaka darajasi
 
-Topshiriqdagi ma'lumot tasdiqlandi: 53220 «Parvarishlash xizmatlarini ko'rsatuvchi xodim», 3-daraja (M27). Kod 5 xonali, standartda 8 xonali varianti berilmagan.
+`TZ.md` dagi ma'lumot tasdiqlandi: 53220 «Parvarishlash xizmatlarini ko'rsatuvchi xodim», 3-daraja (M27). Kod 5 xonali, standartda 8 xonali varianti berilmagan.
 
 | Savol | Parvarishlash xodimi | Hamshira yordamchisi, bemorga qarovchi | Tibbiyot hamshirasi |
 |---|---|---|---|
@@ -566,7 +572,7 @@ Topshiriqdagi ma'lumot tasdiqlandi: 53220 «Parvarishlash xizmatlarini ko'rsatuv
 | holatni kuzatadi, o'zgarishni yozadi va xabar beradi | tashxis qo'ymaydi, ko'rsatkichni kasallik deb izohlamaydi | shifokor | M27, A1.01.3 |
 | tayinlangan dorini olib keladi, qabul vaqtini eslatadi | dori tanlamaydi, dozasini belgilamaydi yoki o'zgartirmaydi | shifokor | M27, A2.01.3 |
 | teri va yotoq holatini kuzatadi | yarani davolamaydi; in'eksiya, infuziya, kateter qo'ymaydi | tibbiyot hamshirasi, shifokor ko'rsatmasi bilan | M28, E2.5 |
-| ruhiy yoki og'ir holatdagi odamga tibbiy ko'rsatma bo'yicha qaraydi | ko'rsatmasiz o'zicha ish tutmaydi | shifokor, hamshira | M27, A3.02.3 |
+| ruhiy yoki og'ir holatdagi odamga tibbiy ko'rsatma bo'yicha qaraydi | ko'rsatmasiz o'zicha harakat qilmaydi | shifokor, hamshira | M27, A3.02.3 |
 | shoshilinch holatda birinchi yordam beradi, tez yordam chaqiradi | tez yordamni kutmasdan davolashga kirishmaydi | tez yordam | M27 |
 
 O'zini o'zi band qilish ro'yxatida mos raqam — 3, bemorlar va parvarishga muhtoj odamlarga qarash (M5). 68-raqam, «Hamshiralik ishi», kurs bitiruvchisiga tavsiya qilinmaydi.
@@ -579,22 +585,24 @@ O'zini o'zi band qilish ro'yxatida mos raqam — 3, bemorlar va parvarishga muht
 |---|---|---|---|---|
 | 41320003 | Kompyuter operatori | 3 | loyiha (M19) | birinchi bosqich: kompyuter, ofis dasturlari, fayllar |
 | 41320 | Kompyuter grafikasi operatori | 4 | UZ-KS-2026-T1.0-0068 (M30) | vizual kontent: tayyor shablon bilan ishlash |
+| 42220003 | Call-markaz operatori | 3 | reyestrda alohida qidirilmadi (daraja: M12, 56-bet) | masofaviy ish: mijoz savoliga telefon va chatda javob berish |
 | 35130004 | Kompyuter tarmoqlari va tizimlariga xizmat ko'rsatish bo'yicha texnik | 5 | UZ-KS-2026-T1.0-0066 (M29) | texnik yordam yo'nalishini tanlaganlar uchun keyingi bosqich |
 | 35140008 | Veb-saytlar administratori | 5 | UZ-KS-2026-T1.0-0068 (M30) | keyingi bosqich: server va xosting, kodsiz sayt yasashdan ancha murakkab |
 | 25112 | Sun'iy intellekt qurilmalariga xizmat ko'rsatish bo'yicha mutaxassis | 5 | UZ-KS-2026-T1.0-0072 (M31) | keyingi bosqich: AI tizimini sozlash, oddiy foydalanish emas |
 
 - «Veb-kontent» va «sun'iy intellekt bilan ishlovchi» degan boshlang'ich kasb topilmadi.
-- Texnik qo'llab-quvvatlash bo'yicha 35120001, 35120002 va 35120003 kodlari AKT ramkasining ro'yxatida bor (M12). [TEKSHIRILSIN: 35120001–35120003 kasblarining malaka darajasi]
+- 35130004 tarmoq ramkasida ikki joyda uchraydi: 3- va 5-darajada (M12, 55- va 62-betlar). Standartda u 5-daraja, shuni yozing.
+- Foydalanuvchini texnik qo'llab-quvvatlash bo'yicha 35120001, 35120002 va 35120003 kodlari tarmoq ramkasining kasblar ro'yxatida bor, lekin daraja jadvalida ko'rinmadi (M12). [TEKSHIRILSIN: 35120001–35120003 kasblarining malaka darajasi]
 - 35140005 Veb-dasturchi va 35140006 Veb-dizayner — 5-daraja (M12), standartlari hali loyiha.
 - Xalqaro mos guruhlar: ISCO-08 4132 Data Entry Clerks, 3512 Information and Communications Technology User Support Technicians, 3513 Computer Network and Systems Technicians, 3514 Web Technicians, 2166 Graphic and Multimedia Designers (M32).
 
 ### Kasbiy standart
 
-Uch standartni ham axborot-kommunikatsiya texnologiyalari tarmoq kengashi 2026-yil 13-fevraldagi 3/29-son bayon bilan tasdiqlagan.
+Uch standartni ham axborot texnologiyalari va aloqa sohasi tarmoq kengashi 2026-yil 13-fevraldagi 3/29-son bayon bilan tasdiqlagan.
 
 - UZ-KS-2026-T1.0-0068 «Kompyuter grafikasi mutaxassisi»: Muhammad al-Xorazmiy nomidagi TATU, Institutning KS-0058-son xulosasi, 2026-yil 19-fevral (M30).
 - UZ-KS-2026-T1.0-0066 «Apparat va dasturiy ta'minot mutaxassislari»: IT-park direksiyasi, KS-0056-son xulosa, 2026-yil 20-fevral (M29).
-- UZ-KS-2026-T1.0-0072 «Sun'iy intellekt texnologiyalariga xizmat ko'rsatish»: Raqamli texnologiyalar va sun'iy intellektni rivojlantirish instituti, KS-0052-son xulosa, 2026-yil 20-fevral (M31).
+- UZ-KS-2026-T1.0-0072 «Sun'iy intellekt texnologiyalariga xizmat ko'rsatish»: Raqamli texnologiyalar va sun'iy intellektni rivojlantirish ilmiy-tadqiqot instituti, KS-0052-son xulosa, 2026-yil 20-fevral (M31).
 
 ### Mehnat funksiyalari
 
@@ -608,7 +616,7 @@ Kompyuter operatorining funksiyalari A3 bo'limida. Kompyuter grafikasi operatori
 
 ### O'quv dasturi uchun xulosa
 
-- C1 pasportida asosiy kasb — 41320003, 3-daraja. Yonida 41320 ni «vizual kontent bo'yicha keyingi bosqich» deb ko'rsating.
+- C1 pasportida asosiy kasb — 41320003, 3-daraja. Yonida ikki yo'lni ko'rsating: masofaviy mijoz xizmati — 42220003 (3-daraja), vizual kontent — 41320 (4-daraja).
 - Sun'iy intellekt savodxonligi, kodsiz sayt va avtomatlashtirish — umumiy raqamli ko'nikma. Ularga kasb kodi yopishtirmang.
 - D1 — to'garak, kasb malakasi bermaydi. Kodlar faqat kasb tanlash suhbati uchun kerak.
 - Masofaviy ish uchun o'zini o'zi band qilish ro'yxatidagi 61, 62 va 63-raqamlar mos (M5).
@@ -635,10 +643,10 @@ Hammasi 2026-12-22 kuni ochib ko'rilgan.
 | M9 | Prezidentning 2025-yil 17-yanvardagi PQ-12-son qarori, 12-ilova | https://lex.uz/uz/docs/-7327821 | «Videograf-mobilograf» va «Raqamli marketolog» yo'nalishlari |
 | M10 | Kasbiy standartlar reyestri | https://mmtri.uz/uz/pub-table/ | standartlar holati |
 | M11 | «Iqtisodiyot, moliya va audit» tarmoq malaka ramkasi | https://mmtri.uz/uz/pdf-opke-tmr/23/ | buxgalteriya kodlari va darajalari |
-| M12 | Axborot-kommunikatsiya texnologiyalari tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-023 | https://mmtri.uz/uz/pdf-opke-tmr/3/ | IT va SMM kodlari |
+| M12 | «Axborot texnologiyalari va aloqa» tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-023 | https://mmtri.uz/uz/pdf-opke-tmr/3/ | IT va SMM kodlari |
 | M13 | «Mehnat va kasbiy faoliyatning yordamchi tarmoqlararo turlari» tarmoq malaka ramkasi | https://mmtri.uz/uz/pdf-opke-tmr/27/ | kotib, vizajist, sartarosh kodlari |
 | M14 | Sog'liqni saqlash tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-016 | https://mmtri.uz/uz/pdf-opke-tmr/2/ | 5321 guruhi kodlari |
-| M15 | «Milliy axborot xizmatlari va matbuot» tarmoq malaka ramkasi, loyiha | https://mmtri.uz/uz/pdf-opke-tmr/26/ | SMM va target qidirildi, topilmadi |
+| M15 | «Milliy axborot xizmatlari va matbuot» tarmoq malaka ramkasi, loyiha | https://mmtri.uz/uz/pdf-opke-tmr/26/ | piarchi va reklama agenti darajasi; SMM va target topilmadi |
 | M16 | «Buxgalterlar» kasbiy standarti loyihasi | https://mmtri.uz/uz/pdf-opke/548/ | MMK rekvizitlari, buxgalter funksiyalari |
 | M17 | «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti loyihasi | https://mmtri.uz/uz/pdf-opke/544/ | montajchi funksiyalari |
 | M18 | UZ-KS-2026-T1.0-0235 kasbiy standarti | https://mmtri.uz/uz/pdf-opke/660/ | videooperator, fotooperator |
@@ -668,6 +676,7 @@ Hammasi 2026-12-22 kuni ochib ko'rilgan.
 | SMM yoki target reklama bo'yicha alohida standart | reyestrda «SMM» so'zi natija bermadi, «marketing» — 3 ta standart | 0191 standartining A5.04.4 vazifasi |
 | Hamshira yordamchisi (5321 guruhi) uchun daraja va standart | reyestr, sog'liqni saqlash ramkasi | A9 uchun 53220 olindi |
 | SPA yoki sog'lomlashtiruvchi massajchi kodi, massaj litsenziyasi | reyestrda «massaj» — faqat 0058; O'RQ-701; PQ-4742 ro'yxati | savol ochiq, A6 bo'limida belgilangan |
-| Foydalanuvchini qo'llab-quvvatlash kasblarining darajasi | AKT ramkasi: ro'yxatda bor, daraja sahifasi ko'rilmadi | C1 da 41320003 asosiy qilib olindi |
+| Foydalanuvchini qo'llab-quvvatlash kasblarining darajasi | M12: kasblar ro'yxatida bor, daraja jadvalining 54–58 va 61–64-betlarida yo'q | C1 da 41320003 asosiy, 42220003 yaqin kasb qilib olindi |
+| O'zini o'zi band qilgan elektrik elektr xavfsizligi guruhini qayerdan olishi | 638- va 712-son qarorlar, PQ-4742 | savol ochiq, A5 bo'limida belgilangan |
 | WorldSkills kasb standartlari | ochilmadi: veb-qidiruv chegarasi tugagan edi | [TEKSHIRILSIN: WorldSkills kasb standartlari] Dastur yozuvchi «WorldSkills Occupational Standards» va kasbning inglizcha nomi bilan qidirsin, ochib ko'rgandan keyin manbaga qo'shsin |
 | 0090 standartida ishlash uchun aniq yosh | standart matni: yosh talabi bor, raqami yo'q | 18 yosh talabi 638- va 712-son qarorlardan olindi |
