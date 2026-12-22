@@ -344,7 +344,7 @@ SanQvaN bo'yicha:
 
 - Darsdan tashqari mashg'ulot haftasiga 2 martagacha, 90 daqiqagacha (66-band). Ekran vaqti dars vaqtining yarmidan oshmaydi (65-band). To'garakda haftasiga jami 2 soatgacha, bevosita kompyuterda ishlash 1 soatgacha (68-band). «2 soat» butun mashg'ulotga tegishli bo'lsa, haftasiga 160 daqiqalik reja sig'maydi: [TEKSHIRILSIN: hududiy sanitariya organidan aniqlash].
 - To'garak maktab darslaridan 50–60 daqiqa keyin boshlanadi (68-band). 18:00 gacha tugatish masofaviy va elektron ta'limga yozilgan (56-band), sinfdagi to'garak uchun soat aytilmagan.
-- Har 15–20 daqiqada ko'z mashqi, har akademik soatdan keyin kamida 15 daqiqa tanaffus (73-band) va shamollatish (11-band).
+- Har 15–20 daqiqada ko'z mashqi, har akademik soatdan keyin kamida 15 daqiqa tanaffus va 3–4 daqiqalik jismoniy mashq (73-band) va shamollatish (11-band).
 - Har ish joyiga 4–6 m² va bir kishilik stol (24-, 25-bandlar), stolda 400 lyuks (3-ilova), ekran ko'zdan 0,6–0,7 m, kamida 0,5 m (53-band).
 - Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Quloqchin — uzluksiz 1 soatgacha, ovozi 60 foizgacha (74-band).
 
