@@ -1,0 +1,97 @@
+{
+  "dastur": "A3-kompyuter-savodxonligi",
+  "mashgulot": 1,
+  "mavzu": "Kompyuterni yoqish, oynalar va to'g'ri o'chirish",
+  "savollar": [
+    {
+      "id": "A3-M01-Q01",
+      "savol": "Ish stolida kichik rasmchalar turibdi, har biri bitta dasturni ochadi. Bunday rasmcha nima deb ataladi?",
+      "variantlar": ["Oyna", "Yorliq", "Menyu", "Monitor"],
+      "togri": 1,
+      "izoh": "Yorliq — dasturga kiradigan eshik: ikki marta bossangiz, dastur ochiladi. Oyna esa dastur ochilgandan keyin chiqadigan to'rtburchak.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M01-Q02",
+      "savol": "Ish kuni tugadi. Menyudagi qaysi yozuv kompyuterni butunlay o'chiradi?",
+      "variantlar": ["Uyqu rejimi (Спящий режим)", "Qayta yuklash (Перезагрузка)", "Ishni tugatish (Завершение работы)", "Sozlamalar (Параметры)"],
+      "togri": 2,
+      "izoh": "Ishni tugatish dasturlarni yopadi va kompyuterni butunlay o'chiradi. Uyqu rejimida kompyuter yoniq qoladi, Qayta yuklash uni o'chirib, yana yoqadi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q03",
+      "savol": "Sanitariya qoidasiga ko'ra, ekran ko'zdan qancha uzoqda turishi kerak?",
+      "variantlar": ["20–30 sm", "40–50 sm", "60–70 sm", "100–110 sm"],
+      "togri": 2,
+      "izoh": "Eng qulay masofa — 60–70 sm, 50 sm dan yaqin kelmaydi. Chizg'ichsiz bilish oson: uzatilgan qo'lning barmoq uchi ekranga sal yetmaydi.",
+      "daraja": "oson",
+      "natija": "N3"
+    },
+    {
+      "id": "A3-M01-Q04",
+      "savol": "Savat oynasini ko'rib bo'ldingiz, endi u kerak emas. Oynani yopish uchun nimani bosasiz?",
+      "variantlar": ["Oynaning o'ng yuqori burchagidagi «×» ni", "Ish stolidagi Savat yorlig'ini yana ikki marta", "Ekran pastidagi Boshlash tugmasini bir marta", "Tizim blokidagi quvvat tugmasini bir marta"],
+      "togri": 0,
+      "izoh": "«×» — Yopish tugmasi: oyna yopiladi, kompyuter esa yoniq qoladi. Yorliq dasturni ochadi, Boshlash menyuni chiqaradi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M01-Q05",
+      "savol": "Malika blokdagi quvvat tugmasini bosdi. Chiroq yondi, ekran esa hali qorong'i. Endi nima qilgani to'g'ri?",
+      "variantlar": ["Quvvat tugmasini yana bir marta bosgani", "Ish stoli ochilguncha kutib turgani", "Vilkani sug'urib, qaytadan ulagani", "Sichqonchani ketma-ket bosib turgani"],
+      "togri": 1,
+      "izoh": "Chiroq yondimi, kompyuter ishga tushyapti: unga bir-ikki daqiqa kerak. Tugma yana bosilsa, u yarim yo'lda o'chib qolishi mumkin.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q06",
+      "savol": "Kompyuterni yoqishdan oldin qarasangiz, vilka yonida sim yorilgan. Nima qilasiz?",
+      "variantlar": ["Yorilgan joyini lenta bilan o'rab qo'yaman", "Vilkani sug'urib, boshqa rozetkaga ulayman", "Kompyuterni yoqib, simga tegmay ishlayman", "Simni ushlamay, o'qituvchini chaqiraman"],
+      "togri": 3,
+      "izoh": "Yorilgan simga tegish ham, uni ishlatish ham xavfli: tok urishi mumkin. Shuning uchun kompyuter yoqilmaydi, sim o'qituvchiga aytiladi.",
+      "daraja": "orta",
+      "natija": "N3"
+    },
+    {
+      "id": "A3-M01-Q07",
+      "savol": "Ketish oldidan ekran qop-qora, tizim blokidagi chiroq esa yonib turibdi. Bu nimani bildiradi?",
+      "variantlar": ["Kompyuter hali butunlay o'chmagan", "Monitor buzilgan, almashtirish kerak", "Kompyuter o'chgan, ketsa bo'ladi", "Blokning chirog'i ishdan chiqqan"],
+      "togri": 0,
+      "izoh": "Ekran qorong'i bo'lsa ham, blok ishlayotgan yoki uyquda bo'ladi. Kompyuter o'chganini blokdagi chiroq o'chganidan bilamiz.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q08",
+      "savol": "Sardor Kalkulyator yorlig'ini bir marta bosdi. Yorliq ajralib ko'rindi, dastur esa ochilmadi. Sababi nima?",
+      "variantlar": ["Kalkulyator kompyuterdan o'chib ketgan", "Avval Savat oynasini yopish kerak edi", "Sichqonchaning chap tugmasi ishlamayapti", "Yorliqni tez ikki marta bosish kerak edi"],
+      "togri": 3,
+      "izoh": "Bir marta bosilgan yorliq faqat ajralib ko'rinadi. U ajralgan bo'lsa, sichqoncha tugmasi ishlayapti: endi Enter tugmasini bossa ham dastur ochiladi.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M01-Q09",
+      "savol": "Monitor tugmasini bosdingiz. Uning chirog'i yondi, ekranda «Нет сигнала» (signal yo'q) yozuvi turibdi, blok chirog'i esa o'chiq. Endi nima qilasiz?",
+      "variantlar": ["Blokdagi quvvat tugmasini bir marta bosaman", "Monitor tugmasini yana bir marta bosaman", "Monitor buzilgan deb, o'qituvchini chaqiraman", "Monitor simini sug'urib, qaytadan ulayman"],
+      "togri": 0,
+      "izoh": "Monitor yoniq, lekin unga tasvir kelmayapti: blok chirog'i o'chiq, demak, blok hali yoqilmagan. Uning quvvat tugmasi bir marta bosiladi, keyin ish stoli kutiladi.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q10",
+      "savol": "To'rtta ish joyini ko'zdan kechirdingiz. Qaysi birida kompyuterni hoziroq yoqsa bo'ladi?",
+      "variantlar": ["Sim butun, ekran 65 sm uzoqda, klaviatura yonida choy", "Sim butun, ekran 35 sm uzoqda, stolda faqat daftar", "Sim butun, ekran 65 sm uzoqda, stolda faqat daftar", "Sim yorilgan, ekran 65 sm uzoqda, stolda faqat daftar"],
+      "togri": 2,
+      "izoh": "Uch shart birga kerak: sim butun, stolda suyuqlik yo'q, ekran 60–70 sm uzoqda. Uchalasi faqat shu ish joyida bor.",
+      "daraja": "qiyin",
+      "natija": "N3"
+    }
+  ]
+}

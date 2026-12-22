@@ -401,7 +401,9 @@ def matn_ogir(matn: str, tur: str) -> str:
     for h in HIMOYA.finditer(matn):
         natija += [bolak_ogir(matn[oxiri:h.start()], ogir), h.group(0)]
         oxiri = h.end()
-    return "".join(natija) + bolak_ogir(matn[oxiri:], ogir)
+    tayyor = "".join(natija) + bolak_ogir(matn[oxiri:], ogir)
+    # «F.I.Sh.» — lotin kodi emas, qisqartma: to'liq kirillchada yoziladi
+    return tayyor.replace("F.I.Ш.", "Ф.И.Ш.") if tur == "kirill" else tayyor
 
 
 def md_ogir(matn: str, tur: str) -> str:

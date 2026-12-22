@@ -1,0 +1,201 @@
+{
+  "hukm": "otdi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "amaliy.md; dars-ishlanma.md; slaydlar.md",
+      "joy": "amaliy: «Qadam varag'i», 2-, 4- va 7-qatorlar; ishlanma: «Darsdan oldin, 15 daqiqa» bandi va «Ko'rsatib berish qadamlari», 4-qadam; slaydlar: Slayd 10, 3-band",
+      "ogirlik": "mayda",
+      "muammo": "9-band: birinchi marta ishlayotgan odam varaq bilan uch joyda to'xtab qolishi mumkin. 1) 2-qator: monitor kutish holatida bo'lsa, chirog'i oldindan yonib turadi, tugma esa uni o'chirib qo'yadi. Bu ogohlantirish faqat uyga beriladigan konspektda bor. 2) 4-qator: ekranda «Корзина» yozilgan, varaq, ishlanma va slaydda esa faqat «Savat». Ikki marta bosish chiqmasa nima qilish ham varaqda yo'q, `06-yozuvchi-yoriqnomasi.md` esa buni 1-moduldagi qiyin joylarning birinchisi qilib yozgan. 3) 7-qator: tugmaning ustida «Пуск» yozuvi yo'q, faqat to'rtta ko'k katakcha bor.",
+      "tuzatish": "Varaqning uch qatoriga shu belgi va yo'llar qo'shilsin, «Savat» birinchi uchragan joyda ruschasi bilan yozilsin, o'quvchilar monitori darsdan oldin o'chirib qo'yilsin.",
+      "yamoq": [
+        {
+          "fayl": "amaliy.md",
+          "eski": "| 2 | monitor tugmasini bosaman |",
+          "yangi": "| 2 | monitor tugmasini bosaman; chirog'i oldindan yonib turgan bo'lsa, bosmayman |"
+        },
+        {
+          "fayl": "amaliy.md",
+          "eski": "| 4 | ko'rsatkichni Savat ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman | oyna ochiladi |",
+          "yangi": "| 4 | ko'rsatkichni **Savat** (Корзина) ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman | oyna ochiladi; yorliq faqat ajralib tursa, klaviaturadagi katta `Enter` tugmasini bosaman |"
+        },
+        {
+          "fayl": "amaliy.md",
+          "eski": "keyin **Boshlash** (Пуск) tugmasini bosaman |",
+          "yangi": "keyin pastdagi **Boshlash** (Пуск) tugmasini bosaman: to'rtta ko'k katakcha |"
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "O'quvchilar kompyuteri o'chiq, stoli bo'sh tursin.",
+          "yangi": "O'quvchilar kompyuteri ham, monitori ham o'chiq, stoli bo'sh tursin."
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "4. Ko'rsatkichni Savat ustiga olib boraman",
+          "yangi": "4. Ko'rsatkichni **Savat** (Корзина) ustiga olib boraman"
+        },
+        {
+          "fayl": "slaydlar.md",
+          "eski": "- 4–6: Savat va Kalkulyatorni ochish, «×» bilan yopish",
+          "yangi": "- 4–6: Savat (Корзина) va Kalkulyatorni ochish, «×» bilan yopish"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md; slaydlar.md",
+      "joy": "konspekt: «Qadam-baqadam», «Chiqmasa nima qilinadi», 1-band, va «O'zingiz» abzasi, oxirgi gap; slaydlar: Slayd 11, 1-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: qora ekran uchun maslahat videodagidan farq qiladi va bitta holatda noto'g'ri. Faqat monitori o'chirilgan kompyuter ham aynan shunday ko'rinadi, dars esa shu xato haqida. Konspekt monitorni tekshirtirmay, quvvat tugmasini bosishga olib boradi: ishlab turgan kompyuter uxlab qoladi yoki o'chadi. Videoda tartib to'g'ri: avval monitor yoqiladi. «7-qadamdan qaytaring» ham faqat o'chirayotgan odamga to'g'ri keladi. 11-slaydda «ekran qorong'i — tugmani yana bosmaymiz» deyiladi, izohida esa uxlagan kompyuter shu tugma bilan uyg'otiladi: birinchisi yoqish payti ekani aytilmagan.",
+      "tuzatish": "Konspektga videodagi tartib qo'yilsin: monitor chirog'i, sichqoncha, oxirida quvvat tugmasi. Slaydda holat aytilsin. Konspekt 1 500 so'zdan oshmasligi uchun tanaffus gapining kirish so'zlari olib tashlanadi, me'yor o'zgarmaydi.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "Kompyuter o'chmagan yoki uxlab qolgan. Sichqonchaning chap tugmasini bir marta bosing. Ekran yonmasa, blokdagi quvvat tugmasini bir marta qisqa bosing: kompyuter uyg'onadi. Soat va rasm chiqsa, 3-qadamdagidek kiring, keyin 7-qadamdan qaytaring.",
+          "yangi": "Avval monitor chirog'iga qarang: yonmasa, monitorni yoqing. Baribir qorong'imi? Kompyuter uxlab qolgan: sichqonchaning chap tugmasini bir marta bosing. Yonmasa, blokdagi quvvat tugmasini bir marta qisqa bosing. Soat va rasm chiqsa, 3-qadamdagidek kiring. O'chirayotgan bo'lsangiz, 7-qadamdan qaytaring."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "Ish qancha ko'p bo'lmasin, ikki soatdan keyin 15 daqiqa tanaffus qiling, tushlikdan keyin esa — har soatda.",
+          "yangi": "Ikki soatdan keyin 15 daqiqa tanaffus qiling, tushlikdan keyin — har soatda."
+        },
+        {
+          "fayl": "slaydlar.md",
+          "eski": "- Ekran qorong'i — tugmani yana bosmaymiz, kutamiz",
+          "yangi": "- Endi yoqdik, ekran qorong'i — tugmani yana bosmaymiz, kutamiz"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md; dasturlar/A3-kompyuter-savodxonligi/qoshimcha/menyu-tarjimasi.md",
+      "joy": "konspekt: «Nega menyudan o'chiramiz», jadval oldidagi abzas, 1-gap; menyu-tarjimasi: «Yoqish va o'chirish» jadvali",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «odatda, uchta ruscha yozuv turadi» — yangilangan Windows 11 da mos kelmaydi. Ekranni bloklash buyrug'i (inglizchasida «Lock») foydalanuvchi menyusidan shu ro'yxatga ko'chirilgan va birinchi qatorda turibdi: Microsoft hamjamiyati sahifasidagi ekran surati, 2025-yil 27-avgust, https://techcommunity.microsoft.com/discussions/windows11/why-was-the-windows11-system-lock-screen-function-moved-from-the-user-menu-to-th/4448643. Bu forum sahifasi, rasmiy qo'llanma emas, lekin sinfda undan ham yangi 25H2 yoki 26H2 turadi. O'quvchi kutilmagan to'rtinchi yozuvni ko'radi, u tarjima varag'ida ham yo'q. Ruscha yozuvning aynan qanday ekanini rasmiy manbadan topa olmadim.",
+      "tuzatish": "Konspektda son aytilmasin (yamoq). Ro'yxat sinf kompyuterida ochib ko'rilsin: shunday qator bo'lsa, ekrandagidek yozilib, `menyu-tarjimasi.md` ga va `06-yozuvchi-yoriqnomasi.md` dagi «Menyu nomlari»ga qo'shilsin. Ma'nosi — Ekranni bloklash; nima qiladi — ekranda soat va rasm chiqadi, ish yopilmaydi, qaytish uchun Kirish (Войти) bosiladi.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "O'chirish ro'yxatida, odatda, uchta ruscha yozuv turadi.",
+          "yangi": "O'chirish ro'yxatidagi yozuvlar ruscha, bugun uchtasini tanib oling."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "amaliy.md",
+      "joy": "«Bosqichlar», 1-bosqich; «Tayyor natija», 1-gap",
+      "ogirlik": "mayda",
+      "muammo": "9-band: natijada «1-marta» ustuni to'la bo'lishi kerak, lekin 1-qatorga kim belgi qo'yishi aytilmagan: sherik 2–10-qadamlarni belgilaydi. O'qituvchining «2 daqiqa qoldi» degan gapidan keyin Kalkulyatorni tashlab ketgan odamda esa 6-qator bo'sh qoladi: u aytilganini qildi, varag'i baribir «tayyor» emas.",
+      "tuzatish": "1-bosqichda belgini o'quvchi o'zi qo'yishi, «Tayyor natija»da esa 6-qator bo'sh qolishi mumkinligi yozilsin.",
+      "yamoq": [
+        {
+          "fayl": "amaliy.md",
+          "eski": "barmoq uchi ekranga sal yetmaydi.",
+          "yangi": "barmoq uchi ekranga sal yetmaydi. 1-qatorga o'zingiz belgi qo'ying."
+        },
+        {
+          "fayl": "amaliy.md",
+          "eski": "Varag'ingizda «1-marta» ustuni to'la, «2-marta» ustunida",
+          "yangi": "Varag'ingizda «1-marta» ustuni to'la (vaqt yetmagan bo'lsa, faqat 6-qator bo'sh), «2-marta» ustunida"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Kerakli jihoz va tayyorgarlik», «Material» bandi, oxirgi gap",
+      "ogirlik": "mayda",
+      "muammo": "12-band: kirillcha nusxalar `chiqish/kirill/` papkasida deyilgan, repoda esa bunday papka ham, uni tayyorlaydigan skript yoki navbat bandi ham yo'q. Birinchi tekshiruvdagi 2-kamchilik shu qismida ochiq qolgan. O'qituvchi sinfga «varaqlarimizning kirillchasi ham bor» deydi, nusxa bo'lmasa nima qilishi yozilmagan. Ro'yxatda menyu tarjimasi varag'i va test ham yo'q: varaqning «Ma'nosi» ustuni lotinda, u esa hamma darsda kerak.",
+      "tuzatish": "Gapga shu ikki narsa va zaxira yo'l qo'shilsin (yamoq). Boshqaruvchi kirillcha nusxalarni skript bilan tayyorlashni `NAVBAT.md` ga alohida band qilib qo'shsin: guruh boshlanishidan oldin papka to'la bo'lsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "So'rov, imzo varag'i, qadam varag'i va konspektning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida.",
+          "yangi": "So'rov, imzo, qadam va menyu tarjimasi varaqlari, konspekt va testning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida; nusxa bo'lmasa, sherigi o'qib beradi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn», «Yakun va uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "6-band: vazifa o'quvchini uydagi sim va vilkalarni ko'rishga yuboradi, lekin buzuq qurilma chiqsa nima qilish o'qituvchi aytadigan gapda yo'q. U faqat 13-slayd izohida, konspektda va «Uy vazifasi» bo'limida turibdi.",
+      "tuzatish": "Yakun gapiga bitta ogohlantirish qo'shilsin, to'liq tartib konspektda qoladi.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Kompyuter kerak emas. Konspekt bilan",
+          "yangi": "Kompyuter kerak emas. Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, ushlamang: tartibi konspektda. Konspekt bilan"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Ko'rsatib berish qadamlari», 6-qadam",
+      "ogirlik": "mayda",
+      "muammo": "12-band: tayanch matnda o'qituvchi 6-qadamda to'xtab, kir yuvish mashinasi haqida so'raydi, qadamlar ro'yxatida esa «To'xtang» faqat 3- va 4-qadamlarda bor. Blok yonida turib shu ro'yxatga qaragan o'qituvchi «nega menyudan o'chiramiz» degan asosiy savolni o'tkazib yuborishi mumkin.",
+      "tuzatish": "6-qadam oxiriga to'xtash joyi yozilsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Ko'rinadi: raqamli oyna, keyin ish stoli.",
+          "yangi": "Ko'rinadi: raqamli oyna, keyin ish stoli. To'xtang: kir yuvish mashinasi haqidagi savol."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "Slayd 1 dan oldingi kirish abzasi, 3-gap; Slayd 8 izohi, oxirgi gap",
+      "ogirlik": "mayda",
+      "muammo": "4-band: ikkinchi ko'rsatish 9-qadamda to'xtaydi va jonli qism 9 daqiqa deyilgan. Bu 12 kishigacha guruhga to'g'ri. 13–15 kishida ishlanma bo'yicha takrorda kompyuter faqat yoqiladi (1–3-qadamlar), jonli qism 5 + 2 = 7 daqiqa. Slaydga qarab dars o'tgan o'qituvchi amaliy ishni 2 daqiqa kech boshlaydi.",
+      "tuzatish": "Ikkala joyga 13–15 kishilik guruh varianti qo'shilsin.",
+      "yamoq": [
+        {
+          "fayl": "slaydlar.md",
+          "eski": "Ikkinchi ko'rsatish 9-qadamda to'xtaydi: o'chirish yozuvi ko'rsatiladi, lekin bosilmaydi.",
+          "yangi": "Ikkinchi ko'rsatish 9-qadamda to'xtaydi: o'chirish yozuvi ko'rsatiladi, lekin bosilmaydi. Guruhda 13–15 kishi bo'lsa, u 3-qadamda tugaydi, qolgani og'zaki aytiladi."
+        },
+        {
+          "fayl": "slaydlar.md",
+          "eski": "endi o'n qadam jonli ko'rsatiladi, 9 daqiqa.",
+          "yangi": "endi o'n qadam jonli ko'rsatiladi, 9 daqiqa (13–15 kishi bo'lsa, 7)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Uy vazifasi», 2-abzas; hajm — uslub qo'llanmasining 10-bo'limi, `dars-ishlanma.md` qatori",
+      "ogirlik": "mayda",
+      "muammo": "7-band: fayl 2 192 so'z, chegara 1 800. Shundan 349 so'zi faqat 1-mashg'ulotga xos: yo'l-yo'riq matni 184, 13–15 kishilik guruh tartibi 92, so'rov varag'i 54, imzo varag'i 19. Ularsiz 1 843 so'z qoladi, ya'ni oddiy dars me'yorga deyarli sig'adi. So'zma-so'z takror bitta: uydagi buzuq qurilma haqidagi abzas (37 so'z) konspektda deyarli aynan shunday turibdi. Boshqa joyni qisqartirsa, o'qituvchining tayyor gaplari ketadi.",
+      "tuzatish": "Tavsiya: istisno berilsin, takror olib tashlansin (yamoq). `umumiy/uslub-qollanma.md`, 10-bo'lim, `dars-ishlanma.md` qatori: «900–1800 so'z, C-dasturlar va ingliz tilida 2 200 gacha; 1-mashg'ulotda 400 so'z ko'proq (yo'l-yo'riq, so'rov va imzo varag'i)». `umumiy/topshiriqlar/dars-yozish.md`, «Avval o'qing», 6-band oxiriga: «Hajmni namunadan olmang: u 1-mashg'ulot, me'yor — uslub qo'llanmasining 10-bo'limi». `tools/tekshir.py` da bu fayl uchun yuqori chegara yo'q (900, None): OGOH qo'shilsa, hajm hamma darsda o'zi nazorat qilinadi.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, uni ishlatmang, simini ushlamang. Avval hisoblagich yonidagi umumiy avtomatni o'chiring. Keyin vilkani quruq qo'l bilan korpusidan ushlab sug'uring va qurilmani ustaga ko'rsating. Avtomatni topa olmasangiz, hech narsaga tegmay, ustani chaqiring.",
+          "yangi": "Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, konspektdagi tartib bo'yicha ish tutiladi."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Avvalgi 35 kamchilikdan 34 tasi yopildi, bittasi qisman (kirillcha nusxalar papkasi hali yo'q); olti faylda yo'l, atama va javoblar mos, test kalitsiz yechildi — 10/10. 14 kishilik guruh (8 + 6) jadvalga sig'adi: yo'l-yo'riqqa taxminan 7,5 daqiqa ketadi, 9 ajratilgan; eng tor joyi — ko'rsatib berish: o'qituvchi kompyuteri 1,5 daqiqada yonsa, 10 daqiqaga sig'adi, 2 daqiqada yonsa, 40 soniyacha oshadi.",
+  "tekshirildi": "2026-12-22"
+}

@@ -52,7 +52,7 @@ T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulo
 - [ ] T2-A2-M07 — Barqaror kadr: qo'l, tirgak va stabilizatsiya: dars to'plami
 - [ ] T2-A2-M08 — 1-modul nazorati: besh kadrli topshiriq: dars to'plami
 - [ ] T2-A2-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
-- [ ] T2-A3-M01 — Kompyuterni yoqish, oynalar va to'g'ri o'chirish: dars to'plami
+- [x] T2-A3-M01 — Kompyuterni yoqish, oynalar va to'g'ri o'chirish: dars to'plami
 - [ ] T2-A3-M02 — Windows oynalari va sichqoncha mashqi: dars to'plami
 - [ ] T2-A3-M03 — Klaviatura tugmalari va birinchi matn: dars to'plami
 - [ ] T2-A3-M04 — Faylni saqlash va qayta ochish: dars to'plami
