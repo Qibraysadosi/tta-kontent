@@ -104,7 +104,7 @@ Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yoz
 - Papkalar: `C2-ingliz-a2`, `C3-ingliz-b1`, `C4-ingliz-b2`, `C5-ingliz-c1`. Avval `umumiy/ingliz-tili-xaritasi.md` ni o'qing (daraja xaritasi: grammatika, mavzu, lug'at, matn uzunligi, qahramonlar). U hali yo'q bo'lsa, uni C2 ishchisi yozadi.
 - Asos: Yevropa Kengashining CEFR shkalalari (rasmiy sayt); «can do» natijalari o'z so'zingiz bilan. Kirish darajasi: C2 — A1, C3 — A2, C4 — B1, C5 — B2.
 - `Mavzu` ustuni inglizcha, 3–7 so'z (papka nomi shundan yasaladi), «qila oladi» va uy vazifasi o'zbekcha. `Turi` — odatda `amaliy` yoki `aralash`.
-- Har modul: 12–16 dars, oxirida bo'lim testi; 72-mashg'ulotda 24-hafta nazorati; 119–120-mashg'ulotlarda yakuniy imtihon (to'rt ko'nikma).
+- Har modul: 12–16 dars, oxirida bo'lim testi; 72-mashg'ulotda 24-hafta nazorati; 118-mashg'ulotda yakuniy imtihonning yozma qismi, 119–120 da loyiha himoyasi va gapirish (`umumiy/ingliz-tili-xaritasi.md`, 3- va 5-bo'limlar).
 - `06` ning «Darslar xaritasi» bo'limida har mashg'ulotga bitta qator: grammatika · leksik mavzu (8–12 so'z) · asosiy ko'nikma · matn turi va uzunligi. Dars yozuvchi shu qatorga qarab yozadi, takror bo'lmaydi.
 - B1–C1 darajasida «Writing» bor darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).
 - Mavzular ish, IT, kundalik hayot. Nashr etilgan darslik tuzilmasi, qahramoni, matni takrorlanmaydi.

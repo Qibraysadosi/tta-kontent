@@ -20,7 +20,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5, A6, A9 — shart; A7, A8 — kimyoviy vos
 
 <Faqat shu modulda o'rgatilgani tekshiriladi, modulning har natijasi kamida bir marta uchraydi. Mashg'ulot raqami va vaqt kalendar-rejaning «Modullar» jadvalidan olinadi (30–60 daqiqa): 10 daqiqasi savollarga, qolgani topshiriqqa. Dars bosqichlari qanday qisqarishi — `umumiy/shablonlar/README.md`, 8-bo'lim.>
 
-<Ingliz tilida besh qism bo'ladi: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball. Bo'lim testi to'liq mashg'ulot: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 20, gapirish 15 (juftlikda), yakun 5 — jami 80 daqiqa. C2–C5 da yozishdan oldin 5 daqiqa tanaffus bor, yozish — 15 daqiqa. Dars ishlanmasida bosqichlar «Boshqariladigan mashq: tinglash», «Erkin nutq: yozish» ko'rinishida nomlanadi.>
+<Ingliz tilida besh qism bo'ladi: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball. Bo'lim testi to'liq mashg'ulot: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish va gapirish birga 35, yakun 5 — jami 80 daqiqa. C2–C5 da yozishdan oldin 5 daqiqa tanaffus bor, yozish va gapirish — 30 daqiqa. Hamma yozadi, juftliklar navbat bilan 4–5 daqiqaga chaqiriladi (`umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim). Dars ishlanmasida bosqichlar «Boshqariladigan mashq: tinglash», «Erkin nutq: yozish» ko'rinishida nomlanadi.>
 
 <C-dasturlarda 24-hafta nazorati (`oraliq-24-hafta.md`) ham shu shaklda, hajmi 80 daqiqa: 1–5-modullarning hamma natijalari tekshiriladi, 5 daqiqalik tanaffus shu vaqt ichida.>
 
