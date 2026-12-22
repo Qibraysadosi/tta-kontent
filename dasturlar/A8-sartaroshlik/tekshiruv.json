@@ -1,169 +1,280 @@
 {
-  "hukm": "otmadi",
-  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "hukm": "otdi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md",
-      "joy": "06: «Vaqt hisobi: navbat va to'lqin», 12-, 13-, «28, 31» va «39, 40, 44» qatorlari; 2- va 4-modul eslatmasidagi «Oraliq nazorat» (14-, 33-mashg'ulotlar); 02: 12–14-, 31-, 33-, 40-qatorlar; 01: 2.3-, 2.4-, 4.3-, 4.5-mavzular",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: odam almashadigan va bosh yuviladigan sakkiz darsda almashish, tortish va quritish vaqti hisobga kirmagan, ish ajratilgan daqiqaga sig'maydi. a) 12 va 14: to'lqin 10 daqiqa, yuvish mezonining o'zi ham 10 daqiqa (02, 14-qator), oraliqqa 0 qolgan. Har mijozdan keyin qo'l yuvish va toza sochiq — rasmiy talab (5-manba, 10.8- va 9.5-bandlar), qo'lqop ham almashadi (21-manba). Oraliqqa 2 daqiqadan qo'shilsa: 12 da 5 × 10 + 4 × 2 = 58, ajratilgani 50; 14 da test bilan 68, ajratilgani 60. 14 da baholanadigan ko'rikka «Takrorlash» ning 5 daqiqasi berilgan, 10-darsda esa shu ko'rik darsning asosiy amaliy ishi. b) 13: chayish odam boshiga 3 daqiqa, o'tqazish va sochiq ham shuning ichida. Kimning sochida ishlanishi yozilmagan, fen ro'yxatida 13 yo'q: o'quvchi ho'l soch bilan ketadi. c) 31: almashishga 2 daqiqa berilgan. Shu payt soch yopiladigan kurakchaga yig'iladi, bo'yin tozalanadi, yoqalik va asbob almashadi (5-manba, 9.5-, 9.7-, 9.8-, 9.16-bandlar), 15 kishi qo'l yuvadi: besh suv nuqtasida uch navbat, o'zi 3 daqiqa. Fen ham yo'q, qirqim esa quruq holda qayta tekshirilishi kerak (04, 2-bo'lim). d) 33: 2 × 25, almashish 0; 27 va 30 da shunga 3 daqiqa berilgan. e) 39, 40, 44: birinchi to'lqin 20-daqiqada surtishni boshlaydi. Tortish va aralashtirish (37 da 5 daqiqa), idishni tekshirish, 44 da modelning ko'rigi va roziligi hisobda yo'q, yuvish joyida ham oraliq 0. 5 daqiqa tortish va 2 daqiqadan oraliq qo'shilsa, oxirgi bosh 70-daqiqada emas, 79-daqiqada tugaydi. 40 da rang palitra bilan ho'l sochda solishtiriladi, 37 va 57 da esa hujjatning o'zi quruq soch kerak deydi.",
-      "tuzatish": "Bitta norma yozing: almashish manekenda 3, jonli odamda 6, yuvish joyida 2 daqiqa. Shakli uchun A7 dagi «Vaqt hisobi: navbat va almashish» jadvalini oling: har qatori 80 ga yig'iladi. Sig'adigan variant: 12 — juftlikdan bir kishi yuvadi, 8 bosh: 3 × 14 + 2 × 3 = 48. 13 — ikkinchisi sherigining sochini yuvib, konditsioner surtadi: 3 × 10 + 2 × 2 = 34, reja navbat kutayotganda yoziladi. 14 — yuvish 8 daqiqa: 10 + 5 × 8 + 4 × 2 = 58; ko'rik navbat kutayotganda, 02 dagi mezon ham 8 daqiqa bo'ladi. 31 — 22 + 6 + 22 = 50. 33 — 10 + 23 + 4 + 23 = 60, 02 va 01 dagi 25 o'rniga 23. 39, 40, 44 — birinchi to'lqin aralashmani «Yangi mavzu» ichida o'qituvchi bilan birga tortadi, qolganlari navbat kutayotganda; to'lqin oralig'i 7 daqiqa (yuvish 5, almashish 2): boshlanishi 20, 27, 34, tugashi 57, 64, 71. 40 ning rangi 41-dars boshida, quruq sochda ko'rilsin. Fen ro'yxatiga 13 va 31 ni qo'shing. 01, 02 va 06 birga o'zgarsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md; 00-pasport.md",
-      "joy": "06: «Vaqt hisobi», 57-, 59-, 60-qatorlar; «Aralashma hisobi», 40- va 57-dars qatorlari; «Yakuniy loyiha bosqichlari», birinchi xatboshi va E karta; 02: 38-, 45-, 57-, 60-qatorlar; 01: 7.3- va 7.5-mavzular; 00: «Baholash tizimi»",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: uch kunlik imtihonning yig'indilari to'g'ri (57 da oxirgi to'lqin 34 + 15 + 20 + 6 = 75; 59 va 60 da 80; ish 41 + 45 + 30 = 116), lekin ular bajarib bo'lmaydigan me'yorga qurilgan. 57: surtishga 15 daqiqa berilgan. Shu ishning o'zi 38-darsda va 45-nazoratda 25 daqiqa, 40-darsda ikki kishiga 12 daqiqadan, ya'ni 24. 15 daqiqalik surtish kursda biror marta mashq qilinmaydi. 25 daqiqa bilan oxirgi to'lqin 34 + 25 + 20 + 6 = 85-daqiqada, yuvish joyida 2 daqiqadan oraliq qo'shilsa, 93-daqiqada tugaydi. 15 daqiqa qoldirilsa ham, oraliq bilan 83 chiqadi va «Yakun» ga joy qolmaydi. Aralashma ham mos emas: shu maneken va shu uzunlikka 40-darsda 80 g, imtihonda 60 g. 59: rang «59-dars boshida» baholanadi deyilgan, dars taqsimotida bunga vaqt yo'q. 60: 5 + 30 + 30 + 10 + 5 = 80, almashishga 0 qolgan, holbuki 8 ish o'rnida issiq ployka, asbob va maneken almashadi. 2-navbat (7 kishi) turmagini yasamasdan himoya qiladi, 02 da esa ish «vaqti, sarfi va narxi bilan» himoya qilinadi. E kartada to'lqin ham, fata ham bor: 48- va 50-darslardagi vaqt bilan 12 + 21 + 10 = 43 daqiqa, berilgani 30.",
-      "tuzatish": "57: yarim bosh, ikki zona bo'yalsin. Aralashma 40 g (16 + 24), surtish 13, ta'sir 20, yuvish 4, almashish 2 daqiqa. To'lqinlar 10-, 16-, 22-, 28-, 34-daqiqada boshlanib, 47-, 53-, 59-, 65-, 71-daqiqada tugaydi; bo'yalmagan yarmi tekislikni solishtirishga yaraydi. 59: rangni ikki baholovchi chizma chizilayotgan 5 daqiqada ko'rsin, shu jadvalga yozilsin. 60: 5 + 30 + almashish 3 + 30 + baho 7 + yakun 5 = 80. 2-navbat himoyada tonlangan va qirqilgan maneken bilan V7 eskizini ko'rsatsin, turmak vaqti haqidagi savol unga berilmasin: shu qoida yozilsin. E kartadan fatani oling. 01 (7.3), 02 (57-qator), 06 («Aralashma hisobi», 45-dars formulasi, 116 daqiqa) birga o'zgarsin, sarf miqdori qayta sanalsin."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 02-kalendar-reja.md; 04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 3.2-mavzu; 5-bo'lim, ikki maneken qatori; 02: 18-qator; 04: 5-bo'lim, 1-qator; 06: «Kalitlar: qirqim, yuz, rang», 18-qator; «Dastur va jihozlar», 1- va 2-maneken; A, D, E, H loyiha kartalari; 18-dars eslatmasi",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: bir tekis qirqim yozilgan uzunlikdagi manekenda chiqmaydi. 18-darsda ensa markazidagi 25 sm nazorat bo'ladi va hamma soch shu chiziqqa tushishi kerak. Tepadagi soch bosh ustidan aylanib tushadi, bu yo'l taxminan 22–24 sm (bosh o'lchamidan chiqarilgan tekshiruvchi hisobi, manekenda tasma bilan o'lchab ko'ring). Demak, tepada 47–49 sm soch kerak, 1-manekenda esa 35–40 sm: yuqori qavat chiziqqa 7–14 sm yetmaydi va shakl qatlamli chiqadi. Imtihonda ham shunday. A, D, E, H kartalarda «bir tekis, 40 sm», buning uchun tepada 62–64 sm kerak, 2-manekenda esa «kamida 50 sm». Shu kartani olgan o'quvchi deyarli faqat ensadagi sochni qirqadi: N8 tekshirilmaydi. Uzayib boruvchi qirqim tushgan sherigi esa ham pastki chiziqni, ham qatlamni qirqadi: variantlar teng emas. Maneken sochi qayerdan o'lchanishi ham yozilmagan. Maneken ishlab chiqaruvchisining sahifasida (https://www.pivot-point.com/measurements-structures/) bitta manekenning tepasida 30, ensasida 15 sm ko'rsatilgan, bir tekis shaklda ichki soch tashqisidan uzun bo'lishi aytilgan.",
-      "tuzatish": "Eng oson yo'l — 1-maneken ham «tepa nuqtada, ildizdan uchgacha kamida 50 sm» bo'lsin: shunda 18-darsdagi 25 sm va undan keyingi zanjir (18/25; 8/15/18; 8) o'zgarmaydi. A, D, E, H kartalarda «bir tekis, ensada 25 sm» deb yozing. Uzunlik qayerdan o'lchanishini 01 ning 5-bo'limiga va 04 ga qo'shing: rahbar shu qatorga qarab xarid qiladi. Manekenlar 35–40 sm li bo'lib qolsa, 18-darsda ensa uzunligi 12 sm dan oshmasin, 19–21-darslar qayta hisoblansin. Raqamlarni o'qituvchi bitta manekenda sinab ko'rsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: 43-dars eslatmasi, «Vaziyat va qaror»; «Vaziyatlar jadvali», 12-qator; «Birinchi yordam» jadvali, 4- va 5-qatorlar; X5; V3 va V4; 01: 1.6-band, oxirgi gap",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: nafas qisishida ikki xil qaror turibdi. 43-dars kalitida «ustaning nafasi qisadi — ish to'xtaydi, shifokorga». 7-darsdagi jadvalda, birinchi yordam jadvalida va shu 43-darsning o'ziga qo'yiladigan X5 da nafas qiyinlashsa — darhol 103. O'quvchi bitta darsda ikki javob oladi, 103 deb to'g'ri aytgani esa xato sanaladi. Kukun, lak yoki eritma bug'idan nafas qisganda nima qilinishi jadvalda umuman yo'q, rasmiy tartibda bor: ish to'xtaydi, odam toza havodan nafas oladi (7-manba, 7-ilova). Og'ir reaksiya belgilari ham chala: 18-manbada yutish qiyinligi, xirillash, lab yoki terining ko'karishi, to'satdan chalkashish va hushdan ketish ham bor. X5 «bo'yoqni darhol yuving» deb boshlanadi, og'ir reaksiyada yuvish joyiga olib borilmasligi aytilmagan, manbada esa turish va yurish mumkin emas. Birinchi yordamda «shprits-ruchkasi bo'lsa» deyilgan, V3 va V4 da esa bu so'ralmaydi.",
-      "tuzatish": "43-dars kalitini X5 bilan bir xil qiling: nafasi qisdi — ish to'xtaydi, 103, xona shamollatiladi, odam toza havoga chiqadi (lab yoki til shishgan bo'lsa, yurgizilmaydi). Yengil yo'tal yoki ko'z achishishi alohida vaziyat bo'lsin: ish to'xtaydi, keyin shifokorga. Birinchi yordam jadvaliga «Bug', chang yoki lakdan nafas qisishi» qatorini qo'shing. Og'ir reaksiya matni A7 dagi bilan bir xil bo'lsin (dasturlar/A7-vizaj/06-yozuvchi-yoriqnomasi.md, «Allergik reaksiya tartibi» va X5). V3 ning allergiya bandiga shprits-ruchka savolini kiriting, 01 ning 1.6-bandiga yotqizish va turg'izmaslikni yozing. Matnni tibbiyot xodimi tasdiqlaydi."
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Yakuniy loyiha bosqichlari», kartalar jadvali ostidagi xatboshi (B, C, F, G kartalar); «Kalitlar», «Tenglik besh nuqtada o'lchanadi» gapi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: bir tekis kartalar (A, D, E, H) endi manekenga mos: ensada 25 sm uchun tepada 47–49 sm kerak, manekenda kamida 50. Uzayib boruvchi kartalarda esa yangi qoida («pastki chiziq qirqilmaydi») besh nuqtali o'lchovga to'g'ri kelmaydi. Tepadagi 30 sm li nazoratga faqat yaqin soch yetadi: tepada 50, ensada 30 sm li manekenda — tepa nuqtadan taxminan 11 sm gacha (tekshiruvchi hisobi: uzunlik tepadan ensagacha bir tekis kamaysa). Chakka, quloq orti, ensa do'mbog'i va bo'yin chizig'ida soch qirqilmaydi, u yerdagi farq manekenning zavod uzunligini ko'rsatadi. Guruhning yarmi o'zi qirqmagan joyi uchun baho oladi. «Ikki xil qirqimning ishi teng» degan gap ham shu sababli asossiz.",
+      "tuzatish": "59 da shu to'rt kartaga boshqa besh nuqta bering: tepa va undan 8 sm narida to'rt tomon. 01 va 02 dagi «besh nuqtada» degan gap o'zgarmaydi.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi: ikki xil qirqimning ishi teng.",
+          "yangi": "Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi. Tepadagi 30 sm li nazoratga faqat yaqin soch yetadi (eng kalta manekenda tepa nuqtadan taxminan 10 sm gacha), shuning uchun 59 da bu kartaning besh nuqtasi boshqa: tepa nuqta va undan 8 sm oldinda, orqada, chapda, o'ngda. Har nuqtadagi tutam tepaga tortilganda 30 sm chizig'iga tushadi, farq 1 sm gacha."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Tenglik besh nuqtada o'lchanadi: tepa, chakka, quloq orti, ensa do'mbog'i, bo'yin chizig'i. Farq 1 sm gacha.",
+          "yangi": "Tenglik besh nuqtada o'lchanadi: tepa, chakka, quloq orti, ensa do'mbog'i, bo'yin chizig'i. Farq 1 sm gacha. 59 da uzayib boruvchi kartaning nuqtalari boshqa: «Yakuniy loyiha bosqichlari»da."
+        }
+      ]
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Tayyor ogohlantirishlar» jadvalidan keyingi «mutaxassis_tekshiruvi: shart» ro'yxati",
+      "joy": "«Kim nima qiladi», 1-band, 14-dars; «Vaqt hisobi», «14, nazorat» qatori",
       "ogirlik": "mayda",
-      "muammo": "6-band: ro'yxat o'z mezoniga («issiq asbob … bor joyda») mos emas. Fen yoki ployka ishlatiladigan 28-, 33-, 48-, 51-, 60-darslar va lak purkaladigan 47-, 49-, 50-darslar yo'q, holbuki 27, 30 va 46 kiritilgan.",
-      "tuzatish": "Ro'yxatga 28, 33, 47–51 va 60 ni qo'shing."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: 50-dars eslatmasi; «Dastur va jihozlar», «Issiq asbob» va «Turmak buyumlari» qatorlari; X2; 02: 50-qator",
-      "ogirlik": "mayda",
-      "muammo": "6-band: 50-darsda Robiyaga «old tomonda yumshoq to'lqin» qilinadi, lekin issiq asbob ro'yxatida ham, X2 da ham 50 yo'q. Yozuvchi yo to'lqinni tashlab ketadi, yo ployka darsini kuyish ogohlantirishisiz yozadi. Ployka navbati (8 dona, 15 kishi) vaqtga ham kirmagan. Bezak ham yetmaydi: fata, ro'mol va toj 4 tadan, jami 12 ta.",
-      "tuzatish": "50 ni ikkala ro'yxatga qo'shib, ployka navbatini 48-darsdagidek hisoblang. Yoki to'lqin 49-darsda bigudida tayyorlansin, 50 da ochilsin. Bezak navbatini yozing yoki sonini 5 tadan qiling."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
-      "joy": "06: 1-dars eslatmasi; «Vaqt hisobi» (1-dars qatori yo'q); 15-, 27-, 30-, 35-dars eslatmalari; 04: 4-bo'lim, «Yo'l-yo'riq» qatori",
-      "ogirlik": "mayda",
-      "muammo": "6-band: birinchi darsdagi yo'l-yo'riqda nima aytilishi yozilmagan. Yong'in hech bir faylda tilga olinmagan, kursda esa aerozol lak, ployka va 8 ta fen bor; 819-son qarorning namunaviy dasturida u alohida band (2-ilovaga 1-ilova, 7-band). 15 kishi ikkiga bo'linganda ikkinchi yarmi nima qilishi ham yo'q. Yangi asbob chiqadigan darslarda ish joyidagi yo'l-yo'riq (umumiy/meyoriy-baza.md, 9-bo'lim) aytilmagan. 04 da 8-band «korxona xodimlari uchun» deyilgan, matnda amaliyotdagi o'quvchilar ham bor.",
-      "tuzatish": "A7 dagi «Kirish yo'l-yo'rig'i (1-dars)» kabi 8 bandli ro'yxat yozing, unga issiq asbob, ho'l pol va lakni kiriting. Ikki yarim guruh 10 daqiqadan almashsin: biri yo'l-yo'riqda, ikkinchisi yordamchi bilan olti xato ustida. 15, 27, 30 va 35 ga 3 daqiqalik yo'l-yo'riq va imzoni qo'shing. 04 dagi izohni to'g'rilang."
+      "muammo": "12-band: 5 × 8 + 4 × 2 = 48 to'g'ri, lekin faqat to'lqinlar aralash tuzilsa. Odatdagi tartibda (uch juftlik yuvadi, keyin o'rin almashadi) oxirida 7-juftlikning ikkala a'zosi bitta to'lqinga tushadi: odam bir vaqtda ham yuvib, ham model bo'la olmaydi. Oltinchi to'lqin kerak bo'ladi, nazorat 10 daqiqaga cho'ziladi. Tartib hech qayerda yozilmagan. Oxirgi to'lqindan keyin quritishga 12 daqiqa qolishi ham aytilmagan.",
+      "tuzatish": "15 kishilik tartibni yozing. Yamoqdagi tartib skriptda tekshirildi: 15 bosh 5 to'lqinga sig'adi, hech kim ikki joyda emas.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "14 da hamma yuvadi.",
+          "yangi": "14 da hamma yuvadi, juftlikning ikki a'zosi bitta to'lqinga tushmaydi. 15 kishida: 1-to'lqinda 1-, 2-, 3-juftlikning A sherigi yuvadi; 2-to'lqinda 4-, 5-, 6-juftlikning A sherigi; 3-to'lqinda 7-juftlikning A sherigi, 1- va 2-juftlikning B sherigi; 4-to'lqinda 3-, 4-, 5-juftlikning B sherigi; 5-to'lqinda 6- va 7-juftlikning B sherigi hamda manekenda ishlaydigan toq o'quvchi. Sochi uzun modellar oldingi to'lqinlarga qo'yiladi: oxirgisida quritishga 12 daqiqa qoladi."
+        }
+      ]
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Tayyor ogohlantirishlar»; 12–14-darslar eslatmasi; «Fen va cho'tka» qatori (12, 14, 44)",
+      "joy": "5-modul, 42-dars eslatmasi; «Vaqt hisobi» jadvali (42-dars qatori yo'q)",
       "ogirlik": "mayda",
-      "muammo": "6-band: birinchi marta jonli odam bilan ishlanadigan 12–14-darslarga birorta tayyor ogohlantirish berilmagan. U yerda issiq suv, ho'l pol, rakovinadagi bo'yin va suv yonidagi fen xavfi bor. Uch yozuvchi uch xil matn yozadi.",
-      "tuzatish": "X8 qo'shing: «Suvni avval bilagingizda sinang, to'kilgan suvni darhol arting, bo'yin ostiga sochiq qo'ying. Bo'yni og'riydigan yoki boshi aylanadigan odamni yotqizmang. Fenni suvdan uzoqda yoqing». Darslar: 12–14, 44."
+      "muammo": "12-band: 42-darsda to'rttagacha modelga sezuvchanlik sinovi qo'yiladi, undan oldin V4 savollari (oldingi reaksiya, qora xna, homiladorlik, yosh) beriladi, uni o'qituvchi har model bilan yakka to'ldiradi. Bunga vaqt ajratilmagan: jadvalda 42 yo'q, eslatmada faqat «dars oxirida» deyilgan. To'rt kishiga 5 daqiqadan suhbat va sakkiz qadamli sinov «Mustahkamlash»ga sig'maydi.",
+      "tuzatish": "Jadvalga 42-qatorni, eslatmaga tartibni qo'shing: 25 + 10 = 35 daqiqa.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 41 | 5 | 10: 40 dagi rang | 20 | 35: folga 25, tekshirish va ochish 10 | 5 | 5 |",
+          "yangi": "| 41 | 5 | 10: 40 dagi rang | 20 | 35: folga 25, tekshirish va ochish 10 | 5 | 5 |\n| 42 | 5 | 10 | 20 | 35: to'rt holat 25 (shu payt o'qituvchi modellar bilan V4 ni to'ldiradi), model sinovi 10 | 5 | 5 |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Dars oxirida modellarga sinov qo'yiladi.",
+          "yangi": "Modellar «Amaliy ish» boshida keladi: V4 ni o'qituvchi yakka to'ldiradi, har biriga 5 daqiqa, guruhni yordamchi kuzatadi. Oxirgi 10 daqiqada to'rt o'quvchi sinovni bir vaqtda qo'yadi, qolganlar sakkiz qadamni V9 bilan kuzatadi."
+        }
+      ]
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
-      "joy": "06: 6-dars eslatmasi, «Sinov»; «Allergiya sinovi» xatboshisi; 04: «Topilmagan ma'lumotlar», 4-qator",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari», «44-dars modeli» xatboshisi",
       "ogirlik": "mayda",
-      "muammo": "5-band: teridagi sinovning «kamida 48 soat» muddati 18-manbaga bog'langan. NHS sahifasida 48 soat soch tutamini sinash haqida aytilgan, teri uchun muddat yo'q. Sinov tartibi ham chala: teriga bo'yoqning o'zi surtiladimi yoki aralashmami, 48 soat yuvilmay turadimi — aytilmagan, dars esa aynan shu ko'nikma haqida.",
-      "tuzatish": "17-qatorga FDA ning «Cosmetics Safety Q&A: Hair Dyes» sahifasini qo'shing: https://www.fda.gov/cosmetics/resources-consumers-cosmetics/cosmetics-safety-qa-hair-dyes (ochib ko'rildi, 2026-12-22). Unda joy (tirsak ichi yoki quloq orqasi), ikki kun qoldirish va salon ham sinov qilishi bor. Nima surtilishi va qancha turishini «yo'riqnomadan olinadi» deb alohida qadam qiling."
+      "muammo": "12-band: 44 ning vaqti va 100 g aralashma Muniraniki kabi sochga (42 sm, o'rta) hisoblangan, uzun va qalin sochga «Aralashma hisobi»ning o'zi 150 g so'raydi. Model tanlashda soch uzunligi aytilmagan: uzunrog'ida 12 daqiqalik surtish va 5 daqiqalik yuvish yetmaydi, keyingi to'lqinda bo'yoq yo'riqnomadagidan ko'p turib qoladi. Bo'yoq modelning tabiiy darajasida bo'lishi va 42 dagi sinovda ham o'sha vosita ishlatilishi shart, lekin daraja qachon aniqlanib, bo'yoq qachon olinishi yozilmagan.",
+      "tuzatish": "Model tanlash shartiga soch uzunligini va muddatni qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "sinovi 42-darsda qo'yilgan. V4 ni o'qituvchi yakka to'ldiradi",
+          "yangi": "sinovi 42-darsda qo'yilgan. Model 41-darsgacha tanlanadi: tabiiy darajasi palitrada aniqlanadi, shu darajadagi bo'yoq 42 ga tayyor turadi. Sochi taxminan 40 sm gacha, o'rta qalinlikda bo'lsin: 100 g aralashma, 12 daqiqa surtish va 5 daqiqa yuvish shunga hisoblangan. V4 ni o'qituvchi yakka to'ldiradi"
+        }
+      ]
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Birinchi yordam» jadvali, «Bug', chang yoki lakdan nafas qisishi» qatori; X5 va X7; 43-dars eslatmasi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: qaror endi hamma joyda bitta — 103, lekin to'rt joyi chala. a) Bug'dan nafas qissa, odam toza havoga chiqadi, og'ir reaksiyada esa yurgizilmaydi. Ikkisini ajratish uchun faqat lab va til shishi berilgan, jadvalning o'zida esa nafas qiyinlashishi shishsiz ham og'ir reaksiya belgisi. Boshiga bo'yoq surtilgan mijozning nafasi qissa, o'quvchi uni yurgizsinmi, yo'qmi — bilmaydi. b) Kuchli yo'tal rasmiy ro'yxatda og'ir belgi (7-manba, 7-ilova, 1-band), jadvalda faqat yengil yo'tal bor. c) Lak ishlatiladigan darslarning X7 ogohlantirishida nafas qissa nima qilinishi yo'q. d) X5 da «darhol» so'zi yo'q, o'quvchi bo'yoqqa birinchi marta tegadigan 37-dars esa uning ro'yxatida yo'q.",
+      "tuzatish": "Yamoqlarni qo'llang. A7 dagi X5 ga ham «darhol» qo'shilsa, ikki dastur matni bir xil qoladi. Matnni tibbiyot xodimi tasdiqlaydi.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Bug', chang yoki lakdan nafas qisishi | ish to'xtaydi, idish yopiladi, 103; xona shamollatiladi;",
+          "yangi": "Bug', chang yoki lakdan nafas qisishi yoki kuchli yo'tal | ish to'xtaydi, idish yopiladi, darhol 103; xona shamollatiladi;"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Lab yoki til shishgan bo'lsa, yurgizilmaydi: og'ir reaksiya tartibi. Faqat yengil yo'tal",
+          "yangi": "Og'ir reaksiyaning boshqa belgisi bo'lsa yoki sababi noaniq bo'lsa (masalan, boshiga bo'yoq surtilgan mijoz), yurgizilmaydi: og'ir reaksiya tartibi, toza havo eshik va derazani ochib beriladi. Faqat yengil yo'tal"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "toza havo (lab yoki til shishgan bo'lsa, yurgizilmaydi)",
+          "yangi": "toza havo (og'ir reaksiyaning boshqa belgisi ham bo'lsa, yurgizilmaydi)"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "u o'zi ishlatadi. 103 ga qo'ng'iroq qilib,",
+          "yangi": "u o'zi ishlatadi. Darhol 103 ga qo'ng'iroq qilib,"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 6, 7, 36, 39, 40, 42–44, 57 |",
+          "yangi": "| 6, 7, 36, 37, 39, 40, 42–44, 57 |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Mijozdan astmasi bor-yo'qligini so'rang.",
+          "yangi": "Mijozdan astmasi bor-yo'qligini so'rang. Nafasi qissa yoki qattiq yo'talsa, ishni to'xtating va darhol 103 ga qo'ng'iroq qiling."
+        }
+      ]
     },
     {
       "fayl": "01-oquv-dasturi.md",
-      "joy": "5-bo'lim, «Dezinfeksiya burchagi va aptechka» qatori",
+      "joy": "1.6-band «Vakolat chegarasi», oxirgi xatboshi; 1.4- va 5.6-mavzular",
       "ogirlik": "mayda",
-      "muammo": "6-band: aptechka tarkibi rasmiy ro'yxatdan chala. 5-manbaning 10.7-bandida 70 darajali spirt, 5 foizli yod eritmasi, leykoplastir, bog'lov materiallari va qonni to'xtatishga vodorod peroksid eritmasi aytilgan.",
-      "tuzatish": "Qatorni 10.7-bandga keltiring, qo'lqop qo'shimcha bo'lib qolsin."
+      "muammo": "6-band: rahbar imzolaydigan hujjatda 103 tartibi X5 dan qisqaroq. «Darhol» so'zi va lab ko'karishi yo'q, bug' yoki lakdan nafas qisishi aytilmagan. 5-mashg'ulotdagi birinchi yordam ro'yxatida ham nafas qisishi yo'q, 06 da esa bor. 5.6-mavzudagi «1.6-band» ikki joyni bildiradi: «Vakolat chegarasi» ham, «Xizmat boshlanmaydigan holatlar» ham 1.6.",
+      "tuzatish": "Matnni X5 bilan tenglashtiring, havolani nomi bilan yozing.",
+      "yamoq": [
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki xirillasa,",
+          "yangi": "Lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa yoki xirillasa,"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Bitiruvchi 103 raqamiga qo'ng'iroq qilib,",
+          "yangi": "Bitiruvchi darhol 103 raqamiga qo'ng'iroq qilib,"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Boshqa dori bermaydi.",
+          "yangi": "Boshqa dori bermaydi. Bug', chang yoki lakdan nafas qissa ham, ish to'xtaydi va darhol 103 chaqiriladi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "vositaning ko'zga tushishi va tok urishida birinchi yordam tartibi beriladi.",
+          "yangi": "vositaning ko'zga tushishi, bug' yoki lakdan nafas qisishi va tok urishida birinchi yordam tartibi beriladi. Nafas qissa, darhol 103 chaqiriladi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "og'ir reaksiyada 1.6-banddagi tartib bajariladi.",
+          "yangi": "og'ir reaksiyada «Vakolat chegarasi» bandidagi (1.6) tartib bajariladi: darhol 103."
+        }
+      ]
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Birinchi yordam» jadvali, «Tok urdi» va «Bo'yoq yoki eritma ko'zga tushdi» qatorlari",
+      "joy": "«Allergiya sinovi» xatboshisi, 6-qadam",
       "ogirlik": "mayda",
-      "muammo": "5-band: TZ 5.4-bandi tartibni faqat rasmiy manbadan so'raydi, «Tok urdi» qatorida esa «markaz qoidasi» turibdi va nafasni tekshirish yo'q. «Linzani odamning o'zi yechadi» degan gap ham ko'rsatilgan 7- va 19-manbalarda uchramadi.",
-      "tuzatish": "A5 dagi manbalarni oling (dasturlar/A5-elektromontyor/04-manbalar.md, 12- va 27-qatorlar): tokni uzish, 103, nafasini tekshirish. Linza haqidagi gapga manba qo'ying yoki uni olib tashlang."
+      "muammo": "6-band: sinovdan keyin odam uyiga ketadi, belgi esa 72 soatgacha chiqishi mumkin. Uyda teri qizarsa yoki nafasi qissa nima qilishi unga aytilmaydi: sakkiz qadamda ham, 42-dars eslatmasida ham yo'q.",
+      "tuzatish": "6-qadamga eslatmani qo'shing, qadamlar soni sakkizta bo'lib qoladi.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "6) vosita, joy va soat V4 ga yoziladi;",
+          "yangi": "6) vosita, joy va soat V4 ga yoziladi, odamga eslatma beriladi: uyda toshma, qizarish yoki qichish chiqsa, joyni yuvib, ustaga xabar beradi, lab yoki til shishsa yoki nafasi qissa, darhol 103;"
+        }
+      ]
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
-      "joy": "06: V2 va V3; 11–14-darslar eslatmasi; 00: «Tinglovchilar va kirish talablari», 2-xatboshi",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Tayyor ogohlantirishlar», X3; «Dastur va jihozlar», «Himoya vositalari» qatori",
       "ogirlik": "mayda",
-      "muammo": "5-band: 17 yoshli o'quvchi uchun ota-ona imzosi faqat surat (V8) va 31-darsga so'ralgan. V2 va V3 ga uning bosh terisi va allergiyasi yoziladi: sog'liq haqidagi ma'lumotga voyaga yetmagan odam uchun yozma rozilikni ota-onasi beradi (11-manba, O'RQ-547, 21- va 25-moddalar). 12–14-darslarda u model ham bo'ladi.",
-      "tuzatish": "Ariza kuniga bitta ota-ona roziligi varag'ini qo'ying: ko'rik va mijoz kartasi, sochini yuvish, uchini tekislash, surat. 00 ga ham, 06 ga ham yozing."
+      "muammo": "6-band: himoya ko'zoynagi ro'yxatda bor (8 ta), lekin uni qachon taqish hech bir faylda yozilmagan, X3 da ham yo'q. Dars yozuvchi yo uni tashlab ketadi, yo 15 kishiga birdan so'raydi.",
+      "tuzatish": "Ko'zoynak aralashma tayyorlayotganda taqiladi: bir vaqtda ko'pi bilan 8 kishi tortadi (37 da juftlikdan bittadan), 8 ta yetadi.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Qo'lqop va yopinchiq kiying, ventilyatsiyani yoqing.",
+          "yangi": "Qo'lqop va yopinchiq kiying, aralashma tayyorlayotganda ko'zoynak ham taqing, ventilyatsiyani yoqing."
+        }
+      ]
     },
     {
-      "fayl": "00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "00: «O'qituvchiga talablar», 3-band; 06: «Dezinfeksiya burchagi» qatori; «Amaliy dars tartibi», 5-band; 27-, 46–51- va 59–60-dars eslatmalari",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Kalitlar: qirqim, yuz, rang», «Nega kamida 50 sm» xatboshisi",
       "ogirlik": "mayda",
-      "muammo": "2-band: 00 da yordamchi o'qituvchi faqat bo'yoqli darsda va 12 kishidan katta guruhda bor. 06 da u har darsdan keyin asbobni dezinfeksiya qiladi, 59 va 60 da baholaydi: 10–12 kishilik guruhda bu ishlar egasiz qoladi. 46–50-darslardan keyin lak va teskari tarashli 15 ta turmakni kim, qachon yechib yuvishi ham aytilmagan, keyingi dars esa toza va quruq maneken so'raydi.",
-      "tuzatish": "00 ga «har amaliy darsda va imtihonda yordamchi: 18 yoshdan katta, eritma bo'yicha yo'riqdan o'tgan» deb yozing, ishlarini sanang: dezinfeksiya, maneken yuvish va quritish. Shpilkani o'quvchining o'zi «Yakun» da olsin, yuvish yordamchida qolsin."
+      "muammo": "12-band: maneken uzunligida zaxira 1–3 sm, shuning uchun o'qituvchi 18-darsdan oldin bittasini sinab, kerak bo'lsa 25 sm ni qisqartiradi. Shu son 19-qatordagi «past 25» da va imtihonning A, D, E, H kartalarida ham bor, ularni ham o'zgartirish aytilmagan. Imtihonda qirqiladigan 2-maneken esa umuman o'lchab ko'rilmaydi.",
+      "tuzatish": "Qisqartirilgan son qayerga ko'chishini va 2-maneken qachon o'lchanishini yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "soch chiziqqa yetmasa, ensadagi uzunlik hammada bir xil qisqartiriladi.",
+          "yangi": "soch chiziqqa yetmasa, ensadagi uzunlik hammada bir xil qisqartiriladi, 19-darsdagi «past» soni va A, D, E, H loyiha kartalari ham shunga moslanadi. 2-maneken 25-darsgacha, kartalar tarqatilishidan oldin, lenta bilan o'lchanadi."
+        }
+      ]
     },
     {
-      "fayl": "01-oquv-dasturi.md; 03-kompetensiya-matritsasi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 4-bo'lim, N1–N3 qatorlari; 03: «O'qitish natijalari qamrovi», N1–N3; 06: 1-modul, «Oraliq nazorat»",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "5-modul, «39, 40» eslatmasi; «Yakuniy loyiha bosqichlari», «Boshning o'ng yarmi tonlanadi» xatboshisi",
       "ogirlik": "mayda",
-      "muammo": "3-band: uch natijaning bittadan qismi hech bir nazoratda bajarilmaydi: asbobni yuvib dezinfeksiya qilish (N1), birinchi yordam (N2), sezuvchanlik sinovini o'tkazish (N3). 8-mashg'ulotga eritma va X6 berilgan, topshiriqda esa faqat ish o'rni, yorliq va uch vaziyat bor.",
-      "tuzatish": "3-moduldagi qirqimlar kabi qoida yozing: bu uch ish 4-, 5- va 6-darslarda V9 bilan qabul qilinadi, natijasi 1-oraliq nazorat varag'iga ko'chiriladi."
+      "muammo": "12-band: 57 da rang boshning bo'yalgan va bo'yalmagan yarmi farqiga qarab baholanadi. Lekin maneken 39, 40 yoki 44 da allaqachon bo'yalgan bo'ladi (ildizi yoki butun uzunligi), qaysi tus bilan — yozilmagan. O'shanda kartadagi tusning o'zi surtilgan bo'lsa, ishni to'g'ri bajargan o'quvchida ham ikki yarmi deyarli bir xil chiqadi va baholovchi farqni ko'rmaydi.",
+      "tuzatish": "Mashqda kartadagidan boshqa tus olinsin.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "39 da A sherikning, 40 da B sherikning manekeni.",
+          "yangi": "39 da A sherikning, 40 da B sherikning manekeni. 39, 40 va 44 da manekenga egasining loyiha kartasidagi tus surtilmaydi (kartasi iliq bo'lsa — sovuq yoki tabiiy): aks holda 57 da bo'yalgan yarmi chap yarmidan ajralmaydi."
+        }
+      ]
     },
     {
       "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 32–58-qatorlar; 06: 4–7-modul eslatmalari",
+      "joy": "02: «Ikki maneken» izohi; 06: «Dastur va jihozlar», «Namunalar» qatori; «Kim nima qiladi», 1-band, 13-dars",
       "ogirlik": "mayda",
-      "muammo": "8-band: 31-darsdan 59-imtihongacha 27 mashg'ulot (9 hafta) qaychi ishlatilmaydi. Imtihondagi uzayib boruvchi qirqim 19-darsdan keyin 39 mashg'ulot davomida biror marta qaytmaydi.",
-      "tuzatish": "Takrorlashni rejaga kiriting: 52–56-darslardan ikkitasining «Takrorlash» daqiqasida V5 chizma va nazorat tutami mashqi, 58-darsgacha qayta topshirish kunida ochiq qirqim mashqi."
+      "muammo": "2-band: tuzatishdan keyin uch joy bir-biriga mos emas. a) 02 da 1-maneken 26-mashg'ulotda tugaydi, 06 da esa u 55-darsda va ochiq qirqim mashqida ham kerak: markaz uni hisobdan chiqarib qo'yishi mumkin. b) Palitra ro'yxatida 38 (37 dagi tutam rangi), 44 (model darajasi) va 45 (44 dagi rang) yo'q. c) 13-darsda manekenga surtilgan niqobni kim va qachon chayishi aytilmagan, yuvish joyi esa dars oxirigacha band.",
+      "tuzatish": "Uch joyni moslang.",
+      "yamoq": [
+        {
+          "fayl": "02-kalendar-reja.md",
+          "eski": "1-maneken 12–26-mashg'ulotlarda yuviladi va qirqiladi.",
+          "yangi": "1-maneken 12–26-mashg'ulotlarda yuviladi va qirqiladi, keyin 55-mashg'ulotdagi takrorlash va ochiq qirqim mashqi uchun saqlanadi."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 9, 34–37, 40–43, 57, 59 |",
+          "yangi": "| 9, 34–38, 40–45, 57, 59 |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "birinchisi navbat kutayotganda manekeniga niqob surtadi.",
+          "yangi": "birinchisi navbat kutayotganda manekeniga niqob surtadi, uni darsdan keyin yordamchi chayadi."
+        }
+      ]
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Narx hisobi» jadvali; «Yakuniy loyiha bosqichlari», 53-qator; «Darslar o'rtasidagi bog'liqlik», 53-qator",
+      "fayl": "qoshimcha/glossariy.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "glossariy: «Birinchi dars» ustuni — adrenalin shprits-ruchkasi, oksidant, o'quv kremi; 06: 1-dars eslatmasi",
       "ogirlik": "mayda",
-      "muammo": "12-band: har o'quvchi o'z loyihasining narxini hisoblab himoya qiladi, lekin kechki turmakning vaqti va sarfi hech qayerda yo'q: jadvalda qirqim, tonlash va 3,5 soatlik to'y turmagi bor. Tonlash sarfi ham 100 g ga hisoblangan, loyihada aralashma boshqa. 53-, 58- va 60-dars yozuvchilari uch xil son chiqaradi.",
-      "tuzatish": "Jadvalga «Kechki turmak, 1 soat» ustunini sarfi bilan qo'shing (52-darsda Saodat opaning turmagi ham 1 soat) va bitta karta narxini boshidan oxirigacha namuna qilib hisoblang."
+      "muammo": "2-band: yangi «Kirish yo'l-yo'rig'i» shprits-ruchka va oksidantni 1-darsda tilga oladi, glossariyda esa 5 va 35 turibdi. O'quv kremi 37-darsdayoq kerak bo'ladi (bo'yoqqa tegmaydigan o'quvchiga), glossariyda 38. Dars yozuvchi atamani izohsiz qoldiradi.",
+      "tuzatish": "Raqamlarni to'g'rilang, 1-dars eslatmasiga izoh haqida bir gap qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "qoshimcha/glossariy.md",
+          "eski": "uni egasi ishlatadi | ukol | 5 |",
+          "yangi": "uni egasi ishlatadi | ukol | 1 |"
+        },
+        {
+          "fayl": "qoshimcha/glossariy.md",
+          "eski": "vodorod peroksidli vosita | oksid, oksigent | 35 |",
+          "yangi": "vodorod peroksidli vosita | oksid, oksigent | 1 |"
+        },
+        {
+          "fayl": "qoshimcha/glossariy.md",
+          "eski": "mashq uchun surtiladigan oddiy konditsioner | — | 38 |",
+          "yangi": "mashq uchun surtiladigan oddiy konditsioner | — | 37 |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "«Kirish yo'l-yo'rig'i» va imzo, bitiruvchining vakolati,",
+          "yangi": "«Kirish yo'l-yo'rig'i» va imzo («oksidant» va «shprits-ruchka» bir gapda izohlanadi, to'lig'i 35- va 7-darslarda), bitiruvchining vakolati,"
+        }
+      ]
     },
     {
-      "fayl": "qoshimcha/glossariy.md",
-      "joy": "«uzayib boruvchi qatlamli qirqim» va «graduatsiyali qirqim» qatorlari",
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "00: «O'qituvchiga talablar», 3-band; 01: 1.4-band; 06: «Amaliy dars tartibi», 6-band",
       "ogirlik": "mayda",
-      "muammo": "7-band: kasbiy standart (PDF ning 5-beti) shu qirqimlarni «Kaskad» va «Gradient (Graduirovka)» deb ataydi va shunday ta'riflaydi. Glossariyda «kaskad» va «graduirovka» «O'rniga ishlatilmaydi» ustunida, rasmiy nomi ekani aytilmagan. Bitiruvchi bu so'zlarni salonda ham, malaka imtihonida ham eshitadi.",
-      "tuzatish": "Tanlangan atama qolsin, izohiga «standartda: kaskad» va «standartda: gradient, graduirovka» deb qo'shing. 17-dars eslatmasida ham bir marta aytilsin."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "3-bo'lim, «Hajmni solishtirish»; «Manbalar jadvali», 9- va 16-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "5-band: ikki ma'lumot manbadagidan chala. a) 2427-raqamli me'yorda bu kasb amaliyoti 120 + 210 + 180 + 150 = 660 soat; 510 — kosmetolog-vizajist ishlarining 150 soatisiz qolgani, matnda bu aytilmagan. b) 9-qatorda 18 yoshgacha taqiqlangan ishlar ro'yxatida «sartaroshlik uchramadi» deyilgan. 290-son qaror ilovasining II va III bo'limlarida, kiyimni kimyoviy tozalash va bo'yash paragrafida «Soch bo'yovchi» (7535) bor. U sanoat kasbiga o'xshaydi, lekin 17 yoshli o'quvchi va bo'yoq haqidagi qoida uchun ochiq aytilishi kerak.",
-      "tuzatish": "a) «660 soat, kosmetolog-vizajist ishlarisiz 510» deb yozing. b) Topilgan qatorni va tekshiruvchi shubhasini yozing, bizga tegishlimi — [TEKSHIRILSIN] bilan mehnat inspeksiyasidan so'ralsin. Kursdagi taqiq o'zgarmaydi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Vaqt hisobi», «47, 48» qatori; 47-dars eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "2-band: 47-dars ikki xil taqsimlangan. Jadvalda turmak 40, undan keyin tekshirish 5 va surat 5. Eslatmada tekshirish 40 ning ichida: 10 + 20 + 5 + 5.",
-      "tuzatish": "Eslatmani 10 + 25 + 5 = 40 qiling, tekshirish jadvaldagidek alohida qolsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: 3-modul, «Oraliq nazorat»; «Vaqt hisobi», 59-qator; 01: 3.7-mavzudan keyingi nazorat qatori",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 26 da 15 boshni o'lchashga 10 daqiqa berilgan, avval sherigi, keyin o'qituvchi o'lchaydi. 59 da xuddi shu ish ikki baholovchi bilan 20 daqiqa oladi. 26 da ikki baholovchi bo'lsa ham, bir boshga bir daqiqadan kam qoladi, ikki tomonda beshtadan o'nta o'lchov unga sig'maydi.",
-      "tuzatish": "Sherigi hamma nuqtani o'lchab V5 ga yozsin, o'qituvchi va yordamchi har boshda ikki nuqtani tanlab qayta o'lchasin, qolgani «Mustahkamlash» ga o'tsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: V8; 32-, 33-, 47-, 48-, 50-, 51-darslar vaqti; «Smartfon» qatori; 01: 5-bo'lim",
-      "ogirlik": "mayda",
-      "muammo": "12-band: surat «bir xil joy va yorug'lik, 1 metr, uch tomondan» olinadi, lekin nechta joy kerakligi yozilmagan. 47-, 48- va 50-darslarda 15 kishiga 5 daqiqa berilgan: bitta joyda har biriga 20 soniya tushadi.",
-      "tuzatish": "Kamida to'rtta belgilangan joy yozing (och rangli devor, polda 1 metr belgisi), jihozlar ro'yxatiga kiriting va bir kishiga 1 daqiqadan hisoblang."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "1.5-band, oxirgi gap; 7.2-mavzu, oxirgi gap",
-      "ogirlik": "mayda",
-      "muammo": "5-band: o'quv dasturida hujjat malaka darajasini bermasligi aytilgan, lekin maktab ma'lumoti bilan 3-daraja imtihoniga borgan odamdan 1 yillik amaliy tajriba ham so'ralishi (kasbiy standart, PDF ning 9-beti) yo'q. Pasport va 06 da bor. Klassifikator bu talab dasturda ham ko'rinib turishini so'raydi, A7 da u «Shart» deb qo'yilgan.",
-      "tuzatish": "holat/klassifikator-ozgarishlari.md, «A7» bo'limidagi 1- va 2-tayyor matnni oling, manbasini «kasbiy standart, 9-bet» ga almashtiring."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "Saodat opa kartasi; 35- va 39-dars eslatmalari; «Bo'yoq va oksidant» qatori; «Vakolat chegarasi», 4-qator",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 39-dars misoli — Saodat opaning oq ildizi (tabiiy 5-daraja, 40 foiz oq), darsdagi vosita esa 6-darajali tonlovchi bo'yoq. Oq sochni qaysi vosita yopishi, tonlovchidan qanday natija kutilishi va bu mijozga qaysi daraja olinishi hech qayerda yo'q. Bitiruvchi ildizni doimiy krem-bo'yoq bilan ham bo'yay oladimi — vakolat jadvalida ko'rinmaydi.",
-      "tuzatish": "35 va 39 ga 2–3 gap qo'shing: oq soch uchun vosita va daraja yo'riqnomadan olinadi, tonlovchi oqni qanchalik yopishi mijozga oldindan aytiladi, manekendagi 6-daraja faqat mashq uchun. Vakolat jadvalida krem-bo'yoq bo'yicha aniq javob yozing."
+      "muammo": "6-band: yordamchi har darsdan keyin asbobni dezinfeksiya qiladi, unga faqat «18 yoshdan katta» sharti yozilgan. 0306-12 ning 10.6.5-bandi eritma bilan ishlashni homilador va emizikli ayollarga ham taqiqlaydi.",
+      "tuzatish": "Uch hujjatga ham bitta gap qo'shing: bunday paytda eritma bilan o'qituvchi ishlaydi.",
+      "yamoq": [
+        {
+          "fayl": "00-pasport.md",
+          "eski": "nazoratda ikkinchi baholovchi (markaz qoidasi).",
+          "yangi": "nazoratda ikkinchi baholovchi (markaz qoidasi). Homilador yoki emizikli yordamchi eritmaga tegmaydi, bu ishni o'qituvchi bajaradi (manba: 5, 10.6.5-band)."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "nazoratda ikkinchi baholovchi bo'ladi.",
+          "yangi": "nazoratda ikkinchi baholovchi bo'ladi. Homilador yoki emizikli yordamchi eritmaga tegmaydi, bu ishni o'qituvchi bajaradi."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Darsdan keyin u asbobni dezinfeksiya qiladi, lak yoki krem qolgan manekenni yuvadi,",
+          "yangi": "Darsdan keyin u asbobni dezinfeksiya qiladi (homilador yoki emizikli bo'lsa, bu ishni o'qituvchi bajaradi; manba: 5, 10.6.5-band), lak, krem yoki niqob qolgan manekenni yuvadi,"
+        }
+      ]
     }
   ],
-  "tekshiruvchi_izohi": "Soatlar (36 + 84 = 120), modul nomlari, natija kodlari, matritsa, narx, aralashma, yuz o'lchovlari, 18-sentabr jadvali va 2027-yil sanalari skriptda qayta hisoblandi, farq topilmadi; TZ dagi majburiy mazmun to'liq. Kasbiy standart (kod, daraja, vazifa nomlari, bayon va xulosa raqamlari, 9-betdagi tajriba talabi), 0306-12, 2458, 0090-25, 0340-16, 2387, 2427, 88-, 290-, 304-, 527-, 819-son hujjatlar, O'RQ-547, FDA, NHS, HSE, WorldSkills va kasbegasi.uz ochib solishtirildi: chetlashgan joylar faqat ro'yxatdagilar. To'xtatgan sabab — amaliy darslar va imtihon vaqti, bir tekis qirqim uchun maneken uzunligi va nafas qisishidagi ikki xil qaror. Vaqtni sartaroshlik ustasi bitta sinov darsida o'lchab ko'rishi kerak; SanQvaM 0306-12 amaldami degan belgi 04 da ochiq qoladi. 06 hozir 5 000 so'zdan biroz oshgan: yangi vaqt jadvali eskisining o'rniga yozilsin.",
+  "tekshiruvchi_izohi": "Avvalgi 23 kamchilikning hammasi yopildi, bandlarni false qiladigan yangi narsa topilmadi. 12-, 13-, 14-, 31-, 33-, 39-, 40-, 44- va 57–60-mashg'ulotlar vaqti tortish, almashish, yuvish, quritish va yig'ishtirish bilan qayta hisoblandi: har qator 80 daqiqa, oxirgi bosh 57 da 70-, 39/40/44 da 71-daqiqada tugaydi. Soatlar (36 + 84), natija kodlari, matritsa, aralashma va narx skriptda qayta sanaldi, farq yo'q; tuzatishda qo'shilgan me'yoriy bandlar (2458, 2427, 0306-12, 0090-25, 819-, 290-, 304-son, O'RQ-547, 1193/5) lex.uz matnidan tekshirildi. Yamoqlar faylning nusxasida ketma-ket qo'llab ko'rildi: hammasi mos tushadi, keyin ham tekshir.py xatosiz. Surtish va yuvish me'yorini sartaroshlik ustasi sinov darsida, birinchi yordam matnini tibbiyot xodimi tasdiqlaydi; 00 va 04 dagi beshta [TEKSHIRILSIN] ochiq qoladi.",
   "tekshirildi": "2026-12-22"
 }
