@@ -553,7 +553,7 @@ def dastur_matni(h: Hujjat, n: int, jami: int, ch: Chiqish) -> None:
             print("  " + matn.strip())
             topildi = True
     if not topildi:
-        print("  shu raqamli mavzu xatboshisi topilmadi")
+        print("  shu raqamli mavzu xatboshisi topilmadi" if len(h.qatorlar) > 1 else "  fayl hali yo'q")
 
 
 def yoriqnoma(h: Hujjat, n: int, jami: int, modul: int, modullar: dict[int, tuple[int, int]], ch: Chiqish) -> None:
