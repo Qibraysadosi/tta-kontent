@@ -349,6 +349,8 @@ def soz(m: re.Match, matn: str, ogir) -> str:
     if RIM.fullmatch(w):
         return w
     for qolip in (NOM, XORIJIY_SOZ):
+        if w.startswith("Endi"):  # «Endi», «Endilikda» — o'zbekcha so'z, End tugmasi emas
+            break
         if n := qolip.fullmatch(w):
             return n.group(1) + n.group(2) + (ogir(n.group(3)) if n.group(3) else "")
     if w.lower() in INGLIZ:
@@ -444,6 +446,7 @@ def json_ogir(matn: str, tur: str) -> str:
 # Ichki sinovlar: (tur, lotincha, kutilgan)
 # ---------------------------------------------------------------------------
 SINOVLAR = [
+    ("kirill", "Endi yoqing. End tugmasi", "Энди ёқинг. End тугмаси"),
     # harflar va birikmalar
     ("kirill", "O'zbekiston", "Ўзбекистон"), ("kirill", "g'isht va to'g'ri", "ғишт ва тўғри"), ("kirill", "Shahar, choy, singil", "Шаҳар, чой, сингил"),
     ("kirill", "yo'l, yo'q, yo'riqnoma", "йўл, йўқ, йўриқнома"), ("kirill", "yozuv, dunyo, tayyor", "ёзув, дунё, тайёр"), ("kirill", "yil, kiyim, choyi", "йил, кийим, чойи"),

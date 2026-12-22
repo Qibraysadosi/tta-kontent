@@ -175,3 +175,5 @@ Umumiy atamalar (hamma dasturda bir xil):
 - Nogironlik, kasallik, yosh, oila holati haqida achinish yoki qahramonlashtirish ohangida yozilmaydi.
 - «Oddiy odamlar», «sog'lom odamlar bilan solishtirganda» kabi ajratish yo'q.
 - Xavfli ish haqida: avval xavf va to'g'ri tartib, keyin ko'nikma. Qo'rqitish emas, sabab tushuntiriladi.
+- Shoshilinch raqamlar hamma darsda bir xil: yong'in — «101 yoki 112», tez yordam — «103 yoki 112», tayyor qisqa ogohlantirishda «103». Manba: Yong'in xavfsizligi qoidalari, 649-son qaror, 13-band (https://lex.uz/uz/docs/-5056473); 304-son qaror, 3-ilova (https://lex.uz/uz/docs/-6945899).
+- Olov yoki tutunda tartib: hammani ogohlantirish, eshikdan chiqish, tashqaridan qo'ng'iroq. Narsalar olinmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 24–25-bandlar, https://lex.uz/uz/docs/-7942768).
