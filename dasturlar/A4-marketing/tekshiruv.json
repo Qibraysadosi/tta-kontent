@@ -1,0 +1,239 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": false, "3": true, "4": true, "5": false, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "kamchiliklar": [
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; qoshimcha/glossariy.md; 04-manbalar.md",
+      "joy": "06: «Aprel kampaniyasi: reja», e'lonlar jadvalidan keyingi «Har e'longa 300 000 so'm», A2 qatoridagi «to'g'ri sinov»; glossariy: «sinov» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: reklama kabineti bunday ishlamaydi. Meta qoidasida budjet e'longa emas, e'lonlar guruhiga qo'yiladi, guruh ichidagi hamma e'lon bitta budjetni bo'lishadi (https://www.facebook.com/business/help/621956575422138, shu dasturning 19-manbasi). 01 ning 6.2-mavzusi ham budjetni guruhga yozadi. A1 va A2 bitta guruhda turibdi, demak ularga teng 300 000 so'm va teng 25 000 ko'rsatish tushishi kafolatlanmagan, bu «to'g'ri sinov» emas. Teng solishtirish uchun Meta'da A/B sinov bor: auditoriya teng bo'linadi, ikki variantga bir xil budjet qo'yiladi (https://www.facebook.com/business/help/1738164643098669). O'qituvchi 42-, 46- va 49-darslarda kabinetni ko'rsatsa, bizning raqamlar ekrandagiga to'g'ri kelmaydi.",
+      "tuzatish": "1) «Har e'longa 300 000 so'm» o'rniga: «Kabinetda budjet e'longa qo'yilmaydi: har guruhga 600 000 so'm beriladi, uni e'lonlarga kabinet o'zi taqsimlaydi. “Norqand”da ikki e'lonni teng solishtirish uchun har guruhda A/B sinov o'tkazilgan deb olinadi: auditoriya teng ikkiga bo'lingan, har variantga 300 000 so'm». Natija jadvalidagi raqamlar o'zgarmaydi. 2) 6-modul eslatmasiga: «49-dars: teng sinov kabinetda A/B sinov bilan qilinadi, bitta guruhga ikki e'lon qo'yish hali sinov emas». 3) Glossariyda «sinov» qatorining taqiq ustunidan «A/B test» olib tashlansin, izohiga «kabinetda — A/B test» qo'shilsin. 4) A/B sinov havolasi 04 dagi 19-qatorga yozilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
+      "joy": "06: «Aprel kampaniyasi: reja», lid formaning rozilik matni; «Paket narxi va shartnoma», 9-band; 04: 4-bo'lim, «Shaxsga doir ma'lumotlar»",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: rozilik matnidagi «Ma'lumot boshqa odamga berilmaydi» degan va'da shu misolning o'zida noto'g'ri. Arizani Meta formasi yig'adi, jadval Google'da turadi, lidlarni Nilufardan tashqari Sardor ham ko'radi (38-dars, shartnomaning 9-bandi). O'RQ-547 bo'yicha ma'lumot bilan ishlashni uchinchi shaxsga topshirish uchun odamning yozma yoki elektron roziligi yoki u bilan tuzilgan shartnoma kerak (31-modda), berilgani haqida uch kun ichida yozma xabar qilinadi (23-modda), chet elda saqlash alohida shartlar bilan mumkin (15-modda; 27¹-modda, 2026-yil 26-mart tahriri). Bu qoidalar birorta hujjatda aytilmagan (31-modda faqat o'chirish uchun keltirilgan). Tayyor matn 38-, 45-, 51-darslarga va o'quvchining loyihasiga ko'chadi.",
+      "tuzatish": "1) Yangi matn: «Ism va telefon raqamimdan “Norqand” shu buyurtma bo'yicha bog'lanish uchun foydalanishiga roziman. Ularni Nilufar va sahifani yurituvchi mutaxassis ko'radi. Ma'lumot Meta va Google xizmatlarida saqlanadi, ularning serverlari chet elda bo'lishi mumkin. Buyurtma tugagach yoki so'rovim bilan o'chiriladi». 2) 38- va 45-darslarga qoida: «Rozilik matnida ma'lumotni kim ko'rishi va qayerda saqlanishi rostini yoziladi; 18 yoshga to'lmagan odam uchun ota-onasi yozma rozilik beradi (21-modda)». 3) 04 ga 15-, 17-, 23-, 27¹- va 31-moddalar bir qatordan mazmuni bilan qo'shilsin. 4) Shartnomaning 9-bandi: «Sardor mijozlar ma'lumotini faqat Nilufarning topshirig'i bilan, buyurtma uchun ishlatadi, boshqa joyga bermaydi, ish tugagach o'chiradi»."
+    },
+    {
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
+      "joy": "00: «Baholash tizimi» jadvalidan keyingi 1- va 2-band; 01: 1.5-band, birinchi va uchinchi xatboshi",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: sertifikatga ortiqcha shart qo'yilgan va uch xil chegara bor (test 71, amaliy imtihon 71, oraliq nazorat 56). 527-son qaror nizomining 25-bandida shart bitta: yakuniy testdan kamida 71 ball olgan bitiruvchiga sertifikat beriladi. 01 esa sertifikatni «yakuniy test va amaliy imtihondan o'tgan» tinglovchiga beradi. Misol: testdan 75, amaliydan 65 ball olgan odam nizom bo'yicha sertifikat oladi, bizning hujjat bo'yicha olmaydi. Rahbar shuni imzolaydi.",
+      "tuzatish": "Ikki hujjatda bir xil matn (shablondagi): «Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball (527-son qaror nizomi, 25-band). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball». 56 ball o'chirilsin. 01 ning 1.5-bandi oxiri: «Yakuniy testdan o'tgan tinglovchiga vaucher guruhida sertifikat, pullik guruhda guvohnoma beriladi»."
+    },
+    {
+      "fayl": "03-kompetensiya-matritsasi.md",
+      "joy": "«Talablar va mashg'ulotlar» jadvali: A5.05.4, A3.03.4 va R2 qatorlari; «Bog'lanmagan talablar»",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: matritsa standart talabini u o'rgatilmaydigan darslarga bog'lagan. A5.05.4 — savdoni rag'batlantirish: aksiya, chegirma, bonus va promo-kampaniyani rejalash, foydasini baholash (standart PDF, 24–25-betlar). U 6-, 35-, 42- va 49-mashg'ulotlarga yozilgan, ularda esa aksiya rejasi ham, chegirma hisobi ham yo'q. A3.03.4 dagi yettita ishdan beshtasi — tadbir va ko'rgazmada qatnashish (17-bet), dasturda bu yo'q. R2 dagi «algoritmlari» 31–33-mashg'ulotlarga bog'langan, 01, 02 va 06 da bu haqda bitta ham gap yo'q. TZ 4.6 bog'lanmagan talabni alohida ro'yxatda ko'rsatishni so'raydi, u yerda ham yo'q.",
+      "tuzatish": "1) 48-mashg'ulotga qisqa qism: chegirma foydaga qanday ta'sir qiladi. «Norqand» misoli: asal tortga 10 foiz chegirma — 16 000 so'm, foyda 64 000 dan 48 000 so'mga tushadi, demak bitta sotuvga to'lash mumkin bo'lgan reklama puli ham 48 000 so'mgacha kamayadi. Aksiya e'loni qoidasi 6-mashg'ulotda (O'RQ-776, 21-modda). A5.05.4 → 6, 35, 48. 2) 32-mashg'ulotga 3–4 gap: tasmada post tartibini nima belgilaydi — rasmiy Instagram sahifasi asosida, manbasi 04 ga. 3) «Bog'lanmagan talablar»ga: A3.03.4 ning tadbir va ko'rgazma qismi, A5.05.4 ning savdo xodimlarini rag'batlantirish qismi. 01 ning 5.2- va 6.8-mavzulari, 02 ning 32- va 48-qatorlari shunga moslansin."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; 00-pasport.md; 03-kompetensiya-matritsasi.md",
+      "joy": "02: 7-qator, «Natijalar»; 06: 1-modul, «Oraliq nazorat»; 00: natijalar jadvali, N4 va N12 qatorlari",
+      "ogirlik": "jiddiy",
+      "muammo": "2-band: hujjatlar orasida farq bor. 00, 01 (4-bo'lim) va 03 bo'yicha N8 (ish joyi va akkaunt xavfsizligi) 1-oraliq nazoratda tekshiriladi, kalendarning 7-qatorida esa faqat N1 va N12 turibdi. 06 dagi nazorat mezonlarida ham xavfsizlik yo'q. Yozuvchi kodlarni kalendardan oladi: xavfsizlik 1-modulda tekshirilmay qoladi. 00 da N4 faqat 3-oraliq nazoratga yozilgan, N12 ga nazorat raqami yozilmagan; 01 va 03 da N4 — 2- va 3-, N12 — 1-, 4- va 6-oraliq nazoratda.",
+      "tuzatish": "02, 7-qator: «N1, N8, N12». 03, N8 qatori: «1, 2, 7, 31–33, 40». 06, 1-modul, «Oraliq nazorat»: «10 savoldan kamida 4 tasi ish joyi va akkaunt xavfsizligidan». 00: N4 — «kontent-reja, 2- va 3-oraliq nazorat, loyiha himoyasi»; N12 — «“Reklama tekshiruv varag'i”, 1-, 4- va 6-oraliq nazorat, yakuniy test»."
+    },
+    {
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "00: «O'qituvchiga talablar», 3-band; 01: 5-bo'lim, «Reklama kabineti» qatori; 06: «Xavfsizlik chegaralari», 41–46-, 51-darslar ogohlantirishi",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: darsda real pul ketishi mumkin bo'lgan yagona yo'l yopilmagan. 00 o'qituvchidan «o'zining … haqiqiy akkaunti»ni so'raydi, 01 esa «to'lov usuli ulanmaydi» deydi. Kamida 2 yil reklama sozlagan o'qituvchining akkauntida karta odatda ulangan, mijozlarining kampaniyalari ham shu yerda bo'ladi. Meta to'lov usulini faqat birinchi e'lon oldidan so'raydi (04, 5-bo'lim): karta ulangan akkauntda «E'lon qilish» tasodifan bosilsa, reklama haqiqatan ishga tushadi. Mijozlarning nomi, sarfi va lidlari ham proyektorda ko'rinib qoladi. Darsdan oldingi tekshiruv ham, tugma bosilib ketsa nima qilish ham yozilmagan.",
+      "tuzatish": "00: «Reklama kabinetini ko'rsatish uchun markazning alohida akkaunti: to'lov usuli ulanmagan, mijoz kampaniyasi yo'q. O'qituvchining ishlaydigan akkaunti ekranga chiqarilmaydi. Bunday akkaunt bo'lmasa, dars faqat “Kampaniya varag'i” bilan o'tadi (markaz talabi)». 06 dagi ogohlantirishlarga o'qituvchi uchun qator: «41–46, 51 | Darsdan oldin to'lov bo'limi bo'sh ekanini tekshiring. E'lon tasodifan yuborilsa, kampaniyani darhol o'chiring (Off), dars “Kampaniya varag'i”da davom etadi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Tayyor matnlar va maketlar», 8-mart postining «Yechim» qatori; «Mijozlar: segmentlar va suhbat», ehtiyojlar jadvalining 1-qatori; «Yozishma skripti», 2-bosqich; lidlar jadvali, 10-qator; 34-, 36-, 37-darslar ogohlantirishi",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: allergiyasi bor odam uchun xavfli jimlik. Misol jadvalida «oshxonada yong'oq ham ishlatiladi» deyilgan, lekin mijoz o'qiydigan birorta matnda bu yo'q. «So'zi o'zgarmaydigan» post «Yong'oq qo'shilmagan» deydi, skript va ehtiyojlar jadvali faqat tarkibni sanaydi. Yong'oqqa allergiyasi bor bolaning onasi buni «xavfsiz» deb tushunadi. Bu o'z varag'imizning 5-bandiga ham zid (cheklov ko'rinadigan joyda bo'lishi kerak), pullik e'londa esa O'RQ-776 ning 16-moddasi muhim ma'lumotni yashirishni taqiqlaydi. O'quvchi shu namunani oziq-ovqat sotadigan real biznesda takrorlaydi.",
+      "tuzatish": "Hamma joyga bitta gap: «Oshxonamizda yong'oq ham ishlatiladi: allergiya bo'lsa, oldindan yozing». Postda: «Yong'oq qo'shilmagan, lekin oshxonamizda yong'oq ham ishlatiladi: allergiya bo'lsa, oldindan yozing» (post 94 so'z bo'ladi, 80–120 chegarasida). Shu gap ehtiyojlar jadvaliga, skriptning 2-bosqichiga va 10-lidning keyingi qadamiga qo'shilsin. Ogohlantirish: «… tarkibini va oshxonada yana nima ishlatilishini aniq ayting». Amaldagi markirovka qoidasi topilmadi (490-son qaror 2025-yil 2-sentabrda kuchini yo'qotgan), shuning uchun «qonun talab qiladi» deb yozilmasin."
+    },
+    {
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
+      "joy": "00: «Baholash tizimi», «Joriy» qatori; 01: 1.5-band, birinchi gap",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: rahbar imzolaydigan hujjat darsda bajarib bo'lmaydigan ishni va'da qiladi: har mashg'ulotda 10 savollik test. 80 daqiqalik jadvalda bunga vaqt yo'q («Mustahkamlash» — 5 daqiqa, 2–3 savol), shablonlarda `test.json` uyda yechiladi. Dars yozuvchi qaysi biriga amal qilishni bilmaydi.",
+      "tuzatish": "00: «| Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |». 01: «Joriy nazorat har mashg'ulotda o'tadi: amaliy ish darsda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 05-yangilanadigan-raqamlar.md",
+      "joy": "06: «Aprel kampaniyasi: reja», «Muddati va budjeti» qatori; «10. “Kampaniya varag'i”», 5-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: budjet so'mda berilgan, Meta reklama akkaunti esa so'mda yuritilmaydi: akkaunt valyutalari ro'yxatida so'm (UZS) yo'q (https://developers.facebook.com/documentation/ads-commerce/marketing-api/currencies). Buni birorta hujjat aytmaydi. Bitiruvchi birinchi real ishida «60 000» ni dollar akkauntiga yozib qo'yishi mumkin.",
+      "tuzatish": "46-dars uchun qator: «Hisobni so'mda qilamiz, kabinetda esa akkaunt valyutasi boshqa bo'ladi, masalan, dollar. Budjet kiritishdan oldin summa Markaziy bank kursi bo'yicha o'tkaziladi. O'quv misolida shartli kurs: 1 dollar — 12 000 so'm, ya'ni kuniga 60 000 so'm = 5 dollar, jami 1 200 000 so'm = 100 dollar». 05 ga platforma qoidalari qatoriga, 04 dagi 19-qatorga havola qo'shilsin."
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md; 04-manbalar.md",
+      "joy": "05: «Amaldagi raqamlar», 16-qator; 04: manbalar jadvali, 22-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «1 000 va undan ko'p obunachili ochiq kanal» qoidasi ko'rsatilgan sahifada (https://ads.telegram.org/basics) yo'q. U https://ads.telegram.org/getting-started sahifasida yozilgan, bu havola 04 da ham yo'q.",
+      "tuzatish": "05 dagi «o'sha sahifa» o'rniga aniq havola yozilsin, 04 dagi 22-qatorga ham qo'shilsin. 160 belgi (15-qator) to'g'ri."
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md",
+      "joy": "«Amaldagi raqamlar», 8-qator (70 BHM jarima)",
+      "ogirlik": "mayda",
+      "muammo": "5-band: jarima faqat yuridik shaxs uchun berilgan. Bitiruvchi ham, «Norqand» egasi ham o'zini o'zi band qilgan jismoniy shaxs: ularga O'RQ-776 ning 47-moddasi emas, Ma'muriy javobgarlik to'g'risidagi kodeksning 178¹-moddasi tegishli. 6-darsda o'quvchi o'ziga aloqasi yo'q raqamni o'rganadi.",
+      "tuzatish": "Qator qo'shilsin: «Noto'g'ri reklama uchun ma'muriy jarima (fuqaro va mansabdor shaxsga) | 5–7 BHM: 2 200 000 – 3 080 000 so'm; bir yil ichida takrorlansa, 7–15 BHM: 3 080 000 – 6 600 000 so'm | BHM — 2026-yil 1-sentabr | Ma'muriy javobgarlik to'g'risidagi kodeks, 178¹-modda: https://lex.uz/uz/docs/-97664 | 6-mashg'ulot». BHM o'zgarganda qayta hisoblanadigan qatorlar ro'yxatiga ham kiritilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Umumiy varaqlar»: «3. “Reklama tekshiruv varag'i”», 11-band; «4. Biznes pasporti»",
+      "ogirlik": "mayda",
+      "muammo": "5-band: varaqda litsenziya, ruxsatnoma va sertifikat haqida savol yo'q, 04 ning o'zi esa buni aytadi. Reklama tayyorlovchi shu hujjatlarni so'rashga majbur (O'RQ-776, 13-modda), hujjati yo'q tovarni reklama qilish taqiqlangan (16-modda). «Yangi band qo'shilmaydi» deyilgani uchun dars yozuvchi buni o'zi tuzata olmaydi.",
+      "tuzatish": "11-band: «Maxsus tovar emasmi (dori, alkogol, tamaki, moliya)? Litsenziya, ruxsatnoma yoki sertifikat kerak bo'lsa, biznes egasi uni ko'rsatdimi?» Asosi: 12-, 13-, 16- va 34–46-moddalar. Bandlar soni 13 ligicha qoladi. Biznes pasportiga «kerakli hujjatlari bormi (egasining so'zi bilan)» qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Umumiy varaqlar»: «9. Sahifa tekshiruv varag'i», 3- va 6-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: varaq qonun talab qilgan ma'lumotning bir qismini so'ramaydi: sotuvchining nomi va manzili, shikoyat qabul qilish va shartnomani bekor qilish tartibi (221-I, 28¹-modda), tovar yoki pulni qaytarish tartibi (O'RQ-792, 16-modda, 2026-yil 12-dekabrdan). 5-oraliq nazorat shu varaq bilan baholanadi, 37-darsning uy vazifasi esa aynan yetishmagan ma'lumotni topishni so'raydi.",
+      "tuzatish": "Bandlar soni 9 ta bo'lib qolsin. 3-band: «sotuvchining nomi, manzili va aloqa yo'li bor, shikoyat qayerga yozilishi aytilgan». 6-band: «yetkazish, to'lov, bekor qilish va pulni qaytarish sharti bor». Telegramdagi qadalgan xabar namunasiga ham «Bekor qilish» qatori qo'shilsin: matni o'quv misoli jadvalida tayyor."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Paket narxi va shartnoma», shartnomaning 10-bandi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «5 kun oldin yozma xabar; bajarilgan ish haqi to'lanadi» Fuqarolik kodeksining 707-moddasidan farq qiladi. U yerda buyurtmachi xizmat narxini to'liq to'lab, ijrochi esa zararni to'liq qoplab shartnomani bekor qiladi (ikkinchi tomon aybdor bo'lgan holdan tashqari). Izoh yo'q: 55-darsda o'quvchi misoldagi bandni qonundagi tartib deb o'ylaydi.",
+      "tuzatish": "Band yoniga: «Bu tomonlarning kelishuvi. Qonundagi qoida qattiqroq: Fuqarolik kodeksi, 707-modda (manba: 18). Haqiqiy shartnomada shu bandni albatta yuristga ko'rsating»."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
+      "joy": "01: 6.3-mavzu; 06: 6-modul, «Albatta kiradi» (43)",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «ish, uy-joy va moliya e'lonlaridagi cheklov» manbasiz va qayerda amal qilishi aytilmagan. Meta hujjatida AQShdan tashqaridagi va AQSh, Kanada, Yevropa auditoriyasiga chiqmaydigan biznes bu cheklovni o'zi tanlaydi (https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category). O'quvchi uni O'zbekistondagi har ish e'loniga majburiy deb tushunadi.",
+      "tuzatish": "06 ga: «Ish, uy-joy va moliya e'lonlari uchun Meta'da alohida toifa bor. AQSh, Kanada va Yevropaga chiqadigan reklamada u auditoriya tanlovini cheklaydi, O'zbekiston ichidagi reklamada ixtiyoriy. Odamni jinsi, millati yoki e'tiqodiga qarab kamsitish esa bizda ham taqiqlangan (O'RQ-776, 16-modda)». Havola 04 dagi 19-qatorga qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar», «Yozish qoidalari», kabinet maqsadlari ro'yxati",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Traffic «saytga o'tish» deb berilgan. Meta tavsifida bu maqsad odamni sayt, ilova yoki sahifa kabi manzilga yuboradi (https://www.facebook.com/business/help/1438417719786914). «Norqand»da sayt yo'q: o'quvchi bu maqsad kichik biznesga to'g'ri kelmaydi deb o'ylaydi.",
+      "tuzatish": "«havolaga yoki sahifaga o'tish (Traffic)» deb yozilsin."
+    },
+    {
+      "fayl": "04-manbalar.md",
+      "joy": "4-bo'lim, «Boshqa huquqlar», 1-band; manbalar jadvali, 11-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 26-darsda «iqtibosning chegarasi» bor (01, 4.4-mavzu), uning asosi ko'rsatilmagan. O'RQ-42 ning 26-moddasi iqtibosga reklama bilan bog'liq bo'lmagan maqsadda va muallifi ko'rsatilsa ruxsat beradi: SMM uchun eng muhim cheklov shu.",
+      "tuzatish": "Gap qo'shilsin: «Iqtibos faqat reklama bilan bog'liq bo'lmagan maqsadda, kerakli hajmda, muallifi va manbasi ko'rsatilgan holda olinadi (24- va 26-moddalar). Shuning uchun e'lon va sotuvchi postga birovning matni yoki rasmi “iqtibos” deb qo'yilmaydi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Aprel kampaniyasi: reja», lid formaning yakuniy xabari",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «09:00–19:00 oralig'ida 30 daqiqada javob beramiz» yakshanba kuni bajarilmaydi. «Norqand» yakshanba dam oladi, kampaniya esa 1–20-aprel uzluksiz ketadi (4-, 11- va 18-aprel — yakshanba). Kurs taqiqlagan bajarilmaydigan va'da o'z namunamizga tushib qolgan.",
+      "tuzatish": "«Rahmat! Dushanba–shanba, 09:00–19:00 oralig'ida 30 daqiqada javob beramiz. Yakshanba yozganlarga dushanba ertalab yozamiz»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari», tayyor ogohlantirishlar jadvali (31-dars)",
+      "ogirlik": "mayda",
+      "muammo": "6-band: 31-dars uchun muhim ogohlantirish yo'q. Yopiq shaxsiy Instagram akkaunti professional turga o'tkazilsa, hammaga ochiq bo'lib qoladi, kutib turgan so'rovlar o'zi qabul qilinadi (https://help.instagram.com/502981923235522, dasturning 21-manbasi). O'quvchi buni uyda o'z sahifasida sinab ko'rishi mumkin.",
+      "tuzatish": "Qator qo'shilsin: «31 | Yopiq shaxsiy sahifangizni professional turga o'tkazmang: u hammaga ochiq bo'lib qoladi. Mashq sahifa maketida bajariladi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 03-kompetensiya-matritsasi.md; 00-pasport.md",
+      "joy": "02: 1-, 4-, 13-, 32- va 52-qatorlar, «Natijalar»; 03: «O'qitish natijalari qamrovi», N10 va N14; 00: natijalar jadvali, «Modul» ustuni",
+      "ogirlik": "mayda",
+      "muammo": "3-band: kod qo'yilgan, natija esa shu darsda o'rgatilmaydi. 1-darsda N14 (rezyume, portfolio, himoya) yo'q. 4-, 13-, 32- va 52-darslarda N10 (reklama budjeti, CPM, CTR, CPL, CPA, ROAS) yo'q: ularda foyda, oylik maqsad, ER va paket narxi hisoblanadi. Dars testida har kodga 2 savol, oraliq nazoratda modulning har kodi bo'lishi kerak: yozuvchi 1-modulga rezyume va CPM savolini qo'yishga majbur bo'ladi.",
+      "tuzatish": "«Natijalar»: 1 — N8; 4 — N1; 13 — N4; 32 — N8; 52 — N13. N10 35-, 46–51-, 55-, 58-, 59-qatorlarda, N14 56–58- va 60-qatorlarda qoladi, bu yetarli. 03 dagi N10, N14, A4.01.4 va A7.04.4 qatorlari, 00 dagi «Modul» ustuni (N10 — 5–7, N14 — 7) shunga moslansin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Aprel kampaniyasi: reja», «Prognoz (46-dars)»; 02: 46-qator, uy vazifasi",
+      "ogirlik": "mayda",
+      "muammo": "8-band: 46-dars prognozi CPM, CPL va CPA nomlari bilan yozilgan, ular esa 47- va 48-darslarda o'rgatiladi. Uy vazifasida o'z biznesi uchun qaysi taxminlar olinishi ham aytilmagan: o'quvchi raqam to'qiydi.",
+      "tuzatish": "Izoh: «46-darsda qisqartma ishlatilmaydi: “1 000 ta ko'rsatish narxi”, “bitta lid narxi”, “bitta sotuv narxi” deyiladi. Uy vazifasida ham shu to'rt taxmin olinadi: 12 500 so'm, 1,25 %, 8 % va 25 %»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "5-qator, uy vazifasi",
+      "ogirlik": "mayda",
+      "muammo": "8-band: «kontent turini jadvalga yozish» so'ralgan, kontent turlari esa 15-darsda o'rgatiladi.",
+      "tuzatish": "«… narxi, haftalik post soni va postlar rasm yoki video ekanini jadvalga yozish»."
+    },
+    {
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
+      "joy": "natijalar jadvali, N9 qatori",
+      "ogirlik": "mayda",
+      "muammo": "2-band: N9 «reklama kabinetida yoki kampaniya varag'ida» deydi. Qolgan hamma joyda kabinet faqat o'qituvchi ekranida, o'quvchi varaqda ishlaydi. Imtihon oluvchi N9 ni o'quvchi kabinetga kirishi kerak deb o'qishi mumkin.",
+      "tuzatish": "Ikki hujjatda bir xil: «“Kampaniya varag'i”da kampaniya maketini tuzadi: maqsad, auditoriya, joylashuv, budjet, e'lon, lid forma; holatini “Qoralama — e'lon qilinmaydi” deb belgilaydi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "30-qator, uy vazifasi",
+      "ogirlik": "mayda",
+      "muammo": "2-band: uy vazifasi (to'plamni «Reklama tekshiruv varag'i» va mualliflik jadvali bo'yicha belgilash) shu darsning o'zida bajariladi (01, 4.8-mavzu) va o'sha kungi nazoratda baholanadi (06, 4-modul).",
+      "tuzatish": "«To'plamdagi ikki ishni o'qituvchi izohi bo'yicha tuzatish va har biriga ikki gapli izoh yozish: vazifa nima edi, nima chiqdi». Izohlar 56-darsdagi portfolioga tayyor bo'ladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Voronka (35-, 40-, 50-darslar)»: jadval va «eng zaif joy» mezoni",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 35-darsda faqat fevral ustuni beriladi, mezon esa oldingi oy yoki mo'ljal bilan solishtirishni so'raydi. Fevralda eng kichik foiz 2-bosqichda (10 %), 4- va 5-bosqich teng (50 %): o'quvchi 4-bosqichni mezon bo'yicha topa olmaydi.",
+      "tuzatish": "Jadvalga «Mo'ljal (o'quv misoli)» ustuni: 2-bosqich — 10 %, 3-bosqich — 20 %, 4-bosqich — 80 %, 5-bosqich — 50 %. Shunda farq faqat 4-bosqichda chiqadi. 35-darsda fevral va mo'ljal ustunlari beriladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "5-modul, «Albatta kiradi» (37-dars, beshinchi nizo); «Zaxira keyslar», «Lola» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: nizoda «Lola»dan olingan vaza almashtiriladi, «Lola» mahsulotlari orasida esa vaza yo'q (ikki guldasta va quti kompozitsiya). Yozuvchi narxini o'zi to'qiydi.",
+      "tuzatish": "«Lola» qatoriga izoh: «37-dars uchun qo'shimcha tovar — sopol vaza, 80 000 so'm; oylik tushum hisobiga kirmaydi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "20- va 38-qatorlar, uy vazifasi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: vazifa real mijoz va real biznes egasini talab qiladi. Zaxira keys olgan o'quvchida ikkalasi ham yo'q (06, «Zaxira keyslar»), unga boshqa yo'l ko'rsatilmagan.",
+      "tuzatish": "20: «Loyiha biznesi mijozidan yoki yaqin tanishdan oxirgi xaridi haqida fikr so'rash …». 38: «Mijozlar yozuvi qayerda turishini egasidan so'rash (keys olganlar “Norqand” bo'yicha yozadi: buyurtma daftari, Instagram va Telegram xabarlari) …»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 56-qator, uy vazifasi; 06: 7-modul, «Albatta kiradi» (56); 04: 6-bo'lim va manbalar jadvali",
+      "ogirlik": "mayda",
+      "muammo": "12-band: kasbegasi.uz da qaysi so'z bilan qidirish aytilmagan. «SMM» so'zi 0 ta, «reklama» 2 ta, «marketing» 12 ta, «marketolog» 7 ta e'lon beradi (2026-yil 22-dekabrda ko'rildi, e'lonlar iyul oyiniki). O'quvchi kasbining nomini yozsa, hech narsa topmaydi. Sayt 04 da ham yo'q.",
+      "tuzatish": "02: «kasbegasi.uz bazasidan “marketolog” yoki “marketing” so'zi bilan o'ziga mos ikkita e'lon topib …». 06 ga: «“SMM” deb qidirilsa, e'lon chiqmasligi mumkin». 04 dagi jadvalga saytning qatori qo'shilsin."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 00-pasport.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: «Modullar», «Oraliq nazorat» ustuni; 00: «Oraliq» qatori; 01: 1–6-modullar oxiridagi nazorat qatori; 06: 1–6-modullarning «Oraliq nazorat» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: nazorat 30 daqiqa. Yangilangan shablonlar README si (8-bo'lim) bunga ruxsat beradi, lekin topshiriqqa 20 daqiqa qoladi. Olti nazoratning hammasi amaliy mashg'ulotda, baholanadigan ish esa katta: 12 postli reja, beshta vizual ish, kampaniya maketi. 06 da vaqt ham, shu 20 daqiqada nima qilinishi ham yozilmagan.",
+      "tuzatish": "Hamma joyda «50 daqiqa: 10 savol va topshiriq» (savollar 10, topshiriq 40), dars taqsimoti 5 – 10 – 50 – 10 – 5. 30 daqiqa qoldirilsa, 06 ga har nazorat uchun bir gap: 20 daqiqada tayyor ishning qaysi qismi shu yerda tuziladi yoki tuzatiladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "7-modul, «Oraliq nazorat» bandidagi vaqt hisobi (60-dars)",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 15 kishining himoyasi 75 daqiqa oladi. Qolgan 5 daqiqaga tashkiliy qism, taqdimotlarni almashtirish, natijani aytish va 30 kunlik reja topshirig'i sig'maydi.",
+      "tuzatish": "Zaxira tartib: «12 kishidan ko'p bo'lsa, himoya 4 daqiqa (3 + 1) — 60 daqiqa. Taqdimotlar 59-dars oxirida bitta papkaga yig'iladi, 30 kunlik reja topshirig'i ham o'sha kuni tushuntiriladi»."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md",
+      "joy": "«TASDIQLAYMAN» bloki; hajm qatori («Toshkent, 2026-yil»); 1.3-band, oxirgi xatboshi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: a) sana 2026-yil deb qotirilgan, hujjat 2026-yilning oxirgi haftasida yozilmoqda va 2027-yilda imzolanishi mumkin. b) «Namunaviy dastur olingach … solishtiriladi; farq bo'lsa, vazirlikka taklif beriladi» — ichki ish rejasi, imzolanadigan hujjatda turmaydi.",
+      "tuzatish": "a) «20____-yil “____” ________________» va «Toshkent, 2027-yil» (shablondagidek). b) 1.3 dagi oxirgi xatboshi o'rniga: «Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar)». «Hali olinmagan» izohi 00 va 04 da bor, shu yetarli."
+    },
+    {
+      "fayl": "00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "00: «Xona, jihoz va sarf materiallari»; 06: «Biznesi yo'q o'quvchi uchun zaxira keyslar», «O'zini o'zi band qilish yoki YaTT», «Bloger va kanalni baholash»",
+      "ogirlik": "mayda",
+      "muammo": "12-band: hajm shablon chegarasidan oshgan (`tekshir.py` usulida): pasport 1 048 so'z, chegara 900; 06 — 6 141 so'z, chegara 5 000. Har dars yozuvchi 06 ni o'qiydi.",
+      "tuzatish": "Pasportda jihoz va dasturlardan eng muhim 3–4 tasi qolsin, to'liq ro'yxat 01 ning 5-bo'limida bor. 06 da faqat bitta darsga kerak jadvallar (39-, 54-dars) o'z modulining bo'limiga ko'chirilsin: yozuvchi o'quv misoli, xavfsizlik va o'z modulini o'qiydi."
+    },
+    {
+      "fayl": "00-pasport.md; 02-kalendar-reja.md",
+      "joy": "00: «Bitiruvchi qayerda ishlay oladi», 2-band; 02: 1-qator, uy vazifasi",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «SMM yoki target bo'yicha yordamchi» — glossariyda «target» so'zi «target reklama» o'rnida ishlatilmaydi. 02 da «sizni nima to'xtatdi»: rejada uy vazifasi «siz»ga murojaatsiz, ish nomi bilan yoziladi.",
+      "tuzatish": "00: «SMM yoki target reklama bo'yicha yordamchi». 02: «… nima sotilyapti, kimga atalgan, e'tiborni nima tortdi»."
+    }
+  ],
+  "tekshiruvchi_izohi": "Soatlar (36 + 84 = 120), modul nomlari, MMK kodi, standart rekvizitlari va 06 dagi 197 ta hisob to'g'ri, TZ 147-qatoridagi hamma mavzu kalendar-rejada bor, asosiy manbalar ochib solishtirildi. Nazorat vaqti (30 daqiqa) «mayda» deb yozildi: bugun yangilangan shablonlar README si 8-bo'limida shu variantga ruxsat bor.",
+  "tekshirildi": "2026-12-22"
+}

@@ -96,58 +96,64 @@ Topshiriqdagi ikki yangi qoida `umumiy/ishchi-yoriqnoma.md` ga kirdi: skript bil
 
 ## A1–A6 hujjatlarida ham o'zgarishi kerak bo'lgan narsalar
 
-Holat: 2026-12-22, 08:50. A6 shu paytda yozilayotgan edi. Avval 1–5-bandlar: ular rahbar imzolaydigan matn va rasmiy talabga tegishli.
+Holat: 2026-12-22, 09:05. **A6 da o'zgartirish kerak emas:** `00`–`06` fayllari yangi shablon bilan yozilgan, quyidagi hamma band bo'yicha ko'rib chiqildi, skript 0 xato beradi (faqat glossariy hali yo'q edi). Quyidagi ro'yxat A1–A5 uchun. Avval 1–5-bandlar: ular rahbar imzolaydigan matn va rasmiy talabga tegishli.
 
-**1. `00-pasport.md`, «Baholash tizimi», jadvaldan keyingi matn — A1–A6.** Hozir besh xil shart yozilgan. Olib tashlanadi: A1 — «Oraliq nazorat va amaliy imtihonda ham chegara 71 ball…»; A2 — «Umumiy yakuniy ball ham 71 dan kam bo'lmaydi»; A3 — «Umumiy yakuniy ball kamida 56…»; A4 — «Yakuniy amaliy imtihonda ham chegara 71 ball, oraliq nazoratda — 56 ball»; A5 — «Amaliy imtihonda ham chegara 71 ball». Hammasida o'rniga bitta matn:
+**1. `00-pasport.md`, «Baholash tizimi», jadvaldan keyingi matn — A1–A5.** Hozir besh xil shart yozilgan. Olib tashlanadi: A1 — «Oraliq nazorat va amaliy imtihonda ham chegara 71 ball…»; A2 — «Umumiy yakuniy ball ham 71 dan kam bo'lmaydi»; A3 — «Umumiy yakuniy ball kamida 56…»; A4 — «Yakuniy amaliy imtihonda ham chegara 71 ball, oraliq nazoratda — 56 ball»; A5 — «Amaliy imtihonda ham chegara 71 ball». Hammasida o'rniga bitta matn:
 
 > Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
 
-O'zgarmaydi: 60 soat va 29-band haqidagi gap; A5 dagi «1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi» — bu amaliyotga ruxsat.
+O'zgarmaydi: 60 soat va 29-band, qayta topshirish tartibi, A4 dagi real reklama haqidagi gap, A5 dagi ikki xavfsizlik sharti (1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi; kuchlanishni tekshirmasdan ish boshlasa, imtihon to'xtatiladi).
 
-**2. `01-oquv-dasturi.md`, 1.5-band — A1–A6.** O'tish sharti yuqoridagi matn bilan yoziladi. Joriy nazorat va hujjat haqidagi gaplar o'rniga:
+**2. `01-oquv-dasturi.md`, 1.5-band — A1–A5.** O'tish sharti yuqoridagi matn bilan yoziladi. Joriy nazorat va hujjat haqidagi gaplar o'rniga:
 
 > Joriy nazoratda amaliy ish mashg'ulotda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi.
 
 > Yakuniy testdan kamida 71 ball olgan tinglovchiga vaucher guruhida sertifikat (vaucher nizomining 1-ilovasidagi namunada), pullik guruhda qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma beriladi. Bu hujjat malaka darajasini bermaydi.
 
-Olib tashlanadi: A1 va A3 — «markaz sertifikati beriladi», A2 — «muassasa sertifikati beriladi», A4 — «Yakuniy test va amaliy imtihondan o'tgan tinglovchiga…», A5 — «Amaliy imtihonda ham 71 ball talab qilinadi» va «Kursni muvaffaqiyatli tugatgan tinglovchiga…».
+Olib tashlanadi: A1 — «Oraliq nazorat va amaliy imtihonda ham 71 ball talab qilinadi…», A3 — «Umumiy yakuniy ball kamida 56…», A1 va A3 — «markaz sertifikati beriladi», A2 — «muassasa sertifikati beriladi», A4 — «Yakuniy test va amaliy imtihondan o'tgan tinglovchiga…», A5 — «Amaliy imtihonda ham 71 ball talab qilinadi» va «Kursni muvaffaqiyatli tugatgan tinglovchiga…».
 
-**3. `00-pasport.md`, ikki jadval qatori.** «Joriy» — A1–A6, «Yakuniy hujjat» — A1, A2, A3 (A4 va A5 da to'g'ri):
+**3. `00-pasport.md`, ikki jadval qatori.** «Joriy» — A1–A5, «Yakuniy hujjat» — A1, A2, A3 (A4 va A5 da to'g'ri):
 
 ```markdown
 | Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
 | Yakuniy hujjat | vaucher guruhida — sertifikat, vaucher nizomining 1-ilovasidagi namunada (manba: …); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: …). Bu davlat namunasidagi hujjat emas |
 ```
 
-A1 va A3 ning `04-manbalar.md` jadvalida 88-son qaror yo'q, oxiriga qo'shiladi: «Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band, «l» · https://lex.uz/uz/docs/-5877863 · 2026-12-22 · pullik guruhda beriladigan hujjat».
+Manba raqamlari: vaucher nizomi — A1 da 2, A2 va A3 da 3; 88-son qaror — A2 da 23. A1 va A3 ning `04-manbalar.md` jadvalida 88-son qaror yo'q, oxiriga yangi raqam bilan qo'shiladi: «Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band, «l» · https://lex.uz/uz/docs/-5877863 · 2026-12-22 · pullik guruhda beriladigan hujjat».
 
-**4. `01-oquv-dasturi.md`, sana — A1–A6.** Tasdiqlash blokida `20____-yil «____» ________________`, birinchi betda «Toshkent, 2027-yil».
+**4. `01-oquv-dasturi.md`, sana — A1–A5.** Hozir «2026-yil» yozilgan, lekin ish 29-dekabrgacha davom etadi: rahbar 2027-yilda imzolaydi. Tasdiqlash blokida `20____-yil «____» ________________`, birinchi betda «Toshkent, 2027-yil».
 
-**5. `01-oquv-dasturi.md`, namunaviy dastur haqidagi gap — A1, A2, A4, A5 (1.3-band), A3 (1.1-band), A6.** «Namunaviy dastur olingach…» va «U hali olinmagan» degan izohlar imzolanadigan hujjatdan olinadi, pasport va `04` da qoladi. O'rniga:
+**5. `01-oquv-dasturi.md`, namunaviy dastur haqidagi gap — A1, A2, A4, A5 (1.3-band), A3 (1.1-band).** «Namunaviy dastur olingach…» va «U hali olinmagan» degan izohlar imzolanadigan hujjatdan olinadi, pasport va `04` da qoladi. O'rniga:
 
 > Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar).
 
-**6. `02-kalendar-reja.md`, «Modullar» jadvali — A6.** 37-mashg'ulotdagi 70 va 52-mashg'ulotdagi 75 daqiqa 30–60 chegarasidan tashqarida: 75 daqiqaga tashkiliy qism va yakun qo'shilsa, 80 dan oshadi. Ikkalasi «60 daqiqa (savollar 10, ikki navbat 25 daqiqadan)» bo'lsin. Yigirma daqiqalik massajga 5 daqiqa tayyorgarlik bilan shu yetadi. A1–A5 vaqti o'zgarmaydi.
+**6. `06-yozuvchi-yoriqnomasi.md`, xavfsizlik — A5.** «Tayyor ogohlantirishlar» jadvali, X2 qatorining oxirgi ustuni «hamma konspekt, uy vazifasi yonida» o'rniga:
 
-**7. `06-yozuvchi-yoriqnomasi.md`, xavfsizlik.**
+> hamma konspekt: «Qadam-baqadam» sarlavhasidan keyin, qadamlardan oldin; ishlanmadagi «Uy vazifasi» yonida ham
 
-- A5, «Tayyor ogohlantirishlar» jadvali, X2 qatorining oxirgi ustuni: «hamma konspekt: «Qadam-baqadam» sarlavhasidan keyin, qadamlardan oldin; ishlanmadagi «Uy vazifasi» yonida ham». Jadval tagiga: «Video oxiridagi chaqiriq faqat kuzatish, sanash, chizish yoki savolga javob: “Xonangizdagi rozetkalarga tegmasdan qarang: nechtasida himoya kontakti bor?”».
-- A6: har konspektda qadamlardan oldin turadigan tayyor blok (200 belgigacha), masalan: «> **Xavfsizlik.** Bu usullarni uyda birovda nazoratsiz sinamang. Qarshi ko'rsatmalar ro'yxatidagi bitta belgi ham bo'lsa, massaj qilinmaydi: avval shifokor.» Yana ikki ro'yxat: har darsga 3–5 xavfli belgi va bitiruvchi nimani qiladi, nimani qilmaydi. Doimiy gap: «Kurs davolash massajini o'rgatmaydi».
-- A6: hamma faylda `mutaxassis_tekshiruvi: shart` (skript endi XATO beradi).
+Jadval tagiga:
 
-**8. `06-yozuvchi-yoriqnomasi.md`, nazorat kuni.** «Har modul bo'yicha eslatma» boshiga — A1, A2, A4, A5, A6:
+> Video oxiridagi chaqiriq faqat kuzatish, sanash, chizish yoki savolga javob: «Xonangizdagi rozetkalarga tegmasdan qarang: nechtasida himoya kontakti bor?»
+
+**7. `06-yozuvchi-yoriqnomasi.md`, nazorat kuni — A1, A2, A4, A5.** «Har modul bo'yicha eslatma» sarlavhasidan keyin:
 
 > Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim. `amaliy.md` da nazoratga o'xshash mashq turadi: sinfda «Takrorlash» daqiqasiga sig'adigan qismi, davomi — qayta topshiradigan o'quvchi uchun uyda. Haqiqiy varaq faqat `baholash/` papkasida.
 
-A3 da «Dars vaqti» bo'limiga: «Nazorat kuni sinfda `amaliy.md` dan faqat 5 daqiqalik yozish mashqi bajariladi; nazoratga o'xshash variant — qayta topshiradigan o'quvchi uchun uyda».
+A3 da «Dars vaqti» jadvali tagidagi xatboshi oxiriga: «Shu variant sinfda bajarilmaydi, u qayta topshiradigan o'quvchi uchun uyda». Nazorat vaqtlari (30–60 daqiqa) hech bir dasturda o'zgarmaydi.
 
-**9. `02-kalendar-reja.md`, «Natijalar» ustuni — A2, 60-mashg'ulot.** 14 ta kod o'rniga pasportda «loyiha himoyasi» deb ko'rsatilganlari: `N8, N10, N12, N13, N14`. Keyin `03` dagi «O'qitish natijalari qamrovi» jadvalidan ham 60 raqami boshqa kodlar qatoridan olinadi. Har kod baribir kamida uch darsda qoladi (sanaldi).
+**8. `02-kalendar-reja.md`, «Natijalar» ustuni — A2, 60-mashg'ulot.** 14 ta kod o'rniga pasportda «loyiha himoyasi» deb ko'rsatilganlari: `N8, N10, N12, N13, N14`. Keyin `03` dagi «O'qitish natijalari qamrovi» jadvalining ikkinchi ustunidan 60 raqami N1–N7, N9 va N11 qatorlaridan olinadi. Har kod imtihondan tashqari ham kamida uch darsda qoladi (sanaldi).
 
-**10. `00-pasport.md`, hajmi — A1 (1 066 so'z), A2 (1 111), A4 (1 048).** 900 so'zgacha qisqaradi: jihozning to'liq ro'yxati `01` ning 5-bo'limida qoladi, pasportda 5–7 asosiy nom. A3 (920) va A5 (1 185, chegarasi 1 200) joyida.
+**9. `00-pasport.md`, hajmi — A2 (1 111 so'z), A1 (1 066), A4 (1 048).** Chegara — 900, skript hozircha faqat A2 ga ogohlantirish beradi.
 
-**11. `02-kalendar-reja.md`, «Uy vazifasi» ustuni — A2, A3.** Buyruq shakli ish nomiga o'tadi: «daftarga yozing» → «daftarga yozish», «qayta oling» → «qayta olish». Mazmun o'zgarmaydi.
+- A2: jihoz ro'yxatida 5–7 asosiy nom qoladi (to'lig'i `01` ning 5-bo'limida bor), natijalar jadvalining «Qanday tekshiriladi» ustuni 3–5 so'zgacha qisqaradi.
+- A1: «Vakolat chegarasi» jadvali (160 so'z) `06` ga ko'chadi, pasportda ikki gap qoladi.
+- A4: dastur va jihozlarning muqobillari faqat `01` ning 5-bo'limida qoladi.
 
-**12. `01-oquv-dasturi.md`, 2-bo'lim oxiri — A1, A5.** Shablondagi «O'quv jadvali» yo'q («Ta'lim to'g'risida»gi Qonun, 35-modda). A2, A3, A4 da bunday jadval bor.
+A3 (920) va A5 (1 185, chegarasi 1 200) joyida.
+
+**10. `02-kalendar-reja.md`, «Uy vazifasi» ustuni — A2, A3.** Buyruq shakli ish nomiga o'tadi: «daftarga yozing» → «daftarga yozish», «qayta oling» → «qayta olish». Mazmun o'zgarmaydi. A1, A4 va A5 da to'g'ri.
+
+**11. `01-oquv-dasturi.md`, 2-bo'lim oxiri — A1, A5.** Shablondagi «O'quv jadvali» yo'q: muddat va attestatsiya matn ichida tarqoq («Ta'lim to'g'risida»gi Qonun, 35-modda). A2 da jadval bor, A3 va A4 da shu ma'lumot 1.4-bandda.
 
 ```markdown
 ### O'quv jadvali
@@ -160,4 +166,4 @@ A3 da «Dars vaqti» bo'limiga: «Nazorat kuni sinfda `amaliy.md` dan faqat 5 da
 | Attestatsiya | <A1 — 1–7-modullar oxirida oraliq nazorat, 59- va 60-mashg'ulotlarda yakuniy imtihon; A5 — 1–6-modullar oxirida oraliq nazorat, 56-mashg'ulotda yakuniy test, 60-mashg'ulotda amaliy imtihon> |
 ```
 
-**13. Mayda.** A2 pasporti, «Guruh» qatori: «(manba: 14)» o'rniga «(markaz talabi, namunasi — manba: 14)», chunki 12 kishi qoidasi oddiy sinf darsiga emas, ishlab chiqarish amaliyotiga tegishli. A4 `06` (6 141 so'z) boshiga A1 dagidek qator: «Hamma yozuvchi o'qiydigan joylar: “Doimiy o'quv misoli”, “Xavfsizlik chegaralari” va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz».
+**12. Mayda.** A2 pasporti, «Guruh» qatori: «(manba: 14)» o'rniga «(markaz talabi, namunasi — manba: 14)», chunki rasmiy chegara xodimlar va amaliyot o'tayotgan o'quvchilarga beriladigan kirish yo'l-yo'rig'iga tegishli (819-son qaror, 2-ilova, 8-band), oddiy sinf darsida esa bu markaz talabi. A4 `06` (6 141 so'z) boshiga A1 dagidek qator: «Hamma yozuvchi o'qiydigan joylar: “Doimiy o'quv misoli”, “Xavfsizlik chegaralari” va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz».

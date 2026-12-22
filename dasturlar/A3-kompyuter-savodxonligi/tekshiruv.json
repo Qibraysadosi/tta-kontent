@@ -19,7 +19,7 @@
       "fayl": "00-pasport.md; 01-oquv-dasturi.md",
       "joy": "00: «Baholash tizimi», jadvaldan keyingi birinchi xatboshi; 01: 1.5, ikkinchi xatboshi",
       "ogirlik": "jiddiy",
-      "muammo": "5-band: sertifikatga yakuniy testdan tashqari ikkinchi shart qo'yilgan: «Umumiy yakuniy ball kamida 56 bo'lishi kerak». 527-son qaror nizomining 25-bandi bo'yicha testdan kamida 71 ball olgan bitiruvchi imtihondan o'tgan hisoblanadi va unga sertifikat beriladi. Misol: test 71, oraliq 50, amaliy 50 → 14,2 + 15 + 25 = 54,2 ball: hujjat «o'tmadi» deydi, nizom esa sertifikat beradi. Umumiy shablondan o'tgan kamchilik (holat/tekshiruv-T0-01-02.json, 3-kamchilik), shablon endi tuzatilgan.",
+      "muammo": "5-band: sertifikatga yakuniy testdan tashqari ikkinchi shart qo'yilgan: «Umumiy yakuniy ball kamida 56 bo'lishi kerak». 527-son qaror nizomining 25-bandi bo'yicha testdan kamida 71 ball olgan bitiruvchi imtihondan o'tgan hisoblanadi va unga sertifikat beriladi. Misol: test 71, oraliq 50, amaliy 50 → 14,2 + 15 + 25 = 54,2 ball: hujjat bo'yicha u kursdan o'tmagan, nizom bo'yicha esa sertifikat oladi. Umumiy shablondan o'tgan kamchilik (holat/tekshiruv-T0-01-02.json, 3-kamchilik), shablon endi tuzatilgan.",
       "tuzatish": "Ikkala faylda bu gap olib tashlansin va shablondagi tayyor matn qo'yilsin: «Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball»."
     },
     {
@@ -33,15 +33,15 @@
       "fayl": "04-manbalar.md; 05-yangilanadigan-raqamlar.md; 01-oquv-dasturi.md; 00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
       "joy": "04: 4-bo'lim, «Bu hujjatga o'zgartirish kiritilgan…» xatboshisi, «Topilmagan ma'lumotlar» 4-qator; 05: 15-qator, 2027-yil jadvalining 1-qatori; 01: 1.3, 8-band; 00: «Xona»; 06: «Xavfsizlik chegaralari», 1-qator",
       "ogirlik": "jiddiy",
-      "muammo": "5-band: Sanitariya qo'mitasining 10-son qarori 0224-07 ga o'zgartirish emas, matni ham lex.uz da bor. Rasmiy matnni to'liq o'qidim: https://lex.uz/pdffile/-8667602, 14 bet (hujjat sahifasida u PDF bo'lib turadi, shuning uchun lexmatn.py ko'rmaydi). Qaror yangi 0113-26-son SanQvaN ni tasdiqlaydi (1-band), 0224-07 esa o'z kuchini yo'qotadi (2-band va 2-ilova, 1-band). Kuchga kirishi — 2027-yil 15-mart, ya'ni 83 kundan keyin. Kurs tayangan bandlarning ko'pi yangi qoidada yo'q: 2 soatlik uzluksiz ish va 15 daqiqa tanaffus (7.5, 7.6), yorug'lik chapdan tushishi (4.7), kuyindi hidi (3.5.5), birinchi yordam qutisi (4.19), 20 m³ hajm (4.2), homilador va emizikli ayollar (8.4). Tuzatilmasa, 2027-yilgi guruhlarga bekor bo'lgan hujjat talab sifatida o'rgatiladi.",
-      "tuzatish": "1) 04, xatboshi o'rniga: «0224-07 2027-yil 14-martgacha amal qiladi. 15-martdan uning o'rniga 0113-26-son SanQvaN kuchga kiradi (Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori): har ish joyiga kamida 6 m² (2-band); ekran ko'zdan 600–700 mm, belgilar o'lchamiga qarab 500 mm gacha (28-band); yorug'lik ko'zni qamashtirmaydi va ekranda aks etmaydi (18-band); klaviatura bilaklar to'g'ri turadigan masofada (29-band). Tanaffus vaqti, kuyindi hidi, birinchi yordam qutisi, 20 m³ hajm va homilador ayollar haqidagi bandlar yangi qoidada yo'q: kursda ular markaz qoidasi bo'lib qoladi». 2) [TEKSHIRILSIN] va «Topilmagan ma'lumotlar» dagi qator olib tashlansin; manbalar jadvaliga yangi qator: https://lex.uz/uz/docs/-8667602. 3) 05, 2027-yil jadvali: «2027-yil 15-martdan 0224-07 bekor, o'rniga 0113-26-son SanQvaN: ekran 600–700 mm (28-band), har ish joyiga 6 m² (2-band); tanaffus bandi yo'q»; «Qanday yangilanadi», 4-band ham shunga moslansin. 4) 01, 1.3, 8-band: «… 0224-07-son (2027-yil 14-martgacha); 2027-yil 15-martdan — 0113-26-son SanQvaN — https://lex.uz/uz/docs/-8667602». 5) 00, «Xona»: 6 m² qoladi, 20 m³ yoniga «markaz mo'ljali». «Tinglovchilar» ga: «Homilador yoki emizikli tinglovchi o'zi aytsa, mashg'ulot tartibi shifokor tavsiyasiga qarab kelishiladi (markaz qoidasi)». 6) 06: 60–70 sm o'zgarmaydi, kuyindi hidi yonidagi «manba: 8» o'rniga «markaz qoidasi»."
+      "muammo": "5-band: Sanitariya qo'mitasining 10-son qarori 0224-07 ga o'zgartirish emas, matni ham lex.uz da bor. Rasmiy matnni ochib o'qidim: https://lex.uz/pdffile/-8667602, 14 bet (hujjat sahifasida u PDF bo'lib turadi, shuning uchun lexmatn.py ko'rmaydi). Qaror yangi 0113-26-son SanQvaN ni tasdiqlaydi (1-band), 0224-07 esa o'z kuchini yo'qotadi (2-band va 2-ilova, 1-band). Kuchga kirishi — 2027-yil 15-mart, ya'ni 83 kundan keyin. Kurs tayangan bandlarning ko'pi yangi qoidada yo'q: 2 soatlik uzluksiz ish va 15 daqiqa tanaffus (7.5, 7.6), yorug'lik chapdan tushishi (4.7), kuyindi hidi (3.5.5), birinchi yordam qutisi (4.19), 20 m³ hajm (4.2), homilador va emizikli ayollar (8.4). Tuzatilmasa, 2027-yilgi guruhlarga bekor bo'lgan hujjat talab sifatida o'rgatiladi.",
+      "tuzatish": "1) 04, xatboshi o'rniga: «0224-07 2027-yil 14-martgacha amal qiladi. 15-martdan uning o'rniga 0113-26-son SanQvaN kuchga kiradi (Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori): har ish joyiga kamida 6 m² (2-band); ekran ko'zdan 600–700 mm, belgilar o'lchamiga qarab 500 mm gacha (28-band); yorug'lik ko'zni qamashtirmaydi va ekranda aks etmaydi (18-band); klaviatura bilaklar to'g'ri turadigan masofada (29-band). Tanaffus vaqti, kuyindi hidi, birinchi yordam qutisi, 20 m³ hajm va homilador ayollar haqidagi bandlar yangi qoidada yo'q: kursda ular markaz qoidasi bo'lib qoladi». 2) [TEKSHIRILSIN] va «Topilmagan ma'lumotlar» dagi qator olib tashlansin; manbalar jadvaliga yangi qator: «Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori, 0113-26-son SanQvaN (Adliya vazirligida 2026-yil 9-dekabrda 419-raqam bilan hisobga olingan) | https://lex.uz/uz/docs/-8667602 | 2026-12-22 | 2027-yil 15-martdan: ekran masofasi, ish joyi, yoritish». 3) 05, 15-qatorga «2027-yil 14-martgacha» qo'shilsin; 2027-yil jadvali: «2027-yil 15-martdan 0224-07 bekor, o'rniga 0113-26-son SanQvaN: ekran 600–700 mm (28-band), har ish joyiga 6 m² (2-band); tanaffus bandi yo'q»; «Qanday yangilanadi», 4-band ham shunga moslansin. 4) 01, 1.3, 8-band: «… 0224-07-son (2027-yil 14-martgacha); 2027-yil 15-martdan — 0113-26-son SanQvaN — https://lex.uz/uz/docs/-8667602». 5) 00, «Xona»: 6 m² qoladi, 20 m³ yoniga «markaz mo'ljali». «Tinglovchilar» ga: «Homilador yoki emizikli tinglovchi o'zi aytsa, mashg'ulot tartibi shifokor tavsiyasiga qarab kelishiladi (markaz qoidasi)». 6) 06: 60–70 sm o'zgarmaydi, kuyindi hidi yonidagi «manba: 8» o'rniga «markaz qoidasi»."
     },
     {
       "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md; 03-kompetensiya-matritsasi.md; 00-pasport.md",
       "joy": "02: «Natijalar» ustuni, 8-, 53-, 59- va 60-qatorlar; 01: 4-bo'lim jadvali; 03: «O'qitish natijalari qamrovi»; 00: «O'qitish natijalari», «Modul» va «Qanday tekshiriladi» ustunlari",
       "ogirlik": "jiddiy",
-      "muammo": "2-band: natija qayerda tekshirilishi hujjatlarda har xil. 01 va 03 da N3 1-oraliq nazoratda, N3, N10, N12, N14 yakuniy testda, N7 va N9 yakuniy amaliy imtihonda deyilgan. Kalendarda esa 8-qator — N1, N2, N4; 59-qator — N4, N5, N8; 60-qator — N6, N13, N15. N14 53-qatorda bor va 01 da u «amaliy topshiriq» bilan baholanadi, lekin 6-oraliq nazoratning amaliy qismi faqat taqdimot (15 kishi × 3 daqiqa), sun'iy intellekt topshirig'i yo'q. Nazorat va imtihon materiali yozuvchisi qaysi kodni so'rashni bilmaydi.",
-      "tuzatish": "02: 59 — N3, N4, N5, N8, N10, N12; 60 — N6, N7, N9, N13, N15 (yakuniy mashg'ulotda 6 tagacha kod mumkin). N3 dan 01 va 03 da «1-oraliq nazorat» olib tashlansin: u 1-darsdagi imzo varag'i va yakuniy testda tekshiriladi. N14 — 01, 03 va 00 da: «52-mashg'ulotdagi amaliy ish, 6-oraliq nazorat testi»; 06, 6-modulga: «53-dars testida 10 savoldan 4 tasi N14 bo'yicha». 03 jadvalidan keyin bir gap: «Yakuniy test savollari hamma natijani qamraydi, kalendarda 59- va 60-mashg'ulotga faqat asosiy kodlar yoziladi». 00 dagi «Modul» ustunida N3, N9 va N12 ga 7 qo'shilsin."
+      "muammo": "2-band: natija qayerda tekshirilishi hujjatlarda har xil. 01 va 03 da N3 1-oraliq nazoratda, N3, N10, N12, N14 yakuniy testda, N7 va N9 yakuniy amaliy imtihonda deyilgan. Kalendarda esa 8-qator — N1, N2, N4; 59-qator — N4, N5, N8; 60-qator — N6, N13, N15. N14 53-qatorda bor, 01 da u «amaliy topshiriq, test» bilan baholanadi, lekin 6-oraliq nazoratning amaliy qismi faqat taqdimot (15 kishi × 3 daqiqa), sun'iy intellekt topshirig'i yo'q. Nazorat va imtihon materiali yozuvchisi qaysi kodni so'rashni bilmaydi.",
+      "tuzatish": "02: 59 — N3, N4, N5, N8, N10, N12; 60 — N6, N7, N9, N13, N15 (yakuniy mashg'ulotda 6 tagacha kod mumkin). 8-qatorda uchta kod qoladi (oddiy mashg'ulotda chegara — 3), N3 uchun 01 va 03 da: «1-oraliq nazorat testi, yakuniy test». N14 uchun 01, 03 va 00 da: «52-mashg'ulotdagi amaliy ish, 6-oraliq nazorat testi». 06 ga: «8-dars testida 2 savol N3, 53-dars testida 4 savol N14 bo'yicha». 03 jadvalidan keyin bir gap: «Kalendarda nazorat kunlariga faqat asosiy kodlar yozilgan: oraliq test modulning, yakuniy test kursning hamma natijasini qamraydi». 03 dagi mashg'ulot ro'yxatlari yangi kalendardan qayta ko'chirilsin, 00 dagi «Modul» ustunida N3, N9 va N12 ga 7 qo'shilsin."
     },
     {
       "fayl": "00-pasport.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
@@ -80,10 +80,10 @@
     },
     {
       "fayl": "03-kompetensiya-matritsasi.md",
-      "joy": "«Bog'lanmagan talablar», birinchi gap; A1.03.3 va A4.04.3 qatorlari",
+      "joy": "«Bog'lanmagan talablar», birinchi gap; A1.02.3, A1.03.3 va A4.04.3 qatorlari",
       "ogirlik": "mayda",
-      "muammo": "5-band: «16 mehnat vazifasi to'liq qamralgan» degan gap standart loyihasiga to'g'ri kelmaydi. A1.03.3 da printer va skanerni ulash hamda kompyuter uni taniganini aniqlash, A4.04.3 da foydalanuvchi nomi va parol bilan tizimga kirish bor. Kursda printer ulanmaydi, parol bilan kirish esa 7-darsda faqat aytiladi.",
-      "tuzatish": "24-darsga: printerning USB simini o'qituvchi bilan ulash va Windows uni ko'rganini tekshirish; 7-darsga: o'quv paroli qo'yilgan ikkinchi foydalanuvchi bilan bir marta kirib-chiqish. Yoki 03 da: «16 vazifadan 14 tasi to'liq, A1.03.3 va A4.04.3 qisman qamralgan»."
+      "muammo": "5-band: «16 mehnat vazifasi to'liq qamralgan» degan gap standart loyihasiga to'g'ri kelmaydi. A1.03.3 da printer va skanerni kompyuterga ulash hamda u taniganini aniqlash, A1.02.3 va A4.04.3 da foydalanuvchi nomi va parol bilan tizimga kirish bor. Kursda printer ulanmaydi, parol bilan kirish esa 7-darsda faqat aytiladi.",
+      "tuzatish": "24-darsga: printerning USB simini o'qituvchi bilan ulash va Windows uni ko'rganini tekshirish; 7-darsga: o'quv paroli qo'yilgan ikkinchi foydalanuvchi bilan bir marta kirib-chiqish. Yoki 03 da: «16 mehnat vazifasining hammasi bog'langan; A1.02.3, A1.03.3 va A4.04.3 qisman o'rgatiladi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
@@ -124,7 +124,7 @@
       "fayl": "05-yangilanadigan-raqamlar.md",
       "joy": "«Amaldagi raqamlar», 11-qator; 2027-yil jadvali, «O'zbek lotin alifbosi» qatori",
       "ogirlik": "mayda",
-      "muammo": "5-band: «26 harf va 3 harf birikmasi: o', g', sh, ch» noto'g'ri. O' va G' 26 harfning ichida, uchta birikma — Sh, Ch, Ng (931-XII-son Qonun, 1-modda). 11-dars yozuvchisi xatoni ko'chirib qo'yadi.",
+      "muammo": "5-band: «26 harf va 3 harf birikmasi: o', g', sh, ch» noto'g'ri. O' va G' 26 harfning ichida, uchta birikma — Sh, Ch, Ng (931-XII-son Qonun, 1-modda). 11-dars yozuvchisi xatoni ko'chirib qo'yishi mumkin.",
       "tuzatish": "Ikkala qatorda: «26 harf (O' va G' ham shular ichida) va 3 harf birikmasi: Sh, Ch, Ng»."
     },
     {
@@ -138,7 +138,7 @@
       "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
       "joy": "06: 2-modul, 11-dars (bitta apostrof belgisi) va 3-modul, «Ko'p qiynaladigan joy»; 04: «Topilmagan ma'lumotlar», 6-qator",
       "ogirlik": "mayda",
-      "muammo": "12-band: a) Word terilgan oddiy apostrofni o'zi egri belgiga almashtiradi (https://support.microsoft.com/en-US/Word/smart-quotes-in-word-and-powerpoint). 11-darsda o'rgatilgan «bir xil belgi» 15-darsdayoq buziladi, 22-darsda o' ni Ö ga almashtirish ham to'liq chiqmaydi. b) O'zbekcha imlo tekshiruvi «hali tekshirilmagan» deb qolgan, Microsoft ro'yxatida esa u o'zbek lotin yozuvi uchun bor, kirill va grammatika yo'q (https://support.microsoft.com/en-US/Word/editor-s-spelling-grammar-and-refinement-availability-by-language).",
+      "muammo": "12-band: a) Word terilgan oddiy apostrofni o'zi egri belgiga almashtiradi (https://support.microsoft.com/en-US/Word/smart-quotes-in-word-and-powerpoint). 11-darsda o'rgatilgan «bir xil belgi» qoidasi 15-darsdayoq buziladi: Bloknotdagi va Word'dagi matnda apostrof har xil chiqadi. b) O'zbekcha imlo tekshiruvi «hali tekshirilmagan» deb qolgan, Microsoft ro'yxatida esa u o'zbek lotin yozuvi uchun bor, kirill va grammatika yo'q (https://support.microsoft.com/en-US/Word/editor-s-spelling-grammar-and-refinement-availability-by-language).",
       "tuzatish": "06, 3-modulga: «15-darsdan oldin o'qituvchi hamma kompyuterda Word'ning avtomatik almashtirish sozlamasidan (Параметры автозамены → Автоформат при вводе) qo'shtirnoq almashtirishni o'chiradi». 04 dagi qator: «ro'yxatda bor; sinf kompyuterida o'zbek tili o'rnatilgani 22-darsdan oldin tekshiriladi»."
     },
     {
@@ -152,21 +152,21 @@
       "fayl": "02-kalendar-reja.md",
       "joy": "18- va 19-qatorlar, «Uy vazifasi» ustuni",
       "ogirlik": "mayda",
-      "muammo": "8-band: murojaat xatiga kerak bo'lgan «uch dalil» 19-darsda xat yozib bo'lingandan keyin uyga berilgan. O'quvchi darsda dalilsiz xat yozadi.",
+      "muammo": "8-band: murojaat xatidagi «uch dalil» darsda tayyor turishi kerak, uy vazifasi esa ularni 19-darsda xat yozib bo'lingandan keyin so'raydi. Darsda o'ylashga vaqt ketadi, uyda bajarilgan ish esa keraksiz takror bo'ladi.",
       "tuzatish": "«O'zingiz haqingizda ish beruvchiga aytadigan uch dalil» 18-darsning uy vazifasiga ko'chsin; 19-darsda varaqdagi 10 ta jumla qoladi."
     },
     {
       "fayl": "02-kalendar-reja.md; 00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
       "joy": "02: 12-, 23-, 26-qatorlar va smartfon kerak bo'lgan 2-, 4-, 7-, 31-, 38-, 39-, 42-, 45-qatorlar; 00: «Tinglovchilar va kirish talablari»",
       "ogirlik": "mayda",
-      "muammo": "12-band: 00 «hamma uy vazifasi telefon, daftar yoki suhbat bilan bajariladi» deydi, lekin: 12 — uyda kirill yozuvli kitob bo'lmasligi mumkin; 23 — rezyume hali chop etilmagan (24-darsda chiqadi), uyda o'qib beradigan nusxa yo'q; 26 — tekshirilgan ish sinf kompyuterida. Sakkizta vazifaga oddiy telefon yetmaydi, smartfon, ba'zilariga internet ham kerak: bu aytilmagan, qog'oz varianti ham yo'q.",
-      "tuzatish": "12: varaqda berilgan besh kirill gap; 23: 22-darsda yozilgan uch ro'yxat asosida o'qib berish; 26: o'qituvchi ishning xatolari belgilangan qog'oz nusxasini beradi. 00 ga: «Uy vazifasining bir qismi uchun smartfon kerak; smartfoni yo'q tinglovchiga qog'oz varianti beriladi». 06, uy vazifasi varaqlari ro'yxatiga shu sakkiz dars qo'shilsin, masalan: 31 — yetti kunlik harorat."
+      "muammo": "12-band: 00 «hamma uy vazifasi telefon, daftar yoki suhbat bilan bajariladi» deydi, lekin: 12 — uyda kirill yozuvli kitob bo'lmasligi mumkin; 23 — rezyume hali chop etilmagan (24-darsda chiqadi), uyda o'qib beradigan nusxa yo'q; 26 — ish shu kuni topshiriladi, hali tekshirilmagan va sinf kompyuterida qoladi. Sakkizta vazifaga oddiy telefon yetmaydi, smartfon, ba'zilariga internet ham kerak: bu aytilmagan, qog'oz varianti ham yo'q.",
+      "tuzatish": "12: varaqda berilgan besh kirill gap; 23: 22-darsda yozilgan uch ro'yxat asosida o'qib berish; 26: o'quvchi dars oxiridagi xatolar tahlilini daftariga yozib oladi va uyda uch guruhga ajratadi. 00 ga: «Uy vazifasining bir qismi uchun smartfon kerak; smartfoni yo'q tinglovchiga qog'oz varianti beriladi». 06, uy vazifasi varaqlari ro'yxatiga shu sakkiz dars qo'shilsin, masalan: 31 — yetti kunlik harorat."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md; 02-kalendar-reja.md",
       "joy": "06: 2-modul, «Oraliq nazorat»; 01: 2.4; 02: 14-qator",
       "ogirlik": "mayda",
-      "muammo": "12-band: 45 daqiqalik yozish sinovining 10 daqiqasi terish (5 + 5), qolgan 35 daqiqada nima qilinishi yozilmagan. Shaxsiy mashq rejasi 01 da darsda, 02 da uyda tuziladi.",
+      "muammo": "12-band: 45 daqiqalik yozish sinovining 10 daqiqasi terish (5 + 5), qolgan 35 daqiqaga faqat xato sanash va hisob qoladi, bu 15–20 daqiqalik ish. Shaxsiy mashq rejasi 01 da darsda, 02 da uyda tuziladi.",
       "tuzatish": "06: «Ikki urinish: lotin 5 + 5, kirill 5 + 5 daqiqa, yaxshisi hisobga olinadi — 20 daqiqa; juftlikda xato sanash — 15; hisob va tezlik varag'i — 10». Reja faqat uy vazifasida qolsin, 01, 2.4 dan olinsin."
     },
     {
@@ -233,6 +233,6 @@
       "tuzatish": "«20____-yil «____» ________________» va «Toshkent, 2027-yil»; 1.1 dagi xatboshi o'rniga: «Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar)»; 1.4 dagi jadval 2-bo'lim oxiriga, «### O'quv jadvali» sarlavhasi ostiga o'tsin; 02 da «yozing» → «yozish», «chizing» → «chizish»."
     }
   ],
-  "tekshiruvchi_izohi": "Majburiy mavzular, soatlar, natijalar soni, 06 dagi hamma raqam va sanalar, kasb kodi (41320003, 3-daraja) va standart rekvizitlari to'g'ri, 29 manbaning hammasi ochildi; 1 888 kasb nomi va 35 kasbli ro'yxatni qayta sanab bo'lmadi. Sakkiz jiddiy kamchilik tuzatilgach, to'plam qayta tekshiruvga beriladi.",
+  "tekshiruvchi_izohi": "Majburiy mavzular, soatlar, natijalar soni, 06 dagi hamma raqam va sanalar, kasb kodi (41320003, 3-daraja) va standart rekvizitlari to'g'ri, 29 manbaning hammasi ochildi; 1 888 kasb nomi va 35 kasbli ro'yxat tekshirilmadi. Sakkiz jiddiy kamchilik tuzatilgach, to'plam qayta tekshiruvga beriladi.",
   "tekshirildi": "2026-12-22"
 }
