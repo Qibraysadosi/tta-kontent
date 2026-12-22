@@ -1,0 +1,169 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": false, "3": true, "4": true, "5": true, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "kamchiliklar": [
+    {
+      "fayl": "01-oquv-dasturi.md; 02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "01: 5-bo'lim, «Imzo varag'i va rozilik shakllari» qatori (1.6-band bilan birga); 02: 1-qator, «Uy vazifasi»; 06: «Darslar o'rtasidagi bog'liqlik», 1-qator, va «Xavfsizlik chegaralari», oxirgi xatboshi",
+      "ogirlik": "jiddiy",
+      "muammo": "2- va 6-band: ota-ona roziligi qachon olinishi hujjatlarda ikki xil. 00 («Tinglovchilar va kirish talablari») va 01 (1.6-band): o'qish boshlanishidan oldin. 01 ning 5-bo'limi: birinchi mashg'ulotda to'ldiriladi; 02: 1-darsdan keyingi uy vazifasi; 06: 1-darsda paydo bo'ladigan varaq. 1-dars esa ovozli videoga olinadi va davomat shu kundan biometrik qayd etiladi (88-son qaror, 6-ilova, 9-band, «i1»; 365-son nizom, 27-band). Voyaga yetmaganning ma'lumotiga ota-onaning yozma roziligi bilan ishlov beriladi (O'RQ-547, 21- va 26-moddalar). 02 ga amal qilinsa, birinchi dars roziliksiz yozib olinadi.",
+      "tuzatish": "01, 5-bo'lim, bitta qator o'rniga ikkita: «| Imzo varag'i | birinchi mashg'ulotda to'ldiriladi | 15 dona |» va «| Ota-ona roziligi shakli | shartnoma bilan birga, birinchi mashg'ulotgacha imzolanadi | 15 to'plam |». 02, 1-qator, uy vazifasining oxiri: «to'garak qoidalarini ota-ona bilan o'qib, imzolatish». 06, bog'liqlik jadvali, 1-qator: «imzo varag'i, `My card`; rozilik varag'i 1-darsgacha olingan bo'ladi». 06, «Xavfsizlik chegaralari» dagi rozilik xatboshisining boshiga: «Rozilik varag'i shartnoma bilan birga, 1-darsgacha imzolanadi. Varag'i yo'q o'quvchi darsga qo'yilmaydi.»"
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari» jadvali, «o'qituvchi va o'quvchining yakka yozishmasi» qatori, uchinchi katak",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: o'quvchi o'qituvchiga yakka yozsa, «o'qituvchi javobni guruh chatiga ko'chiradi» deyilgan, istisno yo'q. Kurs esa bolaga xavfli xabar va ta'qib haqida kattaga aytishni o'rgatadi (4-dars), o'qituvchi — shunday kattalardan biri. Guruh chatida hamma o'quvchi va ularning ota-onalari bor. «Menga yomon xabar yozishyapti» degan bolaga javob guruhda berilsa, uning gapi hammaga ochiladi, ta'qib kuchayishi mumkin.",
+      "tuzatish": "Uchinchi katak: «Dars haqidagi savolga javob guruh chatida beriladi. Shaxsiy gap yoki xavfsizlikka oid xabar guruhga chiqarilmaydi: o'qituvchi ota-onani suhbatga qo'shadi. Ta'qib yoki zo'ravonlik haqida bo'lsa, xabarni saqlaydi va darhol rahbariyatga aytadi, keyin «his-tuyg'u» qatoridagi tartib ishlaydi.»"
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Dars vaqti» jadvali, 64-qator, va «Darslar xaritasi», 64-qator; 02: 64-qator, «Uy vazifasi»",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: 64-dars rejasi vaqtga sig'maydi. Chiqishlarga 45 daqiqa ketadi, namuna va tayyorlanishga jami 15 daqiqa qoladi. Shu 15 daqiqaga xarita 200 so'zlik maqola, 170 so'zlik namunaviy chiqish (qoida bo'yicha ikki marta o'qiladi) va 8 yangi so'zni, 02 esa uyda «tugatiladigan» maqolaning boshlanishini qo'yadi. Hisobim: o'qish, tinglash, so'z va chiqishga tayyorlanishning o'ziga taxminan 18 daqiqa, 40–60 so'z yozishga yana 10–14 daqiqa kerak. Yozuvchi ikki jadvaldan birini buzishga majbur, bu esa ball qo'yiladigan va ota-onaga ko'rsatiladigan ish.",
+      "tuzatish": "06, «Dars vaqti»: «| 64 | 5 | 5 | 8: namuna | 14: tayyorlanish | 38: 15 × 2,5 daqiqa (chiqish 2, almashish 0,5) | 5 | 5 | 80 |». «Darslar xaritasi», 64, oxirgi katak: «o'qish: intervyu asosidagi maqola, 150 so'z; tinglash: namunaviy chiqish, 150 so'z, bir marta, keyin sheriklar chiqishi tinglovchi varag'i bilan; yozish: maqola, 95 so'z, uyda». 02, 64, uy vazifasi: «Intervyu asosida 90–100 so'zlik maqola yozish va mazmunini suhbatdoshiga yoki oilaga o'zbekcha aytib berish»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 12- va 48-qatorlar, «Uy vazifasi»; 01: 3-bo'lim, 1.6-mavzu; 06: «Dars vaqti», «Bo'lim testi» bandi",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: uy vazifasini bajarib bo'lmaydi. 12- va 48-mashg'ulotdan keyin o'quvchi «testdagi xatolarini» tahlil qilishi, 48 dan keyin ota-onasiga test natijasini ham ko'rsatishi kerak. 80 daqiqaning hammasi testga ketadi, 35 daqiqasida o'qituvchi juftliklarni eshitadi, ishlar hali tekshirilmagan bo'ladi: o'quvchi xatosini ham, natijasini ham bilmaydi. 01 da xatolar tahlili ham shu mashg'ulotga yozilgan, vaqt taqsimotida unga daqiqa yo'q. Test qachon tekshirilishi va natija qachon berilishi hech qayerda aytilmagan.",
+      "tuzatish": "02, 12: «Testda ikkilangan uch joyini eslab yozish (so'z, shakl, tinglash) va har biriga ikkitadan to'g'ri gap tuzish». 02, 48: «Present perfect va past simple haqida uch qoidani o'z so'zi bilan yozish, har biriga ikkitadan misol keltirish». 06, «Bo'lim testi» bandining oxiriga: «O'qituvchi ishlarni keyingi darsgacha tekshiradi. Xatolar 13-, 25-, 37-, 49- va 61-darslarning “Takrorlash” bosqichida ismsiz tahlil qilinadi, natija varag'i shu kuni uyga beriladi». 01, 1.6: «Xatolar keyingi mashg'ulot boshida guruhda ismsiz tahlil qilinadi, natija har ota-onaga alohida aytiladi»."
+    },
+    {
+      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
+      "joy": "00: «To'lov» qatori va «Tinglovchilar va kirish talablari», 1-xatboshi; 01: 1.1-band, 1-gap",
+      "ogirlik": "mayda",
+      "muammo": "5-band: haqning 80 foizi kimga qoplanishi aytilmagan. Nizom faqat oilasi Ijtimoiy reyestrga kiritilgan o'quvchilarga tegishli (365-son nizom, 1- va 2-bandlar), bu shart faqat 04 da bor. 00 ni o'qigan rahbar yoki ota-ona imtiyoz 15–18 yoshli hamma o'quvchiga berilar ekan deb tushunadi; 01 da ham 28-band umuman «maktab o'quvchilari»ga bog'langan.",
+      "tuzatish": "00, 1-gapdan keyin: «Haqning 80 foizi faqat davlat maktabida o'qiydigan va oilasi Ijtimoiy reyestrga kiritilgan o'quvchi uchun budjetdan qoplanadi (manba: 1, nizom, 1-, 2- va 29-bandlar), boshqalar pullik guruhda o'qiydi». 01, 1.1 ga: «Nizom bo'yicha guruhga davlat maktabida o'qiydigan, oilasi Ijtimoiy reyestrga kiritilgan o'quvchilar qabul qilinadi (365-son qaror nizomi, 2-band), qolganlar pullik guruhda o'qiydi»."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 00-pasport.md",
+      "joy": "01: 1.6-band, 1- va 4-gaplar; 00: «Tinglovchilar va kirish talablari», 2-xatboshi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: rahbar imzolaydigan matnda qonun talabi qisqarib qolgan. a) Zo'ravonlik fakti haqida faqat «vakolatli organlarga» deyilgan; O'RQ-996 ning 27-moddasi ichki ishlar organlariga ham darhol xabar berishni shart qiladi (04 va 06 da to'g'ri). b) Hamma joyda faqat «ota-ona» yozilgan: vasiylikdagi bola uchun shartnoma va rozilikni qonuniy vakil beradi (365-son nizom, 13-band; O'RQ-547, 21-modda).",
+      "tuzatish": "01, 1.6: «O'qish boshlanishidan oldin ota-ona yoki boshqa qonuniy vakil (keyingi o'rinlarda — ota-ona) shartnoma tuzadi va …» hamda «… markaz vakolatli organga va ichki ishlar organiga darhol xabar beradi (O'RQ-996-son Qonun, 27-modda)». 00: «… ota-ona yoki boshqa qonuniy vakil bilan shartnoma tuziladi …»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari», tayyor ogohlantirishlar jadvali, 2-qator (4-, 39-, 46-darslar)",
+      "ogirlik": "mayda",
+      "muammo": "6-band: darslarga aynan ko'chiriladigan matn ikki xil tushuniladi: «Bloklang, suratini saqlang» — notanish odamning suratini saqlash deb o'qiladi. Tartibi ham teskari: dalil avval saqlanadi, keyin bloklanadi.",
+      "tuzatish": "«Notanish odam yozsa, javob bermang. Avval xabarning ekran suratini (screenshot) saqlang, keyin odamni bloklang va o'sha kuni ota-onangizga ko'rsating.»"
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Darslarga kerakli ma'lumot» jadvali: 1-dars qatori yo'q (02 dagi 1-qator bilan birga)",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 1-darsning tekshiriladigan natijasi — «internetdagi besh xavfsizlik qoidasi», lekin qoidalarning o'zi hech bir faylda yozilmagan. 4-dars shu qoidalarni always, never bilan qayta tuzadi, 15- va 46-darslar ham ularga tayanadi. Darslar bir vaqtda, bir-birini ko'rmasdan yoziladi: har yozuvchi o'z beshligini o'ylab topadi.",
+      "tuzatish": "Jadval boshiga: «| 1 | Besh qoida, tayyor ibora: Keep your password secret. Keep your personal details private: phone number, address, way to school. Don't reply to strangers: save the message, then block them. Ask for permission before you send somebody's photo or voice. If something feels wrong, tell a trusted adult the same day. 4-darsda shu besh qoida We always …, We never … bilan aytiladi |»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Darslarga kerakli ma'lumot», 62-, 63- va 64-qatorlar; 02: 63-qator, «Uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "6- va 12-band: o'quvchiga «faqat ota-onangiz biladigan odamdan» deyiladi, namunada esa 16 yoshli Asal Nargizaga o'zi yozadi, Bekzod Davron bilan gaplashadi, ota-ona tilga olinmaydi: namuna qoidani ko'rsatmaydi. Intervyu qaysi tilda olinishi va inglizcha so'rov xabari kattaga yuborilishi yoki papkada qolishi ham aytilmagan (43-qatorda «o'zbekcha javob olib» deb aniq yozilgan).",
+      "tuzatish": "06, 62- va 63-qatorlarga: «Nargiza — Asal onasining tanishi: xabarni onasi o'qib chiqadi, suhbatda yonida bo'ladi». 64-qatorga: «Davron — Bekzod oilasining tanishi, suhbatda otasi ham bor». 02, 63: «Ota-ona bilan kelishilgan tanish kattadan (qarindosh yoki qo'shni) shu savollar bo'yicha o'zbekcha intervyu olish va javoblarini inglizcha qisqa yozish; inglizcha xabar papkada qoladi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 03-kompetensiya-matritsasi.md; 00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 16- va 46-qatorlar; 03: S3 va N6, N10 qatorlari; 00: N6 qatori; 06: «Darslar xaritasi», 41- va 55-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "3- va 8-band: N6 (taklif berish, vazifani bo'lishish, e'tirozga javob, kelishuv) 16-darsga nomigagina qo'yilgan: u yerda o'quvchi yakka o'zi uch xulosa aytadi. 46-darsda ham kelishuv yo'q. 48-mashg'ulotdagi test esa aynan «loyiha ishini kelishadi» deb N6 ni baholaydi, taklif va rozilik iboralari xaritada birinchi marta 55-darsda chiqadi. Testgacha N6 faqat 41-darsda mashq qilinadi.",
+      "tuzatish": "02, 16, «Natijalar»: «N7, N10»; shunga moslab 00 da N6 moduli «4, 5, 6», 03 da S3 (modul 4, 5, 6; 16 siz), N6 (16 siz) va N10 («13–21»). 02, 46: «Shubhali xabar yoki chatbot javobini besh savol bilan tekshiradi, sherigining e'tiroziga javob beradi va umumiy xulosaga keladi». 06, 41, «Grammatika»: «present perfect: just, already, yet; tayyor iboralar: Shall we …?, Could you …?, I'll do it, Good idea, but …»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "2-modul, «Boshqa modulga qoldiriladi»; «Darslarga kerakli ma'lumot», 5-qator",
+      "ogirlik": "mayda",
+      "muammo": "8-band: ikki darsda mazmun hali o'tilmagan shaklni talab qiladi. 23-darsda o'quvchi tugagan haftasining natijasini aytadi (portfolio ishi), o'tgan zamon esa 30-darsda; eslatmada 17, 20 va 22 uchun yo'l ko'rsatilgan, 23 uchun yo'q. 5-darsdagi «yetti yoshidan do'st» ma'lumoti inglizchada present perfect va since bilan aytiladi (42-dars): yozuvchi «We are friends since …» degan xato gapga kelib qoladi.",
+      "tuzatish": "2-modul eslatmasiga: «23-darsda natija kartaga qarab hozirgi zamonda aytiladi: Saturday is my best day: nine hours of sleep. My next goal is …». 5-qatorda «yetti yoshidan do'st» o'rniga: «eng eski do'sti (She is my oldest friend)»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 40-, 56-, 58-, 63- va 67-qatorlar, «Dars oxirida o'quvchi nima qila oladi»; 06: «Yozish qoidalari», «Yozma ish», va «Darslar xaritasi», 63-qator",
+      "ogirlik": "mayda",
+      "muammo": "2-band: 02 dars oxirida to'liq matnni va'da qiladi (40: 90–110, 56: 100–120, 58: 90–110, 67: 100–120 so'z; 63: 80–90 so'z va sakkiz savol). 06 ga ko'ra esa sinfda 40–60 so'z (40 va 56 da 60–70) yoziladi, qolgani uyda: bunday natijani 80 daqiqada tekshirib bo'lmaydi. 63 da uy vazifasi boshqa ish — intervyuning o'zi, yozishga esa 14 daqiqa bor: xabar va savollar birga taxminan 140 so'z.",
+      "tuzatish": "02: 40 — «… halol sharhning rejasini tuzadi va birinchi 60–70 so'zini yozadi: kuchli tomoni, kamchiligi, kimga mos»; 56 — «… ekologik loyiha rejasini tuzadi va birinchi 60–70 so'zini yozadi: maqsad, uch bosqich, mas'ullar, kerakli narsa va natija o'lchovi»; 58 — «… yordam so'ralgan rasmiy xatning rejasini va birinchi 40–60 so'zini yozadi»; 63 — «Intervyu so'raladigan 40–45 so'zlik xabar va sherigi bilan sakkiz ochiq savol yozadi»; 67 — «O'z loyihasining rejasini tuzadi va birinchi 40–60 so'zini yozadi: maqsad, sabab, uch qadam, to'siq va yordamchi». 06, 63: «yozish: qisqa so'rov xabari va sakkiz savol, birga 90 so'z»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Darslar o'rtasidagi bog'liqlik», 32-, 40-, 47- va 64-qatorlar, va «Portfolio» jadvali; 02: 69- va 70-qatorlar, «Uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "12-band: bitta ish ikki nom bilan yuradi: `Visitor's guide` va «Guide for a visitor», `Review` va «App or game review», `Podcast script` va «Mini-podcast script», `Interview` va «Interview about a job». Xat 69-darsda «loyiha papkasi»ga qo'yiladi, qolgan hamma ish `Portfolio` papkasida turadi. 70-darsning uy vazifasidagi «takrorlash rejasi» ta'riflanmagan: ichida nima borligi va qaysi darsda berilishi noma'lum.",
+      "tuzatish": "Bog'liqlik jadvalida portfolio nomlari: `Guide for a visitor`, `App or game review`, `Mini-podcast script`, `Interview about a job`. «Loyiha papkasi» o'rniga hamma joyda «`Portfolio` papkasi» (02: 69; 06: «Yakuniy loyiha bosqichlari»). Bog'liqlik jadvaliga: «| 70 | takrorlash rejasi: 1–6-modul shakllari va so'z mavzulari, bir bet | 71 | rejaning nusxasi |»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar» jadvali, «Tinglash matni» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: «dialogda ikkinchi rol kuchli o'quvchiga beriladi» qoidasi 1–71-darslarga, ya'ni test va imtihonga ham qo'yilgan. 12-, 36-, 48- va 71-mashg'ulotlarda tinglash qismi — suhbat: matnni o'qigan o'quvchi javobni oldindan ko'radi, uning tinglash balini xolis qo'yib bo'lmaydi.",
+      "tuzatish": "«audio yo'q: o'qituvchi ikki marta o'qiydi, dialogda ikkinchi rol kuchli o'quvchiga beriladi; 12, 24, 36, 48, 60 va 71 da ikkala rolni o'qituvchining o'zi o'qiydi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Dastur va jihozlar» jadvali va uning ostidagi gap; 5-modul, «Ko'p qiynaladigan joy»; 02: 9-, 11- va 25-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "12-band: jadval ostida «Bu ro'yxatda yo'q narsa darsda kerak bo'lmaydi» deyilgan, ro'yxatda esa rasm ham, xarita ham yo'q. 9-darsning natijasi rasmdagi olti o'quvchiga, 11-darsniki yarmarka rasmiga, 25-darsniki ko'cha xaritasiga bog'langan, 5-modulda «jarayon rasmlari» so'ralgan. Repoda rasm fayli bo'lmaydi (uslub qo'llanmasi, 8-bo'lim), o'rniga nima bo'lishi aytilmagan.",
+      "tuzatish": "Jadvalga qator: «| Rasm va xarita | o'qituvchi dars oldidan doskaga yoki A3 qog'ozga chizadi: sodda odamchalar, ko'chalar to'ri, olti bosqich; nima chizilishi dars ishlanmasida so'z bilan yoziladi | o'quvchi varag'idagi so'zli jadval | 9, 11, 25, 50 |»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "37-qator, «Uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "12-band: «Telefondagi bitta ishni … yozishni tugatish» telefoni yo'q o'quvchiga to'g'ri kelmaydi. 06 («Yozish qoidalari») uy vazifasi telefonsiz ham bajariladi deydi; 40-dars uchun muqobil ko'rsatilgan, 37 uchun yo'q.",
+      "tuzatish": "«Telefon, televizor yoki boshqa qurilmadagi bitta ishni (masalan, bildirishnomani o'chirish, kanalni topish) uydagi katta odam tushunadigan qilib, 80–90 so'zda yozishni tugatish»."
+    },
+    {
+      "fayl": "04-manbalar.md; 03-kompetensiya-matritsasi.md",
+      "joy": "04: 7-bo'lim, oxirgi xatboshi; 03: G2 qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: present perfect va nolinchi tur shart gap «B1 dan kiritildi» deyilgan. Shu Core Inventory asosida tuzilgan kelishuv xaritasida (6-bo'lim, C2 — A2 darajasi, 5-modul) zero conditional va present perfect (ever, never, just, already, yet) — A2 shakllari. B1 ga for, since va past simple dan farqi kiradi. «A2 ning asosiy shakllari 1–3-modullarda bor» degan gap ham shu sabab to'liq emas.",
+      "tuzatish": "04: «A2 shakllari 1–3-modullarda va 4-modulning birinchi yarmida: qo'shma fe'llar, nolinchi tur shart gap (zero conditional), present perfect (ever, never, just, already, yet). B1 dan present perfect ning for, since bilan ishlatilishi va past simple dan farqi, majhul nisbat (passive), ikkinchi tur shart gap (second conditional), aniqlovchi ergash gap (relative clause) va o'zlashtirma darak gap (reported statements) kiritildi.» 03, G2: «A2 ning oxirgi va B1 ning boshlang'ich shakllari: …»."
+    },
+    {
+      "fayl": "04-manbalar.md; 01-oquv-dasturi.md",
+      "joy": "04: 4-bo'lim, «Yong'in xavfsizligi» bandi, va «Manbalar jadvali», 9-qator; 01: 1.3-band, 8-hujjat",
+      "ogirlik": "mayda",
+      "muammo": "5-band: ikki havola aniq emas. a) 819-son qaror 2-ilovasining 8-bandi kirish yo'l-yo'rig'i haqida, «ish joyidagi» yo'l-yo'riq 9–11-bandlarda. b) 526-son qarorning 1-ilovasi — «Kasbiy ta'lim to'g'risida nizom», ya'ni kasbiy ta'lim tashkilotlari uchun; 01 da u to'garakning me'yoriy asosi bo'lib izohsiz turibdi.",
+      "tuzatish": "04, 4-bo'lim: «Imzo varag'i tartibi ish beruvchidagi kirish yo'l-yo'rig'idan olindi (manba: 17, 8-band): to'garak uchun u markaz qoidasi». 01, 1.3, 8: «… 1-ilova, 84-band: kasbiy ta'limda ikki akademik soat — uzluksiz 80 daqiqa; to'garakda shu o'lchov markaz qarori bilan olingan». 04, 9-qator, oxirgi ustun: «ikki akademik soat — uzluksiz 80 daqiqa (84-band): kasbiy ta'lim uchun, bizda namuna sifatida»."
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md",
+      "joy": "kirish xatboshisi, oxirgi gap",
+      "ogirlik": "mayda",
+      "muammo": "12-band: «Pul miqdori yonida “(2026-yil holatiga)” yoziladi» degan talab hikoyadagi o'ylab topilgan narxlar haqidagi gapdan keyin turibdi. Voqea 2027-yilda bo'ladi, 06 esa ularni «o'quv narxi» deydi: yozuvchi samsa narxi yoniga ham 2026-yil belgisini qo'yadi.",
+      "tuzatish": "«Qonundan olingan pul miqdori (BHM, to'lov chegarasi) yonida “(2026-yil holatiga)” yoziladi; hikoyadagi o'quv narxiga bu belgi qo'yilmaydi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "«Mavzu» ustuni: 13-, 18-, 33-, 34-, 41- va 59-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "7-band: beshta mavzu nomi savol, lekin so'roq belgisi yo'q: 13 «what do we have», 18 «which is better», 33 «what was everyone doing», 41 «is everything ready yet», 59 «should we ban plastic bottles». C2 rejasida xuddi shunday nom belgi bilan yozilgan («Three flats: which is better?»). 34 da «tell your adventure» tabiiy birikma emas.",
+      "tuzatish": "Shu besh nom oxiriga «?» qo'yish. 34: «Lost backpack: tell your story»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "31-qator, «Uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «olti savolni did bilan yozish» o'zbekcha «nafosat bilan yozish» deb o'qiladi, inglizcha did ekani bilinmaydi.",
+      "tuzatish": "«Kundaligi bo'yicha sheriklari berishi mumkin bo'lgan olti savolni “Did you …?” qolipida yozish va javobini qo'shish»."
+    },
+    {
+      "fayl": "qoshimcha/glossariy.md",
+      "joy": "«journal, magazine» qatori",
+      "ogirlik": "mayda",
+      "muammo": "7-band: to'garakning oylik jurnali inglizcha magazine. Journal — ilmiy davriy nashr yoki kundalik, ya'ni shu glossariyda ta'riflangan «aldamchi so'z»ning o'zi. Yozuvchi matnda «our club journal» deb yozib qo'yadi.",
+      "tuzatish": "Birinchi ustunda faqat «magazine»; izohga: «journal emas: u ilmiy nashr yoki kundalik»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Darslar xaritasi», 56-qator; «Darslarga kerakli ma'lumot», 28-qator",
+      "ogirlik": "mayda",
+      "muammo": "7-band: ikki so'z vaziyatga mos emas. 56: «gloves» loyiha rejasida ham, namunadagi «Refill, don't throw» budjetida ham (uchta quti, o'nta plakat) kerak emas, B1 darsi uchun oson ham. 28: kutib oluvchilar «arrivals hall, gate 2» da turadi deyilgan; gate — samolyotga chiqish joyi, kutib oluvchi u yerga kira olmaydi.",
+      "tuzatish": "56: «gloves» o'rniga «target» (kuniga 60 idish — loyihaning mo'ljali; so'z ro'yxatda takrorlanmaydi). 28: «arrivals hall, exit 2»; gate so'zi Helenning oraliq aeroportdagi gapida ishlatiladi."
+    }
+  ],
+  "tekshiruvchi_izohi": "Soatlar (42 + 102 = 144), modul nomlari, natija kodlari va matni hujjatlarda bir xil; hamma sana, hafta kuni va hisob python bilan qayta tekshirildi, xato chiqmadi; 365-, 88-, 157-, 73-, 526-, 819-son qarorlar, PF-115, 2446-son qoidalar hamda O'RQ-637, 547, 444, 996 ning havola qilingan bandlari asl matnda o'qildi, bola xavfsizligiga oid moddalar to'g'ri keltirilgan. To'xtatgan sabab — rozilik olish vaqti, yakka xabarga javob tartibi, 64-dars vaqti va test kunidagi uy vazifasi. Eslatma: Core Inventory ning o'zi ochilmadi, u haqdagi kamchilik kelishuv xaritasiga tayanadi; `umumiy/topshiriqlar/dasturga-xos.md` (yozuvchiga ko'rsatma) ham o'qilgan edi, hukm faqat mezonlar, TZ va xarita bo'yicha chiqarildi.",
+  "tekshirildi": "2026-12-22"
+}
