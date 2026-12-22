@@ -6,7 +6,7 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 ## T0 — tayyorgarlik
 - [ ] T0-01 — umumiy/uslub-qollanma.md va umumiy/tekshiruv-royxati.md (umumiy/tashkilot.yaml tayyor — tekshirib chiqing)
 - [ ] T0-02 — umumiy/shablonlar/: har bir fayl turi uchun shablon
-- [ ] T0-03 — umumiy/meyoriy-baza.md: me'yoriy hujjatlar, rasmiy matndan, havolalari bilan
+- [!] T0-03 — umumiy/meyoriy-baza.md: me'yoriy hujjatlar, rasmiy matndan, havolalari bilan
 - [x] T0-04 — umumiy/namuna-dars/M01-…/: A3 dan bitta to'liq mashg'ulot, ikki mustaqil tekshiruvchi bilan
 
 ## T1 — kenglik: hamma dasturlar uchun hujjatlar to'plami

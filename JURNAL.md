@@ -19,3 +19,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Yangi umumiy fayllar: umumiy/ingliz-tili-xaritasi.md, tools/til_tekshir.py, meyoriy-baza 11-bo'lim (maktab o'quvchilari bilan ishlash)
 - Asosiy topilma: to'garaklarda kompyuter vaqti va tanaffus sanitariya qoidasi bilan cheklangan (0063-24-son SanQvaN); 1246 — bolalar ishonch telefoni
 - Bu sessiya tugadi, bandlar umumiy navbatga qaytdi
+
+## 2026-12-22 08:40 UTC · asosiy
+- T0-03 [!]: me'yoriy baza uch marta tekshirildi. Har safar avvalgi kamchiliklar yopilgan, lekin yangi rasmiy manba topilgan (Institut qo'llanmasi, uznqf.uz platformasi qoidalari). Hammasi kiritildi; oxirgi 8 tuzatish mustaqil tekshirilmagan. B savol banki boshlanishidan oldin 1-bo'lim yana bir marta ko'riladi
+- T1-B1…B3: hujjatlar yozildi va tekshirildi; platformaning «har topshiriqqa teng ball» qoidasiga moslash qoldi
+- T1-A4, A6–A9 qabul qilindi; T0-04 namuna dars qabul qilindi
+- T2 boshlandi: A1-M01, A2-M01, A3-M01 qabul qilindi
+- Vositalar: yamoq, yakunla, darslar, alifbo, kirill_varaq
+- Ruxsat tizimi bir ishchining tekshiruv buyrug'ini (boshqaruv.py topshiriq A7 18) to'xtatgan; ishga ta'sir qilmadi
