@@ -19,7 +19,7 @@ mutaxassis_tekshiruvi: tavsiya
 | Malaka darajasi | berilmaydi |
 | Kasbiy standart | qo'llanmaydi. Mazmun uchta xalqaro ramka bilan solishtirildi: CSTA, UNESCO va DigComp 3.0 (manba: 19–21) |
 | Hajmi | 144 akademik soat: 72 mashg'ulot, har biri 2 akademik soat (80 daqiqa); oradagi 15 daqiqa tanaffus dars hisobiga kirmaydi |
-| Davomiyligi | 36 o'quv haftasi, haftasiga 2 mashg'ulot; ta'til bilan birga 9 oydan oshmaydi (manba: 1, 3-band) |
+| Davomiyligi | 36 o'quv haftasi, haftasiga 2 mashg'ulot; ko'pi bilan 3 hafta ta'til bilan birga 39 hafta, 9 oydan oshmaydi (manba: 1, 3-band) |
 | O'qitish shakli va tili | kunduzgi, o'quv markazida; o'zbek tili |
 | Guruh | 10–15 kishi, har kishiga bitta kompyuter |
 | Yosh guruhlari | asosiy: 15–18 yosh (manba: 1, 28-band). 10–14 yosh — faqat pullik guruhda, moslashtirish `06-yozuvchi-yoriqnomasi.md` da |
@@ -32,7 +32,7 @@ To'garakka maktabda o'qiydigan 15–18 yoshli o'quvchilar qatnashadi. Oilasi Ijt
 
 Dasturlash tajribasi talab qilinmaydi, kurs noldan boshlanadi. Uyda kompyuter bo'lishi shart emas: uy vazifasi 20–30 daqiqa, daftar, telefon yoki suhbat bilan bajariladi.
 
-Birinchi mashg'ulotgacha ota-ona bilan shartnoma tuziladi (13-band) va uning yozma roziligi olinadi: davomatni biometrik qayd etish, dars videosi va shaxsiy ma'lumot uchun (manba: 6, 21-modda).
+Birinchi mashg'ulotgacha ota-ona bilan shartnoma tuziladi (13-band) va uning yozma roziligi olinadi: davomatni biometrik qayd etish, dars videosi va shaxsiy ma'lumot uchun (manba: 6, 21-modda). 18 yoshga to'lgan o'quvchi rozilikni o'zi beradi.
 
 ## Maqsad
 
@@ -78,24 +78,25 @@ Butunlay nazariy mashg'ulot yo'q: 42 mashg'ulot aralash (1 + 1 soat), 30 tasi am
 | Yakuniy test va tezkor amaliy sinov | 71-mashg'ulotda | qog'ozda 40 savol, 35 daqiqa (60 ball); kompyuterda ikki topshiriq, 20 daqiqa (40 ball) | 20 % |
 | Yakuniy imtihon | 72-mashg'ulotda | jamoaviy loyiha himoyasi: 5 jamoa × 12 daqiqa = 60 daqiqa | 50 % |
 
-Har nazorat 100 ballik shkalada baholanadi. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. Himoyada jamoa bahosi 60 ball, har kishining o'z qismi va javobi 40 ball.
+Har nazorat 100 ballik shkalada baholanadi. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. Himoyada jamoa bahosi 60 ball, shaxsiy baho 40 ball: o'z qismi, javobi va hissasi — 30, yozma yo'l xaritasi va kasb tanlovi — 10.
 
 Quyidagilar ham markaz qoidasi: himoyaga kamida 36 mashg'ulotda qatnashgan tinglovchi qo'yiladi; 71 balldan kam olgan tinglovchi ikki hafta ichida bir marta qayta topshiradi.
 
 ## Xona, jihoz va sarf materiallari
 
-- **Xona:** 16 ish joyi, har biriga kamida 4–6 m² (manba: 4, 25-band); doska, proyektor, 400 lyuks yorug'lik (manba: 3, 9-band, «i»). Dars ovozli videoga olinadi va kamida bir oy saqlanadi («i1»). Internet kabel orqali keladi, sinfda Wi-Fi nuqtasi qo'yilmaydi (manba: 4, 36-band). O't o'chirgich va tokni o'qituvchi uzadigan uzgich turadi (manba: 5, 166- va 167-bandlar).
-- **Ekran vaqti:** 10–11-sinf — uzluksiz 20, jami 35 daqiqa; 9-sinf va kichiklar — 15 va 30 daqiqa (manba: 4, 61- va 62-bandlar).
-- **Jihoz:** 16 ta kompyuter, printer, 15 ta fleshka, bitta veb-kamera; to'liq ro'yxat o'quv dasturining 5-bo'limida.
+- **Xona:** 16 ish joyi, har biriga kamida 4–6 m², jami kamida 64 m² (manba: 4, 25-band); doska, proyektor, 400 lyuks yorug'lik (manba: 3, 9-band, «i»). Dars ovozli videoga olinadi va kamida bir oy saqlanadi («i1»). Markaz binosida faol Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (manba: 4, 36-band). O't o'chirgich va tokni o'qituvchi uzadigan uzgich turadi (manba: 5, 166- va 167-bandlar).
+- **Ekran vaqti:** har mashg'ulotda kompyuterda jami 30 daqiqagacha, haftasiga 2 × 30 = 60 daqiqa. Sanitariya chegarasi: 10–11-sinf — uzluksiz 20, bir darsda jami 35 daqiqa; 5–9-sinf — 15 va 30 daqiqa; to'garakda haftasiga jami 2 soatgacha, shundan bevosita kompyuterda 1 soatgacha (manba: 4, 61-, 62- va 68-bandlar).
+- **Jihoz:** 16 ta kompyuter, printer, 15 ta fleshka, 3 ta USB-kabel, bitta veb-kamera; to'liq ro'yxat o'quv dasturining 5-bo'limida.
 - **Dasturlar:** hammasi bepul va internetsiz ishlaydi: Thonny 5.0.1, Visual Studio Code, GIMP 3.2.8, LibreOffice 26.8, brauzer (manba: 24, 26–28). Tinglovchi hech qaysi xizmatda akkaunt ochmaydi.
 - **Sarf materiallari:** bir tinglovchiga 80 varaq A4 qog'oz, daftar, qalamlar; guruhga 5 varaq A3 qog'oz va yopishqoq qog'ozchalar.
 
 ## O'qituvchiga talablar
 
+- Pedagogik oliy ma'lumotga ega yoki pedagogik faoliyat uchun qayta tayyorlash kursidan o'tgan (manba: 36, 3-modda).
 - Python, HTML, CSS va JavaScript'da kichik loyiha yasay oladi, GIMP'da ishlaydi (markaz talabi).
 - 15–18 yoshli o'quvchilar bilan ishlagan, xatoni ayblamasdan tahlil qiladi (markaz talabi).
 - O'quvchi bilan faqat guruhda yoki ota-ona ishtirokida yozishadi (markaz talabi).
-- Bolaga nisbatan zo'ravonlik yoki ta'qib (bulling) holati aniqlansa, vakolatli organga va ichki ishlar organiga darhol xabar beradi (manba: 7, 27-modda).
+- Bolaga nisbatan zo'ravonlik yoki ta'qib (bulling) holati aniqlansa, Ijtimoiy himoya milliy agentligiga va ichki ishlar organiga darhol xabar beradi (manba: 7, 11- va 27-moddalar).
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50, o'rta maxsus yoki kasbiy — 40, o'rta — 10 foiz (manba: 3, 9-band, «yo»).
 
 ## Bitiruvchi qayerda ishlay oladi

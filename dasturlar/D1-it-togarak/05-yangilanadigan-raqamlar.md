@@ -18,8 +18,10 @@ mutaxassis_tekshiruvi: tavsiya
 | 5 | Sun'iy intellekt yordamida shaxsiy ma'lumotga qonunga xilof ishlov berish yoki uni tarqatish uchun jarima | 50–100 BHM: 22 000 000 – 44 000 000 so'm | 2026-yil 1-sentabrdagi BHM bo'yicha | O'RQ-1115-son Qonun, 2-modda: https://lex.uz/uz/docs/-8008401 | 2026-12-22 | 54- va 57-darslar |
 | 6 | Kompyuterda uzluksiz ishlash | 10–11-sinf — 20 daqiqa; 5–9-sinf — 15 daqiqa | 2024-yil 30-aprel | 0063-24-son SanQvaN, 61-band: https://lex.uz/uz/docs/-6787542 | 2026-12-22 | `06-yozuvchi-yoriqnomasi.md`, «Dars vaqti»; hamma dars |
 | 7 | Bir darsda kompyuterda jami vaqt | 10–11-sinf — 35 daqiqa; 5–9-sinf — 30 daqiqa | 2024-yil 30-aprel | o'sha SanQvaN, 62-band | 2026-12-22 | o'sha joylar |
-| 8 | Akademik soatdan keyingi tanaffus | kamida 15 daqiqa | 2024-yil 30-aprel | o'sha SanQvaN, 73-band | 2026-12-22 | o'sha joylar |
-| 9 | Dars videosini saqlash muddati | kamida bir oy | amalda | 88-son qaror, 6-ilova, 9-band, «i1»: https://lex.uz/uz/docs/-5877863 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md` |
+| 8 | To'garakda haftalik kompyuter vaqti | jami 2 soatgacha, shundan bevosita kompyuterda 1 soatgacha; bizda 2 × 30 = 60 daqiqa | 2024-yil 30-aprel | o'sha SanQvaN, 68-band | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `02-kalendar-reja.md`, `06-yozuvchi-yoriqnomasi.md`; hamma dars |
+| 9 | Akademik soatdan keyingi tanaffus | kamida 15 daqiqa, shu ichida 3–4 daqiqa jismoniy mashq | 2024-yil 30-aprel | o'sha SanQvaN, 73-band | 2026-12-22 | o'sha joylar |
+| 10 | Dars videosini saqlash muddati | kamida bir oy | amalda | 88-son qaror, 6-ilova, 9-band, «i1»: https://lex.uz/uz/docs/-5877863 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md` |
+| 11 | Bolalar uchun ishonch telefoni | 1246, tunu kun | amalda; qaror 2026-yil 15-oktabrda kuchga kirgan | Prezidentning PQ-375-son qarori, 7-band: https://lex.uz/uz/docs/-8537977 | 2026-12-22 | `01-oquv-dasturi.md`, `02-kalendar-reja.md`, `06-yozuvchi-yoriqnomasi.md`; 10- va 57-darslar |
 
 BHM o'zgarsa, 2- va 5-qatorlar qayta hisoblanadi: 4 × BHM, 50 × BHM, 100 × BHM.
 
