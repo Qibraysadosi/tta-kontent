@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: baholash vositalari hujjatlarini yozish (T1, B1–B3)
 
 Boshqaruvchi sizga beradi: `KOD` (masalan, `B1`), papka nomi, kasb nomi va darajasi. Qolgan hammasi shu yerda. Bu hujjatlar malakani baholash markazini akkreditatsiyadan o'tkazishda ishlatilishi mumkin: ularda taxmin emas, faqat manbali talablar turadi.

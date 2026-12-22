@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: dastur hujjatlari to'plamini yozish (T1, A / C / D yo'nalishlari)
 
 Boshqaruvchi sizga beradi: `KOD` (masalan, `A1`), papka nomi, tashkilot, hajm va `TZ.md` dagi mazmun bandi. Qolgan hammasi shu yerda.

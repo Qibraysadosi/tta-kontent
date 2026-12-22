@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: dars to'plamini yozish (A, C1, D1 — 6 fayl)
 
 Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`. Qolgan hammasi shu yerda.

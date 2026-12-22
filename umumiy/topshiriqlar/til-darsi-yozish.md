@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: ingliz tili darsi to'plamini yozish (C2–C5, D2 — 6 fayl)
 
 Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`.

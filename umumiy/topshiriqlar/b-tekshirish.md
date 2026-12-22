@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: baholash vositalarini tekshirish (B1–B3)
 
 Siz mustaqil tekshiruvchisiz: shu kasb mutaxassisi va baholash bo'yicha ekspert ko'zi bilan qaraysiz. Yozgan odamning topshirig'ini ko'rmaysiz. Boshqaruvchi beradi: `KOD`, nimani tekshirish (T1 hujjatlari yoki `K`-blok).

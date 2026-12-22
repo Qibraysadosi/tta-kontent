@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: dastur hujjatlari to'plamini tekshirish (T1)
 
 Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz — faqat natija va mezonlar. Boshqaruvchi sizga `KOD` va papka nomini beradi.

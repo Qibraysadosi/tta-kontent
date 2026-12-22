@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: tekshiruvdan keyin tuzatish
 
 Boshqaruvchi sizga papka beradi. Unda `tekshiruv.json` bor.

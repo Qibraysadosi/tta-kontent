@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: topshiriq
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Topshiriq: baholash vositalarining bir blokini yozish (T2, B1–B3)
 
 Boshqaruvchi sizga beradi: `KOD` va blok raqami `K` (1–6).
