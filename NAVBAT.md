@@ -15,7 +15,7 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 - [x] T1-A3 — Kompyuter savodxonligi: hujjatlar to'plami
 - [x] T1-A4 — Marketing: SMM va target reklama: hujjatlar to'plami
 - [x] T1-A5 — Elektromontyorlik: hujjatlar to'plami
-- [ ] T1-A6 — Massaj: hujjatlar to'plami
+- [x] T1-A6 — Massaj: hujjatlar to'plami
 - [x] T1-A7 — Vizajistlik: hujjatlar to'plami
 - [x] T1-A8 — Ayollar sartaroshligi: hujjatlar to'plami
 - [x] T1-A9 — Hamshiralik ishi asoslari (bemor parvarishi): hujjatlar to'plami

@@ -3,7 +3,7 @@ dastur: A6-massaj
 tur: kalendar-reja
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

@@ -3,7 +3,7 @@ dastur: A6-massaj
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -25,7 +25,7 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 Dastur 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan (yosh chegarasi — markaz qoidasi). Istisno bitta: 17 yoshli odam vaucher va ota-onasining yozma roziligi bilan o'qiydi. U model bo'lmaydi, mashqni ham, imtihonni ham faqat katta yoshli modelda bajaradi; sherigiga ham qo'shimcha model beriladi. Oldindan tibbiy yoki kasbiy bilim talab qilinmaydi: o'qish, yozish va telefon sekundomeridan foydalanish yetarli. Kurs sog'lom kattalarga dam beruvchi, sog'lomlashtiruvchi klassik massaj qilishga tayyorlaydi. Kasallikni davolash, tibbiy, sport, nuqtali va bolalar massaji dasturga kirmaydi.
 
-Amaliy mashqlarni tinglovchilar bir-birida, o'zaro rozilik bilan bajaradi. Model bo'lish majburiy emas: tinglovchi rad etsa, sababi so'ralmaydi va bahosi kamaymaydi. Uning sherigi mulyajda (19–46-mashg'ulotlar), uch kishilik guruhda yoki zaxira modelda ishlaydi.
+Amaliy mashqlarni tinglovchilar bir-birida, o'zaro rozilik bilan bajaradi. Model bo'lish majburiy emas: tinglovchi rad etsa, sababi so'ralmaydi va bahosi kamaymaydi. Uning sherigi 19–35, 42 va 43-mashg'ulotlarda mulyajda ishlaydi: mulyaj faqat orqa va qo'l shaklida. Boshqa mashg'ulotlarda va nazoratda u uch kishilik guruhda, qo'shimcha yoki zaxira modelda ishlaydi.
 
 ### 1.2. Maqsad va vazifalar
 
@@ -166,17 +166,19 @@ Kurs hujjati faqat kurs tugaganini tasdiqlaydi. U tibbiyot diplomi, 5-malaka dar
 
 **1.5. Ko'rsatma va qarshi ko'rsatmalar. Xavfli belgilar** (4 soat, 6- va 7-mashg'ulotlar). Ko'rsatma: charchash, mushak tarangligi hissi, dam olish istagi. Cheklov bilan ishlanadigan holatlar: varikoz, eski chandiq, allergiya, astma, yupqa teri. Qarshi ko'rsatmalar uch toifaga ajratiladi: ikkitasi pastda, uchinchisi — darhol 103.
 
-- **Bugun mumkin emas.** Isitma, yo'tal, yuqumli kasallik, toshma, yara, qorin og'rig'i, o'ta holsizlik va mastlikda seans tuzalgach qilinadi. Yuqori yoki past qon bosimi, diabet, epilepsiya, sababsiz shish yoki tugun, uvishish va kuchli yoki uzoq og'riqda shifokorning yozma ruxsati kerak. Bir oyoqdagi shish yoki og'riqda, shikoyatsiz 180/120 va undan yuqori bosimda, hushdan ketgandan keyin, bel og'rig'i bilan isitmada mijoz shu kuni shifokorga boradi.
+- **Bugun mumkin emas.** Isitma, yo'tal, yuqumli kasallik, toshma, yara, qorin og'rig'i va mastlikda seans tuzalgach qilinadi, toshmani avval shifokor ko'radi. Yuqori yoki past qon bosimi, diabet, epilepsiya, sababsiz shish yoki tugun, shakl o'zgarishi, uvishish, kuchli yoki uzoq og'riq va o'tmaydigan holsizlikda shifokorning yozma ruxsati kerak. Ro'yxatda yo'q boshqa tashxis yoki doimiy dori bo'lsa ham shunday. Ruxsat bilan kelgan mijozning bosimi o'sha kuni 140/90 dan past bo'lishi va boshi aylanmasligi shart. Bir oyoqdagi shish, og'riq, qizarish yoki issiqlikda, ko'rikda topilgan issiq qizargan joyda va shikoyatsiz 180/120 va undan yuqori bosimda mijoz shu kuni shifokorga boradi. Hushdan ketib, to'liq o'ziga kelgan odam ham, bel og'rig'i bilan isitmasi chiqqan yoki og'rig'i tez kuchaygan odam ham shu kuni shifokorga boradi.
 - **Bitiruvchi qilmaydi, yozma ruxsat bilan ham.** Homiladorlik, tug'ruqdan keyingi olti hafta, saraton, o'tkazilgan insult, yurak kasalligi, buyrak yetishmovchiligi, umurtqa kasalligi, osteoporoz, operatsiya yoki jarohatdan keyingi tiklanish, qon laxtasi, qon ivishi buzilishi, qon suyultiruvchi yoki suyakni yupqalashtiradigan dori, 18 yoshgacha.
+
+Ikki holat birga chiqsa, har birining yo'naltirishi saqlanadi: massaj bo'yicha qattiqrog'i, shifokorga borish bo'yicha shoshilinchrog'i tanlanadi. Masalan, homilador ayolning bir oyog'i shishgan bo'lsa, massaj qilinmaydi va u shu kuni shifokorga boradi.
 
 Darhol 103 chaqiriladigan o'n uch belgi:
 
-1. odam javob bermayapti yoki yotgan holda hushdan ketdi;
-2. hushdan ketib o'ziga keldi, lekin gapi, harakati yoki yurak urishi buzilgan, ko'kragi og'riyapti yoki qattiq shikastlangan;
+1. odam javob bermayapti yoki yotgan holda hushdan ketdi (o'ziga kelgan bo'lsa ham);
+2. hushdan ketgan odam to'liq o'ziga kelmadi (gangib qolgan), gapi yoki harakati buzilgan, ko'kragi og'riyapti, yuragi notekis uryapti yoki qattiq shikastlangan;
 3. tutqanoq;
 4. ko'krak og'rig'i;
 5. nafas qisishi;
-6. insult belgilari: yuz qiyshayishi, bir qo'l yoki oyoqning birdan kuchsizlanishi, nutq buzilishi, chalkashlik;
+6. insult belgilari: yuz qiyshayishi, bir qo'l yoki oyoqning birdan kuchsizlanishi, nutq buzilishi, birdan chalkashlik — o'tib ketgan bo'lsa ham;
 7. birdan boshlangan juda kuchli bosh og'rig'i;
 8. bosim 180/120 va undan yuqori, ustiga kuchli bosh og'rig'i, ko'rish buzilishi yoki chalkashlik;
 9. allergik shok: lab, til yoki tomoq shishi, nafas yoki yutish qiynalishi;
@@ -225,15 +227,15 @@ Oraliq nazorat: 28-mashg'ulot, 50 daqiqa — qisqa test, yorliq bo'yicha vosita 
 
 **4.1. Orqani ko'rikdan o'tkazish va massaj qilish** (4 soat, 29- va 30-mashg'ulotlar). Orqa terisini sakkiz belgi bo'yicha ko'rish: toshma, yara, ko'karish, shish, issiq qizargan joy, xol, yangi chandiq, shakl o'zgarishi. Orqaning mo'ljallari va ish yo'nalishi: pastdan yelkaga, umurtqadan yon tomonga. Bu ikki mashg'ulotda faqat beldan yuqori ishlanadi, bel 31-mashg'ulotda ochiladi. Umurtqaning ikki yonidagi mushaklarda ishqalash va uqalash, kuchni umurtqadan tashqariga yo'naltirish. Tinglovchi ko'rikdan keyin qaror aytadi va orqaning beldan yuqori qismini massaj qiladi.
 
-**4.2. Bel sohasi va ehtiyot chegarasi** (2 soat, 31-mashg'ulot). Bel tuzilishi, pastki qovurg'a va yonbosh suyagi orasidagi soha, buyraklar joyi. Belda bosim 3–5, zarb va chuqur bosim qilinmaydi. Bel og'rig'i bo'yicha besh savol: qachon va nimadan keyin boshlangan; og'riq, uvishish yoki kuchsizlik bir oyoqdami, ikkalasidami; peshob yoki ichak ishi o'zgardimi; jinsiy a'zolar va orqa chiqaruv teshigi atrofida sezgi o'zgardimi; isitma yoki ko'krak og'rig'i bormi. Ikki oyoqda og'riq, uvishish yoki kuchsizlik, peshob, ichak yoki shu soha sezgisining o'zgarishi, og'ir jarohat va ko'krak og'rig'ida 103 chaqiriladi. Isitma bo'lsa yoki og'riq tez kuchaysa, mijoz shu kuni shifokorga boradi. Boshqa har qanday og'riqda seans faqat yozma ruxsat bilan qilinadi. Tinglovchi savollarni rolli mashqda beradi va belda yengil massaj qiladi.
+**4.2. Bel sohasi va ehtiyot chegarasi** (2 soat, 31-mashg'ulot). Bel tuzilishi, pastki qovurg'a va yonbosh suyagi orasidagi soha, buyraklar joyi. Belda bosim 3–5, zarb va chuqur bosim qilinmaydi. Bel og'rig'i bo'yicha besh savol: qachon va nimadan keyin boshlangan, tez kuchayyaptimi; og'riq, uvishish yoki kuchsizlik bir oyoqdami, ikkalasidami; peshob yoki ichak ishi o'zgardimi; jinsiy a'zolar va orqa chiqaruv teshigi atrofida sezgi o'zgardimi; isitma yoki ko'krak og'rig'i bormi. Ikki oyoqda og'riq, uvishish yoki kuchsizlik, peshob, ichak yoki shu soha sezgisining o'zgarishi, og'ir jarohat va ko'krak og'rig'ida 103 chaqiriladi. Isitma bo'lsa yoki og'riq tez kuchaysa, mijoz shu kuni shifokorga boradi. Boshqa har qanday og'riqda seans faqat yozma ruxsat bilan qilinadi. Tinglovchi savollarni rolli mashqda beradi va belda yengil massaj qiladi.
 
 **4.3. Kurak atrofi, yelka kamari va bo'yinning orqa tomoni** (4 soat, 32- va 33-mashg'ulotlar). Kurak cheti, kuraklar orasi va yelka kamarida to'rt usul; kurak qirrasi va o'mrov ustiga bosmaslik. Bo'yinning faqat orqa tomoni, bosim 3–4, boshni burmasdan va tortmasdan. Oldi va yonida yirik qon tomir va nervlar bor, u yerga bosilmaydi. Bosh aylanishi, uvishish yoki sanchiq — to'xtash belgisi. Tinglovchi sakkiz daqiqalik kurak-yelka tartibini va bo'yinning orqa tomoni massajini bajaradi.
 
 **4.4. Bo'yin-yelka va orqa massaji: 15 va 20 daqiqalik tartib** (4 soat, 34- va 35-mashg'ulotlar). O'tirgan, kiyimli mijozga 15 daqiqalik moysiz massaj: yelka kamari, bo'yinning orqa tomoni, qo'lning yuqori qismi. Yotgan mijozga 20 daqiqalik orqa massaji: silash, bel, orqaning o'rta qismi, kurak atrofi va yelka kamari, titratish, yakuniy silash. Kirish va yakun so'zi. Tinglovchi ikki tartibni vaqtida bajaradi va kechikkan bosqichini yozib qo'yadi.
 
-**4.5. Seansni to'xtatish va birinchi yordam** (2 soat, 36-mashg'ulot). Seans qachon to'xtatiladi: kuchli og'riq, uvishish, bosh aylanishi, nafas qisishi, ko'krak og'rig'i, terida tez tarqalgan qizarish.
+**4.5. Seansni to'xtatish va birinchi yordam** (2 soat, 36-mashg'ulot). Seans qachon to'xtatiladi: kuchli og'riq, uvishish, bosh aylanishi, nafas qisishi, ko'krak og'rig'i, terida tez tarqalgan qizarish. 103 chaqirilgan odam yolg'iz qoldirilmaydi.
 
-- **Hushdan ketish.** Qo'lni olish, yelkasidan ohista silkitib chaqirish. Javob bo'lmasa, yordam chaqirish, boshini orqaga engashtirib, iyagini ko'tarish va 10 soniya nafasini tekshirish. Nafasi yo'q yoki normal emas — darhol 103 va navbatchi ko'rsatmasi bilan ko'krakni bosish. Nafasi normal — oyog'ini ko'tarib, kuzatish; bir daqiqada o'ziga kelmasa, 103 va yonbosh holat. Yotgan holda hushdan ketgan odamga 103 darhol chaqiriladi.
+- **Hushdan ketish.** Qo'lni olish, yelkasidan ohista silkitib chaqirish. Javob bo'lmasa, yordam chaqirish va darhol 103, telefon karnayda. Navbatchi javob berguncha odamni chalqancha yotqizish, boshini orqaga engashtirib, iyagini ko'tarish va 10 soniya nafasini tekshirish. Nafasi yo'q yoki normal emas (sekin, og'ir, xirillagan yoki havo yutayotgandek) — navbatchi ko'rsatmasi bilan ko'krakni bosish. Nafasi normal — oyog'ini ko'tarib, kuzatish; bir daqiqada o'ziga kelmasa, yonbosh holat. Yotgan holda hushdan ketgan odam o'ziga kelsa ham, 103 chaqiriladi.
 - **Allergik shok.** Odamning o'z adrenalin shprits-ruchkasi bo'lsa, uni darhol o'zi ishlatadi. 103 chaqiriladi. Odam yotadi, nafasi qiynalsa, yelkasi ko'tariladi yoki sekin o'tiradi. Yaxshilansa ham, turmaydi va yurmaydi.
 - **Ko'krak og'rig'i.** 103 va qulay holat, odam yolg'iz qolmaydi.
 - **Dori.** Massajchi dori tanlamaydi va bermaydi; odamning shifokor yozgan o'z dorisi bundan mustasno.
@@ -246,7 +248,7 @@ Oraliq nazorat: 37-mashg'ulot, 60 daqiqa — qisqa test va 20 daqiqalik orqa mas
 
 ### 5-modul. Oyoq, qo'l va ko'krak qafasi massaji (18 soat)
 
-**5.1. Oyoq panjasi va boldir massaji, tomir belgilari** (4 soat, 38- va 39-mashg'ulotlar). Panja va to'piqni ko'rish: yoriq, yara, toshma bo'lsa, massaj qilinmaydi. Panjadan keyin qo'l yuviladi yoki antiseptik bilan artiladi. Boldir mushagi. Bir oyoqda og'riq, shish, qizarish yoki issiqlik qon laxtasi belgisi bo'lishi mumkin: massaj qilinmaydi, mijoz shu kuni shifokorga yuboriladi; nafas qisishi yoki ko'krak og'rig'i bo'lsa, 103 chaqiriladi. Yaqinda operatsiya, uzoq yotish yoki uzoq safar bo'lgan bo'lsa, oyoq massaji shifokor maslahatigacha qoldiriladi. Ko'rinib turgan varikoz tomir chetlab o'tiladi. Tinglovchi panja va boldir massajini bajaradi, tomir belgilari bo'yicha to'rt savolni beradi.
+**5.1. Oyoq panjasi va boldir massaji, tomir belgilari** (4 soat, 38- va 39-mashg'ulotlar). Panja va to'piqni ko'rish: yoriq, yara, toshma bo'lsa, massaj qilinmaydi. Panjadan keyin qo'l yuviladi yoki antiseptik bilan artiladi. Boldir mushagi. Bir oyoqda og'riq, shish, qizarish yoki issiqlik qon laxtasi belgisi bo'lishi mumkin: massaj qilinmaydi, mijoz shu kuni shifokorga yuboriladi; nafas qisishi yoki ko'krak og'rig'i bo'lsa, 103 chaqiriladi. Uzoq yotish yoki uzoq safar bo'lgan bo'lsa, oyoq massaji shifokor maslahatigacha qoldiriladi; yaqinda operatsiya bo'lgan odamga massaj umuman qilinmaydi. Ko'rinib turgan varikoz tomir chetlab o'tiladi. Tinglovchi panja va boldir massajini bajaradi, tomir belgilari bo'yicha to'rt savolni beradi.
 
 **5.2. Son massaji va oyoqning to'liq tartibi** (4 soat, 40- va 41-mashg'ulotlar). Sonning orqa, old va tashqi tomoni. Ichki yuqori qismi va chovga tegilmaydi, choyshab chegarasi oldindan kelishiladi. Tizza qopqog'i, tizza orqasi va undan pastda boldirning tashqi tomoniga bosilmaydi. 20 daqiqalik tartib, har oyoqqa 10 daqiqa: panja 2, boldir 3, son 4, yakuniy silash 1. Tinglovchi alohida ruxsat so'raydi va ikki oyoqqa teng vaqt beradi.
 

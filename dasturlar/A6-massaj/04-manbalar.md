@@ -1,7 +1,7 @@
 ---
 dastur: A6-massaj
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -92,9 +92,9 @@ Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom k
 
 **Nimani va'da qilmaymiz.** AQSH milliy markazi sharhiga ko'ra, massajning bel va bo'yin og'rig'iga ta'siri asosan qisqa muddatli, dalillar kuchsiz (manba: 19). Og'ir asorat kam uchraydi, lekin bo'lgan: qon laxtasi, nerv shikasti, suyak sinishi. Shuning uchun darslarda «davolaydi» emas, «dam beradi, bo'shashtiradi» deb yoziladi.
 
-**Qarshi ko'rsatma va xavfli belgilar.** To'liq jadval `06-yozuvchi-yoriqnomasi.md` da. Asosi: Jahon sog'liqni saqlash tashkilotining tuina bo'yicha me'yorlari (manba: 16), Avstraliya va Buyuk Britaniya kasb standartlari (manba: 17, 28), Buyuk Britaniya sog'liqni saqlash xizmatining xavfli belgilari (manba: 21), qon bosimi chegaralari (manba: 20, 21). Osteoporoz va suyakni yupqalashtiradigan dori — manba: 22, 28; diabet, epilepsiya va past bosim — manba: 28. Bosilmaydigan sohalar — kasbiy uyushma maqolasidan (manba: 22). Manbalar holatni sanaydi, uni «tuzalgach», «yozma ruxsat bilan» yoki «biz qilmaymiz» guruhiga qo'yish — kurs qoidasi.
+**Qarshi ko'rsatma va xavfli belgilar.** To'liq jadval `06-yozuvchi-yoriqnomasi.md` da. Asosi: Jahon sog'liqni saqlash tashkilotining tuina bo'yicha me'yorlari (manba: 16), Avstraliya va Buyuk Britaniya kasb standartlari (manba: 17, 28), Buyuk Britaniya sog'liqni saqlash xizmatining xavfli belgilari (manba: 21), qon bosimi chegaralari (manba: 20, 21). Osteoporoz va suyakni yupqalashtiradigan dori — manba: 22, 28; diabet, epilepsiya va past bosim — manba: 28. Bosilmaydigan sohalar — kasbiy uyushma maqolasidan (manba: 22). Manbalar holatni sanaydi, uni «tuzalgach», «yozma ruxsat bilan» yoki «biz qilmaymiz» guruhiga qo'yish — kurs qoidasi. Tug'ruqdan keyingi «olti hafta» muddati ham kurs qoidasi: uning manbasi topilmadi.
 
-**Birinchi yordam.** Hushdan ketish va allergik shok tartibi — manba: 21. Yonbosh holat, ko'krakni bosish, ko'krak og'rig'i va tutqanoq — manba: 29. Nafasni tekshirish vaqti: 21-manbada kamida 10 soniya, 29-manbada 10 soniyagacha. Kursda ikkalasiga mos qiymat — 10 soniya olindi.
+**Birinchi yordam.** Hushdan ketish va allergik shok tartibi — manba: 21. Yonbosh holat, ko'krakni bosish, normal bo'lmagan nafas belgilari, ko'krak og'rig'i va tutqanoq — manba: 29. Tez yordamni chaqirish vaqtida farq bor: NHS (manba: 21) — belgiga qarab, masalan, nafas bo'lmasa yoki odam bir daqiqada o'ziga kelmasa; jonlantirish kengashi (RCUK 2025, manba: 29) — javob bermagan har qanday odamga darhol. Kursda bitta tartib: ikkinchisi, chunki u ehtiyotkorroq. Nafasni tekshirish vaqti: 21-manbada kamida 10 soniya, 29-manbada 10 soniyagacha. Kursda ikkalasiga mos qiymat — 10 soniya olindi.
 
 ## 5. Asbob, jihoz va dasturlar
 
@@ -174,7 +174,7 @@ Avstraliya birligi bilan qisqa solishtirish:
 | 26 | Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori: 18 yoshgacha taqiqlangan ishlar ro'yxati | https://lex.uz/uz/docs/-6533020 | 2026-12-22 | massaj ro'yxatda bor-yo'qligini aniqlash |
 | 27 | «Mehnat va kasbiy faoliyatning yordamchi tarmoqlararo turlari» tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-013 | https://mmtri.uz/uz/pdf-opke-tmr/27/ | 2026-12-22 | 51420008 «Vanna xizmati ishchisi», 20-bet |
 | 28 | Buyuk Britaniya milliy kasb standarti SKABT16 Provide body massage treatments; Avstraliya Healthdirect portali. Massage therapy, 2025 | https://www.sqa.org.uk/files/aq/HF8Y04.pdf; https://www.healthdirect.gov.au/treatments-and-self-care/massage-therapy | 2026-12-22 | diabet, epilepsiya, past bosim, osteoporoz, yurak va buyrak yetishmovchiligi bo'yicha qaror |
-| 29 | Buyuk Britaniya jonlantirish kengashi, 2025-yilgi qo'llanma: kattalarni jonlantirish; birinchi yordam. Xalqaro Qizil Xoch va Qizil Yarim Oy federatsiyasi. Birinchi yordam, jonlantirish va o'qitish yo'riqnomasi, 2020 | https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines; https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines; https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf | 2026-12-22 | nafasni tekshirish, yonbosh holat, ko'krakni bosish, allergik shok, ko'krak og'rig'i, tutqanoq — 7- va 36-mashg'ulotlar |
+| 29 | Buyuk Britaniya jonlantirish kengashi, 2025-yilgi qo'llanma: kattalarni jonlantirish; birinchi yordam. Xalqaro Qizil Xoch va Qizil Yarim Oy federatsiyasi. Birinchi yordam, jonlantirish va o'qitish yo'riqnomasi, 2020 | https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines; https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines; https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf | 2026-12-22 | tez yordamni chaqirish vaqti, nafasni tekshirish, yonbosh holat, ko'krakni bosish, allergik shok, ko'krak og'rig'i, tutqanoq — 7- va 36-mashg'ulotlar |
 
 ## Topilmagan ma'lumotlar
 
@@ -189,18 +189,19 @@ Avstraliya birligi bilan qisqa solishtirish:
 | Massajchi uchun tibbiy ko'rik tartibi | 2387-son nizom ilovasi: massajchi nomi yo'q | 2026-12-22 | hammom xodimlari uchun yozilgan tartib tavsiya sifatida aytiladi |
 | Daromad statistikasi | stat.uz sahifasi ochilmadi (403 xatosi); kasbegasi.uz da faqat e'londagi maosh bor | 2026-12-22 | raqam yozilmadi |
 | Litsenziya qoidalaridagi kelgusi o'zgarish | lex.uz: O'RQ-701 ning 2026-yil 30-dekabr, 80-son qarorning 2027-yil 1-yanvar tahriri ochildi | 2026-12-22 | tibbiy faoliyat litsenziyasi bo'yicha o'zgarish yo'q |
+| Tug'ruqdan keyin massaj qilinmaydigan muddat (olti hafta) | veb-qidiruv, nhs.uk: faqat havolalar chiqdi, matni ochilmadi | 2026-12-22 | muddat «kurs qoidasi» deb belgilandi, uni shifokor tasdiqlaydi |
 
 **Mutaxassis ko'rib chiqishi kerak bo'lgan joylar:**
 
 1. Qon bosimi 140/90 va undan yuqori bo'lsa, seans shifokorning yozma ruxsatisiz qilinmaydi. Raqam manbadan (manba: 20), taqiqning o'zi — kurs qoidasi.
-2. Qaror jadvali: har holat to'g'ri guruhda turganini shifokor tekshiradi (manba: 16, 17, 20–22, 28). Ayniqsa: diabet, epilepsiya va past bosim — «yozma ruxsat bilan»; osteoporoz, yurak kasalligi, qon suyultiruvchi dori, ilgari bo'lgan qon laxtasi va tug'ruqdan keyingi olti hafta — «biz qilmaymiz».
+2. Qaror jadvali: har holat to'g'ri guruhda turganini shifokor tekshiradi (manba: 16, 17, 20–22, 28). Ayniqsa: diabet, epilepsiya, past bosim, shakl o'zgarishi, o'tmaydigan holsizlik, jadvalda yo'q boshqa tashxis yoki doimiy dori — «yozma ruxsat bilan»; issiq qizargan joy — «shu kuni shifokorga»; osteoporoz, yurak kasalligi, qon suyultiruvchi dori, ilgari bo'lgan qon laxtasi va tug'ruqdan keyingi olti hafta — «biz qilmaymiz». Ikki holat birga chiqqandagi qoida ham tekshiriladi.
 3. O'n ikki xavfli soha ro'yxati (manba: 22) va belda ruxsat etilgan bosim.
 4. Bosim shkalasi: ishchi oraliq odatda 3–6, cheklov bilan 2–3; 7 va undan yuqorisi ishlatilmaydi. Bu kurs kelishuvi.
 5. Bo'yinning orqa tomonida faqat 3–4 bosim, buyrak sohasida zarb va kuchli bosim yo'q.
 6. Moyni terida sinash muddati 7–10 kun (manba: 23) va sinov kimga mumkin emasligi.
 7. Homilador mijozga massaj qilinmaydi: bitiruvchi uni shifokorga va shu yo'nalishda o'qigan mutaxassisga yuboradi (manba: 16, 23).
 8. Stol balandligi uchun boshlang'ich belgi — tik turganda musht balandligi. Bu kurs kelishuvi, amalda bo'yga moslanadi.
-9. Hushdan ketish, allergik shok, ko'krak og'rig'i va tutqanoqda birinchi harakatlar matni (manba: 21, 29): 7- va 36-mashg'ulotlarda uni tibbiyot xodimi ko'rsatadi. Alohida savol: stolda yuztuban yotgan hushsiz odamni qanday o'girish va ko'krakni stolda yoki polda bosish.
+9. Hushdan ketish, allergik shok, ko'krak og'rig'i va tutqanoqda birinchi harakatlar matni (manba: 21, 29): 7- va 36-mashg'ulotlarda uni tibbiyot xodimi ko'rsatadi. Ko'krakni bosish uchun odam yumshoq yuzadan polga ko'chirilmaydi (manba: 29); mutaxassis buni massaj stoli uchun tasdiqlaydi. Alohida savol: stolda yuztuban yotgan hushsiz odamni qanday o'girish, stulda o'tirganini polga qanday yotqizish.
 10. Anatomiya: teri, yelka kamari va qo'l mushaklari ochiq darslikdan (manba: 22). Bel, son va boldir mushaklari uchun shu darslikning 11.3- va 11.6-bo'limlari dars yozilayotganda ochiladi.
 11. Dumba, qorin va yuz massaji kursga kiritilmadi: qisqa kursda xavf va noqulaylik foydadan ko'p, yuz esa kosmetolog ishi. Mutaxassis bu chegarani tasdiqlaydi.
 12. Amaliy darsni videoga yozish talabi va tinglovchi maxfiyligi: kamera faqat o'qituvchi ko'rsatadigan joyni oladi, ko'rsatish modeli yozma rozilik beradi. Yozuvni kim ko'rishini egasi va yurist belgilaydi.

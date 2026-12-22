@@ -1,7 +1,7 @@
 ---
 dastur: A6-massaj
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

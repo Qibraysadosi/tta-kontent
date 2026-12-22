@@ -1,7 +1,7 @@
 ---
 dastur: A6-massaj
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -34,9 +34,9 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | gigiyena | гигиена | kasallik tarqalishining oldini oladigan tozalik qoidalari | — | 4 |
 | gipertoniya | гипертония | qon bosimi doim yuqori bo'ladigan holat; tashxisini shifokor qo'yadi | davleniye | 6 |
 | hovuch kaft | ладонь лодочкой | barmoqlari yig'ilgan, ichi bo'sh kaft; yengil zarbda ishlaydi | — | 25 |
-| hushdan ketish | обморок | odam qisqa vaqt hushini yo'qotishi; avval nafasi tekshiriladi | — | 7 |
+| hushdan ketish | обморок | odam qisqa vaqt hushini yo'qotishi; javob bermasa, darhol 103, keyin nafasi tekshiriladi | — | 7 |
 | infeksiya | инфекция | mikrob keltirib chiqaradigan, yuqishi mumkin bo'lgan kasallik | — | 4 |
-| insult | инсульт | miyada qon aylanishining to'satdan buzilishi; belgisi chiqsa, 103 | — | 7 |
+| insult | инсульт | miyada qon aylanishining to'satdan buzilishi; belgisi chiqsa, 103 | — | 3 |
 | ish holati | рабочая поза | massajchining oyoq, bel, yelka va bilagi turadigan to'g'ri holat | poza | 16 |
 | ishqalash | растирание | qo'l terini ostidagi to'qima ustida siljitadigan usul | sidirish | 22 |
 | kaft asosi | основание ладони | kaftning bilakka yaqin, qattiqroq qismi | — | 22 |
@@ -58,7 +58,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | mijoz | клиент | massaj xizmatiga kelgan sog'lom katta odam | bemor, pasiyent | 2 |
 | mijoz kartasi | карта клиента | seans yoziladigan varaq (H6): qaror, bajarilgan ish, tavsiya | tibbiy karta | 48 |
 | mijoz vaziyati | ситуация клиента | o'ylab topilgan mijoz holati; u bo'yicha qaror mashq qilinadi | mijoz kartasi | 9 |
-| model | модель | darsda o'z roziligi bilan massaj qilinadigan o'quvchi | — | 2 |
+| model | модель | darsda o'z roziligi bilan massaj qilinadigan odam: o'quvchi, qo'shimcha yoki zaxira model | — | 2 |
 | mushak | мышца | qisqarib, tanani harakatga keltiradigan to'qima | muskul | 12 |
 | mo'ljal | анатомический ориентир | teri ostidan paypaslab topiladigan suyak nuqtasi | — | 11 |
 | nazorat varag'i | контрольный лист | ish boshlashdan oldin tekshiriladigan bandlar ro'yxati | chek-list | 5 |
@@ -66,9 +66,10 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | paypaslash | пальпация | barmoqni ohista bosib, suyak yoki mushakni sezish | palpatsiya | 11 |
 | qarshi ko'rsatma | противопоказание | massaj qilinmaydigan holat: bugun (sariq), bizda umuman (kulrang) yoki darhol 103 (qizil) | taqiq | 6 |
 | qon bosimi | артериальное давление | qonning tomir devoriga bosimi; ikki raqam bilan yoziladi | davleniye | 6 |
-| qon laxtasi (tromb) | тромб | tomir ichida ivib qolgan qon bo'lagi; uzilsa, xavfli | quyuq qon | 8 |
+| qon laxtasi (tromb) | тромб | tomir ichida ivib qolgan qon bo'lagi; uzilsa, xavfli | quyuq qon | 6 |
 | qo'l gigiyenasi | гигиена рук | qo'lni sovun yoki antiseptik bilan qoida bo'yicha tozalash | — | 4 |
 | qo'l qirrasi | ребро ладони | kaftning jimjiloq tomondagi cheti | — | 25 |
+| qo'shimcha model | дополнительная модель | toq guruhda yoki sherik model bo'lolmaganda qatnashadigan sog'lom, rozi, katta yoshli odam | — | 28 |
 | rozilik | согласие | tushuntirishdan keyin erkin aytilgan «ha» javobi | — | 1 |
 | seans | сеанс | so'rovnomadan yakuniy suhbatgacha bo'lgan bitta massaj xizmati | muolaja, protsedura | 2 |
 | silash | поглаживание | kaft teri ustida sirg'anadigan usul; seansni boshlaydi va tugatadi | siypash | 20 |
@@ -121,7 +122,6 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | mm sim. ust. | millimetr simob ustuni | qon bosimi birligi; darsda faqat 122/78 ko'rinishida yoziladi |
 | C7 | yettinchi bo'yin umurtqasi | bo'yin tagidagi eng chiqib turgan mo'ljal |
 | MMK | mashg'ulotlar milliy klassifikatori | kasb nomi va kodi olinadigan hujjat |
-| SSV | Sog'liqni saqlash vazirligi | tibbiy faoliyat litsenziyasi shu vazirlikdan |
 | JSST | Jahon sog'liqni saqlash tashkiloti | qo'l yuvish va qon bosimi qoidalari manbasi |
 | BHM | bazaviy hisoblash miqdori | boj va ijtimoiy soliq shunga qarab hisoblanadi |
 | YaTT | yakka tartibdagi tadbirkor | ishchi yollashi mumkin bo'lgan, ro'yxatdan o'tgan tadbirkor |
@@ -145,6 +145,6 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | antiseptik | dezinfeksiya vositasi | antiseptik qo'l terisi uchun, dezinfeksiya vositasi stol va buyum uchun |
 | charchoq | uvishish | charchoq dam olganda o'tadi, uvishishda massaj to'xtaydi |
 | rozilik | indamaslik | rozilik so'z bilan aytiladi, indamaslik «ha» degani emas |
-| mijoz | model | mijoz xizmatga keladi, model — darsda yotgan guruhdosh |
+| mijoz | model | mijoz xizmatga keladi, model darsda o'z roziligi bilan yotadi: o'quvchi, qo'shimcha yoki zaxira model |
 | kurs sertifikati | malaka sertifikati | birinchisi kurs tugaganini, ikkinchisi imtihondan keyin malaka darajasini tasdiqlaydi |
 | tannarx | narx | tannarx — xarajat, narx unga zaxira va soliq qo'shilgandan keyin chiqadi |

@@ -3,7 +3,7 @@ dastur: A6-massaj
 tur: pasport
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -36,7 +36,7 @@ Kurs 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. O
 
 Kasb jismoniy chidamlilik, qo'l kuchi va barmoq sezgisini talab qiladi (manba: 5). Qo'lida yiringli yara yoki yuqumli teri kasalligi bor tinglovchi tuzalguncha amaliyotga kirmaydi (asosi — manba: 10, 2387-son nizom ilovasi, 12-qator). Isitmasi, yo'tali yoki qo'lida toshmasi bor tinglovchi shu kuni kuzatuvchi bo'ladi. Qabulda ochiq aytiladi: rasmiy bazadagi massajchi e'lonlari o'rta maxsus ma'lumot so'raydi (manba: 25).
 
-**Model bo'lish majburiy emas.** Rad etgan tinglovchining sherigi mulyajda (19–46-mashg'ulotlar), uch kishilik guruhda yoki zaxira modelda ishlaydi. Modellikka ruxsatni o'qituvchi 11-mashg'ulotgacha, so'rovnomani yakka ko'rib beradi. Keyin har amaliy ish kundalik varaqdan boshlanadi: isitma, yo'tal yoki teri belgisi; so'rovnomadan keyingi o'zgarish; hozirgi shikoyat; modellikka rozilik; tegilmaydigan joy.
+**Model bo'lish majburiy emas.** Rad etgan tinglovchining sherigi 19–35, 42 va 43-mashg'ulotlarda mulyajda ishlaydi: mulyaj faqat orqa va qo'l shaklida. Boshqa mashg'ulotlarda va nazoratda u uch kishilik guruhda, qo'shimcha yoki zaxira modelda ishlaydi. Modellikka ruxsatni o'qituvchi 11-mashg'ulotgacha, so'rovnomani yakka ko'rib beradi. Keyin har amaliy ish kundalik varaqdan boshlanadi: isitma, yo'tal yoki teri belgisi; so'rovnomadan keyingi o'zgarish; hozirgi shikoyat; modellikka rozilik; tegilmaydigan joy.
 
 **Qo'shimcha va zaxira model.** Guruh soni toq bo'lsa, 28, 34, 35, 37, 41, 45, 46, 49, 50, 52, 57, 59 va 60-mashg'ulotlarga bitta qo'shimcha model kerak. 28, 37, 46, 49, 50, 52, 57, 59 va 60-mashg'ulotlarga bitta zaxira model ham tayyorlanadi. Ikkalasi 18 yoshga to'lgan, sog'lom, rozi odam.
 
