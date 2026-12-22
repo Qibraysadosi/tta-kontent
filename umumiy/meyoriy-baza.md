@@ -43,6 +43,7 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 22 | VM 2026-yil 29-sentabrdagi 526-son qarori «Kasbiy ta'lim tizimini tartibga soluvchi normativ-huquqiy hujjatlarni tasdiqlash to'g'risida» | [8516575](https://lex.uz/uz/docs/-8516575) | 22.12.2026 | amalda | A, C, D |
 | 23 | VM 2024-yil 27-martdagi 157-son qarori «Davlat ta'lim standartlari va davlat ta'lim talablarini ishlab chiqish hamda joriy etish tartibini takomillashtirish chora-tadbirlari to'g'risida» | [6854214](https://lex.uz/uz/docs/-6854214) | 22.12.2026 | amalda, o'zgartirilgan (11.12.2025) | A, C, D |
 | 24 | Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan) | [8519178](https://lex.uz/ru/docs/8519178) | 22.12.2026 | amalda | A, B, C, D |
+| 25 | Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda | A, C |
 
 ## Bir qarashda
 
@@ -297,10 +298,10 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 | Qayerda | soliq ilovasi yoki shaxsiy kabineti, YIDXP, soliq organi, Davlat xizmatlari markazi (806-son, 8-band) | Davlat xizmatlari markazi yoki onlayn tizim (66-son, 2-, 6-bandlar) |
 | Narxi | bepul, muddatsiz (806-son, 14-, 15-bandlar) | 1 BHM (440 000 so'm), YIDXP orqali 396 000 so'm; kamida olti oy o'zini o'zi band qilgan odamga bepul (O'RQ-600, ilova 7-band, 15-modda) |
 | Xodim yollash | mumkin emas (806-son, 5-band) | mumkin (408-modda) |
-| Aylanmadan olinadigan soliq | yillik daromad 1 mlrd so'mgacha — 1 % (Soliq kodeksi, 461-, 467-moddalar) | xuddi shunday |
+| Aylanmadan olinadigan soliq | yillik daromad BHM ning 12 000 baravarigacha, ya'ni 5 280 000 000 so'mgacha — 1 % (PF-100, 2-band, 2026-yil 1-iyundan; Soliq kodeksi, 467-modda. Kodeksning 461-moddasida hali eski 1 mlrd so'm turibdi) | xuddi shunday |
 | Ijtimoiy soliq | ixtiyoriy, staj uchun yiliga kamida 1 BHM (408-modda) | majburiy, oyiga kamida 1 BHM (408-modda) |
 
-- Raqamlar 2026-yil holatiga. Bu daromaddan daromad solig'i olinmaydi (365-modda). 1 mlrd so'mdan oshgan odam qo'shilgan qiymat va foyda solig'iga o'tadi (462-modda).
+- Raqamlar 2026-yil holatiga. Bu daromaddan daromad solig'i olinmaydi (365-modda). Shu chegaradan oshgan odam qo'shilgan qiymat va foyda solig'iga o'tadi (462-modda).
 - O'zini o'zi band qilgan odamga yuridik shaxs pul to'lasa, 1 foizni o'sha tashkilot ushlab qoladi (465-modda). I va II guruh nogironligi bo'lgan odamga ijtimoiy soliqning eng kam miqdori ikki barobar kichik (408-modda).
 - Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi, lekin boshqa faoliyat turi bo'yicha: aynan shu ishda ish beruvchisi bo'lsa, mumkin emas. Davlat fuqarolik xizmatchilariga ham ruxsat yo'q (PQ-4742, 3-band). 806-son nizomning 5-bandida eski, qattiqroq taqiq qolgan, shuning uchun soliq organidan aniqlashni tavsiya qiling.
 - YaTT bo'lish 16 yoshdan, voyaga yetmaganga ota-ona roziligi bilan (66-son, 6¹-band).
