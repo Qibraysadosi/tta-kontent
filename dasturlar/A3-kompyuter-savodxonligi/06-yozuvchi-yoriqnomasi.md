@@ -138,7 +138,7 @@ Kurs bitiruvchisi uyda matn terish xizmatini boshlaydi. «Nihol» unga 10 betlik
 | Printer va skaner | ko'p vazifali qurilma, 1 dona; o'qituvchi kompyuteriga USB sim bilan ulanadi va sinf tarmog'ida umumiy qilinadi; tarmoq bo'lmasa, o'quvchi faylini fleshkada olib kelib, shu kompyuterdan navbat bilan chop etadi, qolganlar bu payt ko'rish oynasi va PDF ustida ishlaydi | skaner o'rniga telefon kamerasi | 24, 25, 36, 57 |
 | Fleshka | 8 GB, raqamlangan, har o'quvchiga bittadan, o'qituvchida saqlanadi | — | 6, 8, 19, 23, 24, 54, 55, 57, 58, 60 va har modul oxirida |
 | Klaviatura varag'i | A4, haqiqiy o'lchamdagi tugmalar | — | 3, 9–14 va uyda |
-| Menyu tarjimasi varag'i | A4, «Menyu nomlari» jadvalining nusxasi | — | 1-darsda beriladi, keyin hamma darsda |
+| Menyu tarjimasi varag'i | A4, tayyor fayl: `qoshimcha/menyu-tarjimasi.md` («Menyu nomlari» jadvalining o'quvchi uchun nusxasi; dars shu faylga havola beradi) | — | 1-darsda beriladi, keyin hamma darsda |
 | Ko'rsatish ekrani | proyektor yoki katta ekran, 1 dona | — | 1–60 |
 | Quloqchin | mikrofonli, guruhga 4 dona, navbat bilan | — | 7, 55 |
 

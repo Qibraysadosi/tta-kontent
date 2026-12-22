@@ -7,7 +7,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 # Glossariy: Kompyuter savodxonligi
 
-Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchasi ishlatiladi. Menyu va tugma nomlari alohida jadvalda: `06-yozuvchi-yoriqnomasi.md`, «Menyu nomlari».
+Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchasi ishlatiladi. Menyu va tugma nomlari alohida varaqda: `menyu-tarjimasi.md`.
 
 ## Atamalar
 

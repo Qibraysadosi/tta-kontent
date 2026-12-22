@@ -52,7 +52,7 @@ Subagent uchun qo'shimcha:
 - **Boshqa saytlar** — WebSearch, kerak bo'lsa bulut brauzeri.
 - **lex.uz dan boshqa saytlarni skript (curl, urllib va boshqalar) bilan yuklamang** — faqat WebSearch yoki bulut brauzeri.
 - **WebFetch ishlatilmaydi.** U tez-tez ruxsat oynasi chiqaradi, egasi uxlayotgani uchun ish soatlab to'xtab qoladi. Sahifa kerak bo'lsa: WebSearch natijasidagi matn yetsa — shu; yetmasa — bulut brauzeri.
-- **Bulut brauzeri:** `mcp__remote-browser__browser_navigate` va `mcp__remote-browser__browser_snapshot` (ToolSearch bilan yuklanadi). Faqat o'qiladi: hech narsa yuborilmaydi, kirilmaydi, fayl yuklab olinmaydi, CAPTCHA ga tegilmaydi. Ochilmasa — boshqa rasmiy manba yoki `[TEKSHIRILSIN]`.
+- **Bulut brauzeri:** `mcp__remote-browser__browser_navigate` va `mcp__remote-browser__browser_snapshot` (ToolSearch bilan yuklanadi). Faqat o'qiladi: hech narsa yuborilmaydi, kirilmaydi, fayl yuklab olinmaydi, CAPTCHA ga tegilmaydi. Ochilmasa — boshqa rasmiy manba yoki `[TEKSHIRILSIN]`. Bir vaqtda ko'pi bilan 5 ishchiga oyna yetadi: avval WebSearch va `lexmatn.py` bilan urining, oyna bo'lmasa kutmang.
 - Sayt ochilmasa, uni chetlab o'tishga urinmang: boshqa rasmiy manba qidiring yoki `[TEKSHIRILSIN]` qo'ying.
 - Uzun matnlarni kontekstingizga to'liq chiqarmang — faqat kerakli qatorlarni o'qing.
 

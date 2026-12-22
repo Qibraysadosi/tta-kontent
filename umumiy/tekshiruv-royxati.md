@@ -101,7 +101,8 @@ Dars papkasida (yoki dastur, kasb papkasida) `tekshiruv.json`:
   "hukm": "otdi",
   "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
-    {"fayl": "konspekt.md", "joy": "«Qadam-baqadam» bo'limi, 4-qadam", "ogirlik": "mayda", "muammo": "7-band: …", "tuzatish": "…"}
+    {"fayl": "konspekt.md", "joy": "«Qadam-baqadam» bo'limi, 4-qadam", "ogirlik": "mayda", "muammo": "7-band: …", "tuzatish": "…",
+     "yamoq": [{"fayl": "konspekt.md", "eski": "fayldagi aynan matn", "yangi": "o'rniga qo'yiladigan tayyor matn"}]}
   ],
   "tekshiruvchi_izohi": "1–2 gap",
   "tekshirildi": "2026-12-22"
@@ -111,6 +112,10 @@ Dars papkasida (yoki dastur, kasb papkasida) `tekshiruv.json`:
 - `hukm` faqat `otdi` yoki `otmadi`. `bandlar` da 12 kalitning hammasi bo'lsin.
 - «Otmadi» bo'lsa, `false` bo'lgan har band uchun kamida bitta `jiddiy` kamchilik yoziladi; 7-band uchun beshtadan ko'p `mayda` ham yetadi. `muammo` band raqamidan boshlanadi: «5-band: …». Blok hukmi `bank/tekshiruv-blok-<K>.json` ga yoziladi.
 - `joy` — sarlavha nomi, jadval qatori yoki savol `id` si; «butun fayl» deb yozilmaydi.
+- `yamoq` — tayyor almashtirish: boshqaruvchi uni skript bilan qo'llaydi (`tools/boshqaruv.py yamoq`). Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi.
+  - `eski` — fayldan aynan ko'chirilgan bo'lak, faylda bir marta uchraydigan: odatda bitta gap yoki jadval katagi. Qator boshidagi belgilar va qalin yozuv yulduzchalari ham aynan. `yangi` — to'liq tayyor matn. O'chirish kerak bo'lsa, `yangi` bo'sh; qo'shish kerak bo'lsa, `eski` — yonidagi gap, `yangi` — shu gap va davomi.
+  - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin.
+  - Katta qayta ishlash kerak bo'lsa (vaqt jadvali, yangi bo'lim, boshqa topshiriq), yamoq yozilmaydi: `tuzatish` da aniq ko'rsatma beriladi, uni yozuvchi bajaradi.
 
 ## 6. Qayta tekshiruv
 

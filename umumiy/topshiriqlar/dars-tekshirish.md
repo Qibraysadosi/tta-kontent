@@ -24,5 +24,6 @@ Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz 
 - 12 bandning har birini. Hisob-kitoblarni qayta hisoblang. Testni kalitga qaramasdan yeching, keyin solishtiring.
 - Shubhali faktni rasmiy manbadan o'zingiz tekshiring (veb-chaqiruvlar 5 tadan oshmasin; `tools/lexmatn.py` hisobga kirmaydi).
 - Fayllarni o'zgartirmang; faqat dars papkasida `tekshiruv.json` yozing (format: `umumiy/tekshiruv-royxati.md` 5-bo'lim).
+- Aniq matn bilan tuzatsa bo'ladigan har kamchilikka `yamoq` yozing. Oxirida `python3 tools/boshqaruv.py yamoq <dars papkasi> --sinov` bilan tekshiring: hammasi qo'llanadigan bo'lsin.
 
-Boshqaruvchiga faqat shuni qaytaring: hukm, `false` bandlar, jiddiy va mayda kamchiliklar soni.
+Boshqaruvchiga faqat shuni qaytaring: hukm, `false` bandlar, jiddiy va mayda kamchiliklar soni, yamoqsiz qolgan kamchiliklar raqami (bo'lsa).

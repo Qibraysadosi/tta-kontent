@@ -101,7 +101,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Javob:
 
 ### 21. Massaj kursi: sog'lom odamga oddiy massajga litsenziya kerakmi?
-- Nega kerak: qonun matnida to'g'ridan-to'g'ri javob topilmadi. Sog'liqni saqlash vazirligining litsenziyalash markazidan yozma javob olsangiz, bitiruvchiga «o'z xonangizni ochishingiz mumkin» deb aytish mumkinmi, aniq bo'ladi.
+- Nega kerak: qonun matnida to'g'ridan-to'g'ri javob topilmadi. Sog'liqni saqlash vazirligidan yozma javob olsangiz, bitiruvchiga «o'z xonangizni ochishingiz mumkin» deb aytish mumkinmi, aniq bo'ladi.
 - Hozirgi taxmin: kurs faqat sog'lom kattalarga dam beruvchi massajni o'rgatadi; bitiruvchi ish beruvchi rahbarligida ishlaydi, o'z xonasini javob kelguncha ochmaydi.
 - Javob:
 

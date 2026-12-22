@@ -40,6 +40,19 @@ Tavsiya tartib: avval amaliy topshiriq va dars natijasini o'ylang (o'quvchi nima
 - A5–A9: konspekt, uy vazifasi va video o'quvchini uyda xavfli ishga chorlamaydi. Konspektda «Xavfsizlik» bloki qadamlardan oldin turadi.
 - C-dasturlar: `## Moslashtirish` bo'limida shu darsning har mashqi bo'yicha aniq yechim (bir qo'l, ovoz bilan kiritish, tugmalar birikmasi, sichqoncha o'rnini bosuvchi usul, jihoz joylashuvi). Tanaffus dars jadvalida alohida qator.
 
+## Tekshiruvda ko'p qaytgan xatolar — oldindan ko'ring
+
+- **Olti faylda bitta yo'l.** Qadamlar tartibi, menyu nomi, atama va javob ishlanma, varaq, konspekt, slayd va videoda bir xil. Ekranda chiqishi mumkin bo'lgan oraliq oyna bittasida aytilsa, hammasida aytiladi.
+- **Vaqtni bir kishiga hisoblang.** Juftlik almashishi, qurilma yonishi, yuvish, quritish, imzo chekish, yig'ishtirish ham vaqt oladi. Toq son, 13–15 kishilik guruh va bitta qurilma uchun tartib yozilsin. Navbat tugashiga 2 daqiqa qolganda ulgurmagan odam nima qilishi ham.
+- **O'qituvchini ichki faylga yubormang** (`04-…`, `06-…`): kerakli jadval shu darsda yoki `qoshimcha/` da tursin.
+- **Konspektni yolg'iz o'qigan odam** qahramonni tanimaydi: birinchi marta bir so'z bilan tanishtiring («do'kon rahbari Gulnora opa»). Darsda tarqatiladigan varaqqa tayansangiz, varaqsiz yo'lini ham ayting.
+- **Va'da va ogohlantirish urishmasin.** «Hech narsa buzilmaydi», «o'zi saqlaydi» degan gap shu darsdagi taqiqqa zid chiqmasin.
+- **Me'yorning yarmini yozmang.** Bandni oxirigacha o'qing: masalan, tanaffus tushlikdan keyin boshqacha.
+- **Xato chiqsa nima bo'ladi?** O'quvchi noto'g'ri tugmani bossa, boshqa menyu ochilsa, uyda xavfli narsa topsa — javobi tayyor bo'lsin.
+- **Baho darajalari ustma-ust tushmasin**, qaytarib bajarilgan ish qanday belgilanishi yozilsin: ikki o'qituvchi bir xil baho qo'ysin.
+- **«Qiyin» savol** ikki faktni birlashtiradi; javobi konspektda tayyor gap bo'lib turgan savol — oson.
+- **Uyga beriladigan narsa aytilsin:** yakun matnida ham, oxirgi slaydda ham (konspekt, test, uy vazifasi).
+
 ## Tekshirish va qaytarish
 
 - `python3 tools/tekshir.py --tuzat <dars papkasi>` — XATO qolmasin, asosli OGOH lar tuzatilsin.
