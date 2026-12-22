@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -25,19 +25,19 @@ Chet tili to'garagi uchun kasbiy standart yo'q, chunki u kasb bermaydi. Matritsa
 | O4 | B1: yo'riqnoma, shartlar, hisobot va o'quv dasturi e'lonini solishtirish | 4, 5, 6 | 37, 44, 49, 66 | N4 | tanlov topshirig'i, yakuniy imtihonning o'qish qismi |
 | S1 | A2: tanishuv, qiziqish, ovqat, yo'l va kafedagi kundalik suhbat | 1, 2, 3 | 1, 3, 6, 13, 18, 25, 26, 29 | N5 | rolli suhbat, 1-bo'lim testi |
 | S2 | B1: tanish mavzuda tayyorgarliksiz gap boshlash va savolga javob berish | 4, 6 | 38, 66, 70 | N5 | rolli suhbat, yakuniy juftlik suhbati |
-| S3 | A2–B1: birga ishlash — taklif, vazifa, e'tiroz va kelishuv | 2, 4, 5, 6 | 16, 41, 46, 52, 55, 56, 59, 69 | N6 | guruh ishi kuzatuvi, 4-bo'lim testi, yakuniy juftlik suhbati |
+| S3 | B1: birga ishlash — taklif, vazifa, e'tiroz va kelishuv | 4, 5, 6 | 41, 46, 52, 55, 56, 59, 69 | N6 | guruh ishi kuzatuvi, 4-bo'lim testi, yakuniy juftlik suhbati |
 | C1 | A2: 45–60 soniya rejaga qarab gapirish | 1, 2, 3 | 11, 16, 23, 32, 34 | N7 | portfolio ishi, 3-bo'lim testi |
 | C2 | B1: 1–3 daqiqa tuzilgan chiqish qilish va savolga javob berish | 4, 5, 6 | 47, 59, 64, 68, 70 | N7 | portfolio ishi, loyiha taqdimoti |
 | Y1 | A2: 40–60 so'zlik e'lon, taklif, maslahat va minnatdorlik yozish | 1, 2, 3 | 8, 15, 21, 27, 35 | N8 | yozish mezoni, 3-bo'lim testi |
-| Y2 | B1: 80–110 so'zlik rasmiy va yarim rasmiy xat yozish | 5, 6 | 58, 63, 69 | N8 | yozish mezoni, loyihaga qo'shilgan xat |
+| Y2 | B1: 80–110 so'zlik rasmiy va yarim rasmiy xat hamda 40–45 so'zlik so'rov xabari yozish | 5, 6 | 58, 63, 69 | N8 | yozish mezoni, loyihaga qo'shilgan xat |
 | Y3 | A2: do'st, joy va voqea tavsifi | 1, 3 | 5, 31, 32 | N9 | yozish mezoni, portfolio ishi |
 | Y4 | B1: sharh, ssenariy va loyiha rejasi — bog'langan matn | 4, 5, 6 | 40, 47, 56, 67 | N9 | yozish mezoni, 4-bo'lim testi, yakuniy imtihonning yozish qismi |
-| G1 | A2 shakllari: hozirgi va o'tgan zamon, kelasi reja, miqdor, qiyos, maslahat, yo'l ko'rsatish | 1, 2, 3 | 2–4, 6, 7, 9, 10, 13–15, 17–21, 25–31, 33 | N10 | grammatika mashqi, 1-bo'lim testi |
-| G2 | B1 ning boshlang'ich shakllari: present perfect, majhul nisbat, shart gaplar, aniqlovchi ergash gap, o'zlashtirma gap | 4, 5, 6 | 38, 39, 41–44, 49–53, 58, 61, 62, 65, 67 | N10 | grammatika mashqi, 4-bo'lim testi, yakuniy imtihon |
+| G1 | A2 shakllari: hozirgi va o'tgan zamon, kelasi reja, miqdor, qiyos, maslahat, yo'l ko'rsatish | 1, 2, 3 | 2–4, 6, 7, 9, 10, 13–21, 25–31, 33 | N10 | grammatika mashqi, 1-bo'lim testi |
+| G2 | A2 ning oxirgi va B1 ning boshlang'ich shakllari: present perfect, majhul nisbat, shart gaplar, aniqlovchi ergash gap, o'zlashtirma gap | 4, 5, 6 | 38, 39, 41–44, 49–53, 58, 61, 62, 65, 67 | N10 | grammatika mashqi, 4-bo'lim testi, yakuniy imtihon |
 | L1 | mavzuga oid so'z, turg'un birikma va so'z yasash | 1, 2, 3, 4, 5, 6 | 5, 8, 11, 22, 23, 34, 35, 37, 40, 45, 55, 57, 63, 68 | N11 | o'z gapida ishlatish, 2- va 5-bo'lim testlari |
 | V1 | eshitgan yoki o'qiganini boshqa odamga o'zbekcha yoki sodda inglizcha yetkazish | 1, 3, 4, 5, 6 | 8, 30, 43, 54, 62, 64 | N12 | og'zaki yetkazish, 5-bo'lim testi |
 | V2 | lug'at, tarjimon va chatbot javobini hamda xabar manbasini tekshirish | 1, 4 | 4, 46 | N12 | besh savollik tekshiruv, 5-bo'lim testi |
-| X1 | internetda xavfsizlik va muloqot odobi (markaz talabi; manba: 4–6) | 1, 4 | 1, 4, 37, 44, 46 | N4, N12 | imzo varag'i, vaziyat tahlili |
+| X1 | internetda xavfsizlik va muloqot odobi (markaz talabi; manba: 4–6, 20) | 1, 4 | 1, 4, 37, 44, 46 | N4, N12 | imzo varag'i, vaziyat tahlili |
 | K1 | kasb tanlashga tayyorgarlik (manba: 1, nizom, 9-band) | 6 | 61–67 | N1, N2, N3, N4, N7, N8, N9 | intervyu taqdimoti, yakuniy loyiha |
 
 ## O'qitish natijalari qamrovi
@@ -49,11 +49,11 @@ Chet tili to'garagi uchun kasbiy standart yo'q, chunki u kasb bermaydi. Matritsa
 | N3 | 2, 10, 17, 30, 42, 51, 53, 61 | 36-mashg'ulot (bo'lim testi), 71-mashg'ulot (o'qish qismi) |
 | N4 | 1, 4, 20, 25, 26, 37, 44, 49, 66 | 24-mashg'ulot (bo'lim testi), 71-mashg'ulot (o'qish qismi) |
 | N5 | 1, 3, 6, 13, 18, 25, 26, 29, 38, 66, 70 | 12-mashg'ulot (bo'lim testi), 72-mashg'ulot (gapirish bali) |
-| N6 | 16, 41, 46, 52, 55, 56, 59, 69 | 48-mashg'ulot (bo'lim testi), 72-mashg'ulot (gapirish bali) |
+| N6 | 41, 46, 52, 55, 56, 59, 69 | 48-mashg'ulot (bo'lim testi), 72-mashg'ulot (gapirish bali) |
 | N7 | 11, 16, 23, 32, 34, 47, 59, 64, 68, 70 | 36-mashg'ulot (bo'lim testi), 72-mashg'ulot (loyiha taqdimoti) |
 | N8 | 8, 15, 21, 27, 35, 58, 63, 69 | 36-mashg'ulot (bo'lim testi), 72-mashg'ulot (loyihaga qo'shilgan xat) |
 | N9 | 5, 31, 32, 40, 47, 56, 67 | 48-mashg'ulot (bo'lim testi), 71-mashg'ulot (yozish qismi) |
-| N10 | 2–4, 6, 7, 9, 10, 13–15, 17–21, 25–31, 33, 38, 39, 41–44, 49–53, 58, 61, 62, 65, 67 | 12- va 48-mashg'ulotlar (bo'lim testi), 71-mashg'ulot (grammatika va leksika qismi) |
+| N10 | 2–4, 6, 7, 9, 10, 13–21, 25–31, 33, 38, 39, 41–44, 49–53, 58, 61, 62, 65, 67 | 12- va 48-mashg'ulotlar (bo'lim testi), 71-mashg'ulot (grammatika va leksika qismi) |
 | N11 | 5, 8, 11, 22, 23, 34, 35, 37, 40, 45, 55, 57, 63, 68 | 24- va 60-mashg'ulotlar (bo'lim testi), 71-mashg'ulot (grammatika va leksika qismi) |
 | N12 | 4, 8, 30, 43, 46, 54, 62, 64 | 60-mashg'ulot (bo'lim testi), 72-mashg'ulot (tinglovchi varag'i va savol-javob) |
 

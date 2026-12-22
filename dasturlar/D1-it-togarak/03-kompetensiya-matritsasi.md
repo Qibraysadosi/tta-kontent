@@ -1,7 +1,7 @@
 ---
 dastur: D1-it-togarak
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -19,7 +19,7 @@ Solishtirish tushuncha, yo'nalish va sohalar darajasida qilindi. Ramkalarning ha
 |---|---|---|---|---|---|
 | CSTA 1 | Algoritm va loyihalash | 1, 2, 3, 6 | 3, 6, 13–15, 17, 19, 24, 34, 35, 63 | N4 | yozma topshiriq: 2-oraliq nazorat, yakuniy test |
 | CSTA 2 | Dasturlash | 1, 2, 3, 5, 6 | 1, 3–6, 8, 12–24, 31, 33–36, 50, 56, 58, 71 | N5, N6, N7, N9 | amaliy ish, 1-, 2-, 3-oraliq nazoratlar, tezkor amaliy sinov |
-| CSTA 3 | Ma'lumot va tahlil | 1, 2, 4 | 11, 22, 44, 45, 47, 48 | N11 | 4-oraliq nazorat, loyiha |
+| CSTA 3 | Ma'lumot va tahlil | 1, 2, 4, 6 | 11, 22, 44, 45, 47, 48, 64 | N11 | 4-oraliq nazorat, loyiha |
 | CSTA 4 | Tizim va xavfsizlik | 1 | 1, 2, 7, 10–12 | N1, N2 | kuzatuv, 1-oraliq nazorat |
 | CSTA 5 | Kompyuter va jamiyat | 1, 4, 5, 6 | 10, 39, 44, 49, 53, 57, 59, 65 | N2, N3, N11, N12, N14 | vaziyat tahlili, 5-oraliq nazorat, yakuniy test |
 | UNESCO 1 | Sun'iy intellekt: insonga yo'naltirilgan fikrlash | 5 | 49, 55, 59, 60 | N3, N12 | amaliy ish, 5-oraliq nazorat |
@@ -28,11 +28,11 @@ Solishtirish tushuncha, yo'nalish va sohalar darajasida qilindi. Ramkalarning ha
 | UNESCO 4 | Sun'iy intellekt tizimini loyihalash | 5 | 50, 51, 53, 56 | N5, N6, N12 | amaliy ish: qoidali yordamchi, eng yaqin qo'shni, tavsiya |
 | DigComp 1 | Ma'lumot topish, baholash va tartiblash | 1, 2, 5 | 2, 9, 11, 22, 55 | N1, N3, N6, N11 | amaliy ish, 5-oraliq nazorat |
 | DigComp 2 | Muloqot va hamkorlik | 6 | 61–64, 67–70, 72 | N13, N14 | kuzatuv varag'i, loyiha himoyasi |
-| DigComp 3 | Mazmun yaratish | 3, 4 | 25–32, 36–43, 46–48 | N3, N8, N10 | 3- va 4-oraliq nazoratlar, loyiha |
+| DigComp 3 | Mazmun yaratish | 3, 4, 6 | 25–32, 36–43, 46–48, 68 | N3, N8, N10 | 3- va 4-oraliq nazoratlar, loyiha |
 | DigComp 4 | Xavfsizlik va salomatlik | 1, 5 | 1, 2, 7, 10, 12, 57 | N1, N2 | kuzatuv, 1-oraliq nazorat, yakuniy test |
 | DigComp 5 | Muammoni aniqlash va hal qilish | 1, 2, 3, 5, 6 | 4, 8, 16, 23, 30, 56, 58, 60, 64, 67, 68, 72 | N7, N13 | sinov varag'i, 5-oraliq nazorat, loyiha |
 | W3C | Hamma foydalana oladigan sahifa: rasm izohi, klaviatura, o'qilishi | 3 | 26, 30, 32 | N7, N8 | uch bekatli sinov, 3-oraliq nazorat |
-| Markaz | Kasb tanlash va shaxsiy yo'l xaritasi | 6 | 65, 66 | N14 | kasblar jadvali, portfolio, loyiha himoyasi |
+| Markaz | Kasb tanlash va shaxsiy yo'l xaritasi | 6 | 65, 66 | N14 | kasblar jadvali, portfolio, yozma yo'l xaritasi, loyiha himoyasi |
 
 ## O'qitish natijalari qamrovi
 
@@ -47,8 +47,8 @@ Solishtirish tushuncha, yo'nalish va sohalar darajasida qilindi. Ramkalarning ha
 | N7 | 4, 8, 16, 23, 30, 32, 53, 56, 58, 64, 67, 68 | 24-mashg'ulot (2-oraliq nazorat), 36-mashg'ulot (3-oraliq nazorat), 60-mashg'ulot (5-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
 | N8 | 25–32, 41 | 36-mashg'ulot (3-oraliq nazorat), 71-mashg'ulot (yakuniy test va tezkor amaliy sinov) |
 | N9 | 33–35 | 36-mashg'ulot (3-oraliq nazorat) |
-| N10 | 37–43, 46, 47, 69 | 48-mashg'ulot (4-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
-| N11 | 11, 22, 44, 45, 47 | 48-mashg'ulot (4-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
+| N10 | 37–43, 46, 47, 68, 69 | 48-mashg'ulot (4-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
+| N11 | 11, 22, 44, 45, 47, 64 | 48-mashg'ulot (4-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
 | N12 | 49–55, 58, 59 | 60-mashg'ulot (5-oraliq nazorat), 71-mashg'ulot (yakuniy test va tezkor amaliy sinov) |
 | N13 | 61–64, 67, 68, 70 | 72-mashg'ulot (yakuniy imtihon) |
 | N14 | 46, 65, 66, 69, 70 | 72-mashg'ulot (yakuniy imtihon) |

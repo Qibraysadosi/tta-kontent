@@ -1,7 +1,7 @@
 ---
 dastur: C5-ingliz-c1
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -14,6 +14,7 @@ Dasturning yagona atamalar ro'yxati. Darsda atama birinchi marta inglizcha yozil
 | Inglizcha | O'zbekcha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
 | abstract | annotatsiya | ilmiy maqolaning 100–150 so'zlik qisqa mazmuni | rezyume | 66 |
+| accompanying letter | ilova xat | hujjat bilan birga topshiriladigan qisqa izoh xat | murojaat xati | 117 |
 | algorithm | algoritm | dastur qaror chiqarishda bajaradigan qadamlar tartibi | formula | 30 |
 | anecdotal evidence | shaxsiy tajribaga asoslangan dalil | bir odam ko'rganiga tayanadi, umumiy xulosaga yetmaydi | latifa | 16 |
 | attribution | muallifni ko'rsatish | fikr, matn yoki rasm kimniki ekanini aytish | havola | 38 |
@@ -32,11 +33,10 @@ Dasturning yagona atamalar ro'yxati. Darsda atama birinchi marta inglizcha yozil
 | compound adjective | qo'shma sifat | chiziqcha bilan yoziladigan sifat: hand-stitched | murakkab sifat | 73 |
 | concession | yon berish | qarshi fikrning to'g'ri joyini tan olib, o'z fikrida qolish | taslim bo'lish | 21 |
 | conditional without if | if siz shart gap | if o'rnida so'z tartibi o'zgaradi: Should you need … | invertli shart | 31 |
-| connotation | qo'shimcha ma'no | so'zning his yoki baho ottenkasi | ta'rif | 78 |
+| connotation | qo'shimcha ma'no | so'zning his yoki bahoni bildiradigan nozik farqi | ta'rif | 78 |
 | contrastive stress | qarshi qo'yuvchi urg'u | tuzatilayotgan so'zni balandroq aytish | baqirish | 16 |
 | correlation | bog'liqlik | ikki hodisaning birga o'zgarishi; sabab degani emas | sabab | 64 |
-| cover letter | motivatsion xat | ish so'rab yoziladigan xat: nega aynan men | ilova xat | 107 |
-| covering letter | ilova xat | hujjat bilan birga topshiriladigan qisqa izoh xat | motivatsion xat | 117 |
+| cover letter (britancha varianti: covering letter) | murojaat xati | ish so'rab yoziladigan xat: nega aynan men | motivatsion xat, ilova xat | 107 |
 | critical review | tanqidiy sharh | asarning mazmuni, kuchli va kuchsiz joyini dalil bilan baholash | retsenziya | 22 |
 | disclosure | ochiq aytish | sun'iy intellekt yordami yoki manfaatni yashirmasdan bildirish | iqror bo'lish | 39 |
 | ellipsis | so'zni tushirish | ma'no aniq bo'lganda takror so'zni aytmaslik: Fancy a coffee? | qisqartma | 5 |
@@ -120,9 +120,9 @@ Dasturning yagona atamalar ro'yxati. Darsda atama birinchi marta inglizcha yozil
 | imply | infer | so'zlovchi imply qiladi (shama), eshituvchi infer qiladi (xulosa chiqaradi) |
 | correlation | causation | birga o'zgarish hali biri ikkinchisiga sabab degani emas |
 | coherence | cohesion | coherence — fikrlar mantig'i, cohesion — gaplarni ulaydigan so'z va shakl |
-| inversion | fronting | inversiyada yordamchi fe'l egadan oldin keladi, frontingda faqat gap bo'lagi oldinga chiqadi |
+| inversion | fronting | inversiyada yordamchi fe'l egadan oldin keladi: Rarely do we see …; frontingda gap bo'lagi oldinga chiqadi, yordamchi fe'l qo'shilmaydi; sifat oldinga chiqsa, ega ko'pincha be dan keyin turadi: Particularly relevant is my experience … |
 | abstract | executive summary | annotatsiya tadqiqot mazmunini aytadi, qisqa xulosa rahbarga nima qilish kerakligini aytadi |
-| cover letter | covering letter | birinchisi ish so'raydi, ikkinchisi ilova qilingan hujjatni tushuntiradi |
+| cover letter | accompanying letter | birinchisi ish so'raydi, ikkinchisi ilova qilingan hujjatni tushuntiradi |
 | economic | economical | economic growth — iqtisodiy o'sish, an economical car — tejamkor mashina |
 | disinterested | uninterested | disinterested — xolis, shaxsiy manfaati yo'q; uninterested — qiziqmaydigan |
 | historic | historical | historic — tarixda qoladigan muhim voqea, historical — o'tmishga oid |

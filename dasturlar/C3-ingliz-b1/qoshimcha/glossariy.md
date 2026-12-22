@@ -1,7 +1,7 @@
 ---
 dastur: C3-ingliz-b1
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -20,7 +20,7 @@ Bu yerda grammatik atamalar, «Yo'lak» ish so'zlari va kurs hujjatlaridagi atam
 | agenda | kun tartibi | yig'ilishda ko'riladigan masalalar ro'yxati | povestka | 25 |
 | application pack | ariza to'plami | rezyume, murojaat xati va chiqish rejasi — yakuniy loyiha | hujjatlar paketi | 115 |
 | article | artikl | a, an, the — otdan oldin turadi; ba'zan umuman qo'yilmaydi | — | 90 |
-| budget | byudjet | loyiha uchun rejalangan xarajatlar hisobi | smeta | 95 |
+| budget | budjet | loyiha uchun rejalangan xarajatlar hisobi | smeta, byudjet | 95 |
 | candidate | nomzod | ishga ariza bergan odam | da'vogar | 107 |
 | compensation | zararni qoplash | xato tufayli ko'rilgan zarar uchun beriladigan pul yoki xizmat | — | 60 |
 | complaint | shikoyat | mijozning xizmatdan noroziligi haqidagi murojaati | — | 61 |
@@ -42,9 +42,9 @@ Bu yerda grammatik atamalar, «Yo'lak» ish so'zlari va kurs hujjatlaridagi atam
 | job advert | ish e'loni | vakansiyaning vazifa, talab va shartlari yozilgan e'lon | — | 107 |
 | job offer | ish taklifi | tanlangan nomzodga yuboriladigan shartlar xati | offer | 114 |
 | linking word | bog'lovchi so'z | gaplarni bog'laydi: although, however, because of, so that | konnektor | 46 |
-| listener's sheet | tinglovchi varag'i | chiqish paytida asosiy fikr va savol yoziladigan varaq | — | 119 |
+| listener's sheet | tinglovchi varag'i | chiqish paytida asosiy fikr va savol yoziladigan varaq | — | 12 |
 | lost property office | topilmalar bo'limi | unutilgan buyumlar saqlanadigan joy | — | 62 |
-| marking criteria | baholash mezoni | ish nimaga qarab baholanishini ko'rsatadigan jadval | kriteriy | 12 |
+| marking criteria | baholash mezoni | ish nimaga qarab baholanishini ko'rsatadigan jadval | kriteriy | 5 |
 | modal verb | modal fe'l | must, can, should: ruxsat, majburiyat yoki taxminni bildiradi | — | 15 |
 | night shift | tungi smena | 22:00–08:00 oralig'idagi ish; o'quv misolida — Night Desk | — | 45 |
 | object question | to'ldiruvchini so'raydigan savol | Who did you call? — yordamchi fe'l kerak | — | 3 |
@@ -60,7 +60,7 @@ Bu yerda grammatik atamalar, «Yo'lak» ish so'zlari va kurs hujjatlaridagi atam
 | prediction | bashorat | kelajak haqidagi fikr yoki belgiga tayangan xulosa | prognoz | 85 |
 | present perfect | present perfect | have va fe'lning uchinchi shakli: o'tmish bilan hozir bog'langan ish | hozirgi tugallangan zamon | 21 |
 | present perfect continuous | present perfect continuous | have been va -ing: oldin boshlanib, hozir ham davom etayotgan ish | — | 43 |
-| proposal | loyiha taklifi | muammo, reja va xarajat yozilgan hujjat | — | 96 |
+| proposal | loyiha taklifi | muammo, reja va xarajat yozilgan hujjat | — | 95 |
 | quality controller | sifat nazoratchisi | javoblar to'g'ri va muloyimligini tekshiradigan xodim | — | 3 |
 | quantifier | miqdor so'zi | plenty of, hardly any: narsa qanchaligini aytadi | — | 89 |
 | question tag | question tag | gap oxiridagi qisqa savol: isn't it?, do you? | — | 80 |

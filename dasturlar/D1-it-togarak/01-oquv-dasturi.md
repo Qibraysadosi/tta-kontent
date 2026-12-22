@@ -3,7 +3,7 @@ dastur: D1-it-togarak
 tur: oquv-dasturi
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -23,7 +23,7 @@ Hajmi — 144 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 ### 1.1. Dastur kimga mo'ljallangan
 
-Dastur maktabda o'qiydigan 15–18 yoshli o'quvchilar uchun tuzilgan. Dasturlash tajribasi talab qilinmaydi: birinchi mashg'ulot tayyor uch qatorli dasturni ishga tushirishdan boshlanadi. To'garakda qatnashish ixtiyoriy.
+Dastur maktabda o'qiydigan 15–18 yoshli o'quvchilar uchun tuzilgan. Dasturlash tajribasi talab qilinmaydi: birinchi mashg'ulotda, xavfsizlik yo'l-yo'rig'idan keyin, tinglovchi tayyor uch qatorli dasturni ishga tushiradi. To'garakda qatnashish ixtiyoriy.
 
 To'garak kasb malakasi bermaydi. U tinglovchini raqamli muhitda xavfsiz ishlashga, kichik dastur va sahifa yaratishga, jamoada ishlashga o'rgatadi va kasb tanlashga yordam beradi. Uyda kompyuter bo'lishi shart emas: uy vazifasi 20–30 daqiqalik, daftar, telefon yoki oila bilan suhbat orqali bajariladi.
 
@@ -44,18 +44,21 @@ To'garak kasb malakasi bermaydi. U tinglovchini raqamli muhitda xavfsiz ishlashg
 
 1. O'zbekiston Respublikasining 2020-yil 23-sentabrdagi O'RQ-637-son «Ta'lim to'g'risida»gi Qonuni, 14-modda (qo'shimcha ta'lim) va 35-modda (o'quv rejasining tarkibi) — https://lex.uz/uz/docs/-5013007
 2. Vazirlar Mahkamasining 2025-yil 14-iyundagi 365-son qarori, 1-ilova: o'quvchilarni to'garaklarga jalb qilish tartibi, yosh, muddat va yakuniy hujjat — https://lex.uz/uz/docs/-7574489
-3. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: qo'shimcha ta'lim sharoitlari — https://lex.uz/uz/docs/-5877863
-4. Ta'lim tashkilotlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalariga qo'yiladigan sanitariya-gigiyena talablari, 0063-24-son SanQvaN, 2024-yil 19-yanvar — https://lex.uz/uz/docs/-6787542
-5. Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2446, 2013-yil 1-aprel — https://lex.uz/uz/docs/-2151165
-6. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 21-modda: voyaga yetmagan bola uchun ota-ona roziligi — https://lex.uz/uz/docs/-4396419
-7. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 27- va 44-moddalar — https://lex.uz/uz/docs/-7219502
-8. O'zbekiston Respublikasining 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-3333797
+3. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: qo'shimcha ta'lim sharoitlari, dasturning davlat talabiga mosligi («a») — https://lex.uz/uz/docs/-5877863
+4. Vazirlar Mahkamasining 2024-yil 27-martdagi 157-son qarori, 1-ilova, 21-band: qo'shimcha ta'limning davlat talabi nimaga qaratilishi — https://lex.uz/uz/docs/-6854214
+5. Ta'lim tashkilotlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalariga qo'yiladigan sanitariya-gigiyena talablari, 0063-24-son SanQvaN, 2024-yil 19-yanvar — https://lex.uz/uz/docs/-6787542
+6. Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2446, 2013-yil 1-aprel — https://lex.uz/uz/docs/-2151165
+7. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 21-modda: voyaga yetmagan bola uchun ota-ona roziligi — https://lex.uz/uz/docs/-4396419
+8. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 11-, 27- va 44-moddalar — https://lex.uz/uz/docs/-7219502
+9. O'zbekiston Respublikasining 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-3333797
+10. O'zbekiston Respublikasi Prezidentining 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band: bolalar uchun 1246 ishonch telefoni — https://lex.uz/uz/docs/-8537977
+11. O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni, 3-modda: o'qituvchi ma'lumotiga talab — https://lex.uz/uz/docs/-6786401
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
-Dastur 72 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni 80 daqiqa. Birinchi akademik soatdan keyin 15 daqiqalik tanaffus bo'ladi, u dars hisobiga kirmaydi. Nazariy qism 42 soat (29 foiz), amaliy qism 102 soat (71 foiz). Guruhda 10–15 kishi o'qiydi, har kishiga bitta kompyuter beriladi.
+Dastur 72 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni 80 daqiqa. Birinchi akademik soatdan keyin 15 daqiqalik tanaffus bo'ladi, u dars hisobiga kirmaydi: jadvalda 40 + 15 + 40 = 95 daqiqa turadi. Nazariy qism 42 soat (29 foiz), amaliy qism 102 soat (71 foiz). Guruhda 10–15 kishi o'qiydi, har kishiga bitta kompyuter beriladi.
 
-Sanitariya talabiga ko'ra 10–11-sinf o'quvchisi bir mashg'ulotda kompyuterda uzluksiz 20, jami 35 daqiqagacha ishlaydi, 9-sinf o'quvchisi — 15 va 30 daqiqagacha. Qolgan vaqt qog'ozda rejalash, kodni juftlikda o'qish, sinash, muhokama va taqdimotga beriladi.
+Sanitariya talabiga ko'ra 10–11-sinf o'quvchisi bir darsda kompyuterda uzluksiz 20, jami 35 daqiqagacha ishlaydi, 9-sinf o'quvchisi — 15 va 30 daqiqagacha. To'garakda haftasiga jami 2 soatgacha, shundan bevosita kompyuterda 1 soatgacha ishlanadi (0063-24-son SanQvaN, 61-, 62- va 68-bandlar). Shuning uchun har mashg'ulotda kompyuter vaqti 30 daqiqadan oshmaydi: haftasiga 2 × 30 = 60 daqiqa. Qolgan vaqt qog'ozda rejalash, kodni juftlikda o'qish, sinash, muhokama va taqdimotga beriladi.
 
 Mashg'ulotlarda juftlikda ish, vaziyat tahlili, rolli o'yin va kichik loyiha qo'llanadi. Dastur bitta umumiy misol — maktab kutubxonasi uchun raqamli yordamchi — atrofida qurilgan: har oy oxirida uning bir bo'lagi tayyor bo'ladi va ota-onaga ko'rsatiladi. Hamma dastur bepul va internetsiz ishlaydi, tinglovchi hech qaysi xizmatda akkaunt ochmaydi.
 
@@ -69,7 +72,7 @@ To'garakni muvaffaqiyatli tugatgan tinglovchiga sertifikat beriladi (365-son qar
 
 ### 1.6. Bola xavfsizligi
 
-Birinchi mashg'ulotgacha ota-ona bilan shartnoma tuziladi va uning yozma roziligi olinadi. Bolaning surati, ismi, ovozi va telefoni hech qayerda e'lon qilinmaydi. O'qituvchi o'quvchi bilan faqat guruhda yoki ota-ona ishtirokida yozishadi. Birinchi mashg'ulotda xavfsizlik yo'l-yo'rig'i o'tkaziladi, 12 kishidan katta guruh ikkiga bo'linadi. Zo'ravonlik yoki ta'qib (bulling) holati aniqlansa, markaz vakolatli organga va ichki ishlar organiga darhol xabar beradi.
+Birinchi mashg'ulotgacha ota-ona bilan shartnoma tuziladi va uning yozma roziligi olinadi; 18 yoshga to'lgan o'quvchi rozilikni o'zi beradi. Bolaning surati, ismi, ovozi va telefoni hech qayerda e'lon qilinmaydi. O'qituvchi o'quvchi bilan faqat guruhda yoki ota-ona ishtirokida yozishadi. Birinchi mashg'ulotda xavfsizlik yo'l-yo'rig'i o'tkaziladi, 12 kishidan katta guruh ikkiga bo'linadi. Zo'ravonlik yoki ta'qib (bulling) holati aniqlansa, markaz Ijtimoiy himoya milliy agentligiga va ichki ishlar organiga darhol xabar beradi (O'RQ-996-son Qonun, 11- va 27-moddalar). Markazda bolalarga nisbatan zo'ravonlikning oldini olish uchun mas'ul shaxs tayinlanadi (44-modda). Bolalar uchun ishonch telefoni — 1246, tunu kun ishlaydi (PQ-375-son qaror, 7-band): raqam 10- va 57-mashg'ulotlarda aytiladi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -131,7 +134,7 @@ Birinchi mashg'ulotgacha ota-ona bilan shartnoma tuziladi va uning yozma rozilig
 | Davomiyligi | 36 o'quv haftasi, haftasiga 2 mashg'ulot, 4 akademik soat |
 | Amaliyot | 102 soat, kompyuter xonasida, har mashg'ulot ichida |
 | Attestatsiya | 1–5-modullar oxirida oraliq nazorat (12-, 24-, 36-, 48- va 60-mashg'ulotlar), 71-mashg'ulotda yakuniy test va tezkor amaliy sinov, 72-mashg'ulotda yakuniy imtihon |
-| Ta'til | maktab ta'tili va bayram kunlariga moslanadi; ta'til bilan birga muddat 9 oydan oshmaydi |
+| Ta'til | 36 o'quv haftasi va ko'pi bilan 3 hafta ta'til, bayramlar bilan jami 39 hafta: 9 oydan oshmaydi. Maktab ta'tili bundan uzun bo'lsa, mashg'ulotlar ta'tilda ham davom etadi. Qoldirilgan darsni haftaning uchinchi mashg'uloti bilan to'ldirib bo'lmaydi: haftasiga ko'pi bilan 2 ta (0063-24-son SanQvaN, 66-band) |
 
 Modullar haftalar bo'yicha:
 
@@ -154,7 +157,7 @@ Modullar haftalar bo'yicha:
 
 **1.3. O'zgaruvchi, savol va hisob** (4 soat, 5–6-mashg'ulotlar). O'zgaruvchi — nomlangan qiymat. Foydalanuvchidan javob so'rash, matn va son farqi, matnni songa aylantirish. To'rt amal, butun bo'lish va qoldiq. Tinglovchi ikki savolli tanishuv dasturini va kitobni kunlarga bo'ladigan hisob dasturini yozadi, natijani daftarda tekshiradi.
 
-**1.4. Parol, shaxsiy ma'lumot va yordam so'rash** (4 soat, 7- va 10-mashg'ulotlar). Parol iborasi, uning uzunligi nega muhim ekani, ikki bosqichli himoya. Shaxsiy ma'lumot nima va u kimga aytilmaydi. Firibgar xabar belgilari. Internetdagi ta'qib (bulling): javob qaytarmaslik, dalilni saqlash, ishonchli kattaga aytish. Tinglovchi sakkiz vaziyat bo'yicha qaror qabul qiladi. Hamma mashq o'ylab topilgan namunada o'tadi.
+**1.4. Parol, shaxsiy ma'lumot va yordam so'rash** (4 soat, 7- va 10-mashg'ulotlar). Parol iborasi, uning uzunligi nega muhim ekani, ikki bosqichli himoya. Shaxsiy ma'lumot nima va u kimga aytilmaydi. Firibgar xabar belgilari. Internetdagi ta'qib (bulling): javob qaytarmaslik, dalilni saqlash, ishonchli kattaga aytish yoki 1246 ishonch telefoniga qo'ng'iroq qilish. Tinglovchi sakkiz vaziyat bo'yicha qaror qabul qiladi. Hamma mashq o'ylab topilgan namunada o'tadi.
 
 **1.5. «O'qish rejasi» dasturi** (2 soat, 8-mashg'ulot). Birinchi oyning yakuniy ishi. Tinglovchi kitob nomi, beti va kunlik betni so'raydigan, necha kunda tugashini va har kuni necha daqiqa ketishini chiqaradigan dastur yasaydi. Son yuqoriga yaxlitlanadi, natija gap ichida chiqariladi. Dastur uch xil kitobda sinaladi va ota-onaga ko'rsatiladi.
 
@@ -190,7 +193,7 @@ Oraliq nazorat 24-mashg'ulotda: 10 savol va amaliy topshiriq, jami 55 daqiqa.
 
 **3.2. CSS: bezak va joylashuv** (4 soat, 28–29-mashg'ulotlar). Alohida uslub fayli, tanlagich va xossa. Rang, shrift, qator oralig'i. Ichki va tashqi oraliq, chegara. Kartochkalarni yonma-yon joylash. Tinglovchi hamma sahifaga bitta uslubni ulaydi va hafta tavsiyalarini kartochkalarda ko'rsatadi.
 
-**3.3. Hamma uchun qulay sahifa** (2 soat, 30-mashg'ulot). Tor ekranga moslash. Rang farqi, yozuv kattaligi, klaviatura bilan yurish, rasm izohi: sahifadan hamma foydalana olishi kerak. Tinglovchi sahifasini uch sinovdan o'tkazadi va topilgan kamchilikni tuzatadi.
+**3.3. Hamma uchun qulay sahifa** (2 soat, 30-mashg'ulot). Tor ekranga moslash. Rang farqi, yozuv kattaligi, klaviatura bilan yurish, rasm izohi: sahifadan hamma foydalana olishi kerak. Tinglovchi sahifasini uch sinovdan — telefon kengligi, klaviatura, 200 foizga kattalashtirish — o'tkazadi va topilgan kamchilikni tuzatadi.
 
 **3.4. Katalog sahifasi va saytni yig'ish** (4 soat, 31–32-mashg'ulotlar). Python dasturi jadvaldagi ma'lumotdan tayyor sahifa yaratadi: ma'lumot o'zgarsa, sahifa qayta chiqariladi. To'rtinchi oyning yakuniy ishi: uch sahifali kutubxona sayti. Havolalarni tekshirish. Tinglovchi saytini bir daqiqada ko'rsatib beradi.
 
@@ -234,19 +237,19 @@ Oraliq nazorat 60-mashg'ulotda: 10 savol va amaliy topshiriq, jami 55 daqiqa.
 
 ### 6-modul. Jamoaviy loyiha, kasb tanlash va taqdimot (24 soat)
 
-**6.1. Jamoa, muammo va talablar** (4 soat, 61–62-mashg'ulotlar). Uch kishilik jamoa: dasturchi, dizayner, sinovchi; rollar almashib turadi. Muammoni «kimga, nima, nega» shaklida yozish. Foydalanuvchi bilan suhbat, talablarni muhimligi bo'yicha tartiblash. Jamoa maktab yoki mahalladagi bitta foydali ishni tanlaydi.
+**6.1. Jamoa, muammo va talablar** (4 soat, 61–62-mashg'ulotlar). Uch kishilik jamoa: dasturchi, dizayner, sinovchi; rollar almashib turadi. Guruh uchga bo'linmasa, bir yoki ikki jamoa ikki kishilik bo'ladi va sinovchi ishini bo'lishib bajaradi. Muammoni «kimga, nima, nega» shaklida yozish. Foydalanuvchi bilan suhbat, talablarni muhimligi bo'yicha tartiblash. Jamoa maktab yoki mahalladagi bitta foydali ishni tanlaydi.
 
-**6.2. Reja, maket va birinchi nusxa** (4 soat, 63–64-mashg'ulotlar). Ishni kichik vazifalarga bo'lish, egasi va tartibini belgilash. Qog'oz maket va uni sinash. Sakkizinchi oyning yakuniy ishi: bitta asosiy ishni bajaradigan birinchi nusxa. Jamoa oldingi modullardagi fayllardan foydalanadi.
+**6.2. Reja, maket va birinchi nusxa** (4 soat, 63–64-mashg'ulotlar). Ishni kichik vazifalarga bo'lish, egasi va tartibini belgilash. Qog'oz maket va uni sinash. Sakkizinchi oyning yakuniy ishi: bitta asosiy ishni bajaradigan birinchi nusxa. Ish rollar bo'yicha bo'linadi: dasturchi asosiy ishni yig'adi, sinovchi kamida 10 qatorli ma'lumot jadvalini to'ldiradi, dizayner diagramma va plakat qoralamasini tayyorlaydi. Jamoa oldingi modullardagi fayllardan foydalanadi.
 
-**6.3. IT kasblari va shaxsiy yo'l xaritasi** (4 soat, 65–66-mashg'ulotlar). Oltita IT kasbi: ishi, ko'nikmasi, malaka darajasi va o'qish yo'li. To'garak kasb malakasi bermasligi ochiq aytiladi. Portfolio: uch ish va har biriga izoh. Tinglovchi olti oylik shaxsiy rejasini tuzadi va ota-onasi bilan ko'rib chiqadi.
+**6.3. IT kasblari va shaxsiy yo'l xaritasi** (4 soat, 65–66-mashg'ulotlar). Oltita IT kasbi: ishi, ko'nikmasi, malaka darajasi va o'qish yo'li. To'garak kasb malakasi bermasligi ochiq aytiladi. Portfolio: uch ish va har biriga izoh. Tinglovchi olti oylik yo'l xaritasini tuzadi, unda tanlagan kasbi va sababini yozadi, ota-onasi bilan ko'rib chiqadi va himoyadan oldin topshiradi.
 
-**6.4. Sinash va ikkinchi nusxa** (4 soat, 67–68-mashg'ulotlar). Mahsulotni boshqa jamoada sinash: uch vazifa, jim kuzatuv, yozib borish. Kamchiliklarni muhimligi va vaqti bo'yicha tanlash. Eng muhim uchtasini tuzatish va qayta tekshirish. Jamoa ikkinchi nusxani va o'zgarishlar ro'yxatini tayyorlaydi.
+**6.4. Sinash va ikkinchi nusxa** (4 soat, 67–68-mashg'ulotlar). Mahsulotni boshqa jamoada sinash: uch vazifa, jim kuzatuv, yozib borish. Kamchiliklarni muhimligi va vaqti bo'yicha tanlash. Eng muhim uchtasini tuzatish va qayta tekshirish. Jamoa ikkinchi nusxani, o'zgarishlar ro'yxatini, sun'iy intellekt ishtiroki varag'ini va chop etishga tayyor diagrammali plakatni topshiradi.
 
 **6.5. Taqdimot va sinov himoyasi** (4 soat, 69–70-mashg'ulotlar). Olti daqiqalik taqdimot: muammo, yechim, jonli ko'rsatish, sinov natijasi, keyingi qadam. Internet yoki kompyuter ishlamay qolgan holat uchun zaxira reja. Sinov himoyasi, mezon varag'i bo'yicha o'zaro baholash. Har a'zoning o'z qismi bo'ladi.
 
 **6.6. Yakuniy test va tezkor amaliy sinov** (2 soat, 71-mashg'ulot). Hamma modul bo'yicha 40 savollik test, qog'ozda, 35 daqiqa. Tezkor sinov, kompyuterda, 20 daqiqa: shartli kichik Python dasturi va HTML bo'limi. Natija e'lon qilinadi, ko'p uchragan xatolar tahlil qilinadi.
 
-**6.7. Yakuniy imtihon: jamoaviy loyiha himoyasi** (2 soat, 72-mashg'ulot). Beshta jamoa, har biriga 12 daqiqa: 6 daqiqa taqdimot, 4 daqiqa savol-javob, 2 daqiqa baholash va almashish. Komissiya mahsulot ishlashi, ma'lumot va plakat, sinov natijasi, jamoa ishi va nutqni baholaydi. Har tinglovchi o'z hissasi bo'yicha alohida ball oladi, savollardan biri tanlagan IT kasbi haqida bo'ladi.
+**6.7. Yakuniy imtihon: jamoaviy loyiha himoyasi** (2 soat, 72-mashg'ulot). Beshta jamoa, har biriga 12 daqiqa: 6 daqiqa taqdimot, 4 daqiqa savol-javob, 2 daqiqa baholash va almashish. Komissiya mahsulot ishlashi, ma'lumot va plakat, sinov natijasi, jamoa ishi va nutqni baholaydi. Har tinglovchi o'z qismi, javobi va hissasi uchun alohida ball oladi, kasb tanlovi yo'l xaritasi bo'yicha baholanadi.
 
 Yakuniy nazorat 71-mashg'ulotda (test va tezkor amaliy sinov) va 72-mashg'ulotda (jamoaviy loyiha himoyasi).
 
@@ -267,13 +270,13 @@ Yakuniy nazorat 71-mashg'ulotda (test va tezkor amaliy sinov) va 72-mashg'ulotda
 | N11 | ma'lumotni jadvalga yig'adi, saralaydi va diagramma bilan ko'rsatadi | amaliy topshiriq, loyiha | 48-mashg'ulot (4-oraliq nazorat), 72-mashg'ulot (yakuniy imtihon) |
 | N12 | sun'iy intellekt namunadan qanday o'rganishini ko'rsatadi, javobini tekshiradi va undan foydalanganini ochiq yozadi | amaliy topshiriq, test | 60-mashg'ulot (5-oraliq nazorat), 71-mashg'ulot (yakuniy test va tezkor amaliy sinov) |
 | N13 | jamoada o'z rolini bajaradi, mahsulotni foydalanuvchida sinaydi va izohga qarab yaxshilaydi | loyiha, kuzatuv varag'i | 72-mashg'ulot (yakuniy imtihon) |
-| N14 | loyihadagi o'z qismini taqdim etadi va o'ziga mos IT kasbini asoslab tanlaydi | loyiha himoyasi | 72-mashg'ulot (yakuniy imtihon) |
+| N14 | loyihadagi o'z qismini taqdim etadi va o'ziga mos IT kasbini asoslab tanlaydi | loyiha himoyasi, yozma yo'l xaritasi | 72-mashg'ulot (yakuniy imtihon) |
 
 ## 5. Moddiy-texnik ta'minot
 
 | Nomi | Talab | 15 kishilik guruhga |
 |---|---|---|
-| O'quv xonasi | tabiiy yorug'lik chapdan, derazada parda, 400 lyuks yoritilganlik, shamollatish; har ish joyiga kamida 4–6 m² | 1 xona, 16 ish joyi |
+| O'quv xonasi | tabiiy yorug'lik chapdan, derazada parda, 400 lyuks yoritilganlik, shamollatish; har ish joyiga kamida 4–6 m², jami kamida 64 m² | 1 xona, 16 ish joyi |
 | Doska | marker bilan yoziladigan | 1 dona |
 | Kompyuter | Windows 11, monitor diagonali kamida 39,6 sm, klaviatura, sichqoncha | 16 dona, bittasi o'qituvchiga |
 | Stol va stul | bir kishilik stol, stul balandligi sozlanadi; ekran ko'zdan 60–70 sm masofada | 16 to'plam |
@@ -281,8 +284,9 @@ Yakuniy nazorat 71-mashg'ulotda (test va tezkor amaliy sinov) va 72-mashg'ulotda
 | Videoyozuv qurilmasi | darsni ovozi bilan yozadi, yozuv kamida bir oy saqlanadi | 1 dona |
 | Printer | rangli yoki oq-qora, A4 | 1 dona |
 | Fleshka | kamida 8 GB, raqamlangan | 15 dona |
+| USB-kabel | telefonni kompyuterga ulash uchun, 39-mashg'ulotda uyda olingan suratni ko'chirishga | 3 dona |
 | Veb-kamera | faqat 52-mashg'ulotda, o'qituvchi kompyuterida, chizilgan belgilar uchun | 1 dona |
-| Internet | kabel orqali; sinfda Wi-Fi nuqtasi qo'yilmaydi | 1 ulanish |
+| Internet | markaz binosida faol Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (0063-24-son SanQvaN, 36-band) | 1 ulanish |
 | Tok uzgichi va o't o'chirgich | uzgich o'qituvchi qo'li yetadigan joyda, o't o'chirgich muddati o'tmagan | 1 tadan |
 | Birinchi yordam qutisi | to'ldirilgan | 1 dona |
 | Python muhiti | Thonny 5.0.1, bepul | 16 ish joyi |

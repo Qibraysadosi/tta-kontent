@@ -3,7 +3,7 @@ dastur: C4-ingliz-b2
 tur: oquv-dasturi
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -53,11 +53,11 @@ Daraja tavsiflari Yevropa Kengashining CEFR ramkasiga, grammatika va leksika taq
 
 Dastur 240 akademik soat: 120 mashg'ulot, har biri 2 akademik soat (80 daqiqa). Kurs 40 hafta davom etadi, haftasiga 3 mashg'ulot. 72-mashg'ulot, ya'ni 24-hafta oxiri — mustaqil yakunlanadigan bosqich: shu yerda o'qishni tugatgan tinglovchi beshta tayyor ish va nazorat natijasiga ega bo'ladi. Guruh — 10–12 kishi. Nazariy qism 72 soat (30 foiz), amaliy qism 168 soat (70 foiz).
 
-Har mashg'ulotda to'rt ko'nikma bor: tinglash, o'qish, gapirish, yozish; ulardan bittasi asosiy bo'ladi. Grammatika va leksika vaziyat ichida o'rgatiladi. Juftlik va guruhda ish, rolli suhbat, ma'lumot almashish, muzokara, kichik bahs va loyiha usullari qo'llanadi. Uy vazifasi 30–40 daqiqa, hajmi taxminan 70 soat: u kursning bir qismi.
+Har mashg'ulotda to'rt ko'nikma bor: tinglash, o'qish, gapirish, yozish; ulardan bittasi asosiy bo'ladi. Grammatika va leksika vaziyat ichida o'rgatiladi. Juftlik va guruhda ish, rolli suhbat, ma'lumot almashish, muzokara, kichik bahs va loyiha usullari qo'llanadi. Uy vazifasi 30–40 daqiqa, hajmi taxminan 70 soat: u kursning bir qismi. 140–190 so'zlik yozma ish mashg'ulotda boshlanadi va uyda tugatiladi; yozma portfolio ishining to'liq qoralamasi mashg'ulotda, toza nusxasi uyda yoziladi.
 
 ### 1.5. Baholash va yakuniy hujjat
 
-Joriy baholash har mashg'ulotda o'tadi: mashq va erkin nutq darsda kuzatiladi, 10 savollik test uyda, o'zini tekshirish uchun yechiladi. Bo'lim testlari 14-, 28-, 42-, 56-, 88- va 104-mashg'ulotlarda, 24-hafta nazorati 72-mashg'ulotda o'tkaziladi: beshta qism, har biri 20 ball. Sakkizta portfolio ishi 12-, 24-, 36-, 48-, 60-, 84-, 96- va 108-mashg'ulotlarda tugaydi. Yakuniy imtihon — 118-, 119- va 120-mashg'ulotlarda.
+Joriy baholash har mashg'ulotda o'tadi: mashq va erkin nutq darsda kuzatiladi, 10 savollik test uyda, o'zini tekshirish uchun yechiladi. Bo'lim testlari 14-, 28-, 42-, 56-, 88- va 104-mashg'ulotlarda, 24-hafta nazorati 72-mashg'ulotda o'tkaziladi: beshta qism, har biri 20 ball. Shu kuni tinglovchi tinglash, o'qish va grammatika javoblarini kalit bilan solishtiradi, yozish va gapirish bahosi keyingi mashg'ulotda aytiladi. Sakkizta portfolio ishi 12-, 24-, 36-, 48-, 60-, 84-, 96- va 108-mashg'ulotlarda tugaydi. Yakuniy imtihon — 118-, 119- va 120-mashg'ulotlarda.
 
 Yakuniy ball shunday yig'iladi: bo'lim testlari va 24-hafta nazorati — 30 foiz, portfolio — 20 foiz, yakuniy imtihon — 50 foiz. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. O'qishni 24-haftada tugatgan tinglovchi 72-mashg'ulotdagi nazoratda kamida 71 ball olsa, hujjat unga ham beriladi. Yakuniy imtihonga soatning kamida yarmiga, ya'ni 120 soatga qatnashgan tinglovchi qo'yiladi (markaz qoidasi).
 
@@ -65,7 +65,7 @@ Kursni tugatgan tinglovchiga qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma 
 
 ### 1.6. Moslashtirish
 
-Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'g'risida»gi Qonun, 34-modda). Talab hammaga bir xil, bajarish yo'li qulayiga moslanadi. Birinchi mashg'ulotda «Sizga qanday ishlash qulay?» degan savol beriladi, tashxis so'ralmaydi. Yozma ishni klaviaturada yoki ovoz bilan kiritish mumkin, sichqoncha o'rniga klaviatura ishlatiladi, kartochkalar taglikda turadi. Stollar orasida aravacha o'tadigan yo'l qoldiriladi, juftliklar joyida tuziladi. 5 daqiqalik tanaffus mashg'ulot vaqtining ichida beriladi. Yozma nazoratda kerak bo'lsa, 20 daqiqagacha qo'shimcha vaqt ajratiladi, himoyada tinglovchi o'tirib gapirishi mumkin.
+Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'g'risida»gi Qonun, 34-modda). Talab hammaga bir xil, bajarish yo'li qulayiga moslanadi. Birinchi mashg'ulotda «Sizga qanday ishlash qulay?» degan savol beriladi, tashxis so'ralmaydi. Yozma ishni klaviaturada yoki ovoz bilan kiritish mumkin, sichqoncha o'rniga klaviatura ishlatiladi, kartochkalar taglikda turadi. Bir qo'l bilan ishlaydigan tinglovchi uchun kompyuterda yopishqoq tugmalar va ekran klaviaturasi oldindan yoqib qo'yiladi. Ovoz bilan kiritishga internet kerak: aloqa uzilsa, ish qog'ozda yoki og'zaki bajariladi. Yozma ishni ikki bo'lakda bajarish mumkin. Stollar orasida aravacha o'tadigan yo'l qoldiriladi, juftliklar joyida tuziladi. 5 daqiqalik tanaffus mashg'ulot vaqtining ichida beriladi. Yozma nazoratda kerak bo'lsa, 20 daqiqagacha qo'shimcha vaqt ajratiladi, himoyada tinglovchi o'tirib gapirishi mumkin.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -121,7 +121,7 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 | 6.6 | Mazmunni yetkazish, o'quv rejasi va tajriba natijasi (85–87-mashg'ulotlar) | 6 | 1 | 5 |
 | 6.7 | 6-bo'lim testi (88-mashg'ulot) | 2 | 0 | 2 |
 | 7 | **7-modul. Biznes, pul va mas'uliyat** | 32 | 9 | 23 |
-| 7.1 | Byudjet, tejash va ortiqcha xarajat (89–91-mashg'ulotlar) | 6 | 2 | 4 |
+| 7.1 | Budjet, tejash va ortiqcha xarajat (89–91-mashg'ulotlar) | 6 | 2 | 4 |
 | 7.2 | Yetkazib beruvchi tanlash (92-mashg'ulot) | 2 | 1 | 1 |
 | 7.3 | Yig'ilish va bayonnoma (93–94-mashg'ulotlar) | 4 | 2 | 2 |
 | 7.4 | Tasdiqlanmagan xabar va ish hisoboti (95–96-mashg'ulotlar) | 4 | 1 | 3 |
@@ -170,7 +170,7 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 ### 2-modul. Raqamlar, o'zgarish va tushuntirish (28 soat)
 
-**2.1. Raqamlarni o'qish, solishtirish va tasvirlash** (6 soat, 15–17-mashg'ulotlar). Qiyoslashning aniq shakllari: slightly fewer, far more, twice as many … as. Ulush, taqsimot va o'zgarish so'zlari, foiz bilan foiz punkti farqi. Tinglovchi yarim yillik ko'rsatkichlarni o'qiydi, sherigida yo'q raqamlarni so'rab oladi, og'zaki tavsif bo'yicha grafik chizadi va o'zgarishni fe'l hamda ot bilan aytadi.
+**2.1. Raqamlarni o'qish, solishtirish va tasvirlash** (6 soat, 15–17-mashg'ulotlar). Qiyoslashning aniq shakllari: slightly fewer, far more, twice as many … as. Ulush, taqsimot va o'zgarish so'zlari, foiz bilan foiz punkti farqi. Tinglovchi yarim yillik ko'rsatkichlarni o'qiydi, o'zida yo'q raqamlarni sherigidan so'rab oladi, og'zaki tavsif bo'yicha grafik chizadi va o'zgarishni fe'l hamda ot bilan aytadi.
 
 **2.2. Ish holati haqida xabar berish** (4 soat, 18–19-mashg'ulotlar). Present perfect simple va continuous farqi: nima tugagan, nima davom etyapti. Jamoaning holat yozuvlari o'qiladi. Tinglovchi band hamkorga bir qarashda tushunarli xat yozadi: asosiy yangilik, ikki raqam, bitta muammo va keyingi qadam.
 
@@ -202,7 +202,7 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 ### 4-modul. Masofaviy ish va frilans (28 soat)
 
-**4.1. Topshiriq, muddat va ish bosqichlari** (6 soat, 43–45-mashg'ulotlar). Be about to, be due to va future perfect. Texnik topshiriqdan ish hajmi, natija va muddat ajratiladi, buyurtmachiga savollar tayyorlanadi. Tinglovchi loyihani uch bosqichga bo'ladi, qaysi kungacha nima tugagan bo'lishini aytadi va rejani jamoaga ikki daqiqada taqdim etadi.
+**4.1. Topshiriq, muddat va ish bosqichlari** (6 soat, 43–45-mashg'ulotlar). Be about to, be due to va future perfect. Texnik topshiriqdan ish hajmi, natija va muddat ajratiladi, mijozga savollar tayyorlanadi. Tinglovchi loyihani uch bosqichga bo'ladi, qaysi kungacha nima tugagan bo'lishini aytadi va rejani jamoaga ikki daqiqada taqdim etadi.
 
 **4.2. Narx va shartnoma shartlari** (4 soat, 46–47-mashg'ulotlar). By the time, until, as soon as bog'lovchilari to'lov shartida. 50 soatlik ish narxi bosqichlar bo'yicha hisoblanadi va asoslanadi. Shartnoma bandlari: ish hajmi, to'lov, maxfiylik, bekor qilish, kechikish. Tinglovchi bandlarni sodda inglizcha va o'zbekchada tushuntiradi.
 
@@ -210,7 +210,7 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 **4.4. Yolg'iz ishlash va kasbiy yo'l** (4 soat, 49–50-mashg'ulotlar). Future perfect continuous: kelajakdagi bir paytgacha davom etadigan ish. Yolg'iz ishlaydigan odam qiyinchiliklari haqidagi podkast tinglanadi, tinglovchilar xatlariga maslahat beriladi. Tinglovchi o'z kasbiy yo'li haqida uch daqiqalik chiqish qiladi.
 
-**4.5. Reja o'zgarishi, qo'shimcha ish va kechikkan to'lov** (6 soat, 51–53-mashg'ulotlar). Buyurtmachi rejani o'zgartirgan vaziyat: qo'shimcha soat, yangi muddat, ikki variant hisobi. Kelishuv yozma tasdiqlanadi. Kechikkan to'lov bo'yicha telefon suhbati munosabatni buzmasdan olib boriladi. Tinglovchi aniq summa va sana bilan gapiradi va yozadi.
+**4.5. Reja o'zgarishi, qo'shimcha ish va kechikkan to'lov** (6 soat, 51–53-mashg'ulotlar). Mijoz rejani o'zgartirgan vaziyat: qo'shimcha soat, yangi muddat, ikki variant hisobi. Kelishuv yozma tasdiqlanadi. Kechikkan to'lov bo'yicha telefon suhbati munosabatni buzmasdan olib boriladi. Tinglovchi aniq summa va sana bilan gapiradi va yozadi.
 
 **4.6. O'zini o'zi band qilish va masofaviy ish haqida fikr** (4 soat, 54–55-mashg'ulotlar). O'zini o'zi band qilgan shaxs sifatida ro'yxatdan o'tish tartibi inglizcha yo'riqnomada o'qiladi va chet ellik hamkorga to'rt qadamda tushuntiriladi. Masofaviy ishning ikki tomoni taqqoslanadi. Yozma ish: ikki dalil bilan asoslangan 170 so'zli fikr.
 
@@ -244,7 +244,7 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 **6.4. Ishdan uzilish va unumli kun tasviri** (4 soat, 81–82-mashg'ulotlar). Participle clauses: having finished, working late. Ish kunini qanday yakunlash haqida maqola o'qiladi. Tinglovchi ikki gapni bittaga ulab, unumli kunini ravon tasvirlaydi. Yozma ish: 160 so'zli tasvir.
 
-**6.5. Ish unumi haqida chiqish** (4 soat, 83–84-mashg'ulotlar). Chiqish tuzilishi: diqqatni tortadigan kirish, burilish iboralari, misol, xulosa va chaqiriq. Namuna chiqish tahlil qilinadi. Portfolio ishi: o'z tajribasiga tayangan 3–4 daqiqalik chiqish va ikki savolga javob. Talaffuz: pauza va gap urg'usi.
+**6.5. Ish unumi haqida chiqish** (4 soat, 83–84-mashg'ulotlar). Chiqish tuzilishi: diqqatni tortadigan kirish, burilish iboralari, misol, xulosa va chaqiriq. Namuna chiqish tahlil qilinadi. Portfolio ishi: o'z tajribasiga tayangan uch daqiqalik chiqish va bitta savolga javob. Talaffuz: pauza va gap urg'usi.
 
 **6.6. Mazmunni yetkazish, o'quv rejasi va tajriba natijasi** (6 soat, 85–87-mashg'ulotlar). Maqola mazmuni shu sohadan uzoq odamga atamalarsiz yetkaziladi. To'rt haftalik til o'rganish rejasi asoslab yoziladi. Diqqat tajribasining oldingi va keyingi ko'rsatkichlari taqdimotdan yozib olinadi. Tinglovchi xulosani bir daqiqada aytadi.
 
@@ -252,9 +252,9 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 ### 7-modul. Biznes, pul va mas'uliyat (32 soat)
 
-**7.1. Byudjet, tejash va ortiqcha xarajat** (6 soat, 89–91-mashg'ulotlar). Phrasal verbs: cut down on, carry out, draw on, eat into; needn't have va didn't need to farqi. Yillik byudjetda reja va haqiqat solishtiriladi, xarajatni kamaytirish yig'ilishi o'tkaziladi. Tinglovchi sifatni saqlaydigan taklifni hisob bilan himoya qiladi.
+**7.1. Budjet, tejash va ortiqcha xarajat** (6 soat, 89–91-mashg'ulotlar). Phrasal verbs: cut down on, carry out, draw on, eat into; needn't have va didn't need to farqi. Yillik budjetda reja va yil oxirigacha kutilgan xarajat solishtiriladi, xarajatni kamaytirish yig'ilishi o'tkaziladi. Tinglovchi sifatni saqlaydigan taklifni hisob bilan himoya qiladi.
 
-**7.2. Yetkazib beruvchi tanlash** (2 soat, 92-mashg'ulot). Uch narx taklifi bir xil mezon bilan solishtiriladi: jami summa, muddat, kafolat, xizmat. Tinglovchi qaror jadvalini to'ldiradi va byudjetga mos variantni hamkasbiga sodda tushuntiradi.
+**7.2. Yetkazib beruvchi tanlash** (2 soat, 92-mashg'ulot). Uch narx taklifi bir xil mezon bilan solishtiriladi: jami summa, muddat, kafolat, xizmat. Tinglovchi qaror jadvalini to'ldiradi va budjetga mos variantni hamkasbiga sodda tushuntiradi.
 
 **7.3. Yig'ilish va bayonnoma** (4 soat, 93–94-mashg'ulotlar). Xabar fe'llari: admit, deny, suggest va boshqalar. Yig'ilishda kim nimani tan olgani, rad etgani va taklif qilgani aytib beriladi. Yozma ish: qaror, mas'ul va muddat ko'rinadigan 150 so'zli bayonnoma.
 
@@ -272,13 +272,13 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 **8.1. Vakansiya va natijali rezyume** (4 soat, 105–106-mashg'ulotlar). Cleft sentence: What they need is …. Uch ish e'lonidan haqiqiy talab va umumiy so'zlar ajratiladi, shubhali e'lon belgilari ko'rsatiladi. Tinglovchi rezyumesidagi umumiy gaplarni natija va raqam ko'rinadigan gapga aylantiradi. Yozma ish: bir betlik rezyume.
 
-**8.2. Yumshoq ifoda va muzokara xatlari** (4 soat, 107–108-mashg'ulotlar). So'rovni would, could, might, a bit bilan yumshatish. Keskin va muloyim xat solishtiriladi. Portfolio ishi: tanlangan vakansiyaga qo'shimcha xat hamda shart so'ralgan va kelishuvni tasdiqlaydigan ikki muzokara xati.
+**8.2. Yumshoq ifoda va muzokara xatlari** (4 soat, 107–108-mashg'ulotlar). So'rovni would, could, might, a bit bilan yumshatish. Keskin va muloyim xat solishtiriladi. Portfolio ishi: tanlangan vakansiyaga murojaat xati hamda ikki muzokara xati — shart so'ralgan xat, suhbat vaqti va shaklini tasdiqlaydigan xat.
 
 **8.3. Onlayn profil** (2 soat, 109-mashg'ulot). Ikki onlayn profil solishtiriladi: isbot, aniqlik, ortiqcha shaxsiy ma'lumot. Tinglovchi o'zi uchun olti gapli profil matnini yozadi. Matnni sun'iy intellekt yoki lug'at yordamida tekshirish tartibi o'rgatiladi: avval o'z matni, keyin tekshiruv.
 
 **8.4. Ish suhbati va ish sharti muzokarasi** (6 soat, 110–112-mashg'ulotlar). Urg'uli do bilan o'z fikrini kuchaytirish, qiyin savolga vaziyat, harakat va natija tartibida javob berish. Maosh, ish vaqti va qulay ish sharoiti bo'yicha muzokara. Tinglovchi o'ziga kerak moslashtirishni so'rab, ikki tomonga ma'qul kelishuvga keladi.
 
-**8.5. Yangi mijoz va ish taklifini tanlash** (4 soat, 113–114-mashg'ulotlar). Mijoz bilan birinchi uchrashuv: maqsad, byudjet, kutuvlar, kelishilganini jamlash. Ikki ish taklifi soatlik haq, barqarorlik va yo'l vaqti bo'yicha solishtiriladi. Tinglovchi do'stiga asosli maslahat beradi.
+**8.5. Yangi mijoz va ish taklifini tanlash** (4 soat, 113–114-mashg'ulotlar). Mijoz bilan birinchi uchrashuv: maqsad, budjet, kutuvlar, kelishilganini jamlash. Ikki ish taklifi soatlik haq, barqarorlik va yo'l vaqti bo'yicha solishtiriladi. Tinglovchi do'stiga asosli maslahat beradi.
 
 **8.6. Yakuniy loyihani yig'ish va mashq qilish** (6 soat, 115–117-mashg'ulotlar). Loyiha qismlari yig'iladi: muammo, foydalanuvchi, yechim, hisob va so'rov. Bir betlik hisobot va unga qo'shiladigan xat yoziladi. Chiqish sheriklar fikri bilan tuzatiladi va vaqt bilan to'liq mashq qilinadi. Davlat til imtihonining yozma va gapirish qismlari shakli bilan tanishuv, har biriga 15 daqiqa.
 
@@ -305,7 +305,9 @@ Dastur nogironligi bo'lgan yoshlar bilan ishlashga maxsus tuzilgan («Ta'lim to'
 
 Oxirgi ustunda — nazorat mashg'ulotining raqami.
 
-Yozish mezonlari: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har mezon 0–5 ball, jami 20 ball. Yakuniy imtihonda tinglash bali yozma qismdagi savollar (15 ball) va himoyadagi tinglovchi varag'idan (5 ball), yozish bali imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasidan chiqariladi.
+Yozish mezonlari: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har mezon 0–5 ball, jami 20 ball. Portfolio bali — sakkiz ishning o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0.
+
+Yakuniy imtihon ham besh qism, har biri 20 ball: tinglash — yozma qismdagi savollar 15 va himoyadagi tinglovchi varag'i 5; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi; gapirish — chiqish va juftlik suhbati bitta mezon bilan.
 
 ### Nazorat vaqti
 

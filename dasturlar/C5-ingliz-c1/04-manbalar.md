@@ -1,7 +1,7 @@
 ---
 dastur: C5-ingliz-c1
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -42,7 +42,7 @@ Umumiy til kursi uchun kasbiy standart yo'q. Kompetensiya matritsasi CEFR shkala
 - kursdan keyin qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma beriladi («l»);
 - har tinglovchi bilan shartnoma tuziladi («d»).
 
-Rasmiy pastki chegara — B2. C1 darajasidagi kursga bu yetmaydi, shuning uchun markaz o'qituvchidan kamida C1 ni talab qiladi.
+Rasmiy pastki chegara — B2. C1 darajasidagi kursga bu yetmaydi, shuning uchun markaz o'qituvchidan kamida C1 ni talab qiladi. Pedagogik oliy ma'lumoti bo'lmagan odamga dars berish huquqi qayta tayyorlash kursidan keyin berilishi mumkin (manba: 21, 3-modda).
 
 **O'quv reja tarkibi.** Rejada jadval, muddat, haftalar, modullar, soatlar, amaliyot va attestatsiya ko'rsatiladi (manba: 9, 35-modda). Jismoniy nuqsoni bo'lgan odamlarni o'qitish maxsus o'quv dasturlari asosida bo'ladi (34-modda). Shu talabga ko'ra dasturda alohida «Moslashtirish» bo'limi bor. Yana alohida tasdiq kerakmi — [TEKSHIRILSIN: vazirlikdan, 34-moddadagi maxsus o'quv dasturi kattalar til kursi uchun qanday rasmiylashtiriladi].
 
@@ -66,7 +66,7 @@ Kursning o'zi bu sertifikatni bermaydi, unga tayyorlaydi.
 ## 4. Xavfsizlik, shaxsiy ma'lumot va ruxsatnomalar
 
 - **Yo'l-yo'riq.** Kirish yo'l-yo'rig'i guruhi 12 kishidan oshmaydi va jurnalga yoziladi (manba: 13, 2-ilova, 8-band). Bu tartib oddiy sinf uchun shart emas, lekin birinchi mashg'ulotga ko'chirildi. Guruhimiz 10–12 kishi, bo'linmaydi.
-- **Xona.** Kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, bir oy saqlanadi (manba: 11, 9-band, «z», «i», «i1»). Bino nogironligi bo'lgan odamlarga mos bo'ladi («k»).
+- **Xona.** Rasmiy eng kam maydon — 15 m², aravacha yo'li bilan markaz mo'ljali — kamida 30 m²; doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, bir oy saqlanadi (manba: 11, 9-band, «z», «i», «i1»). Bino nogironligi bo'lgan odamlarga mos bo'ladi («k»).
 - **Favqulodda holat.** Yagona chaqiruv raqami — 112 (manba: 19).
 - **Shaxsiy ma'lumot.** Odamning ma'lumoti uning roziligisiz tarqatilmaydi (manba: 15, 28-modda). Shuning uchun yozma ish va chiqishlarda haqiqiy ism, telefon, manzil va sog'liq haqidagi ma'lumot ishlatilmaydi.
 - **Sun'iy intellekt.** Inson huquqiga taalluqli qarorni faqat sun'iy intellekt xulosasiga tayanib qabul qilib bo'lmaydi (manba: 16, 1-modda). 3-moduldagi pozitsiya matni shu qoidaga zid kelmaydi.
@@ -96,13 +96,13 @@ Ingliz tilining o'zi kasb emas, u asosiy kasbga qo'shiladi. Rasmiy hujjatlarda k
 - gid-tarjimon va ekskursiya yetakchisi (manba: 18, ilova, 60-raqam);
 - repetitorlik (manba: 18, ilova, 1-raqam);
 - ijtimoiy tarmoq va onlayn maslahat xizmatlari (manba: 18, ilova, 65- va 67-raqamlar);
-- til markazida o'qituvchilik: til darajasi kamida B2 bo'lgan sertifikat so'raladi (manba: 11, 9-band, «m»), pedagogik ma'lumot talabi alohida.
+- til markazida o'qituvchilik: til darajasi kamida B2 bo'lgan sertifikat so'raladi (manba: 11, 9-band, «m»); pedagogik oliy ma'lumoti bo'lmasa, qayta tayyorlash kursi kerak (manba: 21, 3-modda).
 
 Xalqaro loyiha, ilmiy markaz, axborot xizmati kabi joylarda ham ingliz tili so'raladi — bu markaz mo'ljali, rasmiy statistika topilmadi. Daromad raqami yozilmadi.
 
 ## 7. Xalqaro yo'riqnomalar
 
-- **CEFR Companion Volume** (manba: 1). Undan vositachilik g'oyasi olindi: murakkab fikrni soddalashtirish, ikki tomonni gaplashtirish, begona fikrni buzmasdan yetkazish.
+- **CEFR Companion Volume** (manba: 1). Undan vositachilik g'oyasi olindi: murakkab fikrni soddalashtirish, ikki tomonni gaplashtirish, boshqa odam fikrini buzmasdan yetkazish.
 - **Core Inventory** (manba: 3, 4). Undan C1 darajasiga xos shakllar tanlandi. Dasturda 30 ta yangi grammatika mavzusi bor, har biri keyingi darslarda yangi vazifada qaytadi.
 - **Kembrij mo'ljali** (manba: 5). Undan hajmni halol baholash uchun foydalanildi.
 
@@ -110,7 +110,7 @@ Solishtirsak: CEFR dagi to'rt ko'nikma, muloqot va vositachilikning hammasi dast
 
 ## Manbalar jadvali
 
-1–5-, 7- va 8-manbalar umumiy xaritadan olindi (`umumiy/ingliz-tili-xaritasi.md`, 10-bo'lim), ular o'sha kuni ochib ko'rilgan. 6- va 9–20-manbalarning keltirilgan bandlari lex.uz matnidan o'qildi.
+1–5-, 7- va 8-manbalar umumiy xaritadan olindi (`umumiy/ingliz-tili-xaritasi.md`, 10-bo'lim), ular o'sha kuni ochib ko'rilgan. 6- va 9–21-manbalarning keltirilgan bandlari lex.uz matnidan o'qildi.
 
 | № | Nomi | Havola | Tekshirilgan | Nima uchun ishlatiladi |
 |---|---|---|---|---|
@@ -134,6 +134,7 @@ Solishtirsak: CEFR dagi to'rt ko'nikma, muloqot va vositachilikning hammasi dast
 | 18 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori, ilova | https://lex.uz/uz/docs/-4849607 | 2026-12-22 | o'zini o'zi band qilish faoliyat turlari |
 | 19 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori | https://lex.uz/uz/docs/-6945899 | 2026-12-22 | 112 — yagona chaqiruv raqami: 1-mashg'ulot |
 | 20 | Prezidentning 2026-yil 23-iyundagi PF-115-son farmoni, 3-band | https://lex.uz/uz/docs/-8283656 | 2026-12-22 | BHM miqdori: imtihon to'lovi hisobi |
+| 21 | O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun, 2024-yil 1-fevral | https://lex.uz/uz/docs/-6786401 | 2026-12-22 | pedagogik faoliyat huquqi: nodavlat tashkilotga ham tegishli (2-modda), qayta tayyorlash kursi (3-modda) |
 
 ## Topilmagan ma'lumotlar
 

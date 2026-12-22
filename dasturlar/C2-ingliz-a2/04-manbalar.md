@@ -1,7 +1,7 @@
 ---
 dastur: C2-ingliz-a2
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -30,7 +30,7 @@ Til kursi uchun kasbiy standart qo'llanmaydi. Mazmun asosi — CEFR ko'nikmalari
 | til vositalari: grammatika, leksika, talaffuz | N10, N11; talaffuz — N5–N7 ichida |
 | vositachilik va mustaqil o'rganish | N12 |
 
-O'qituvchiga rasmiy talab bor: chet tili o'qituvchisida B2 yoki undan yuqori darajadagi milliy yoki tan olingan xalqaro sertifikat bo'ladi, u har uch yilda malaka oshiradi (manba: 10, 6-ilova, 9-band, «m», «n»).
+O'qituvchiga rasmiy talab bor: chet tili o'qituvchisida B2 yoki undan yuqori darajadagi milliy yoki tan olingan xalqaro sertifikat bo'ladi, u har uch yilda malaka oshiradi (manba: 10, 6-ilova, 9-band, «m», «n»). Pedagogik oliy ma'lumoti bo'lmagan odamga qayta tayyorlash kursidan o'tgach dars berish huquqi berilishi mumkin; qonun nodavlat ta'lim tashkilotiga ham tegishli (manba: 17, 2- va 3-moddalar).
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
@@ -113,8 +113,9 @@ Ingliz tilining aynan A2 darajasi so'raladigan ish o'rinlari soni bo'yicha rasmi
 | 14 | «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 2019-yil 2-iyul, O'RQ-547-son | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | rozilik va maxfiylik |
 | 15 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori, 3-ilova | https://lex.uz/uz/docs/-6945899 | 2026-12-22 | shoshilinch xizmat raqamlari |
 | 16 | Prezidentning 2026-yil 23-iyundagi PF-115-son farmoni, 3-band | https://lex.uz/uz/docs/-8283656 | 2026-12-22 | BHM miqdori |
+| 17 | «Pedagogning maqomi to'g'risida»gi Qonun, 2024-yil 1-fevral, O'RQ-901-son | https://lex.uz/uz/docs/-6786401 | 2026-12-22 | o'qituvchining ma'lumotiga talab |
 
-1–5-, 7- va 8-manbalar `umumiy/ingliz-tili-xaritasi.md` tuzilganda shu sanada ochib ko'rilgan, bu yerga o'sha ro'yxatdan ko'chirildi. lex.uz hujjatlari (6, 9–16) shu dastur uchun qayta o'qildi.
+1–5-, 7- va 8-manbalar `umumiy/ingliz-tili-xaritasi.md` tuzilganda shu sanada ochib ko'rilgan, bu yerga o'sha ro'yxatdan ko'chirildi. lex.uz hujjatlari (6, 9–17) shu dastur uchun qayta o'qildi.
 
 ## Topilmagan ma'lumotlar
 

@@ -1,7 +1,7 @@
 ---
 dastur: C3-ingliz-b1
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -58,6 +58,8 @@ Til kursi uchun kasbiy standart yo'q. Kompetensiya matritsasi uning o'rniga CEFR
 - bino nogironligi bo'lgan odamlarga oid sanitariya qoidasiga mos bo'ladi («k»);
 - o'qituvchida B2 va undan yuqori darajadagi milliy yoki tan olingan xalqaro sertifikat bo'ladi («m»), malaka har uch yilda oshiriladi («n»);
 - yakunda qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma beriladi («l»).
+
+**O'qituvchining ma'lumoti.** Pedagogik oliy ma'lumoti bo'lmagan odam qayta tayyorlash kursidan o'tgach dars berishi mumkin. Qonun nodavlat ta'lim tashkilotiga ham tegishli (manba: 20, 2- va 3-moddalar).
 
 **Daraja imtihoni.** Chet tili darajasini Bilim va malakalarni baholash agentligi aniqlaydi (manba: 4). Kurs bu sertifikatni bermaydi, unga tayyorlaydi. B1 imtihoni:
 
@@ -134,6 +136,7 @@ Solishtirish. Core Inventory B1 uchun beradigan asosiy shakllar dasturda bor: pr
 | 17 | Soliq kodeksi, 467-modda | https://lex.uz/uz/docs/-4674902 | 2026-12-22 | aylanmadan olinadigan soliq stavkasi |
 | 18 | Mehnat kodeksi, 124-modda | https://lex.uz/uz/docs/-6257288 | 2026-12-22 | ishga qabulda so'raladigan hujjatlar; 114-mashg'ulot |
 | 19 | «Axborot texnologiyalari va aloqa» tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-023 | https://mmtri.uz/uz/pdf-opke-tmr/3/ | 2026-12-22 | call-markaz operatori kasbi; `umumiy/kasblar-klassifikatori.md` tekshiruvidan olindi |
+| 20 | O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun, 2024-yil 1-fevral | https://lex.uz/uz/docs/-6786401 | 2026-12-22 | o'qituvchining ma'lumotiga talab (2-, 3-moddalar) |
 
 8–14-manbalar `umumiy/ingliz-tili-xaritasi.md` dan ko'chirildi, u yerda shu sanada ochib ko'rilgan.
 

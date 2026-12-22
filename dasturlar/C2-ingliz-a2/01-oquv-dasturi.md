@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: oquv-dasturi
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -64,7 +64,18 @@ Har mashg'ulotda to'rt ko'nikma — tinglash, gapirish, o'qish, yozish — gramm
 
 Joriy nazoratda mashq va suhbat mashg'ulotda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi.
 
-Yakuniy ball uch qismdan yig'iladi: bo'lim testlari va 24-hafta nazoratining o'rtachasi — 30 foiz, sakkizta portfolio ishi — 20 foiz, yakuniy imtihon — 50 foiz. Har test va imtihon 100 ballik: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Yozish vazifa bajarilgani, izchillik, so'z boyligi va grammatika bo'yicha, gapirish muloqot, ravonlik, so'z va grammatika, talaffuz bo'yicha baholanadi: har mezon 0–5 ball.
+Yakuniy ball uch qismdan yig'iladi: bo'lim testlari va 24-hafta nazoratining o'rtachasi — 30 foiz, sakkizta portfolio ishi — 20 foiz, yakuniy imtihon — 50 foiz. Har test va imtihon 100 ballik: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Yozish vazifa bajarilgani, izchillik, so'z boyligi va grammatika bo'yicha, gapirish vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz bo'yicha baholanadi: har mezon 0–5 ball. Portfolio ishi ham shu mezonlar bilan, 20 ballgacha baholanadi; sakkiz ishning o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0 ball.
+
+Yakuniy imtihon bali shunday yig'iladi:
+
+| Qism | Ball | Nimadan yig'iladi |
+|---|---|---|
+| Tinglash | 20 | yozma qismdagi savollar — 15 ball, himoyada to'ldirilgan tinglovchi varag'i — 5 ball |
+| O'qish | 20 | yozma qism, 118-mashg'ulot |
+| Grammatika va leksika | 20 | yozma qism, 118-mashg'ulot |
+| Yozish | 20 | 118-mashg'ulotdagi matn va loyihaga qo'shilgan xatning o'rtachasi |
+| Gapirish | 20 | himoyadagi chiqish va juftlik suhbati, bitta mezon bilan |
+| Jami | 100 | |
 
 Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada yakunlaydigan tinglovchiga 24-hafta nazorati kamida 71 ball bo'lsa beriladi. Bu markazning ichki qoidasi. Yakuniy imtihonga soatlarning kamida yarmida qatnashgan tinglovchi qo'yiladi; davolanish yoki boshqa uzrli sabab bilan ko'proq qoldirgan tinglovchiga alohida reja tuziladi (markaz qoidasi).
 
@@ -187,7 +198,7 @@ Modullarning haftalar bo'yicha taqsimoti:
 
 **1.6. Profil yozish va mijoz bilan birinchi qo'ng'iroq** (4 soat, 12- va 13-mashg'ulotlar). Gap, abzas, bosh harf va tinish belgilari. O'zi haqida 50–60 so'zlik profil va 45 soniyalik chiqish — birinchi portfolio ishi. Chet ellik mijoz bilan videoqo'ng'iroqda salomlashish, o'zini tanishtirish va savol berish.
 
-**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: tanishuv va uchrashuv vaqtini kelishish. Asosiy natijalar: N1, N5, N10. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: tanishuv va uchrashuv vaqtini kelishish. Asosiy natijalar: N1, N5, N10. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 14-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -205,7 +216,7 @@ Oraliq nazorat 14-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **2.6. Taklif xabari va telefonda yo'l tushuntirish** (4 soat, 26- va 27-mashg'ulotlar). Taklif xabarining qismlari: sabab, kun, soat, manzil, yo'l. Adashgan odamga telefonda yo'l aytish, eshitganini qaytarib tasdiqlash. Tinglovchi 45–55 so'zlik taklif yozadi va telefon suhbatini o'tkazadi.
 
-**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: xaritadan yo'l ko'rsatish. Asosiy natijalar: N2, N4, N11. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: xaritadan yo'l ko'rsatish. Asosiy natijalar: N2, N4, N11. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 28-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -223,7 +234,7 @@ Oraliq nazorat 28-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **3.6. Ta'minotchiga buyurtma xati** (2 soat, 41-mashg'ulot). Xat qismlari: murojaat, maqsad, miqdor, muddat, xayrlashuv. Muloyim so'rov shakllari. Tinglovchi 45–55 so'zlik buyurtma xati yozadi, javob xatiga qarab miqdor yoki muddatni o'zgartiradi.
 
-**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: mijoz va ofitsiant suhbati. Asosiy natijalar: N3, N5, N8. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: mijoz va ofitsiant suhbati. Asosiy natijalar: N3, N5, N8. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 42-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -231,7 +242,7 @@ Oraliq nazorat 42-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **4.1. Kichik korxona tarixi: oddiy o'tgan zamon** (4 soat, 43- va 44-mashg'ulotlar). «To be» fe'lining o'tgan zamoni; ago, last, in bilan vaqt iboralari. To'g'ri fe'llar, -ed qo'shimchasining uch xil talaffuzi. Kayfiyat sifatlari. Tinglovchi korxona tarixini o'qiydi, birinchi buyurtma haqidagi hikoyani eshitib, uch gapda aytadi.
 
-**4.2. Oila tarixi va intervyu** (4 soat, 45- va 46-mashg'ulotlar). Noto'g'ri fe'llar, did bilan savol va inkor. Surat asosida 45–55 so'zlik matn yozish. O'tgan yil haqida oltita savol berish va javoblarini boshqalarga aytish.
+**4.2. Oila tarixi va intervyu** (4 soat, 45- va 46-mashg'ulotlar). Noto'g'ri fe'llar, did bilan savol va inkor. Surat yoki uning tavsifi asosida 45–55 so'zlik matn yozish. O'tgan yil haqida oltita savol berish va javoblarini boshqalarga aytish.
 
 **4.3. Voqeani tartib bilan aytish va yozish** (4 soat, 47- va 48-mashg'ulotlar). Because, so, but; first, then, after that. Voqea qismlarini tartiblash, hikoya rejasini tuzish. To'rtinchi portfolio ishi — hayotidan bitta voqea: 55–60 so'zlik matn va 45–60 soniyalik chiqish. Mavzuni tinglovchining o'zi tanlaydi.
 
@@ -241,7 +252,7 @@ Oraliq nazorat 42-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **4.6. Bayram, kasb o'zgartirish va voqeani qayta aytish** (6 soat, 53–55-mashg'ulotlar). Bayram haqida 50–60 so'zlik matn. Kasbini o'zgartirgan odamning hikoyasini tinglash. Eshitgan voqeani qisqartirib qayta aytish. Tarjimon matnidagi xatolarni topish: artikl, zamon, so'z tartibi, so'z tanlash.
 
-**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: 45 soniyalik hikoya va xabarni o'zbekcha yetkazish. Asosiy natijalar: N7, N9, N12. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: 45 soniyalik hikoya va xabarni o'zbekcha yetkazish. Asosiy natijalar: N7, N9, N12. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 56-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -259,7 +270,7 @@ Oraliq nazorat 56-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **5.6. Qurilma tanlash, yangilik va so'rovnoma** (6 soat, 69–71-mashg'ulotlar). Ikki qurilmani narxi, vazni va xotirasi bo'yicha solishtirish. Blogdagi yangilikni o'qish va qisqa yangilik yozish. Guruhda so'rov o'tkazib, natijasini 45–60 soniyada aytish. 69- va 70-mashg'ulotlarda davlat imtihonining tinglash va o'qish bo'limi shakli 15 daqiqadan tanishtiriladi.
 
-**5.7. 24-hafta nazorati** (2 soat, 72-mashg'ulot). 1–5-modullar bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: hamkasb bilan vazifa taqsimlash. Asosiy natijalar: N2, N3, N6, N9, N10, N11. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi. Beshta portfolio ishi ham ko'riladi. Shu yerda o'qishni yakunlagan tinglovchi nazoratdan kamida 71 ball olsa, guvohnoma oladi.
+**5.7. 24-hafta nazorati** (2 soat, 72-mashg'ulot). 1–5-modullar bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: hamkasb bilan vazifa taqsimlash. Asosiy natijalar: N2, N3, N6, N9, N10, N11. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi. Beshta portfolio ishi ham ko'riladi. Shu yerda o'qishni yakunlagan tinglovchi nazoratdan kamida 71 ball olsa, guvohnoma oladi.
 
 Oraliq nazorat 72-mashg'ulotda: 24-hafta nazorati, 80 daqiqa.
 
@@ -277,7 +288,7 @@ Oraliq nazorat 72-mashg'ulotda: 24-hafta nazorati, 80 daqiqa.
 
 **6.6. Film, afisha va bo'sh vaqt haqida chiqish** (6 soat, 85–87-mashg'ulotlar). Film va musiqa haqida fikr bildirish. Afishadan joy, vaqt va narxni topib, boshqaga o'zbekcha yetkazish. Reja bilan 45–60 soniya gapirish va ikki savolga javob berish.
 
-**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: 45 soniyalik chiqish va ikki savol. Asosiy natijalar: N1, N7, N12. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: 45 soniyalik chiqish va ikki savol. Asosiy natijalar: N1, N7, N12. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 88-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -297,7 +308,7 @@ Oraliq nazorat 88-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **7.7. E'lonlar va minnatdorchilik xati** (4 soat, 102- va 103-mashg'ulotlar). Mehmonxona qoidalari va belgilarini o'qib, mazmunini o'zbekcha yetkazish. Tinglovchi nima mumkin, nima shart ekanini sherigiga tushuntiradi. Safar yoki yordamdan keyin 45–55 so'zlik minnatdorchilik xati yozish.
 
-**7.8. 7-bo'lim testi** (2 soat, 104-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: safar kunini kelishish. Asosiy natijalar: N4, N6, N8. Xatolar tahlil qilinadi, tinglovchi qaysi mavzuni takrorlashini biladi.
+**7.8. 7-bo'lim testi** (2 soat, 104-mashg'ulot). Shu modul bo'yicha besh qismli test: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Gapirish: safar kunini kelishish. Asosiy natijalar: N4, N6, N8. Yakunda tinglovchi javobini kalit bilan solishtiradi va qaysi mavzuni takrorlashini yozib oladi.
 
 Oraliq nazorat 104-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -315,9 +326,9 @@ Oraliq nazorat 104-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **8.6. Yakuniy loyiha: shaxsiy sahifa** (6 soat, 115–117-mashg'ulotlar). Oldingi ishlardan bir betlik inglizcha sahifa yig'iladi: o'zi, ko'nikmalari, xizmati yoki maqsadi, ish namunasi. Unga 40–50 so'zlik xat qo'shiladi. Ikki daqiqalik chiqish va savollarga javob mashq qilinadi. 116- va 117-mashg'ulotlarda davlat imtihonining yozish va gapirish bo'limi shakli 15 daqiqadan tanishtiriladi.
 
-**8.7. Yakuniy imtihon: yozma qism** (2 soat, 118-mashg'ulot). Tinglash uchun ikki qisqa matn, o'qish uchun e'lon va maqola beriladi, grammatika va leksika savollari hamma modulni qamraydi. Yozma ish — 50–60 so'zlik xabar yoki voqea. Jami 80 daqiqa. Yozishi qiyin bo'lgan tinglovchi klaviaturadan yoki ovoz bilan kiritishdan foydalanadi, unga 20 daqiqagacha qo'shimcha vaqt beriladi.
+**8.7. Yakuniy imtihon: yozma qism** (2 soat, 118-mashg'ulot). Tinglash uchun ikki qisqa matn, o'qish uchun e'lon va maqola beriladi, grammatika va leksika savollari hamma modulni qamraydi. Yozma ish — 50–60 so'zlik xabar yoki voqea. Tinglash savollari 15 ball, o'qish, grammatika va leksika, yozma ish 20 balldan. Jami 80 daqiqa. Yozishi qiyin bo'lgan tinglovchi klaviaturadan yoki ovoz bilan kiritishdan foydalanadi, unga 20 daqiqagacha qo'shimcha vaqt beriladi.
 
-**8.8. Yakuniy imtihon: loyiha himoyasi va gapirish** (4 soat, 119- va 120-mashg'ulotlar). Har kuni uch juftlik: har tinglovchi sahifasini ikki daqiqada taqdim etadi va uch daqiqa savollarga javob beradi, keyin juftlikda sakkiz daqiqalik suhbat quradi. Qolganlar tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi. 120-mashg'ulotda natijalar e'lon qilinadi.
+**8.8. Yakuniy imtihon: loyiha himoyasi va gapirish** (4 soat, 119- va 120-mashg'ulotlar). Har kuni uch juftlik: har tinglovchi sahifasini ikki daqiqada taqdim etadi va uch daqiqa savollarga javob beradi, keyin juftlikda sakkiz daqiqalik suhbat quradi. Qolganlar tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi. Chiqish va suhbat bitta mezon bilan 20 ball, tinglovchi varag'i 5 ball beradi. Loyihaga qo'shilgan xat ham 20 ballik mezon bilan baholanadi: yozish bali — shu xat va 118-mashg'ulotdagi matnning o'rtachasi. Yakuniy ball 120-mashg'ulotdan keyin bir hafta ichida e'lon qilinadi, guvohnoma shunda beriladi (markaz qoidasi).
 
 Oraliq nazorat o'rnida 118–120-mashg'ulotlarda yakuniy imtihon o'tkaziladi, har biri 80 daqiqa.
 

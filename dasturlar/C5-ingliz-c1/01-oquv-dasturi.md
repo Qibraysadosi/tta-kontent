@@ -3,7 +3,7 @@ dastur: C5-ingliz-c1
 tur: oquv-dasturi
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -41,7 +41,7 @@ Kurs C1 darajasiga tayyorlaydi. Darajani rasman davlat imtihoni yoki tan olingan
 4. nizoli yig'ilish, vositachilik va diplomatik yozishmaga tayyorlash;
 5. murakkab va noaniq ma'lumotni sodda, halol tushuntirishga o'rgatish;
 6. shaxsiy esse, ommaviy nutq va hisobot yozish hamda himoya qilish ko'nikmasini shakllantirish;
-7. rezyume, motivatsion xat, ish suhbati va mijoz bilan kelishuvga tayyorlash.
+7. rezyume, murojaat xati, ish suhbati va mijoz bilan kelishuvga tayyorlash.
 
 ### 1.3. Me'yoriy asos
 
@@ -53,6 +53,7 @@ Kurs C1 darajasiga tayyorlaydi. Darajani rasman davlat imtihoni yoki tan olingan
 6. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova: mehnatni muhofaza qilish bo'yicha yo'l-yo'riq — https://lex.uz/uz/docs/-7942768
 7. Vazirlar Mahkamasining 2026-yil 29-sentabrdagi 526-son qarori, 1-ilova, 84-band: ikki akademik soat — uzluksiz 80 daqiqa — https://lex.uz/uz/docs/-8516575
 8. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-4396419
+9. O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni, 2- va 3-moddalar: pedagogning ma'lumoti — https://lex.uz/uz/docs/-6786401
 
 Til mazmuni Yevropa Kengashining CEFR ramkasiga (Companion Volume, 2020) tayanadi.
 
@@ -68,7 +69,9 @@ Uy vazifasi 30–40 daqiqaga mo'ljallangan, kurs bo'yicha taxminan 70 soat; u in
 
 Joriy nazoratda amaliy ish mashg'ulotda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi. Yakuniy ball uch qismdan yig'iladi: bo'lim testlari va 24-hafta nazoratining o'rtachasi — 30 foiz, sakkizta portfolio ishi — 20 foiz, yakuniy imtihon — 50 foiz.
 
-Har test va imtihon besh qismli: tinglash, o'qish, grammatika va leksika, yozish, gapirish, har biri 20 ball. Yozish to'rt mezon bo'yicha baholanadi: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz.
+Har test va imtihon besh qismli: tinglash, o'qish, grammatika va leksika, yozish, gapirish, har biri 20 ball. Yozish to'rt mezon bo'yicha baholanadi: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har mezon — 0–5 ball.
+
+Portfolioning har ishi 20 ballik, yozish yoki gapirish mezoni bilan baholanadi. O'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0. Yakuniy imtihonda tinglash 20 ball: savollar 15, tinglovchi varag'i 5. O'qish, grammatika va leksika — 20 balldan. Yozish 20 ball: imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi. Gapirish 20 ball: chiqish va juftlik suhbati bitta mezon bilan.
 
 Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada kursni tugatadigan tinglovchiga shu hafta nazoratidan kamida 71 ball yetarli. Imtihonga soatlarning kamida yarmida qatnashgan tinglovchi qo'yiladi. Bu shartlar — markazning ichki qoidasi.
 
@@ -143,7 +146,7 @@ Qavsda mashg'ulot raqamlari ko'rsatilgan.
 | 7.6 | Natijani yetkazish va hisobot rejasi (102–103) | 4 | 1 | 3 |
 | 7.7 | 7-bo'lim testi (104) | 2 | 0 | 2 |
 | 8 | **8-modul. Ishga joylashish, yakuniy loyiha va imtihon** | 32 | 9 | 23 |
-| 8.1 | Ish e'loni, rezyume va motivatsion xat (105–107) | 6 | 3 | 3 |
+| 8.1 | Ish e'loni, rezyume va murojaat xati (105–107) | 6 | 3 | 3 |
 | 8.2 | Qisqa xulosa va onlayn profil (108–109) | 4 | 1 | 3 |
 | 8.3 | Tavsiya va ish suhbati (110–112) | 6 | 2 | 4 |
 | 8.4 | Mijoz bilan kelishish va shartnoma tili (113–114) | 4 | 2 | 2 |
@@ -191,7 +194,7 @@ Modullar haftalar bo'yicha:
 
 **1.6. Noaniq til va uch xil uslub** (6 soat, 11–13-mashg'ulotlar). E'londagi yumshatma iboralar va ularning ortidagi ma'no. Bir xabarni uch o'quvchiga moslash: jamoa, hamkor tashkilot, keng jamoatchilik. Boshqa odam matniga aniq va hurmatli fikr bildirish. Tinglovchi birinchi portfolio ishini — bitta xabarning uch uslubdagi matnini — tayyorlaydi va guruhda ko'rsatadi.
 
-**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N1, N5, N10. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N1, N5, N10. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 14-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -201,7 +204,7 @@ Nazorat 14-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **2.2. Muhokamani yo'naltirish va mantiqiy xatolar** (4 soat, 17–18-mashg'ulotlar). Diqqatni bitta fikrga yo'naltiruvchi qoliplar: the reason why, all I want is. Muhokama boshlovchisining vazifalari: so'z berish, chetga chiqqan suhbatni qaytarish, xulosalash. Olti xil mantiqiy xato va ularning nomi. Tinglovchi kichik muhokamani boshqaradi va matndagi xatoni tuzatadi.
 
-**2.3. Kuchli kirish va jurnal qoidalari** (4 soat, 19–20-mashg'ulotlar). Rarely, not until, under no circumstances kabi iboralardan keyingi teskari so'z tartibi (inversion). Matnni savol bilan boshlash. Mualliflar uchun qoidalarda majburiy shart, tavsiya va istisnoni farqlash. Tinglovchi 200–220 so'zlik kirish qismini yozadi va matnini qoidaga solishtiradi.
+**2.3. Kuchli kirish va jurnal qoidalari** (4 soat, 19–20-mashg'ulotlar). Rarely, not until, under no circumstances kabi iboralardan keyingi teskari so'z tartibi (inversion). Matnni savol bilan boshlash. Mualliflar uchun qoidalarda majburiy shart, tavsiya va istisnoni farqlash. Tinglovchi sharh kirishining ikki variantini yozadi va matnini jurnal qoidasiga solishtiradi.
 
 **2.4. Yon berish va fikrni himoya qilish** (4 soat, 21–22-mashg'ulotlar). Qarshi fikrning to'g'ri joyini albeit, much as, however convincing qoliplari bilan tan olish (concession). Radio sharhida maqtov va e'tirozni ajratish. Kuchli e'tirozga qisman yon berish. Tinglovchi tahririyat yig'ilishida o'z talqinini dalil bilan himoya qiladi va suhbatni qarorga olib boradi.
 
@@ -209,7 +212,7 @@ Nazorat 14-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **2.6. Aytilmagan fikr, so'z yasash va shaxsiy mavzu** (6 soat, 25–27-mashg'ulotlar). Muhokamada ochiq aytilmagan fikrni so'z va to'xtalishdan topish. Grant e'lonidagi talab va shart; bir o'zakdan ot, fe'l, sifat va ravish yasash. Yakuniy ma'ruza uchun mavzu tanlash: savol, auditoriya, o'z tajribasi. Tinglovchi mavzusini ikki daqiqada himoya qiladi va mavzu kartasini to'ldiradi.
 
-**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N2, N4, N11. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N2, N4, N11. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 28-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -227,7 +230,7 @@ Nazorat 28-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **3.6. Javob xati va jamoatchilik kayfiyati** (4 soat, 40–41-mashg'ulotlar). Qabul va rad xatini qolip iboralarsiz, sodda va samimiy yozish. Radio qo'ng'iroqlaridagi munosabat: xavotir, befarqlik, kinoya, qo'llab-quvvatlash. Tinglovchi ikki xil javob xatini yozadi, so'zlovchilarning munosabatini bildirgan iboralarni ko'rsatadi.
 
-**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N3, N5, N8. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N3, N5, N8. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 42-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -245,7 +248,7 @@ Nazorat 42-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **4.6. Tanqidni yetkazish va nizo haqida fikr** (4 soat, 54–55-mashg'ulotlar). Keskin matndagi fakt, his-tuyg'u va talabni ajratish, asosiy fikrni buzmasdan yetkazish. Fikr matnida qarshi dalilni halol ko'rsatish va unga javob berish. Tinglovchi norozi xat mazmunini xolis aytib beradi va nizoning foydasi haqida 220–250 so'zlik matn yozadi.
 
-**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N7, N9, N12. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N7, N9, N12. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 56-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -281,7 +284,7 @@ Nazorat 72-mashg'ulotda: 24-hafta nazorati, 80 daqiqa.
 
 **6.6. Arxiv qoidasi, ekskursiya va minnatdorlik** (6 soat, 85–87-mashg'ulotlar). Rozilik, maxfiylik va mualliflikni ko'rsatish qoidalari. Bir mazmunni mutaxassis va maktab o'quvchisiga moslab aytish. Ochilish nutqida umumiy maqtov bilan aniq minnatdorlikni farqlash. Tinglovchi rozilik varaqasini sodda tilda yozadi va ikki xil guruhga ekskursiya parchasini o'tkazadi.
 
-**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N1, N7, N12. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N1, N7, N12. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 88-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
@@ -289,7 +292,7 @@ Nazorat 88-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **7.1. Bozor prognozi va narx siyosati** (6 soat, 89–91-mashg'ulotlar). Kelasi zamon shakllarining ishonch darajasi: will have done, be bound to, be to. Biznes yangiliklarida raqam, sabab va kayfiyat. Bepul, obuna va aralash narx variantlarini solishtirish. Tinglovchi prognozdagi ishonch darajasini ajratadi va narx yig'ilishini shartli qarorga olib keladi.
 
-**7.2. Hisobot tili va taklif xati** (4 soat, 92–93-mashg'ulotlar). Uzun ot birikmalarini bo'laklab tushunish va tuzish. Byudjet hisobotidagi yashirin shart. Band mutaxassisga aniq, iltifotli va bosimsiz taklif xati. Tinglovchi birikmalarni sodda gapga aylantiradi va 200–220 so'zlik taklif xati yozadi.
+**7.2. Hisobot tili va taklif xati** (4 soat, 92–93-mashg'ulotlar). Uzun ot birikmalarini bo'laklab tushunish va tuzish. Budjet hisobotidagi yashirin shart. Band mutaxassisga aniq, iltifotli va bosimsiz taklif xati. Tinglovchi birikmalarni sodda gapga aylantiradi va 200–220 so'zlik taklif xati yozadi.
 
 **7.3. Notiqlik va ommaviy bahs** (6 soat, 94–96-mashg'ulotlar). Not only … but also qolipi, uchlik va to'xtalish bilan urg'u berish. Qarshi tomonning eng kuchli dalilini halol takrorlash va unga javob berish. Betaraf mavzuda bahs: ofis ishi odatda masofaviy bo'lishi kerakmi. Tinglovchi yettinchi portfolio ishini — ikki yarim daqiqalik bahs nutqini — tayyorlaydi, aytadi va savolga javob beradi.
 
@@ -299,13 +302,13 @@ Nazorat 88-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **7.6. Natijani yetkazish va hisobot rejasi** (4 soat, 102–103-mashg'ulotlar). Bir natijani jamg'arma, tomoshabin va ko'ngilliga moslab yozish. Hisobot tuzilishi: savol, asosiy tushuncha, dalil va cheklov, tavsiya. Tinglovchi uch xat yozadi, o'z mavzusi bo'yicha reja tuzadi va hisobotning birinchi bo'limini yozadi.
 
-**7.7. 7-bo'lim testi** (2 soat, 104-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N4, N6, N8. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Tinglovchi natijasini tahlil qiladi va xato turlari bo'yicha qisqa takrorlash rejasini tuzadi.
+**7.7. 7-bo'lim testi** (2 soat, 104-mashg'ulot). Besh qism: tinglash, o'qish, grammatika va leksika, yozish (120–150 so'z), gapirish — har biri 20 ball. Asosiy natijalar: N4, N6, N8. Matnlar yangi, vaziyat shu modul mavzusiga yaqin. Yakunda tinglovchi javoblarini kalit bilan solishtiradi va takrorlanadigan xatolarini yozib oladi.
 
 Nazorat 104-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 ### 8-modul. Ishga joylashish, yakuniy loyiha va imtihon (32 soat)
 
-**8.1. Ish e'loni, rezyume va motivatsion xat** (6 soat, 105–107-mashg'ulotlar). E'londagi ochiq talab va yashirin kutilma. Muhim fikrni gap boshiga yoki oxiriga qo'yish (fronting, end-weight). Xatboshilarni ortiqcha bog'lovchi so'zlarsiz bog'lash. Tinglovchi dalil jadvali asosida bir betlik rezyume va 220–250 so'zlik motivatsion xat yozadi; haqiqiy telefon va manzil o'rnida o'quv ma'lumoti turadi.
+**8.1. Ish e'loni, rezyume va murojaat xati** (6 soat, 105–107-mashg'ulotlar). E'londagi ochiq talab va yashirin kutilma. Muhim fikrni gap boshiga yoki oxiriga qo'yish (fronting, end-weight). Xatboshilarni ortiqcha bog'lovchi so'zlarsiz bog'lash. Tinglovchi dalil jadvali asosida bir betlik rezyume va 220–250 so'zlik murojaat xati yozadi; haqiqiy telefon va manzil o'rnida o'quv ma'lumoti turadi.
 
 **8.2. Qisqa xulosa va onlayn profil** (4 soat, 108–109-mashg'ulotlar). Shoshilgan rahbar uchun xulosa: asosiy xabar birinchi gapda. Dalilsiz maqtovni topish, uslubni qisqartirish, sun'iy intellekt yozgan matnni faktga moslash. Tinglovchi sakkizinchi portfolio ishini — hisobotining 200–230 so'zlik qisqa xulosasini — yozadi va onlayn profil matnini tayyorlaydi.
 
@@ -336,7 +339,7 @@ Yakuniy nazorat 118-mashg'ulotda (yozma qism) va 119–120-mashg'ulotlarda (himo
 | N9 | 200–260 so'zlik dalilli matn (sharh, pozitsiya matni, esse, qisqa xulosa) va 600–800 so'zlik hisobot yozadi | yozma topshiriq, to'rt mezon bo'yicha | 56, 72, 118-mashg'ulotlar |
 | N10 | gap urg'usi va uslubini vaziyatga qarab o'zgartiradi: inversiya, ajratilgan gap (cleft), fe'lni otga aylantirish, if siz shart gap | gapni qayta tuzish topshirig'i va yozma ish | 14, 72, 118-mashg'ulotlar |
 | N11 | bir o'zakdan so'z yasaydi va uslubga mos so'z yoki turg'un birikmani tanlaydi: 10 topshiriqdan kamida 8 tasida | so'z tanlash va so'z yasash topshirig'i | 28, 72, 118-mashg'ulotlar |
-| N12 | murakkab matn yoki bahs mazmunini boshqa soha odamiga sodda inglizchada tushuntiradi; lug'at, tarjimon va sun'iy intellekt javobini ikkinchi manba bilan tekshiradi | matn mazmunini yetkazish topshirig'i; imtihonda tinglovchi varag'i | 56, 88, 119, 120-mashg'ulotlar |
+| N12 | murakkab matn yoki bahs mazmunini boshqa soha odamiga sodda inglizchada tushuntiradi; lug'at, tarjimon va sun'iy intellekt javobini ikkinchi manba bilan tekshiradi | matn mazmunini yetkazish topshirig'i; 88-testda mashina tarjimasidagi ikki xatoni lug'at parchasi bilan tuzatish; imtihonda tinglovchi varag'i | 56, 88, 119, 120-mashg'ulotlar |
 
 Har test besh qismning hammasini qamraydi; jadvalda har natija asosiy bo'lib tekshiriladigan nazoratlar ko'rsatilgan.
 
@@ -344,12 +347,12 @@ Har test besh qismning hammasini qamraydi; jadvalda har natija asosiy bo'lib tek
 
 | Nomi | Talab | 12 kishilik guruhga |
 |---|---|---|
-| O'quv xonasi | kamida 15 m², yoritilganlik 400 lyuks; aravacha uchun zinasiz yoki pandusli kirish, stollar orasida keng yo'lak | 1 xona |
+| O'quv xonasi | 13 o'rin; rasmiy eng kam maydon 15 m² (88-son qaror, 6-ilova, 9-band, «z»), aravacha yo'li bilan kamida 30 m² (markaz mo'ljali); yoritilganlik 400 lyuks; aravacha uchun zinasiz yoki pandusli kirish, stollar orasida keng yo'lak | 1 xona |
 | Stol va stul | yengil, joyini o'zgartirsa bo'ladi; ikki stol balandligi sozlanadi | 13 to'plam |
 | Doska | oddiy yoki elektron, marker bilan | 1 dona |
 | Proyektor yoki katta ekran | yozuvi oxirgi qatordan o'qiladi | 1 dona |
 | Videoyozuv qurilmasi | darsni ovozi bilan yozadi, yozuv kamida bir oy saqlanadi | 1 dona |
-| Noutbuk | Windows 11, matn muharriri; yozish va ovoz bilan kiritish uchun | 6 dona, bittasi o'qituvchiga ham |
+| Noutbuk | Windows 11, matn muharriri; yozish va ovoz bilan kiritish uchun | 7 dona: 6 tasi tinglovchiga, 1 tasi o'qituvchiga |
 | Quloqchin | mikrofonli, ovoz bilan kiritish uchun | 6 dona |
 | Matn muharriri | Microsoft Word; bepul muqobili — LibreOffice Writer | har noutbukda |
 | Printer | oq-qora, o'quvchi varag'i va kartochkalar uchun | 1 dona |
@@ -376,3 +379,4 @@ Har test besh qismning hammasini qamraydi; jadvalda har natija asosiy bo'lib tek
 10. Cambridge English Support. Guided learning hours. https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours (tekshirilgan: 2026-12-22)
 11. Microsoft Support. Use voice typing to talk instead of type on your PC. https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc (tekshirilgan: 2026-12-22)
 12. Microsoft Support. Windows keyboard shortcuts for accessibility. https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility (tekshirilgan: 2026-12-22)
+13. O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun. 2024. https://lex.uz/uz/docs/-6786401 (tekshirilgan: 2026-12-22)

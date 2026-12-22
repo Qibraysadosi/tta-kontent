@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -24,28 +24,29 @@ Birinchi ustun — inglizcha atama, ikkinchisi — darsda ishlatiladigan yagona 
 | chatbot | chatbot | savolga yozma javob beradigan dastur; javobi har doim tekshiriladi | robot, AI | 46 |
 | checklist | tekshirish varag'i | ishni topshirishdan oldin belgilab chiqiladigan bandlar | chek-list | 58 |
 | comparatives | qiyosiy daraja | ikki narsani solishtiradi: faster, more tiring | — | 18 |
-| consent form | rozilik varag'i | ota-ona imzolaydigan yozma ruxsat | tilxat | 1 |
+| consent form | rozilik varag'i | ota-ona yoki vasiy 1-darsgacha imzolaydigan yozma ruxsat | tilxat | 1 |
 | contraction | qisqargan shakl | og'zaki nutqdagi qo'shma yozuv: I'm, don't, we'll | — | 1 |
 | countable noun | sanaladigan ot | birlik va ko'plikda ishlatiladi: a snack, two snacks | — | 13 |
 | cue card | tayanch karta | chiqishda qaraladigan, sakkizgacha so'zli karta | shpargalka | 68 |
 | debate | bahs | ikki tomon dalil keltiradigan tartibli suhbat | janjal | 59 |
-| diary | kundalik | kun voqealari yoziladigan shaxsiy matn | — | 14 |
+| diary | kundalik | kun voqealari yoziladigan shaxsiy matn | — | 10 |
 | false friend | aldamchi so'z | o'zbekcha yoki ruscha so'zga o'xshaydi, ma'nosi boshqa: magazine — jurnal, do'kon emas | — | 46 |
 | feedback | fikr-mulohaza | ishning kuchli joyi va bitta taklif | tanqid | 8 |
 | first conditional | birinchi tur shart gap | bo'lishi mumkin bo'lgan kelajak: If it rains, we will stay | — | 29 |
-| first draft | birinchi nusxa | hali tuzatiladigan dastlabki variant, undan keyin toza nusxa yoziladi | chernovik | 67 |
+| first draft | birinchi nusxa | hali tuzatiladigan dastlabki variant, undan keyin toza nusxa yoziladi | chernovik | 40 |
 | follow-up question | aniqlashtiruvchi savol | javobdan keyin beriladigan qo'shimcha savol | — | 63 |
 | formal letter | rasmiy xat | rahbar yoki tashkilotga yoziladigan muloyim, aniq xat | ariza | 58 |
 | gist | asosiy mazmun | matn yoki suhbat umuman nima haqida ekani | — | 9 |
 | going to | going to shakli | oldindan qilingan reja: We're going to visit … | — | 27 |
 | group chat | guruh chati | to'garak a'zolari, ota-onalar va o'qituvchi turgan umumiy yozishma | gruppa | 4 |
+| helpline | ishonch telefoni | bolalar uchun tunu kun ishlaydigan qisqa raqam: 1246 | — | 4 |
 | imperative | buyruq gap | ko'rsatma beradi: Turn left. Don't run. | — | 25 |
 | info gap | ma'lumot bo'shlig'i mashqi | sherikda bor, sizda yo'q ma'lumotni so'rab topish | — | 3 |
 | interview | intervyu | savol-javob shaklidagi suhbat, keyin undan matn yoziladi | beseda | 41 |
 | irregular verb | noto'g'ri fe'l | o'tgan zamon shakli yodlanadi: go — went | — | 31 |
-| journal, magazine | jurnal | to'garakning oylik soni: faqat guruh ichida o'qiladi | gazeta | 1 |
 | listener's sheet | tinglovchi varag'i | chiqishning asosiy fikri va bitta savol yoziladigan varaq | — | 64 |
 | live report | jonli reportaj | voqea joyidan, hozirgi zamonda aytiladigan xabar | — | 11 |
+| magazine | jurnal | to'garakning oylik soni, faqat guruh ichida o'qiladi. Inglizchasi journal emas: u ilmiy nashr yoki kundalik | gazeta | 1 |
 | main idea | asosiy fikr | muallif aytmoqchi bo'lgan eng muhim gap | — | 2 |
 | mediation | mazmunni yetkazish | eshitgan yoki o'qiganini boshqa odamga tushunarli qilib aytish | tarjima | 4 |
 | mentor | maslahatchi | loyiha bo'yicha tajribasi bor, yo'l ko'rsatadigan odam | ustoz | 67 |
@@ -58,7 +59,7 @@ Birinchi ustun — inglizcha atama, ikkinchisi — darsda ishlatiladigan yagona 
 | past continuous | o'tgan davomli zamon | o'tmishdagi bir paytda davom etgan ish: was drawing | — | 33 |
 | past participle | fe'lning uchinchi shakli | present perfect va majhul nisbatda kerak: seen, made | — | 39 |
 | past simple | oddiy o'tgan zamon | tugagan ish, vaqti aniq: visited, went | — | 30 |
-| peer feedback | sherik fikri | guruhdoshning ishga bergan qisqa fikri | — | 67 |
+| peer feedback | sherik fikri | guruhdoshning ishga bergan qisqa fikri | — | 40 |
 | phrasal verb | qo'shma fe'l | fe'l va yuklama birga yangi ma'no beradi: set up, turn off | — | 37 |
 | podcast | podkast | mavzuli, og'zaki eshittirish; bizda juftlikda o'qiladi | — | 1 |
 | portfolio | portfolio | sakkizta oylik ish turadigan papka | — | 1 |
@@ -84,7 +85,7 @@ Birinchi ustun — inglizcha atama, ikkinchisi — darsda ishlatiladigan yagona 
 | suffix | oxirgi qo'shimcha | so'z oxiriga qo'shiladi: -ful, -less | — | 57 |
 | superlatives | orttirma daraja | guruhda eng yuqori belgi: the fastest | — | 19 |
 | survey | so'rovnoma | ko'p odamga beriladigan bir xil savollar | anketa, opros | 15 |
-| talk | taqdimot | tayyorlangan, tuzilgan chiqish; yakunda uch daqiqa | prezentatsiya | 64 |
+| talk | taqdimot | tayyorlangan, tuzilgan chiqish; yakunda uch daqiqa | prezentatsiya | 56 |
 | timeline | vaqt chizig'i | voqealar yil yoki sana tartibida turgan chiziq | — | 42 |
 | uncountable noun | sanalmaydigan ot | ko'plik shakli yo'q: advice, water, homework | — | 13 |
 | unit test | bo'lim testi | modul oxiridagi besh qismli nazorat, 80 daqiqa | kontrolniy | 12 |

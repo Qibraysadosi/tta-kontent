@@ -23,14 +23,12 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 - [ ] T1-B2 — Videomontajchi: me'yoriy asos, kasbiy standart tahlili, test spetsifikatsiyasi
 - [ ] T1-B3 — Parvarishlash xodimi, 53220, 3-daraja: me'yoriy asos, kasbiy standart tahlili, test spetsifikatsiyasi
 - [ ] T1-C1 — Axborot texnologiyalari va sun'iy intellekt: hujjatlar to'plami
-- [ ] T1-C2 — Ingliz tili, A2: hujjatlar to'plami
-- [ ] T1-C3 — Ingliz tili, B1: hujjatlar to'plami
-- [ ] T1-C4 — Ingliz tili, B2: hujjatlar to'plami
-- [ ] T1-C5 — Ingliz tili, C1: hujjatlar to'plami
-- [ ] T1-D1 — IT to'garagi: hujjatlar to'plami
-- [ ] T1-D2 — Ingliz tili to'garagi: hujjatlar to'plami
-
-> **Band qilingan.** T1-C2, T1-C3, T1-C4, T1-C5, T1-D1, T1-D2 ustida `soatlik-0304` ishlayapti (egasi so'radi; belgi: `holat/ijara-soatlik-0304.json`). Asosiy ishchi bu bandlarni boshlamaydi.
+- [x] T1-C2 — Ingliz tili, A2: hujjatlar to'plami
+- [x] T1-C3 — Ingliz tili, B1: hujjatlar to'plami
+- [x] T1-C4 — Ingliz tili, B2: hujjatlar to'plami
+- [x] T1-C5 — Ingliz tili, C1: hujjatlar to'plami
+- [x] T1-D1 — IT to'garagi: hujjatlar to'plami
+- [x] T1-D2 — Ingliz tili to'garagi: hujjatlar to'plami
 
 ## T2 — chuqurlik: A dars to'plamlari va B baholash vositalari
 T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulot — bitta band; aylanma tartib: TZ.md 6.3-band).

@@ -3,7 +3,7 @@ dastur: C3-ingliz-b1
 tur: pasport
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -50,7 +50,7 @@ Dasturni tugatgan tinglovchi:
 | N2 | qo'ng'iroq, e'lon va yig'ilishdan vaqt, sana, summa, sabab va kelishuvni yozib oladi: 10 savoldan kamida 7 tasiga to'g'ri javob beradi | 1–8 | tinglash qismi: 28, 72, 118 |
 | N3 | 150–220 so'zlik maqola, hikoya yoki sharhdan asosiy fikrni, voqealar tartibini va fakt bilan fikr farqini topadi | 1–8 | o'qish qismi: 42, 72, 118 |
 | N4 | ish matnidan (qoida, e'lon, shikoyat xati, ish taklifi) kerakli shart va muddatni topib, nima qilish kerakligini aytadi | 2–8 | o'qish qismi: 28, 104, 118 |
-| N5 | mijoz yoki xizmat xodimi bilan suhbatni o'zi boshlaydi, kutilmagan savolga javob beradi va yechimgacha olib boradi | 1, 3, 5–8 | juftlikda gapirish: 14, 42, 119, 120 |
+| N5 | kundalik va xizmat vaziyatida (yangi tanish, mijoz, xizmat xodimi) suhbatni o'zi boshlaydi, kutilmagan savolga javob beradi va yechimgacha olib boradi | 1, 3, 5–8 | juftlikda gapirish: 14, 42, 119, 120 |
 | N6 | hamkasblari bilan smena, vazifa va muammoni muhokama qiladi: taklif beradi, sababi bilan rozi bo'ladi yoki rad etadi | 1–8 | juftlikda gapirish: 72, 104, 119, 120 |
 | N7 | tanish mavzuda reja bo'yicha 1,5–2 daqiqa, himoyada 3 daqiqa gapiradi, voqeani tartib bilan aytadi va savolga javob beradi | 1, 2, 4, 6–8 | yakka gapirish: 56, 88; himoya: 119, 120 |
 | N8 | 80–120 so'zlik xabar va xat yozadi, rasmiy yoki norasmiy uslubni vaziyatga qarab tanlaydi | 1–8 | yozish qismi: 42, 104; loyihadagi xat: 119, 120 |
@@ -59,7 +59,7 @@ Dasturni tugatgan tinglovchi:
 | N11 | darsdagi 10 yangi so'z va iboradan kamida 8 tasini o'z gapida ishlatadi, qo'shimcha bilan so'z yasaydi | 1–8 | leksika qismi: 28, 72, 118 |
 | N12 | inglizcha matn yoki suhbat mazmunini sodda inglizcha va o'zbekcha yetkazadi; tarjimon va AI javobini lug'at yoki ikkinchi manba bilan tekshiradi | 2–4, 6–8 | mazmunni yetkazish: 56, 88; tinglovchi varag'i: 119, 120 |
 
-Raqamlar — nazorat mashg'ulotlari. Yakuniy imtihon — 118-, 119- va 120-mashg'ulotlarda.
+Raqamlar — nazorat mashg'ulotlari.
 
 ## Nazariya va amaliyot nisbati
 
@@ -77,8 +77,10 @@ Butunlay nazariy mashg'ulot yo'q: 72 mashg'ulot aralash (1 + 1 soat), 48 tasi am
 |---|---|---|---|
 | Joriy | har mashg'ulotda | suhbat va yozma ishni kuzatish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
 | Bo'lim testlari va 24-hafta nazorati | 14, 28, 42, 56, 72, 88, 104-mashg'ulotlar, 80 daqiqadan | besh qism: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan; o'rtachasi olinadi | 30 % |
-| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish, har biri 20 ball; o'rtachasi 5 ga ko'paytiriladi | 20 % |
+| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish, har biri 20 ball; o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0 | 20 % |
 | Yakuniy imtihon | 118 — yozma qism; 119, 120 — himoya va juftlik suhbati | «Job application pack» loyihasi va besh ko'nikma, 20 balldan | 50 % |
+
+Yakuniy imtihon bali: tinglash — savollar 15 va tinglovchi varag'i 5; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihadagi xatning o'rtachasi, 20; gapirish — chiqish va juftlik suhbati bitta mezon bilan, 20.
 
 Har nazorat 100 ballik shkalada baholanadi. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. 24-haftada ketadigan tinglovchi guvohnomani 24-hafta nazoratida kamida 71 ball olsa oladi, u beshta portfolio ishi bilan ketadi. Imtihonga mashg'ulotlarning kamida yarmida, ya'ni 60 tasida qatnashgan tinglovchi qo'yiladi (markaz qoidasi). Talab hammaga bir xil, bajarish yo'li moslanadi.
 
@@ -102,6 +104,7 @@ Birinchi darsda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tashxis so
 
 ## O'qituvchiga talablar
 
+- Pedagogik oliy ma'lumot; u bo'lmasa, qayta tayyorlash kursini tugatgan bo'ladi (manba: 20, 3-modda).
 - Ingliz tilidan B2 va undan yuqori darajadagi milliy yoki tan olingan xalqaro sertifikat, malaka oshirish — har uch yilda (manba: 3, 6-ilova, 9-band, «m», «n»).
 - Kattalar bilan ishlagan, darsni vaziyat va suhbat asosida o'tadi (markaz talabi).
 - Mashqni moslashtira oladi, tinglovchi bilan hurmat bilan, achinishsiz gaplashadi (markaz talabi).

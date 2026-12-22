@@ -1,183 +1,50 @@
 {
-  "hukm": "otmadi",
-  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "hukm": "otdi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md; 00-pasport.md; 01-oquv-dasturi.md; 02-kalendar-reja.md; 05-yangilanadigan-raqamlar.md",
-      "joy": "06: «Dars vaqti» jadvali, «amaliy» va «nazorat» qatorlari; 04: 4-bo'lim, «Hisob» xatboshisi; 00: «Ekran vaqti» bandi; 01: 1.4, 2-xatboshi; 02: «Modullar» jadvalining oxirgi ustuni va «Kompyuterda ishlash vaqti»; 05: 6–8-qatorlar",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: haftalik chegara buzilgan. SanQvaN 68-bandi to'garak uchun ikki son beradi: haftasiga jami 2 soat, to'g'ridan-to'g'ri ishlash 1 soat. 04 ikkalasini ham ko'chirgan, lekin hisobda faqat birinchisi bor: «2 × 35 = 70 daqiqa … 120 daqiqalik chegaradan kam». 70 daqiqa 1 soatdan ko'p. 06 dagi vaqt bo'yicha 36 haftadan 21 tasida bola kompyuterda 60 daqiqadan ortiq ishlaydi: 7 haftada 70, 14 haftada 65 daqiqa. 00, 01, 02 va 05 da haftalik chegara yozilmagan. Qolgani to'g'ri talqin qilingan: uzluksiz 20/15, bir mashg'ulotda 35/30, 15 daqiqalik tanaffus, haftasiga 2 marta, maktabdan keyin 50–60 daqiqa.",
-      "tuzatish": "Har mashg'ulotda kompyuter vaqti 30 daqiqadan oshmasin: haftasiga 60 chiqadi, 144 soat o'zgarmaydi. 06: amaliy dars — birinchi qismda kompyuterda 10 daqiqa (15 emas), 5 daqiqasi qog'ozda taxmin yoki kod o'qish; nazorat — savollar 10, qog'ozda reja 10, kompyuterda 10 + 20, topshirish 5 (jami yana 55). 02 «Modullar»: «qog'ozda reja 10, kompyuterda 30». 00, 01 (1.4), 02 va 05 ga: «to'garakda haftasiga jami 2 soatgacha, shundan bevosita kompyuterda 1 soatgacha (manba: 4, 68-band)». 04 hisobi: «2 × 30 = 60 daqiqa, chegara 60». «2 soat» butun mashg'ulotga tegishli deb ham o'qilishi mumkin (2 × 80 = 160 daqiqa): buni 04 ning «Topilmagan ma'lumotlar» jadvaliga hududiy sanitariya organidan so'raladigan savol qilib yozing."
-    },
-    {
-      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md; 00-pasport.md; 01-oquv-dasturi.md",
-      "joy": "04: 4-bo'lim, «Zo'ravonlik va ta'qib», «Topilmagan ma'lumotlar» 3-qator; 06: sakkiz kartochka ostidagi «tekshirilsin» belgisi va tayyor ogohlantirishlarning 4-qatori; 00: «O'qituvchiga talablar», 4-band; 01: 1.6",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: bolalar uchun ishonch telefoni «topilmadi» deyilgan, rasmiy manbada esa bor: 1246, tunu kun ishlaydi (Prezidentning 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band: https://lex.uz/uz/docs/-8537977). 10- va 57-darslarda hozir faqat «ishonchli katta» va 112 aytiladi, N2 esa kimdan yordam so'rashni ko'rsatishni talab qiladi. Xabar beriladigan «vakolatli organ» ham nomsiz qolgan, qonun uni aniq aytadi: Ijtimoiy himoya milliy agentligi (O'RQ-996-son Qonun, 11-modda).",
-      "tuzatish": "04: manbalar jadvaliga 35-qator (PQ-375-son qaror), 4-bo'limga raqam, «Topilmagan ma'lumotlar» dan shu qator olinadi. 06: belgi o'rniga «Bolalar uchun ishonch telefoni — 1246, tunu kun (manba: 35)»; ogohlantirish oxiri: «…o'zingiz ishongan kattaga ayting yoki 1246 ga qo'ng'iroq qiling». 00 va 01 (1.6): «vakolatli organga» o'rniga «Ijtimoiy himoya milliy agentligiga». 01, 1.6 ga yana bir gap: «Markazda bolalarga nisbatan zo'ravonlikning oldini olish uchun mas'ul shaxs tayinlanadi» (O'RQ-996-son Qonun, 44-modda)."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 61–70-qatorlar; 06: «Yakuniy loyiha bosqichlari», «67, 68» qatori, «Dastur va jihozlar», GIMP va LibreOffice qatorlari",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: loyihaning ikki majburiy qismi — kamida 10 qatorli ma'lumot jadvali va diagrammali plakat — hech bir darsga yozilmagan. Himoyada ularga 15 ball beriladi, N10 va N11 shu yerda baholanadi. 02 ning 61–70-qatorlarida jadval, diagramma va plakat umuman tilga olinmagan. 06 faqat «67, 68-darslarda tugaydi» deydi: kim va qachon boshlashi aytilmagan, GIMP ro'yxati 48-darsda tugaydi. 67 va 68 ning kompyuter vaqti sinovga va uch tuzatishga ketadi; 48-nazoratda tayyor qolip bilan bitta plakatga butun kompyuter vaqti ajratilgan. Darslar alohida yoziladi, shuning uchun jamoa himoyaga plakatsiz keladi.",
-      "tuzatish": "Rol bo'yicha aniq darsga yozing. 02, 64-qator: «Jamoa bilan bitta asosiy ishni bajaradigan nusxani ishga tushiradi, 10 qatorli jadvalini to'ldiradi va o'z qismini ko'rsatadi», kodlar N7, N11, N13. 68-qator: «Eng muhim uch kamchilikni tuzatadi, qayta sinaydi va diagrammali plakatni tugatadi», kodlar N7, N10, N13. 06: 64 — dasturchi asosiy ishni, sinovchi jadvalni (Calc), dizayner diagramma va plakat qoralamasini qiladi; 68 — plakat PDF bo'ladi. GIMP va Calc qatorlariga 64 va 68 ni, 03 ning qamrov jadvalida N10 ga 68 ni, N11 ga 64 ni qo'shing."
-    },
-    {
-      "fayl": "00-pasport.md; 01-oquv-dasturi.md; 04-manbalar.md",
-      "joy": "00: «Xona» bandi; 01: 5-bo'lim, «Internet» qatori; 04: 4-bo'lim, 36-band qatori",
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Yakuniy loyiha bosqichlari», rollar jadvali (64, 67, 68), va «Dars vaqti», himoya haqidagi gap; 02: 61- va 67-qatorlar",
       "ogirlik": "mayda",
-      "muammo": "5-band: «sinfda Wi-Fi nuqtasi qo'yilmaydi» deyilgan, SanQvaN 36-bandi esa kengroq: faol Wi-Fi nuqtasi butun ta'lim tashkilotida o'rnatilmaydi. Direktor yo'lak yoki qabulxonaga qo'ysa bo'ladi deb tushunadi.",
-      "tuzatish": "Uch joyda ham: «markaz binosida faol Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (manba: 4, 36-band)»."
+      "muammo": "12-band: rollar faqat uch kishilik jamoaga yozilgan, guruh esa 10–15 kishi. 06 ning o'z hisobi (10–12 kishida 4 jamoa, undan ko'pida 5) bo'yicha 10, 11, 13 yoki 14 kishilik guruhda ikki kishilik jamoa chiqadi. Unda 64-darsdagi uch parallel ishdan biri — jadval yoki plakat qoralamasi — egasiz qoladi, 67-darsda «boshqa jamoaning uch a'zosi» ham topilmaydi. 61-, 64-, 67- va 68-darslarni turli yozuvchilar yozadi, har biri buni o'zicha hal qiladi. 12 va 15 kishilik guruhga ta'siri yo'q.",
+      "tuzatish": "Rollar jadvali ostiga: «Guruh uchga bo'linmasa, ikki kishilik jamoa tuziladi (10 = 3 + 3 + 2 + 2; 11 = 3 + 3 + 3 + 2; 13 = 3 + 3 + 3 + 2 + 2; 14 = 3 + 3 + 3 + 3 + 2). Unda sinovchi ishi bo'linadi: 10 qatorli jadvalni dizayner yig'adi va 64-darsning birinchi 10 daqiqasida kiritadi, plakat fonini tayyor `plakat_qolip.xcf` dan oladi; asosiy ishni uch qiymatda dasturchi sinaydi. 67-darsda kuzatuvchi yozuvni o'zi kiritadi, uchinchi sinovchi o'rnida o'qituvchi bo'ladi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Dars vaqti» bo'limi; 6-modul jadvali, 70-qator",
+      "joy": "«Darslar o'rtasidagi bog'liqlik», 11- va 24-qatorlar; 2- va 5-modul jadvallari, 24- va 60-qatorlar",
       "ogirlik": "mayda",
-      "muammo": "12-band: 70-dars aralash, amaliy ishga 30 daqiqa bor. Besh jamoa navbat bilan 6 daqiqadan chiqsa, shuning o'zi 30 daqiqa: baholash, maslahat va slaydni tuzatishga vaqt qolmaydi, 02 esa uchalasini va'da qiladi. 71 va 72 uchun alohida taqsimot bor, 70 uchun yo'q.",
-      "tuzatish": "«Dars vaqti» ga qo'shing: «70-darsda jamoalar juft bo'lib, bir vaqtda, ikki aylanada ko'rsatadi: 2 × 8 = 16 daqiqa (6 taqdimot, 2 maslahat). Beshinchi jamoa birinchi aylanada o'qituvchiga ko'rsatadi, ikkinchisida boshqa jamoani baholaydi. Qolgan 14 daqiqada slayd tuzatiladi»."
+      "muammo": "12-band: `kitoblar.csv` faqat `kod` papkasida turadi, nazorat ishi esa `nazorat_2` va `nazorat_5` papkalarida bajariladi. 23-darsdagi `yordamchi.py` yangi papkaga ko'chirilib ishga tushirildi: `FileNotFoundError: [Errno 2] No such file or directory: 'kitoblar.csv'`. 31-dars uchun «`kitoblar.csv` nusxasi» deb yozilgan, 24 va 60 uchun yo'q. Dars yozuvchi buni sezmasa, butun guruh nazorat vaqtini shu xatoga sarflaydi.",
+      "tuzatish": "24-qatorga: «`nazorat_2` ga `yordamchi.py` va `kitoblar.csv` birga ko'chiriladi». 60-dars uchun qator qo'shing: «`nazorat_5`: o'qituvchi bergan kod fayli, `kitoblar.csv` nusxasi va `ai_ishtiroki.txt`»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "34-dars, `test.js`; 3-modul eslatmasi, «Ko'p qiynaladigan joy»",
+      "joy": "Kod namunalari: 4-, 8-, 14-, 21-, 22-, 23- va 50-darslar, 3-moduldagi `index.html`; «Yozish qoidalari»",
       "ogirlik": "mayda",
-      "muammo": "12-band: `test.js` — 33 kod qatori (950 ga yaqin belgi), ustiga `test.html` sahifasi. Dars aralash, kompyuterda 30 daqiqa. 23-darsdagi shunday hajmli kodga qolip beriladi deyilgan, bu yerda yo'q. JavaScript'ni ikkinchi marta ko'rayotgan o'quvchi buni noldan yozib ulgurmaydi.",
-      "tuzatish": "Eslatmaga qo'shing: «34-darsda `test_qolip.html` va `test_qolip.js` beriladi: sahifa, `korsat` va tugma ulanishlari tayyor; o'quvchi `savollar` ro'yxatini va `tekshir` ichidagi shartni yozadi»."
+      "muammo": "12-band: o'quvchi o'zi teradigan kodda klaviaturada yo'q belgilar bor: «–» (4, 50), «—» (14, 21, 22, 23), qo'shtirnoq «» (8 va `index.html`). Kod hamma darsda «aynan shunday» yoziladi deyilgan, bu belgilar haqida esa qoida yo'q. Noldan boshlagan o'quvchi ularni klaviaturadan topa olmaydi va bunga birinchi marta xato xabari o'rganiladigan 4-darsda duch keladi.",
+      "tuzatish": "Namunalarda «–» va «—» o'rniga oddiy `-`, `«{nom}»` o'rniga `'{nom}'` yozing: qo'sh tirnoq ichidagi bitta tirnoq xato bermaydi. «Yozish qoidalari» ga: «O'quvchi teradigan kodda faqat klaviaturada bor belgi ishlatiladi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "3-modul eslatmasi, «Albatta kiradi»; «Yozish qoidalari», 3-band",
+      "joy": "«Yakuniy loyiha bosqichlari»: loyiha tarkibi haqidagi gap, bosqichlar jadvalining 64-, 67-, 68-qatorlari va rollar jadvali",
       "ogirlik": "mayda",
-      "muammo": "8-band: `Math.random()` 35-darsga yozilgan, lekin 33-darsdagi `skript.js` ham, 02 dagi natija («tasodifiy kitob nomini chiqaradigan kod») ham uni talab qiladi. `let` 33-darsga yozilgan, kodda esa birinchi marta 34-darsda chiqadi. «Bir darsda ko'pi bilan ikki yangi buyruq» qoidasi ham shu faylning o'ziga zid: 3-, 6-, 8-, 13-, 14-, 22-, 27-, 29- va 33-darslarga uch va undan ko'p buyruq yozilgan.",
-      "tuzatish": "«`const`, `querySelector`, `addEventListener`, `Math.random()`, `Math.floor()` (33); `let`, `if`, `===`, ichma-ich ro'yxat (34); `Number()` (35)». Qoida: «Bir darsda ko'pi bilan ikki yangi tushuncha; bitta tushunchaning buyruqlari (`if` va `else`, jadval teglari) birga sanaladi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "02: 38-qator, uy vazifasi; 06: «Dastur va jihozlar», «Darslar o'rtasidagi bog'liqlik», «37, 38, 39» qatori; 01: 5-bo'lim",
-      "ogirlik": "mayda",
-      "muammo": "12-band: uyda olingan surat yoki chizma «keyingi darsda kerak bo'ladi» deyilgan, lekin u sinf kompyuteriga qanday o'tishi yozilmagan. Jihozlar ro'yxatida kabel ham, skaner ham yo'q, akkaunt va Wi-Fi ishlatilmaydi, veb-kamera faqat 52-darsga.",
-      "tuzatish": "01 va 06 ga «USB-kabel, telefonni ulash uchun — 3 dona» qo'shing. 06, 39-dars: «surat o'qituvchi ruxsati bilan kabel orqali `rasm` papkasiga ko'chiriladi; qog'ozdagi chizmani o'qituvchi suratga olib, fleshkada beradi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 30-qator, «nima qila oladi»; 06: 3-modul jadvali, 30-qator",
-      "ogirlik": "mayda",
-      "muammo": "12-band: «uch metrdan o'qish» — plakat sinovi. Sahifadagi 16 nuqtali oddiy matnning bosh harfi ekranda 2–4 mm, uni 3 metrdan o'qib bo'lmaydi. To'g'ri yasalgan sahifa ham bu sinovdan o'tmaydi.",
-      "tuzatish": "Uchinchi sinovni almashtiring. 02: «… uch sinovdan o'tkazadi: telefon kengligi, klaviatura bilan yurish, 200 foizga kattalashtirish». 06: «`Ctrl` va `+` bilan 200 foizga kattalashtirilganda matn kesilmaydi». Uch metr sinovi 37–48-darslardagi plakat va belgida qoladi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "7-dars, buyruq oynasidagi hisob va xulosa",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «uzunlik murakkab belgidan ko'proq foyda beradi» xulosasi berilgan sonlardan chiqmaydi: murakkab belgili parol hisoblanmagan. O'quvchi `94 ** 8` ni sinasa, 6 095 689 385 410 816 chiqadi, bu to'rt so'zdan (16 000 000 000 000) 381 baravar ko'p.",
-      "tuzatish": "Xulosa: «To'rt so'zli ibora sakkizta kichik harfdan qariyb 77 baravar ko'p variant beradi va esda qoladi. Beshinchi so'z yana 2 000 baravar qo'shadi: `2000 ** 5` sakkizta aralash belgidan (`94 ** 8`) ham ko'p»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: «Yakuniy loyiha bosqichlari», himoya bahosi; 01: 6.7",
-      "ogirlik": "mayda",
-      "muammo": "12-band: N14 ning «o'ziga mos IT kasbini asoslab tanlaydi» qismi faqat himoyada tekshiriladi, lekin unga alohida ball yo'q. Savol-javob jamoaga 4 daqiqa: uch kishiga loyiha va kasb bo'yicha bittadan savol berilsa, bittasiga 40 soniya tushadi. Kasb haqida jamoaga bitta savol berilsa, qolgan ikki kishi baholanmaydi.",
-      "tuzatish": "66-darsdagi yo'l xaritasi himoyadan oldin yozma topshirilsin. Shaxsiy 40 ball: o'z qismini tushuntirish 15, savolga javob 10, jamoadagi hissasi 5, yo'l xaritasi va kasbni asoslash 10. 01, 6.7: «kasb tanlovi yo'l xaritasi bo'yicha baholanadi»."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 02-kalendar-reja.md",
-      "joy": "01: «O'quv jadvali», «Ta'til» qatori; 02: «Taqvim» xatboshisi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 9 oy — 39 hafta (273–274 kun). 36 haftasi o'qishga ketadi, ta'til va bayramga jami 3 hafta qoladi, buni direktor hujjatdan bila olmaydi. Qoldirilgan darsni uchinchi mashg'ulot bilan to'ldirib ham bo'lmaydi: haftasiga ko'pi bilan 2 ta (SanQvaN, 66-band). Muddat oshsa, yakuniy test va himoya 9 oydan chiqib qoladi.",
-      "tuzatish": "Ikkala joyga: «36 o'quv haftasi va ko'pi bilan 3 hafta ta'til, jami 39 hafta. Maktab ta'tili bundan uzun bo'lsa, mashg'ulotlar ta'tilda ham davom etadi»."
-    },
-    {
-      "fayl": "00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "00: «Ekran vaqti» bandi; 06: «10–14 yosh guruhiga moslashtirish», 1-xatboshi",
-      "ogirlik": "mayda",
-      "muammo": "6-band: «9-sinf va kichiklar — 15 va 30 daqiqa» faqat 5–9-sinfga to'g'ri. 10 yoshli bola 4-sinfda bo'lishi mumkin, unga uzluksiz 10, jami 25 daqiqa (SanQvaN, 61- va 62-bandlar).",
-      "tuzatish": "00: «5–9-sinf — 15 va 30 daqiqa». 06: «5–9-sinf o'quvchisi uzluksiz 15, jami 30 daqiqa, 4-sinf o'quvchisi 10 va 25 daqiqa ishlaydi»."
+      "muammo": "12-band: loyihaning olti majburiy qismidan beshtasi aniq dars va rolga yozilgan, oltinchisi — sun'iy intellekt ishtiroki varag'i — yo'q. «Darslar o'rtasidagi bog'liqlik» da «64–72: har loyihada shu varaq» deyilgan, lekin uni kim va qaysi darsda to'ldirishi hamda `2-nusxa` ichida turishi aytilmagan.",
+      "tuzatish": "68-qatorga va rollar jadvaliga: «sinovchi o'zgarishlar ro'yxati bilan birga `ai_ishtiroki.txt` ni to'ldiradi (yordam olinmagan bo'lsa, shunday yoziladi), fayl `2-nusxa` ichida turadi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
-      "joy": "06: «Dars vaqti», 1-xatboshi; 04: 4-bo'lim, 73-band qatori",
+      "joy": "06: «Dastur va jihozlar» jadvali, «Brauzer» va «Fleshka» qatorlari; 04: manbalar jadvali, 28-qator",
       "ogirlik": "mayda",
-      "muammo": "6-band: 73-band 15 daqiqalik tanaffusdan tashqari 3–4 daqiqalik jismoniy tanaffus ham talab qiladi, u hech qayerda yo'q. 9-sinf o'quvchisi 15 daqiqadan keyin «sherigining ishini tekshiradi» deyilgan: u yana ekranga qaraydi, uzluksiz vaqt uzilmaydi.",
-      "tuzatish": "Qo'shing: «15 daqiqalik tanaffus ichida 3–4 daqiqa jismoniy mashq o'tkaziladi (manba: 4, 73-band)». 9-sinf uchun: «qolgan 5 daqiqada qog'ozdagi sinov varag'ini to'ldiradi, ekranga qaramaydi»."
+      "muammo": "2-band: mashg'ulot raqamlari to'liq emas. Sayt 41-, 59- va 64–70-darslarda ham tahrirlanadi (Visual Studio Code qatorida bu raqamlar bor), brauzer qatorida ular yo'q. 68-darsda uch kompyuterdagi tuzatish va plakat `2-nusxa` ga yig'iladi, fleshka qatorida 68 yo'q. 04 LibreOffice'ni 47-mashg'ulotga ham yozgan (44–48), 06 da 47 yo'q.",
+      "tuzatish": "06: brauzer — «9, 25–36, 41, 43, 59, 64–71»; fleshka — «2, 39, 64, 68 va har modul oxirida». 04, 28-qator: «11-, 41-, 44–46-, 48-, 61-, 64-, 66–70-mashg'ulotlar»."
     },
     {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "54-qator, uy vazifasi",
+      "fayl": "04-manbalar.md; 01-oquv-dasturi.md",
+      "joy": "04: 3-bo'lim, «Qo'shimcha ta'lim shartlari», va «Topilmagan ma'lumotlar»; 01: 1.3",
       "ogirlik": "mayda",
-      "muammo": "6-band: «qaysi biriga aniqroq javob kelishini va sababini yozish» o'quvchini uyda xizmatga o'zi kirib sinashga undashi mumkin. Dastur qoidasi boshqa: o'quvchi akkaunt ochmaydi va sun'iy intellekt xizmatida o'zi ishlamaydi, ayrim xizmatlarda 18 yosh sharti bor (04, 32-manba).",
-      "tuzatish": "«… xizmatga kirmasdan, qaysi biriga aniqroq javob kelishini taxmin qilish va sababini yozish»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 49-qator; 06: 5-modul eslatmasi, «Albatta kiradi»",
-      "ogirlik": "mayda",
-      "muammo": "12-band: uchinchi guruh 02 da «sun'iy intellekt emas», 06 da «oddiy dastur». Guruhlar bir-birini qoplaydi ham: oddiy dastur ham qoida bo'yicha ishlaydi, kalkulyator ikki guruhga tushadi va kartochkaga yagona javob bo'lmaydi.",
-      "tuzatish": "Ikkala joyda bir xil: «qoidani odam yozgan», «namunadan o'rgangan», «ikkalasi ham bor». Misollar: kalkulyator; suratdagi yozuvni tanish; xarita (yo'l hisobi qoida bilan, tirbandlik taxmini namunadan)."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 10-qator; 06: «10-darsdagi sakkiz kartochka» jadvali",
-      "ogirlik": "mayda",
-      "muammo": "12-band: kartochkalar uch guruhga ajratiladi, lekin 5–8-kartochkalarning javobi ikki guruhga tushadi: «javob bermayman, kattaga aytaman». O'quvchi qaysi uyumga qo'yishni bilmaydi.",
-      "tuzatish": "02: «Sakkizta vaziyat kartochkasiga bir yoki ikki qaror belgisini qo'yadi («javob beraman», «javob bermayman», «kattaga aytaman») va sababini aytadi». 06 dagi jadval shu holicha kalit bo'ladi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Nazorat raqamlari» jadvali, 36-, 48-, 60- va 71-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: «yonma-yon o'tirganlarga A va B variant beriladi» deyilgan, lekin ikki variant faqat 12 va 24 uchun bor, qolgan to'rttasida bitta asosiy variant.",
-      "tuzatish": "To'rttasiga ham B variant yozing. Masalan, 71 uchun B: lug'at 5 kunga beriladi, 2 → 3 kun qoldi, 9 → 4 kun kechikdi. Yoki gapni aniqlashtiring: «12 va 24 da A va B, qolganida bitta variant»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Xato xabarlari» jadvali, 2- va 4-qatorlar; 58-dars izohi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: jadval «aynan shunday ko'rinadi» deydi, ishga tushirsa boshqacha. 6-darsdagi `hisob.py` da `int()` unutilsa, xabar: `TypeError: unsupported operand type(s) for //: 'str' and 'str'`. 4-darsdagi buzilgan `elon.py` da qo'shtirnoq 2-qatorda, xabar `(detected at line 2)` bo'ladi. 58-darsda bitta xato tuzatilgach, 15.33 emas, 15.333333333333334 chiqadi.",
-      "tuzatish": "6-dars uchun yangi qator: `TypeError: unsupported operand type(s) for //: 'str' and 'str'` — `int()` qo'yilmagan. 4-dars: «line 2». 58-dars: «15.333… chiqaradi». Kodlar Python 3.13 da tekshirilgan, sinfda 3.14: xabarlarni Thonny'da bir marta ko'rib chiqing."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "1-, 3- va 4-modul eslatmalari, «Albatta kiradi»",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 04 (33-manba) va 05 yangi harflar 4-, 25- va 37-darslarda aytiladi deydi, 06 da bu haqda bir so'z ham yo'q. Dars yozuvchi 06 ga qarab ishlaydi va uni tushirib qoldiradi.",
-      "tuzatish": "Uch eslatmaga bittadan gap: «2027-yil 22-apreldan o'zbek lotin yozuvida to'rt harf almashadi (manba: 33), hozircha amaldagi imloda yozamiz» — 4, 25 va 37 raqami bilan."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "45-qator, uy vazifasi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 45- va 46-mashg'ulot bir haftada (seshanba va payshanba), orada ikki kun bor. Telefoni yo'q o'quvchi termometrdan besh kunlik haroratni yozib ulgurmaydi.",
-      "tuzatish": "«Telefondagi ob-havo ilovasidan besh kunlik yoki termometrdan bir kunda besh marta haroratni yozib, ustunli diagramma chizish: nomi, birligi va bir gaplik xulosasi bilan»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "3-modul kod namunasi, `index.html`; 56-dars namunasi",
-      "ogirlik": "mayda",
-      "muammo": "2-band: «oxirgi holati» deb berilgan sahifada ikkita kartochka bor, 02 ning 29-qatorida to'rtta. 24- va 56-darslarda buyruq qo'shiladi, lekin `yordamchi.py` ning menyu satrini yangilash aytilmagan: foydalanuvchi 4 va 5 ni ko'rmaydi.",
-      "tuzatish": "Namunaga ikki `article` qo'shing: «Yettinchi chorraha», sarguzasht, 236 bet va «Ipak yo'lida bir kun», tarix, 192 bet. 56-darsga: «menyu satriga 4- va 5-buyruq nomi ham yoziladi»."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "7-bo'lim, «Qisqa solishtirish»",
-      "ogirlik": "mayda",
-      "muammo": "5-band: UNESCO ramkasidagi tushunish va qo'llash bosqichlari «to'liq bor» deyilgan, 03 da esa ramkalar bandma-band solishtirilmagani yozilgan. O'quvchi yordamchi bilan o'zi ishlamaydi, qo'llash bosqichi to'liq bo'la olmaydi.",
-      "tuzatish": "«… asosiy yo'nalishlari 49–59-mashg'ulotlarda bor; qo'llash qismi o'qituvchi ekranida va qog'ozda o'tadi»."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "1.1, 2-gap",
-      "ogirlik": "mayda",
-      "muammo": "2-band: «birinchi mashg'ulot tayyor uch qatorli dasturni ishga tushirishdan boshlanadi» — shu hujjatning 1.6-bandiga va 06 ga zid: avval yo'l-yo'riq o'tiladi, imzosiz kompyuter yoqilmaydi.",
-      "tuzatish": "«Dasturlash tajribasi talab qilinmaydi: birinchi mashg'ulotda, xavfsizlik yo'l-yo'rig'idan keyin, tinglovchi tayyor uch qatorli dasturni ishga tushiradi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "27-qator, uy vazifasi",
-      "ogirlik": "mayda",
-      "muammo": "7-band: «`tr`, `th` va `td` belgilari» yozilgan. Glossariyda bu tushuncha — «teg», «belgi» esa loyihani tanitadigan rasm.",
-      "tuzatish": "«Dars jadvalining ikki kunini qog'ozda `tr`, `th` va `td` teglari bilan yozish»."
+      "muammo": "5-band: dasturning o'ziga qo'yilgan rasmiy shart tilga olinmagan: o'quv rejasi va dasturi qo'shimcha ta'limga qo'yiladigan davlat talabiga mos ishlab chiqiladi (88-son qaror, 6-ilova, 9-band, «a»). Bu talab maktab o'quvchilarining iste'dodi va qobiliyatini rivojlantirishga hamda kasb-hunar haqidagi boshlang'ich ko'nikmasiga qaratiladi (157-son qaror, 1-ilova, 21-band). D2 hujjatlarida shu ikki band bor. Dastur mazmuni bu yo'nalishga mos, lekin IT to'garagi uchun tasdiqlangan talab matni topilgan yoki topilmagani yozilmagan, rahbar esa dasturni xabarnomaga ilova qilib imzolaydi.",
+      "tuzatish": "04, 3-bo'limga ikkala bandni qo'shing (157-son qaror: https://lex.uz/uz/docs/-6854214) va ayting: kasb tanlash 65- va 66-mashg'ulotlarda, ijodiy ish har oyda bor. «Topilmagan ma'lumotlar» ga qator: «IT to'garagi uchun tasdiqlangan davlat talabi matni — [TEKSHIRILSIN: vazirlikdan aniqlash]»."
     }
   ],
-  "tekshiruvchi_izohi": "Soatlar, natija kodlari, modul nomlari va mavzular 00, 01, 02, 03 va 06 da to'liq mos; 06 dagi hamma Python kodi 3.13 da, JavaScript node'da ishga tushirildi, raqam va sanalar qayta hisoblandi va to'g'ri chiqdi. To'xtatgan uch sabab soatlarni o'zgartirmasdan tuzatiladi: haftalik kompyuter vaqti, bolalar ishonch telefoni, loyiha jadvali va plakatining o'rni. Sinab ko'rilmagani: Thonny ichidagi Python 3.14, toshbaqa oynasi (faqat koordinatalar hisoblandi), GIMP va LibreOffice menyulari; 10-band faqat o'qib baholandi.",
+  "tekshiruvchi_izohi": "Qayta tekshiruv: birinchi hukmdagi 25 kamchilikning hammasi (3 jiddiy, 22 mayda) tuzatilgan, jiddiy kamchilik qolmagan. Kompyuter vaqti har mashg'ulotda ko'pi bilan 30 daqiqa (71-da 20, 72-da yo'q), haftasiga ko'pi bilan 60 daqiqa: 00, 01, 02, 04, 05 va 06 da bir xil, SanQvaN 61-, 62-, 66- va 68-bandlariga mos. Jadval 64-darsga, plakat 64- va 68-darslarga yozilgan; soat, modul nomi va kodlar 00–03 da skript bilan solishtirildi, farq yo'q. 06 dagi Python kodlari va xato xabarlari 3.13 da, sahifa va JavaScript Chrome'da ishladi. Sinab ko'rilmagani: toshbaqali ikki kod (3-, 17-darslar) oynada ochilmadi, faqat koordinatalari hisoblandi; Python 3.14, GIMP va LibreOffice menyulari; kasb kodlari standartning o'zidan emas, umumiy klassifikatordan solishtirildi.",
   "tekshirildi": "2026-12-22"
 }

@@ -1,7 +1,7 @@
 ---
 dastur: C4-ingliz-b2
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -35,7 +35,7 @@ Umumiy ingliz tili kursiga kasbiy standart qo'llanmaydi: standart mehnat funksiy
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
-- **Kim o'qiydi va kim to'laydi.** Nogironligi bo'lgan, 14 yoshga to'lgan va 31 yoshga to'lmagan yoshga nodavlat markazdagi til kursi uchun subsidiya beriladi. Faqat bir turdagi kursga, 12 oydan oshmagan muddatga; xorijiy tilga oyiga 3 BHM gacha (manba: 10, reglament, 2- va 3-bandlar). 3 × 440 000 = 1 320 000 so'm (2026-yil holatiga; manba: 18). Ingliz tili ro'yxatda bor (manba: 10, reglamentga 1-ilova). Dasturimiz 40 hafta, ya'ni taxminan 10 oy: muddatga sig'adi.
+- **Kim o'qiydi va kim to'laydi.** Nogironligi bo'lgan, 14 yoshga to'lgan va 31 yoshga to'lmagan yosh nodavlat markazdagi til kursi uchun subsidiya so'rashi mumkin. U yiliga 500 nafarga, ariza navbati bilan ajratiladi, son to'lgach, ariza qabul qilinmaydi (manba: 10, reglament, 5-band). Faqat bir turdagi kursga, 12 oydan oshmagan muddatga; xorijiy tilga oyiga 3 BHM gacha (manba: 10, reglament, 2- va 3-bandlar). 3 × 440 000 = 1 320 000 so'm (2026-yil holatiga; manba: 18). Ingliz tili ro'yxatda bor (manba: 10, reglamentga 1-ilova). Dasturimiz 40 hafta, ya'ni taxminan 10 oy: muddatga sig'adi.
 - **Shartnoma.** Unda kurs muddati, oylik va umumiy to'lov yoziladi (manba: 10, reglament, 2-band). Haftalik soat, guruh soni va yakuniy hujjat shakli bu qarorda yo'q: 240 soat — markaz tanlovi.
 - **Qo'shimcha ta'lim shartlari.** Kurs katta yoshdagilar uchun qo'shimcha ta'limga kiradi (manba: 9, 14-modda). Shartlari — manba: 11, 6-ilova, 9-band: tinglovchi bilan shartnoma («d»); guruh 40 kishigacha («e»); guvohnoma («l»). Bizda guruh 10–12 kishi: gapirish mashqi va himoya vaqti shu songa hisoblangan (markaz qoidasi).
 - **Namunaviy dastur.** Katta yoshdagilar uchun til kursiga davlat ta'lim talabi yoki namunaviy dastur **topilmadi**: qo'shimcha ta'lim talabi maktab o'quvchilari haqida yozilgan (manba: 19, 1-ilova, 21-band).
@@ -47,7 +47,7 @@ Umumiy ingliz tili kursiga kasbiy standart qo'llanmaydi: standart mehnat funksiy
 
 - **Ruxsat.** Qo'shimcha ta'limga litsenziya emas, xabarnoma kerak (manba: 9, 31-modda; manba: 11, 6-ilova).
 - **Xona.** Kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; bino nogironligi bo'lgan odamlarga mos bo'ladi; dars ovozli videoga olinadi va yozuv kamida bir oy saqlanadi (manba: 11, 6-ilova, 9-band, «z», «i», «i1», «k»). Yozuv boshqa joyda ishlatilmaydi (markaz qoidasi).
-- **O'qituvchi.** Chet tili o'qituvchisida kamida B2 darajasidagi amaldagi sertifikat bo'ladi, u har uch yilda malaka oshiradi (o'sha band, «m», «n»). Kurs B2 ga olib borgani uchun markaz C1 ni so'raydi.
+- **O'qituvchi.** Chet tili o'qituvchisida kamida B2 darajasidagi amaldagi sertifikat bo'ladi, u har uch yilda malaka oshiradi (o'sha band, «m», «n»). Kurs B2 ga olib borgani uchun C1 bo'lgani ma'qul (markaz tavsiyasi). Pedagogik oliy ma'lumoti bo'lmagan odam qayta tayyorlash kursidan o'tgach dars berishi mumkin; Qonun nodavlat ta'lim tashkilotiga ham tegishli (manba: 20, 2- va 3-moddalar).
 - **Yo'l-yo'riq.** Kirish yo'l-yo'rig'ida guruh 12 kishidan oshmaydi, qayd jurnalda yuritiladi (manba: 12, 2-ilova, 8-band). Bu talab ishga kirayotganlar va amaliyotdagi o'quvchilar uchun; til darsida biz uni markaz qoidasi qilib, 1-mashg'ulotda imzo varag'i bilan o'tkazamiz.
 - **Shaxsga doir ma'lumot.** Salomatlik haqidagi ma'lumot maxsus toifaga kiradi, unga yozma rozilik kerak (manba: 13, 21- va 25-moddalar). Shuning uchun tashxis so'ralmaydi, faqat «Sizga qanday ishlash qulay?» deb so'raladi. Boshqa ma'lumotga ham rozilik asos bo'ladi (18-modda), maqsadga erishilgach, u yo'q qilinadi (17-modda).
 - **Alohida maxsus dastur.** Qonun jismoniy nuqsoni bo'lgan odamni maxsus dastur asosida o'qitishni aytadi (manba: 9, 34-modda). Bizda moslashtirish butun dasturga singdirilgan; bundan tashqari alohida tasdiq kerakmi — [TEKSHIRILSIN: vazirlikdan aniqlash].
@@ -71,7 +71,7 @@ Kurs kasb emas, asosiy kasbga qo'shiladigan til beradi. Qayerda kerak bo'lishi m
 - frilans: dasturiy ta'minotni sinash (63-raqam), veb-dizayn va multimedia (62), matn yaratish (61), tarjima (64), onlayn maslahat (67) — o'zini o'zi band qilish mumkin bo'lgan faoliyat turlari (manba: 14, ilova). Ingliz tili bilan bog'lash — bizning xulosa;
 - masofaviy jamoa: loyiha yordamchisi, o'quvchi yoki mijozni qo'llab-quvvatlash (markaz mo'ljali);
 - chet ellik hamkori bor tashkilot: yozishma, bayonnoma va qisqa hisobot (markaz mo'ljali);
-- nodavlat markazda chet tili o'qitish: B2 — eng past til talabi (manba: 11, 6-ilova, 9-band, «m»), lekin buning uchun alohida sertifikat va pedagogik tayyorgarlik kerak, bizning guvohnoma yetmaydi;
+- nodavlat markazda chet tili o'qitish: B2 — eng past til talabi (manba: 11, 6-ilova, 9-band, «m»), lekin buning uchun alohida sertifikat va pedagogik oliy ma'lumot yoki qayta tayyorlash kursi kerak (manba: 20, 3-modda), bizning guvohnoma yetmaydi;
 - davlat til sertifikati so'raladigan ish va o'qish: tayyorgarlik qismi shu kursda, imtihon alohida (manba: 6).
 
 B2 so'raladigan ish o'rinlari soni bo'yicha rasmiy statistika **topilmadi**. Daromad raqami yozilmaydi.
@@ -103,10 +103,11 @@ CEFR bilan solishtirsak: tushunish, muloqot, yakka nutq, yozish va vositachilik 
 | 13 | O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | shaxsiy va salomatlikka oid ma'lumot, 61–66-mashg'ulotlar |
 | 14 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori, ilova | https://lex.uz/uz/docs/-4849607 | 2026-12-22 | o'zini o'zi band qilish faoliyat turlari, 54-mashg'ulot |
 | 15 | Vazirlar Mahkamasining 2020-yil 23-dekabrdagi 806-son qarori: nizom | https://lex.uz/uz/docs/-5182451 | 2026-12-22 | ro'yxatdan o'tish tartibi, 54-mashg'ulot |
-| 16 | O'zbekiston Respublikasining Soliq kodeksi | https://lex.uz/uz/docs/-4674902 | 2026-12-22 | aylanmadan olinadigan soliq stavkasi (467-modda), 54-mashg'ulot |
+| 16 | O'zbekiston Respublikasining Soliq kodeksi | https://lex.uz/uz/docs/-4674902 | 2026-12-22 | aylanmadan olinadigan soliq stavkasi (467-modda), ixtiyoriy ijtimoiy soliq (408-modda), 54-mashg'ulot |
 | 17 | Prezidentning 2026-yil 26-maydagi PF-100-son Farmoni | https://lex.uz/uz/docs/-8236831 | 2026-12-22 | umumiy soliq tartibiga o'tish chegarasi (2-band), 54-mashg'ulot |
 | 18 | Prezidentning 2026-yil 23-iyundagi PF-115-son Farmoni | https://lex.uz/uz/docs/-8283656 | 2026-12-22 | bazaviy hisoblash miqdori (3-band) |
 | 19 | Vazirlar Mahkamasining 2024-yil 27-martdagi 157-son qarori, 1-ilova | https://lex.uz/uz/docs/-6854214 | 2026-12-22 | qo'shimcha ta'limning davlat talabi kimga tegishli (21-band) |
+| 20 | O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni | https://lex.uz/uz/docs/-6786401 | 2026-12-22 | o'qituvchining ma'lumotiga talab (2-, 3-moddalar) |
 
 ## Topilmagan ma'lumotlar
 

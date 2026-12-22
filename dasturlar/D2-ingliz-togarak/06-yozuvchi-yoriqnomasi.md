@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -18,7 +18,7 @@ Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval,
 | Ko'rsatkich | Qiymati |
 |---|---|
 | Maktab | Chinor School, Namuna ko'chasi, 1-uy; hovlida eski chinor bor, qarshisida park |
-| To'garak vaqti va joyi | chorshanba va juma, 15:30–16:50, 12-xona, ikkinchi qavat (first floor) |
+| To'garak vaqti va joyi | chorshanba va juma, 15:30–17:05 (40 daqiqa, 15 daqiqa tanaffus, 40 daqiqa), 12-xona, ikkinchi qavat (first floor) |
 | Guruh chati | faqat to'garak a'zolari, ularning ota-onalari va Ms Salimova |
 | Pochtasi | youngvoice@example.com |
 
@@ -30,7 +30,7 @@ Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval,
 | Leo, 16 yosh | almashinuv dasturi bilan Bristoldan kelgan o'quvchi | qiziquvchan, Bekzodlar oilasida yashaydi, o'zbekcha so'zlarni yig'adi | hamma modulda |
 | Ms Salimova | to'garak o'qituvchisi | tayyor javob bermaydi, savol beradi; faqat guruh chatida yozadi | hamma modulda |
 
-Mehmonlar faqat o'z darslarida chiqadi: Helen va Mark, Leoning ota-onasi (27–35); Zilola, 16, sakrovchi (19); Kamron, 17, animator (19, 41, 42, 67, 69); Oydin opa, 68, Asalning buvisi (43); Mr Aminov, maktab direktori (58); Nargiza, 34, veterinar (62, 65); Davron, 29, audio muharrir, ekran o'qigich bilan ishlaydi (64, 65). Davronning ish usuli bir marta tilga olinadi, izohlanmaydi.
+Mehmonlar faqat o'z darslarida chiqadi: Helen va Mark, Leoning ota-onasi (27–35); Zilola, 16, sakrovchi (19); Kamron, 17, animator (19, 41, 42, 67, 69); Oydin opa, 68, Asalning buvisi (43); Mr Aminov, maktab direktori (58); Nargiza, 34, veterinar (62, 63, 65); Davron, 29, audio muharrir, ekran o'qigich bilan ishlaydi (64, 65). Davronning ish usuli bir marta tilga olinadi, izohlanmaydi.
 
 ### Vaqt chizig'i
 
@@ -67,10 +67,11 @@ Narxlar — o'quv narxi, sport va so'rovnoma sonlari o'ylab topilgan.
 
 | Dars | Aynan shunday |
 |---|---|
+| 1 | Besh qoida, tayyor ibora: Keep your password secret. Keep your personal details private: phone number, address, way to school. Don't reply to strangers: save the message, then block them. Ask for permission before you send somebody's photo or voice recording. If something feels wrong, tell a trusted adult the same day. 4-darsda shu besh qoida We always …, We never … bilan aytiladi |
 | 2 | Asalning seshanbasi: 08:30 chemistry, 09:20 maths, 10:10 literature, 10:55–11:15 katta tanaffus, 11:15 physics, 12:05 English, 12:55 PE, 13:40 da tugaydi |
 | 3 | Leo: Bristoldan, fevraldan may oxirigacha shu maktabda, Bekzodlar oilasida yashaydi, itini sog'inadi, tarix darsini yaxshi ko'radi |
-| 4 | Sakkiz xabar. Xavfli — 3: manzil so'ragan, surat so'ragan, havola yuborgan notanish odam. Qo'pol — 2: haqoratli laqab, «uni guruhga qo'shmaymiz». Yaxshi — 3: uy vazifasi haqida savol, yig'ilish vaqti, rahmat |
-| 5 | Mohira Asal haqida yozadi: yetti yoshidan do'st, Asal rostgo'y va tartibli, ikkalasi komiksni yaxshi ko'radi, ba'zan muddat ustida bahslashadi |
+| 4 | Sakkiz xabar. Xavfli — 3: manzil so'ragan, surat so'ragan, havola yuborgan notanish odam. Qo'pol — 2: haqoratli laqab, «uni guruhga qo'shmaymiz». Yaxshi — 3: uy vazifasi haqida savol, yig'ilish vaqti, rahmat. Yordam yo'li: ishongan katta (ota-ona, sinf rahbari, Ms Salimova) yoki tunu kun ishlaydigan 1246 ishonch telefoni (manba: 20, 7-band) |
+| 5 | Mohira Asal haqida yozadi: eng eski do'sti (She is my oldest friend), Asal rostgo'y va tartibli, ikkalasi komiksni yaxshi ko'radi, ba'zan muddat ustida bahslashadi |
 | 6 | Asal pechenye pishiradi va stol o'yinini yoqtiradi; Bekzod baraban chaladi, jang san'ati bilan shug'ullanadi; Mohira komiks chizadi va stol o'yinini yoqtiradi; Leo velosipedda yuradi, video montaj qiladi |
 | 7, 8 | Mashg'ulot: Wednesdays and Fridays, 3:30 p.m., Room 12, first floor. Ochiq yig'ilishga daftar, qalam va bitta g'oya olib kelinadi. Yozilish — 1-qavatdagi taxtada (ground floor). Drama to'garagining 16-fevral, seshanba mashg'uloti bekor. Jamoada 4 kishi, yana 11 joy bor |
 | 9 | Rasmda olti o'quvchi: biri navbatda, biri quti ko'taryapti, ikkitasi shivirlashyapti, biri qo'l silkityapti, biri selfi olyapti |
@@ -88,7 +89,7 @@ Narxlar — o'quv narxi, sport va so'rovnoma sonlari o'ylab topilgan.
 | 25 | Come out of Chinor metro station and go straight on. Go past the pharmacy. Cross the road at the traffic lights. Turn left at the crossroads. The school is on the right, opposite the park. Ten minutes on foot |
 | 26 | «Bahor» kafesi (o'quv misoli). Samsa 12 000, qovoqli samsa 10 000, lag'mon 28 000, osh 35 000, salat 15 000, choynak choy 8 000, limonad 14 000, muzqaymoq 16 000 so'm. Leo: 2 samsa, salat, limonad — 53 000. Bekzod: osh, choy — 43 000. Asal: lag'mon — 28 000. Mohira: qovoqli samsa, muzqaymoq — 26 000. Jami 150 000. Ofitsiant 158 000 yozgan: choy ikki marta qo'shilgan |
 | 27 | 23-mart, seshanba — shahar sayri; 24-mart, chorshanba — bog'da piknik; 25-mart, payshanba — Samarqand; 26-mart, juma, 15:30 — to'garakka mehmon |
-| 28 | Reys 08:20 da qo'nishi kerak, 40 daqiqa kechikadi: 09:00. Helen oraliq aeroportdan qo'ng'iroq qiladi. Kutib oladiganlar — Leo va Bekzodning otasi, arrivals hall, gate 2. Yuk: ikki jomadon |
+| 28 | Reys 08:20 da qo'nishi kerak, 40 daqiqa kechikadi: 09:00. Helen oraliq aeroportdan qo'ng'iroq qiladi, gate so'zi faqat shu yerda ishlatiladi. Kutib oladiganlar — Leo va Bekzodning otasi, arrivals hall, exit 2. Yuk: ikki jomadon |
 | 29 | 23-mart: quyoshli, 19 °C. 24-mart: yomg'ir, kechqurun momaqaldiroq, 12 °C. 25-mart: bulutli, quruq, tushdan keyin shamol, 16 °C. 24-mart uchun zaxira reja — muzey |
 | 30 | Olti voqea: sayyoh kechqurun qishloqqa yetadi; odamlar unga suv va non beradi; u ertalab chinor ko'chatini ekadi; bir yili qurg'oqchilik bo'ladi, bolalar daraxtni sug'oradi; daraxt omon qoladi; yuz yildan keyin yonida maktab ochiladi. Hammasi o'ylab topilgan |
 | 31 | 2-fevral, seshanba: Leo 71 o'rniga 17-avtobusga chiqib qoladi, bir yo'lovchi to'g'ri bekatni ko'rsatadi. 5-fevral, juma: Bekzodlar oilasi bilan birinchi katta kechki ovqat |
@@ -116,9 +117,9 @@ Narxlar — o'quv narxi, sport va so'rovnoma sonlari o'ylab topilgan.
 | 57 | 26 ko'ngilli, 38 qop: 17 plastik, 12 qog'oz, 9 aralash |
 | 59 | Tarafdor: kuniga 120 idish tashlanadi; o'z idishi arzon; hovli toza. Qarshi: toza suv hamma joyda yo'q; taqiq o'rgatmaydi; issiq kunda suv sotib olish kerak bo'ladi |
 | 61 | Asal — tartibli, faktni tekshiradi (muharrir). Bekzod — jamoada kuchli, oldindan yozishni yoqtirmaydi (sport sharhlovchisi). Mohira — ijodkor, sabrli (animator) |
-| 62 | Nargizaning gaplari: “I work at a small animal clinic.” “I love my job.” “I don't like night shifts.” “I'm learning to operate on birds.” Haftada 12 soatdan uch smena, 36 soat |
-| 63 | Namuna — Asalning Nargizaga 12-mayda yozgan xabari: 17-may, dushanba, 17:00, 20 daqiqa, sakkiz savol |
-| 64 | Namuna — Bekzodning Davron haqidagi chiqishi: uydan ishlaydi, haftasiga to'rtta epizod tahrirlaydi, burilish nuqtasi — maktab radiosi |
+| 62 | Nargizaning gaplari: “I work at a small animal clinic.” “I love my job.” “I don't like night shifts.” “I'm learning to operate on birds.” Haftada 12 soatdan uch smena, 36 soat. Nargiza — Asal onasining tanishi, suhbatda onasi ham yonida. Suhbat o'zbekcha bo'lgan, darsdagi matn — jamoaning inglizcha varianti |
+| 63 | Namuna — Asalning Nargizaga 12-mayda yozgan xabari: 17-may, dushanba, 17:00, 20 daqiqa, sakkiz savol. Nargiza — Asal onasining tanishi: xabarni onasi o'qib chiqadi, suhbatda yonida bo'ladi |
+| 64 | Namuna — Bekzodning Davron haqidagi chiqishi: uydan ishlaydi, haftasiga to'rtta epizod tahrirlaydi, burilish nuqtasi — maktab radiosi. Davron — Bekzod oilasining tanishi, suhbatda otasi ham bor |
 | 65 | Davron: “AI will probably remove background noise, but people will choose the story.” Nargiza: “Robots might help in surgery, but an animal needs a calm human hand.” |
 | 66 | City Skills College (o'quv misoli): Animation, 2 yil, hujjat 30-iyun, chorshanba kunigacha, beshta rasm va suhbat. Riverside University (o'quv misoli): Veterinary Medicine, 5 yil, hujjat 25-iyun, juma kunigacha, imtihon 12-iyul, dushanba |
 | 67, 69 | Mohira: 12 betlik «The Owl and the Plane Tree» komiksi 13-avgust, juma kunigacha. Iyun — hikoya; 5-iyuldan olti hafta, haftada 2 betdan. To'siq — planshet yo'q, rasm skanerlanadi. Maslahatchi — Kamron; xatda ikki savol: qaysi bepul dastur, bir betga qancha vaqt |
@@ -130,21 +131,27 @@ Bu jadvalda yo'q darsda yangi son kiritilsa, u shu darsning o'zida tugaydi.
 
 | Nima | Aniq nomi, versiyasi | Bepul muqobili | Mashg'ulotlar |
 |---|---|---|---|
-| Slaydlar | markaz noutbuki va proyektor, istalgan slayd dasturi | LibreOffice Impress yoki doska | 1–72 |
-| Tinglash matni | audio yo'q: o'qituvchi ikki marta o'qiydi, dialogda ikkinchi rol kuchli o'quvchiga beriladi | — | 1–71 |
+| Slaydlar | markaz noutbuki va proyektor, istalgan slayd dasturi; bir darsda jami 30 daqiqagacha | LibreOffice Impress yoki doska | 1–72 |
+| Tinglash matni | audio yo'q: o'qituvchi ikki marta (64-darsda bir marta) o'qiydi, dialogda ikkinchi rol kuchli o'quvchiga beriladi; 12, 24, 36, 48, 60 va 71 da ikkala rolni o'qituvchining o'zi o'qiydi | — | 1–71 |
+| Rasm va xarita | o'qituvchi dars oldidan doskaga yoki A3 qog'ozga chizadi: sodda odamchalar, ko'chalar to'ri, olti bosqich; nima chizilishi dars ishlanmasida so'z bilan yoziladi | o'quvchi varag'idagi so'zli jadval | 9, 11, 25, 50 |
 | Ovoz yozish | markaz telefoni yoki diktofoni, bitta | sinfda jonli ijro | 47 |
 | Lug'at | bosma inglizcha-o'zbekcha, 5 dona | darsga tegishli so'zlar varag'i | 46 va kerak bo'lganda |
 | Stol o'yini | 5 to'plam: kubik, to'rt fishka, A4 maydon | qog'oz raqamlar | 38 |
 | Plakat uchun | A3 qog'oz, marker, yelim | A4 qog'oz | 8, 16, 32, 56 |
 | Chatbot javobi | chop etilgan namuna, o'quvchi xizmatga kirmaydi | — | 46 |
 
-O'quvchidan telefon, internet va akkaunt talab qilinmaydi. Bu ro'yxatda yo'q narsa darsda kerak bo'lmaydi.
+O'quvchidan telefon, internet va akkaunt talab qilinmaydi; darsda telefon o'chiq holda sumkada turadi (markaz qoidasi). Bu ro'yxatdan va oddiy sinf jihozidan (doska, marker, taymer, A4 varaq) boshqa narsa darsda kerak bo'lmaydi.
 
 ### Yozish qoidalari
 
 - **So'zlar.** «Darslar xaritasi»dagi hamma so'z shu darsda o'rgatiladi: yarmidan ko'pi o'qish matnida, 3–5 tasi tinglash matnida uchraydi. Britan imlosi: colour, organise, favourite. Yangi so'z qo'shilmaydi, boshqa darsniki «yangi» qilib berilmaydi.
 - **Hajm.** Xaritadagi so'zlar soni — mo'ljal, 10 foizgacha farq mumkin. 1–36-darslarda gap 12 so'zdan, 37–70-darslarda 18 so'zdan oshmaydi.
-- **Yozma ish.** 1–36-darslarda matn sinfda tugaydi. 37–70-darslarda sinfda reja va birinchi 40–60 so'z yoziladi, qolgani — uy vazifasi. Kalendar-rejada boshqa vazifa turgan bo'lsa, uy vazifasi o'sha, sinfda esa qisqa varianti tugatiladi.
+- **Yozma ish.** Xaritadagi hajm — tugallangan matnniki. Sinfda qancha yozilishi darsga bog'liq:
+  - 5, 8, 15, 21, 27, 31, 35 (asosiy ko'nikma — yozish) va 16, 23, 32 (portfolio): matn sinfda tugaydi;
+  - 40, 47, 56 (portfolio): to'liq birinchi nusxa sinfda yoziladi, uyda toza nusxaga ko'chiriladi;
+  - 58, 67, 69: sinfda reja va birinchi 40–60 so'z, qolgani — uy vazifasi;
+  - 63: 40–45 so'zlik xabar va sakkiz savol sinfda tugaydi; 64: maqola uyda yoziladi;
+  - qolgan darslar: sinfda 2–4 gap. Uy vazifasi shu matnni davom ettirsa, to'liq hajm uyda chiqadi; kalendar-rejada boshqa vazifa tursa, o'shanisi beriladi.
 - **Shakl.** Darsda bitta yangi shakl. Hali o'tilmagan shakl matnda uchrasa, u tayyor ibora bo'lib turadi va mashqqa kirmaydi. 30-darsgacha hikoya hozirgi zamonda aytiladi.
 - **Test.** 10 savol uyda, o'zini tekshirish uchun yechiladi. Darsda 2–3 savol, xolos. Bo'lim testida qahramon tanish, vaziyat va sonlar yangi.
 - **Qulay yo'l.** Qo'lda yozish yoki eshitish qiyin bo'lsa, o'quvchidan «Sizga qanday ishlash qulay?» deb so'raladi. Talab o'sha, bajarish yo'li moslanadi.
@@ -166,21 +173,27 @@ O'quvchidan telefon, internet va akkaunt talab qilinmaydi. Bu ro'yxatda yo'q nar
 
 ### Dars vaqti
 
-| Dars | Chigilyozdi | Takrorlash | Yangi mavzu | Boshqariladigan mashq | Erkin nutq | Xatolar | Yakun | Jami |
-|---|---|---|---|---|---|---|---|---|
-| oddiy | 8 | 7 | 15 | 20 | 20 | 5 | 5 | 80 |
-| 1 | 8 | 10: tartib, xavfsizlik, imzo | 15 | 17 | 20 | 5 | 5 | 80 |
-| 8, 16, 23, 32, 40, 47, 56 | 5 | 5 | 10: namuna | 25: ishni tugatish | 25: ko'rsatish | 5 | 5 | 80 |
-| 64 | 5 | 5 | 5: namuna | 10: tayyorlanish | 45: 15 × 3 daqiqa | 5 | 5 | 80 |
+Hamma darsda 40-daqiqadan keyin 15 daqiqa tanaffus bor: xona shamollatiladi, 3–4 daqiqa harakatli mashq o'tkaziladi (manba: 19, 11- va 73-bandlar). Tanaffus 80 daqiqaga kirmaydi. U dars jadvaliga qator qilib yozilmaydi, jadval ostida bitta gap bilan aytiladi. Oxirgi ustun tanaffus qaysi bosqichga to'g'ri kelishini ko'rsatadi.
 
-- **Oddiy darsda** erkin nutqning 8 daqiqasi yozishga ketadi; asosiy ko'nikma yozish bo'lsa — 14 daqiqasi. Asosiy ko'nikma tinglash yoki o'qish bo'lsa, boshqariladigan mashqning 14 daqiqasi shunga beriladi. Bosqich boshqa darslarda 5 daqiqadan ortiq siljimaydi.
-- **Ish ko'rsatiladigan dars:** bir o'quvchiga 1,5 daqiqa, 15 kishiga 22,5 daqiqa; 47-darsda sakkiz juftlikka 3 daqiqadan, 24 daqiqa. 40 va 56-darslarda sinfda 60–70 so'z yozilib, sherikka o'qib beriladi, uyda tugatiladi, ball keyingi darsda qo'yiladi.
-- **Bo'lim testi (12, 24, 36, 48, 60):** kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish va gapirish 35, yakun 5. Hamma yozadi, juftliklar 4 daqiqaga navbat bilan chaqiriladi.
+| Dars | Chigilyozdi | Takrorlash | Yangi mavzu | Boshqariladigan mashq | Erkin nutq | Xatolar | Yakun | Jami | Tanaffus qayerda |
+|---|---|---|---|---|---|---|---|---|---|
+| oddiy | 8 | 7 | 15 | 20 | 20 | 5 | 5 | 80 | mashq o'rtasida: 10 + 10 |
+| 1 | 8: tanishuv | 10: tartib, xavfsizlik, imzo | 15 | 17 | 20 | 5 | 5 | 80 | mashq ichida: 7 + 10 |
+| 8, 16, 23, 32, 47 | 5 | 5 | 10: namuna | 25: ishni tugatish | 25: ko'rsatish | 5 | 5 | 80 | ishni tugatishda: 20 + 5 |
+| 40, 56 | 5 | 5 | 12: namuna va reja | 28: to'liq birinchi nusxa | 20: sherikka o'qib berish, tuzatish | 5 | 5 | 80 | yozishda: 18 + 10 |
+| 64 | 5 | 5 | 8: namuna | 14: tayyorlanish | 38: 15 × 2,5 daqiqa (chiqish 2, almashish 0,5) | 5 | 5 | 80 | uchinchi chiqishdan keyin |
+
+- **1-dars.** Tanishuv 8 daqiqa, keyin to'garak tartibi 2, yong'in va chiqish yo'li 2, besh internet qoidasi 3, «Sizga qanday ishlash qulay?» savoli 1, imzo 2: jami 18 daqiqa.
+- **Oddiy darsda** erkin nutqning 8 daqiqasi yozishga ketadi; asosiy ko'nikma yozish bo'lsa — 14 daqiqasi. Asosiy ko'nikma tinglash yoki o'qish bo'lsa, boshqariladigan mashqning 14 daqiqasi shunga beriladi. Bosqich boshqa darslarda 5 daqiqadan ortiq siljimaydi. Yakka chiqish (11, 34, 68) to'rt kishilik guruhlarda bir vaqtda o'tadi.
+- **Ish ko'rsatiladigan dars:** bir o'quvchiga 1,5 daqiqa, 15 kishiga 22,5 daqiqa; 47-darsda sakkiz juftlikka 3 daqiqadan, 24 daqiqa. 40- va 56-darslarda ball uyda ko'chirilgan toza nusxaga keyingi darsda qo'yiladi.
+- **64:** uch chiqish tanaffusdan oldin, o'n ikkitasi keyin; 15 × 2,5 = 37,5 daqiqa. Tinglayotganlar tinglovchi varag'ini to'ldiradi. Namuna bir marta o'qiladi, maqola uyda yoziladi.
+- **Bo'lim testi (12, 24, 36, 48, 60):** kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus, yozish va gapirish 35, yakun 5. Hamma yozadi, juftliklar 4 daqiqaga navbat bilan chaqiriladi. Birinchi uch qism varag'i tanaffusdan oldin yig'iladi. Yakunda varaq qaytariladi, o'quvchi javobini kalit bilan solishtiradi. Kalitda har raqam yonida to'g'ri shakl va dars raqami turadi (`7 — the fastest, 19-dars`). O'quvchi xato qilganini daftariga ko'chiradi, varaqda tuzatmaydi; varaq o'qituvchida qoladi.
+- **Test natijasi.** O'qituvchi ishlarni keyingi darsgacha tekshiradi. Xatolar 13-, 25-, 37-, 49- va 61-darslarning «Takrorlash» bosqichida ismsiz tahlil qilinadi, yozish va gapirish bahosi aytiladi, natija varag'i shu kuni uyga beriladi. Test kunidagi uy vazifasi kalitda ko'ringanidan boshqa natijaga tayanmaydi.
 - **69 va 70:** erkin nutqning 20 daqiqasida to'rt juftlik yakuniy suhbatdan o'tadi. Bir juftlik 5 daqiqa: kundalik vaziyat 2 (N5), loyiha vaziyati 2 (N6), almashish 1. Shu payt 69-darsda qolganlar xat yozadi, 70-darsda uch kishilik guruhda past ovozda taqdimotini sinaydi.
-- **71:** kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 35, yakun 5.
-- **72:** kirish 5, taqdimotlar 68 (15 × 4,5 = 67,5: chiqish 3, savol 1, almashish 0,5), yakun va hujjat topshirish 7.
+- **71:** kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus, yozish 35, yakun 5.
+- **72:** kirish 5, taqdimotlar 68 (15 × 4,5 = 67,5: chiqish 3, savol 1, almashish 0,5), yakun va hujjat topshirish 7. Tanaffus sakkizinchi chiqishdan keyin: 5 + 8 × 4,5 = 41-daqiqa.
 
-Nazorat darslarida `oquvchi-varagi.md` — takrorlash mashqi, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy varaq faqat `baholash/` papkasida.
+Nazorat darslarida `oquvchi-varagi.md` — takrorlash mashqi, tinglash matni va kartochkalar — sinov namunasi. 69- va 70-darslardagi juftlik suhbatining kartochkalari ham namuna. Haqiqiy varaq va suhbat vaziyatlari faqat `baholash/` papkasida, dars ishlanmasida unga havola beriladi.
 
 ## Atamalar
 
@@ -204,35 +217,36 @@ Hamma ish `Portfolio` papkasida turadi. O'quvchi unga ismini emas, taxallusini y
 
 | Mashg'ulot | Nima yaratiladi, qanday nomlanadi | Keyin qayerda ishlatiladi | Kelmagan o'quvchiga nima beriladi |
 |---|---|---|---|
-| 1 | imzo varag'i, `My card`, rozilik varag'i | 8, 47, 72 | dars oldidan 10 daqiqalik yo'l-yo'riq |
+| 1 | imzo varag'i, `My card`; rozilik varag'i 1-darsgacha olingan bo'ladi | 8, 47, 72 | dars oldidan 10 daqiqalik yo'l-yo'riq |
 | 4 | `Our chat rules`, besh qoida | 15, 46 | guruh qoidalarining nusxasi |
 | 6 | umumiy qiziqishlar ro'yxati | 8, 15 | doskadagi ro'yxat nusxasi |
 | 8 | `Club poster` | 12, ota-onaga | Asalning plakati namunasi; uyda tugatadi |
 | 14 | uch kunlik uyqu va ekran jadvali (uyda) | 15, 21 | bo'sh jadval |
 | 15 | sakkiz savolli so'rovnoma, uch kishining javobi | 16 | «Yosh ovoz» so'rovnomasi va tayyor javoblar |
 | 16 | `Survey results` | 24, ota-onaga | 20 kishilik namuna natija |
-| 21 | `Healthy week` kartasi (uyda) | 22, 23 | bo'sh karta; besh kun ham yetadi |
+| 21 | `Healthy week challenge` kartasi (uyda) | 22, 23, ota-onaga | bo'sh karta; besh kun ham yetadi |
 | 25 | yo'l tavsifi: bekatdan bog' yoki kutubxonagacha | 32 | Chinor School yo'li |
 | 26 | milliy taom tavsifi (uyda) | 32 | qolip: olti gap boshi |
 | 29 | ob-havoga oid maslahat | 32 | jadval nusxasi |
 | 30 | joy tarixi (uyda) | 32 | chinor rivoyatining qisqa varianti |
-| 32 | `Visitor's guide` | 36, ota-onaga | bir joylik kichik varianti |
+| 32 | `Guide for a visitor` | 36, ota-onaga | bir joylik kichik varianti |
 | 39 | `Have you ever …?` javoblari | 40 | savollar varag'i |
-| 40 | `Review` | 47, 48, ota-onaga | WordNest haqidagi namuna |
+| 40 | `App or game review` | 47, 48, ota-onaga | WordNest haqidagi namuna |
 | 43–46 | telefonsiz davr, yosh belgisi, reklama, tekshiruv xulosalari | 47: podkast mavzusi shulardan tanlanadi | mavzular ro'yxati |
-| 47 | `Podcast script` | 48, ota-onaga | tayyor kirish va yakun, o'rtasini yozadi |
+| 47 | `Mini-podcast script` | 48, ota-onaga | tayyor kirish va yakun, o'rtasini yozadi |
 | 49, 54 | chiqindi va suv kuzatuvi (uyda) | 55 | maktab oshxonasi hisoboti |
 | 55 | guruh kelishuvi, besh qator | 56, 58 | guruhning nusxasi |
 | 56 | `Eco-project plan` | 58, 67 (tuzilishi), ota-onaga | «Refill, don't throw» rejasi |
 | 61 | uch kuchli tomon | 67 | sifatlar varag'i |
 | 63 | so'rov xabari, sakkiz savol, intervyu yozuvi (uyda) | 64 | Nargiza bilan intervyu matni |
-| 64 | `Interview` | 65, 67, ota-onaga | og'zaki uch gap, matnni uyda yozadi |
+| 64 | `Interview about a job` | 65, 67, ota-onaga | og'zaki uch gap, matnni uyda yozadi |
 | 66 | uch talab, uch qadam | 67 | jadval qolipi |
 | 67 | loyiha rejasi | 68, 69, 72 | Mohiraning rejasi va bo'sh qolip |
 | 68 | tayanch karta | 70, 72 | sakkiz bo'sh qator |
 | 69 | maslahatchiga xat | 72 | xat rejasi; 71-darsgacha topshiradi |
+| 70 | takrorlash rejasi: 1–6-modul shakllari va so'z mavzulari, bir bet | 71 | rejaning nusxasi |
 
-Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazifasi varaqlarining to'liq matni `dars-ishlanma.md` dagi «Uy vazifasi» bo'limida beriladi.
+Testni qoldirgan o'quvchi keyingi haftada, dars oldidan sonlari va savollar tartibi almashtirilgan ikkinchi variantni topshiradi (u ham `baholash/` papkasida). Uy vazifasi varaqlarining to'liq matni `dars-ishlanma.md` dagi «Uy vazifasi» bo'limida beriladi.
 
 ## Darslar xaritasi
 
@@ -278,7 +292,7 @@ Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazif
 | 38 | zero conditional: If you lose three lives, the level starts again | o'yin qoidasi: level up, score points, lose a life, character, roll the dice, take turns, opponent, unlock, strategy, cheat | gapirish | o'qish: o'yin qoidasi, 170 so'z; tinglash: Leo o'yinni tushuntiradi, 160 so'z; yozish: o'yin qoidasi, 85 so'z |
 | 39 | present perfect: ever, never; talaffuz: have, has, been kuchsiz shakli | o'yin tajribasi: download, try out, graphics, soundtrack, multiplayer, addictive, get stuck, quit, tutorial, be fed up with | tinglash | o'qish: forum yozuvlari, 160 so'z; tinglash: podkast parchasi, 180 so'z; yozish: tajriba xabari, 80 so'z |
 | 40 | takror: present perfect, zero conditional | sharh yozish: review, rating, feature, user-friendly, drawback, overall, in-app purchase, suitable for, crash, highlight | yozish | o'qish: ikki sharh, 200 so'z; tinglash: sharh haqida suhbat, 160 so'z; yozish: sharh, 100 so'z |
-| 41 | present perfect: just, already, yet | podkast tayyorlash: recording, episode, presenter, sound effect, background noise, to-do list, be in charge of, run out of time, jingle, topic | gapirish | o'qish: ishlar ro'yxati va xabarlar, 160 so'z; tinglash: jamoa yig'ilishi, 170 so'z; yozish: holat xabari, 80 so'z |
+| 41 | present perfect: just, already, yet; tayyor iboralar: Shall we …?, Could you …?, I'll do it, Good idea, but … | podkast tayyorlash: recording, episode, presenter, sound effect, background noise, to-do list, be in charge of, run out of time, jingle, topic | gapirish | o'qish: ishlar ro'yxati va xabarlar, 160 so'z; tinglash: jamoa yig'ilishi, 170 so'z; yozish: holat xabari, 80 so'z |
 | 42 | present perfect: for, since; talaffuz: so'z urg'usi (animation, professional) | ijod va mashq: animation, sketch, software, passion, self-taught, gain experience, patience, professional, inspire, take a course | o'qish | o'qish: jurnal maqolasi, 210 so'z; tinglash: qisqa intervyu, 160 so'z; yozish: qiziqish tarixi, 85 so'z |
 | 43 | present perfect va past simple farqi | kecha va bugun: landline, generation, invention, face to face, old-fashioned, wireless, replace, convenient, disappear, in those days | tinglash | o'qish: jurnal lavhasi, 170 so'z; tinglash: buvi bilan intervyu, 190 so'z; yozish: intervyu bayoni, 85 so'z |
 | 44 | must, mustn't, have to, don't have to | yosh belgisi va shartlar: age rating, violence, content, label, parental control, personal data, account, terms and conditions, inappropriate, require | o'qish | o'qish: o'yin tavsifi va shartlari, 200 so'z; tinglash: ona va o'g'il suhbati, 160 so'z; yozish: maslahat, 80 so'z |
@@ -293,15 +307,15 @@ Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazif
 | 53 | passive: past simple | bog'ni saqlash: campaign, petition, bench, path, repair, damage, reopen, donate, local council, citizen | o'qish | o'qish: mahalliy gazeta maqolasi, 210 so'z; tinglash: aholi bilan suhbat, 160 so'z; yozish: joy tarixi, 85 so'z |
 | 54 | takror: too, enough, second conditional | suv: tap, leak, drip, litre, bucket, shortage, drought, rainwater, water the plants, make a difference | tinglash | o'qish: suvni tejash varag'i, 160 so'z; tinglash: radio suhbat, 190 so'z; yozish: oilaviy kelishuv, 80 so'z |
 | 55 | takror: second conditional, should; taklif va rozilik iboralari | jamoada vazifa bo'lish: task, suggest, agree on, divide, budget, schedule, responsible for, make a decision, compromise, contribute | gapirish | o'qish: uch loyiha g'oyasi, 170 so'z; tinglash: guruh muhokamasi, 170 so'z; yozish: vazifa eslatmasi, 80 so'z |
-| 56 | takror: passive, going to, first conditional | loyiha rejasi: aim, stage, estimate, materials, measure, expected result, effect, long-term, gloves, sponsor | yozish | o'qish: loyiha rejasi namunasi, 190 so'z; tinglash: loyiha taqdimoti, 170 so'z; yozish: loyiha rejasi, 110 so'z |
+| 56 | takror: passive, going to, first conditional | loyiha rejasi: aim, stage, estimate, materials, measure, expected result, effect, long-term, target, sponsor | yozish | o'qish: loyiha rejasi namunasi, 190 so'z; tinglash: loyiha taqdimoti, 170 so'z; yozish: loyiha rejasi, 110 so'z |
 | 57 | so'z yasash: un-, re-, -ful, -less; talaffuz: so'z urg'usi (volunteer, community) | ko'ngillilik: volunteer, community, clean-up day, effort, join in, harmful, careless, reusable, unpleasant, meaningful | tinglash | o'qish: ko'ngillilar e'loni, 160 so'z; tinglash: uch hikoya, 200 so'z; yozish: tajriba bayoni, 80 so'z |
 | 58 | takror: passive; rasmiy so'rov iboralari (We would be grateful if you could …) | rasmiy xat: formal, on behalf of, request, purpose, provide, benefit, convince, signature, Yours sincerely, approve | yozish | o'qish: rasmiy xat namunasi, 180 so'z; tinglash: xatni tahlil qilish suhbati, 150 so'z; yozish: rasmiy xat, 100 so'z |
 | 59 | takror: second conditional, too, enough, relative clauses | bahs va dalil: argument, point of view, for and against, advantage, disadvantage, alternative, on the one hand, I see your point, interrupt, vote | gapirish | o'qish: ikki qarama-qarshi fikr, 190 so'z; tinglash: maktab bahsi, 180 so'z; yozish: kirish so'zi va dalillar, 80 so'z |
 | 60 | takror: 5-modul shakllari | takror: 5-modul so'zlari | nazorat | o'qish: e'lon va maqola, 180 so'z; tinglash: eshittirish, 170 so'z; yozish: fikr, 80 so'z |
 | 61 | verb patterns: enjoy doing, want to do, be good at doing; talaffuz: so'z urg'usi (creative, organised) | kuchli tomon va kasb: strength, weakness, creative, curious, organised, problem-solving, team player, suit, deal with, avoid | o'qish | o'qish: uch portret, 200 so'z; tinglash: maktab maslahatchisi bilan suhbat, 160 so'z; yozish: o'zi haqida matn, 85 so'z |
 | 62 | reported speech: statements (She said that …) | veterinar ishi: vet, treat, surgery, shift, appointment, career, rewarding, demanding, qualification, colleague | tinglash | o'qish: kasb haqida ustun, 160 so'z; tinglash: veterinar bilan intervyu, 200 so'z; yozish: intervyu bayoni, 80 so'z |
-| 63 | takror: uch zamonda so'roq shakllari, verb patterns | intervyuga tayyorgarlik: open question, follow-up question, interviewee, arrange, workplace, typical, duty, achievement, advise, key point | yozish | o'qish: intervyu so'rovi namunasi, 160 so'z; tinglash: yaxshi va yomon savollar, 170 so'z; yozish: intervyu so'rovi, 85 so'z |
-| 64 | takror: reported speech | intervyu xulosasi: impress, realise, summary, fascinating, be passionate about, according to, admire, turning point | gapirish | o'qish: intervyu asosidagi maqola, 200 so'z; tinglash: namunaviy chiqish, 170 so'z; yozish: maqola, 95 so'z |
+| 63 | takror: uch zamonda so'roq shakllari, verb patterns | intervyuga tayyorgarlik: open question, follow-up question, interviewee, arrange, workplace, typical, duty, achievement, advise, key point | yozish | o'qish: intervyu so'rovi namunasi, 160 so'z; tinglash: yaxshi va yomon savollar, 170 so'z; yozish: qisqa so'rov xabari va sakkiz savol, birga 90 so'z |
+| 64 | takror: reported speech | intervyu xulosasi: impress, realise, summary, fascinating, be passionate about, according to, admire, turning point | gapirish | o'qish: intervyu asosidagi maqola, 150 so'z; tinglash: namunaviy chiqish, 150 so'z, bir marta, keyin sheriklar chiqishi tinglovchi varag'i bilan; yozish: maqola, 95 so'z, uyda |
 | 65 | may, might, probably (bashorat); talaffuz: kuchsiz shakllar (might be, to, than) | kelajak kasblari: prediction, artificial intelligence, robotics, in demand, remote work, adapt, opportunity, unlikely, take over, human touch | tinglash | o'qish: kasblar haqida maqola, 180 so'z; tinglash: Davron va Nargiza ishtirokidagi podkast, 200 so'z; yozish: bashorat, 85 so'z |
 | 66 | takror: verb patterns, may, might, have to | o'qish yo'li: apply for, entrance exam, diploma, vocational college, scholarship, application form, deadline, open day, field of study, internship | o'qish | o'qish: ikki o'quv dasturi e'loni, 210 so'z; tinglash: ma'lumot stolidagi suhbat, 160 so'z; yozish: o'qish rejasi, 80 so'z |
 | 67 | takror: going to, first conditional, verb patterns | loyiham rejasi: ambition, realistic, short-term, obstacle, milestone, priority, mentor, first draft, self-discipline, carry out | yozish | o'qish: Mohiraning loyiha rejasi, 200 so'z; tinglash: Asal va Mohira suhbati, 160 so'z; yozish: loyiha rejasi, 110 so'z |
@@ -313,7 +327,7 @@ Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazif
 
 ## Yakuniy loyiha bosqichlari
 
-**My future project** — o'quvchi yaqin bir yilda qilmoqchi bo'lgan bitta ishning rejasi: o'qish, kasb, ijod yoki jamoat ishi. Tarkibi: bir betlik reja (100–120 so'z), maslahatchiga xat (80–100 so'z), uch daqiqalik taqdimot. Xat hech kimga jo'natilmaydi, loyiha papkasida turadi.
+**My future project** — o'quvchi yaqin bir yilda qilmoqchi bo'lgan bitta ishning rejasi: o'qish, kasb, ijod yoki jamoat ishi. Tarkibi: bir betlik reja (100–120 so'z), maslahatchiga xat (80–100 so'z), uch daqiqalik taqdimot. Xat hech kimga jo'natilmaydi, `Portfolio` papkasida turadi.
 
 | Mashg'ulot | Loyihaning qaysi qismi tayyorlanadi | Natija qanday ko'rinadi |
 |---|---|---|
@@ -322,9 +336,9 @@ Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazif
 | 61 | kuchli tomonlar | uch tomon, har biriga misol |
 | 64 | kasb egasidan olingan saboq | bir gaplik xulosa |
 | 65, 66 | bashorat va o'qish yo'li | uch bashorat; uch talab, uch qadam |
-| 67 | rejaning birinchi nusxasi | maqsad, sabab, uch qadam, to'siq, yordamchi |
+| 67 | loyiha rejasi: sinfda tuzilishi va birinchi 40–60 so'z, uyda to'liq birinchi nusxa | maqsad, sabab, uch qadam, to'siq, yordamchi |
 | 68 | taqdimot kirishi va tayanch karta | bir daqiqalik kirish, sakkiz so'z |
-| 69 | maslahatchiga xat; juftlik suhbati, 1–4-juftliklar | 80–100 so'z, ikki aniq savol |
+| 69 | maslahatchiga xat; juftlik suhbati, 1–4-juftliklar | ikki aniq savol; uyda 80–100 so'zga yetadi |
 | 70 | sinov taqdimoti; juftlik suhbati, 5–8-juftliklar | uch daqiqa, uch savolga javob |
 | 71 | yozma imtihon | besh qismdan to'rttasi |
 | 72 | taqdimot | reja, xat, 3 daqiqa va bitta savol |
@@ -355,12 +369,13 @@ Imtihondagi 100 ball: tinglash 20 (savollar 15, tinglovchi varag'i 5), o'qish 20
 | O'rgatiladi | O'rgatilmaydi | Shunday holat chiqsa |
 |---|---|---|
 | taxallus va o'quv ma'lumoti bilan suhbat | o'zining telefoni, manzili, paroli, maktab yo'lini aytish yoki yozish | o'qituvchi gapni bo'ladi, varaqdagi ma'lumot o'chiriladi |
-| xavfli xabarni belgisidan tanish, bloklash, kattaga aytish | begona odamga javob yozish, havolani «sinab ko'rish» | o'quvchi kattani chaqiradi, chatdagi xabarni Ms Salimova va ota-ona ko'radi |
+| xavfli xabarni belgisidan tanish, ekran suratini saqlash, bloklash, kattaga aytish | begona odamga javob yozish, havolani «sinab ko'rish» | o'quvchi kattani chaqiradi, chatdagi xabarni Ms Salimova va ota-ona ko'radi |
 | guruh ichidagi jurnal va podkast | surat, ovoz, ism yoki ishni internetga, kanalga, maktab sahifasiga qo'yish | yozuv o'chiriladi, ota-onaga xabar beriladi |
-| guruh chatida yoki ota-ona bilan yozishish | o'qituvchi va o'quvchining yakka yozishmasi | o'qituvchi javobni guruh chatiga ko'chiradi |
+| belgisi 0+, 7+ yoki 12+ bo'lgan video, o'yin va ilova | 16+ va 18+ materialni ko'rsatish, tavsiya qilish, sharhga olish | o'quvchi boshqa ilova yoki o'yin tanlaydi: guruhda 15 yoshli ham bo'ladi (manba: 5, 17-modda) |
+| guruh chatida yoki ota-ona bilan yozishish | o'qituvchi va o'quvchining yakka yozishmasi | Dars haqidagi savolga javob guruh chatida beriladi. Shaxsiy gap yoki xavfsizlikka oid xabar guruhga chiqarilmaydi: o'qituvchi ota-onani suhbatga qo'shadi. Ta'qib yoki zo'ravonlik haqida bo'lsa, xabarni saqlaydi, darhol mas'ul shaxsga va rahbariyatga aytadi, keyin «his-tuyg'u» qatoridagi tartib ishlaydi. Xabar uydagi odam haqida bo'lsa, ota-ona suhbatga qo'shilmaydi: buni mas'ul shaxs hal qiladi |
 | uyqu, suv, harakat haqidagi shaxsiy maqsad | vazn, kaloriya, parhez, tashqi ko'rinishni solishtirish; tibbiy maslahat | mavzu to'xtatiladi; sog'liq masalasi — ota-ona va shifokorga |
-| his-tuyg'uni qahramon misolida aytish | o'z muammosini aytishga majburlash | o'quvchi «pass» deb o'tkazib yuboradi. Zo'ravonlik belgisi sezilsa, o'qituvchi bolani so'roq qilmaydi, darhol rahbariyatga aytadi; markaz vakolatli organ va ichki ishlar organiga darhol xabar beradi (manba: 6, 27-modda) |
-| loyihani qog'ozda rejalash, jonivorni rasmda ta'riflash | dars vaqtida tashqariga chiqish, chiqindi yig'ish, yovvoyi jonivorga tegish | faqat maktab va ota-ona tadbiri sifatida, darsdan tashqari |
+| his-tuyg'uni qahramon misolida aytish | o'z muammosini aytishga majburlash | o'quvchi «pass» deb o'tkazib yuboradi. Zo'ravonlik belgisi sezilsa, o'qituvchi bolani so'roq qilmaydi, darhol mas'ul shaxsga va rahbariyatga aytadi; markaz Ijtimoiy himoya milliy agentligi va ichki ishlar organiga darhol xabar beradi (manba: 6, 27- va 44-moddalar). O'quvchiga 1246 ishonch telefoni aytiladi |
+| loyihani qog'ozda rejalash, jonivorni sinfda so'z bilan ta'riflash | dars vaqtida tashqariga chiqish, chiqindi yig'ish, yovvoyi jonivorga tegish | faqat maktab va ota-ona tadbiri sifatida, darsdan tashqari |
 | ota-ona bilan kelishilgan tanish kattadan intervyu | notanish odamdan intervyu, ruxsatsiz yozib olish, maosh va manzilni so'rash | intervyu to'xtatiladi, o'rniga Nargiza matni beriladi |
 | chatbot javobining chop etilgan namunasini tekshirish | xizmatda akkaunt ochish, unga ism va rasm berish, ishini yozdirib olish | ish qayta yoziladi, chatbot yordami yashirilmaydi |
 
@@ -369,13 +384,14 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn:
 | Matn | Darslar |
 |---|---|
 | Suhbatda o'z telefoningiz, manzilingiz va parolingizni aytmang. Varaqdagi o'ylab topilgan ma'lumotni ishlating. | 1, 3, 4, 7, 25, 28, 37, 44 |
-| Notanish odam yozsa, javob bermang. Bloklang, suratini saqlang va o'sha kuni ota-onangizga ko'rsating. | 4, 39, 46 |
+| Notanish odam yozsa, javob bermang. Avval xabarning ekran suratini (screenshot) saqlang, keyin odamni bloklang va o'sha kuni ota-onangizga ko'rsating. | 4, 39, 46 |
+| Sizni haqorat qilishsa, qo'rqitishsa yoki ta'qib qilishsa, bu sizning aybingiz emas. Ishongan kattangizga ayting yoki 1246 ishonch telefoniga qo'ng'iroq qiling: u tunu kun ishlaydi. | 4, 22, 46 |
 | Plakat, jurnal va podkast guruh ichida qoladi. Birovning surati yoki ovozini ruxsatsiz yubormang. | 8, 9, 11, 32, 41, 47 |
 | Kimningdir tashqi ko'rinishi, vazni yoki natijasi ustidan hazil qilmaymiz. Solishtiramiz, lekin kamsitmaymiz. | 5, 13, 18, 19, 21–23 |
 | Yovvoyi yoki jarohatlangan jonivorga tegmang, uni boqmang. Uzoqdan kuzating va kattani chaqiring. | 51, 57 |
 | Intervyuni faqat ota-onangiz biladigan odamdan oling. Maosh, manzil va telefonni so'ramang. | 62–64 |
 
-Ota-ona roziligi varag'ida to'rt alohida band bor: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, 47-darsdagi ovoz yozuvi. Oxirgisiga rozi bo'lmasa, juftlik podkastni jonli o'qiydi, ball o'zgarmaydi. Yozuv oy oxirida o'chiriladi.
+Rozilik varag'i shartnoma bilan birga, 1-darsgacha imzolanadi. Varag'i yo'q o'quvchi darsga qo'yilmaydi. Uni ota-ona yoki boshqa qonuniy vakil imzolaydi, 18 ga to'lgan o'quvchi esa o'zi. Varaqda besh alohida band bor: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, podkast uchun ovoz yozuvi (47-dars), surat. Birinchi uchtasi qonun talab qiladigan amallarga tegishli. Ulardan biri belgilanmasa, o'quvchi darrov rad etilmaydi: markaz sababini tushuntiradi va muqobilini taklif qiladi (davomat — elektron platformaning mobil ilovasida; videoyozuvda o'quvchi yuzi ko'rinmaydigan joyda o'tiradi). Kelishilmagan holatni direktor hal qiladi. Oxirgi ikkitasi ixtiyoriy: belgilanmasa, podkast jonli o'qiladi, surat olinmaydi, baho o'zgarmaydi. Juftlikdan biri ovoz yozuviga rozi bo'lmasa, ikkalasi ham jonli o'qiydi. 47-darsdagi ovoz yozuvi oy oxirida o'chiriladi, dars videosi kamida bir oy saqlanadi (manba: 2, 9-band, «i1»).
 
 ## Yosh guruhlari: 10–14 yosh uchun moslashtirish
 
@@ -387,7 +403,8 @@ Bu variant faqat pullik guruhga: 365-son nizom til to'garagini 15–18 yoshga be
 | Uy vazifasi | 20–30 daqiqa | 15–20 daqiqa, yozish o'rniga chizib, tagiga yozish mumkin |
 | Yakka chiqish | 45 soniyadan 3 daqiqagacha | 30–60 soniya, 72-darsda plakat bilan 1,5 daqiqa |
 | Misol | jamoa ishi, kasb, kelajak rejasi | sinf, oila, o'yin, sevimli jonivor, sayohat |
-| Bo'lim testi | 80 daqiqa | 60 daqiqa: kirish 5, tinglash 10, o'qish 10, grammatika va leksika 10, yozish (30–40 so'z) va gapirish 25; qolgan 20 daqiqada o'yin va xatolar tahlili |
+| Bo'lim testi | 80 daqiqa | 60 daqiqa: kirish 5, tinglash 10, o'qish 10, grammatika va leksika 10, yozish (30–40 so'z) va gapirish 25 (juftlikka 3 daqiqadan, 8 × 3 = 24); qolgan 20 daqiqada o'yin va javoblarni kalit bilan solishtirish |
+| Material belgisi va ekran | 12+ gacha, ekran 30 daqiqagacha | 12 ga to'lmagan o'quvchi bor guruhda 7+ gacha («Caravan Quest» belgisi ham 7+ deb beriladi); 10 yoshli bor guruhda ekran 20 daqiqagacha (manba: 5, 17-modda; 19, 62-band) |
 | Yakuniy taqdimot, 72 | 15 × 4,5 daqiqa | 15 × 3 daqiqa, keyin ota-onalar uchun plakatlar ko'rgazmasi |
 
 Soddalashadigan mavzular:
@@ -404,7 +421,7 @@ Chatda faqat ota-onalar turadi. O'quvchidan telefon so'ralmaydi.
 
 ### 1-modul. Kirish: men, maktabim va do'stlarim (1–12-mashg'ulotlar)
 
-- **Albatta kiradi:** yo'l-yo'riq va imzo (1); chat qoidasi, bulling belgisi va kattaga aytish yo'li (4); plakat (8). Internet qoidalari 1-darsda tayyor ibora bilan aytiladi, 4-darsda always, never bilan qayta tuziladi.
+- **Albatta kiradi:** yo'l-yo'riq va imzo (1); chat qoidasi, bulling belgisi, ishongan kattaga va 1246 ishonch telefoniga aytish yo'li (4); plakat (8). Internet qoidalari 1-darsda tayyor ibora bilan aytiladi, 4-darsda always, never bilan qayta tuziladi.
 - **Boshqa modulga qoldiriladi:** o'tgan zamon — 3-modulga, must va have to — 4-modulga: qoida hozircha «We always …», «We never …» bilan.
 - **Ko'p qiynaladigan joy:** -s qo'shimchasi va do, does tartibi; «My friend hobby» (possessive 's tushib qoladi). Yordam: rangli harf, sherigi haqida uch gap.
 - **Oraliq nazorat:** 12, 80 daqiqa; matnlar 110–120 so'z, yozish 40–60 so'z, juftlik suhbati maktab va do'stlar haqida.
@@ -413,10 +430,10 @@ Chatda faqat ota-onalar turadi. O'quvchidan telefon so'ralmaydi.
 ### 2-modul. Bo'sh vaqt, sport va salomatlik (13–24-mashg'ulotlar)
 
 - **Albatta kiradi:** miqdor so'zlari 13–15-darslarda, so'rovnoma (15, 16), rekordlar (19), sog'lom hafta (21–23). Karta 21-darsdan keyin uyda boshlanadi, 22-darsda ko'rib chiqiladi, 23-darsda ko'rsatiladi: oraliq kamida yetti kun bo'lsin.
-- **Boshqa modulga qoldiriladi:** too, enough — 49; o'tgan zamon — 30. 17-darsdagi blog va 22-darsdagi hikoyalar hozirgi zamonda, 20-darsda o'tmish faqat could bilan.
+- **Boshqa modulga qoldiriladi:** too, enough — 49; o'tgan zamon — 30. 17-darsdagi blog va 22-darsdagi hikoyalar hozirgi zamonda, 20-darsda o'tmish faqat could bilan. 23-darsda natija kartaga qarab hozirgi zamonda aytiladi: Saturday is my best day: nine hours of sleep. My next goal is …
 - **Ko'p qiynaladigan joy:** a va the tanlovi, chunki o'zbek tilida artikl yo'q; «more better»; advice va food bilan a. Yordam: birinchi marta — a, ikkinchi marta — the.
 - **Oraliq nazorat:** 24, 80 daqiqa; e'londan son va joy, musobaqa qoidasi, so'zlar bo'limi kengroq.
-- **Yosh guruhlari:** 15–18 — natijadan xulosa chiqaradi; 10–14 — diagrammani stiker bilan yig'adi, kartada ikkita odat.
+- **Yosh guruhlari:** 15–18 — natijadan xulosa chiqaradi; 10–14 — diagramma ustunlarini marker bilan bo'yab chiqadi, kartada ikkita odat.
 
 ### 3-modul. Shahrim, safar va ovqat (25–36-mashg'ulotlar)
 
@@ -430,7 +447,7 @@ Chatda faqat ota-onalar turadi. O'quvchidan telefon so'ralmaydi.
 
 - **Albatta kiradi:** xavfsiz sozlama (37), yosh belgilari 0+, 7+, 12+, 16+, 18+ (44; manba: 5, 17-modda), yashirin to'lov (45), besh savollik tekshiruv (46), podkast (47).
 - **Boshqa modulga qoldiriladi:** used to va past perfect kursga kirmaydi; buvining hikoyasi (43) past simple va present perfect bilan aytiladi.
-- **Ko'p qiynaladigan joy:** present perfect: o'zbekchada alohida juftligi yo'q; «I have seen it yesterday». Yordam: aniq vaqt bo'lsa — past simple. 37-darsdan matn uzayadi, birinchi o'qishga 1–2 daqiqa ko'proq beriladi. Telefoni yo'q o'quvchi 40-darsda stol o'yiniga sharh yozadi.
+- **Ko'p qiynaladigan joy:** present perfect: o'zbekchada alohida juftligi yo'q; «I have seen it yesterday». Yordam: aniq vaqt bo'lsa — past simple. 37-darsdan matn uzayadi, birinchi o'qishga 1–2 daqiqa ko'proq beriladi. Telefoni yo'q yoki o'yini 12+ dan yuqori belgili o'quvchi 40-darsda stol o'yiniga sharh yozadi. 41-darsdagi taklif va rozilik iboralari 46-darsda va 48-testdagi juftlik suhbatida yana ishlatiladi.
 - **Oraliq nazorat:** 48, 80 daqiqa; loyiha vaziyatida juftlik suhbati, 70–90 so'zlik sharh, ikki zamon tanlovi.
 - **Yosh guruhlari:** 15–18 — reklamani tahlil qiladi; 10–14 — «truth or trick» o'yinini o'ynaydi, o'yin sharhi beshta gap va yulduzcha.
 
@@ -438,13 +455,13 @@ Chatda faqat ota-onalar turadi. O'quvchidan telefon so'ralmaydi.
 
 - **Albatta kiradi:** oshxona sonlari (49), olti bosqich (50), bog' tarixi (53), suv hisobi (54), loyiha rejasi (56), rasmiy xat (58), bahs (59). Loyiha hamma darsda bitta: 49 va 54-darslardagi kuzatuvdan 55-darsda g'oya tanlanadi.
 - **Boshqa modulga qoldiriladi:** may, might — 65; third conditional kirmaydi. Dunyo bo'yicha ekologik statistika berilmaydi: son faqat jadvaldan.
-- **Ko'p qiynaladigan joy:** majhul nisbatda is, are tushib qoladi; «If I would be». Yordam: jarayon rasmlari ostiga is, are kartochkasi; were alohida rangda.
+- **Ko'p qiynaladigan joy:** majhul nisbatda is, are tushib qoladi; «If I would be». Yordam: doskaga chizilgan olti bosqich ostiga is, are kartochkasi; were alohida rangda.
 - **Oraliq nazorat:** 60, 80 daqiqa; eshittirish, so'z yasash, inglizcha e'lonni o'zbekcha yetkazish.
 - **Yosh guruhlari:** 15–18 — budjet va o'lchov bilan reja; 10–14 — plakat-reja: uch rasm, uch gap.
 
 ### 6-modul. Kasb tanlash, yakuniy loyiha va imtihon (61–72-mashg'ulotlar)
 
-- **Albatta kiradi:** kuchli tomon (61), kasb egasi bilan intervyu (62–64), bashorat (65), o'qish yo'li (66), loyiha (67–70), imtihon (71, 72). 63-dars uy vazifasi — intervyuning o'zi, shuning uchun 63 va 64 orasida kamida ikki kun bo'lsin. Tinglovchi varag'i 64-darsda sinab ko'riladi, 72-darsda baholanadi.
+- **Albatta kiradi:** kuchli tomon (61), kasb egasi bilan intervyu (62–64), bashorat (65), o'qish yo'li (66), loyiha (67–70), imtihon (71, 72). 63-dars uy vazifasi — intervyuning o'zi, shuning uchun 63 va 64 orasida kamida ikki kun bo'lsin. Intervyu o'zbekcha olinadi, javoblar inglizcha qisqa yoziladi, inglizcha so'rov xabari `Portfolio` papkasida qoladi. Tinglovchi varag'i 64-darsda sinab ko'riladi, 72-darsda baholanadi.
 - **Boshqa modulga qoldiriladi:** yangi shakl 65-darsdan keyin yo'q. Reported questions, rezyume va ish suhbati kursga kirmaydi.
 - **Ko'p qiynaladigan joy:** reported speech da zamon siljishi; qog'ozdan o'qib berish; «I want be». Yordam: tayanch kartada sakkiz so'z, matn yo'q.
 - **Oraliq nazorat:** o'rnida yakuniy imtihon — 71 va 72; juftlik suhbati 69 va 70 da.

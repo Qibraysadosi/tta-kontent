@@ -1,7 +1,7 @@
 ---
 dastur: D1-it-togarak
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -40,6 +40,7 @@ mutaxassis_tekshiruvi: tavsiya
 | havola | ссылка | bosilganda boshqa sahifa ochiladigan joy | link | 9 |
 | ikki bosqichli himoya | двухфакторная защита | paroldan keyin yana bitta tasdiq so'raydigan himoya | — | 7 |
 | infografika | инфографика | raqam va fikrni rasm bilan ko'rsatgan bitta varaq | — | 47 |
+| ishonch telefoni | телефон доверия | bolaga tunu kun yordam beradigan qisqa raqam: 1246 | — | 10 |
 | izoh | комментарий | kodda odam uchun yozilgan, kompyuter bajarmaydigan qator | kommentariya | 8 |
 | ichki oraliq | внутренний отступ | chegara bilan ichidagi matn orasi | — | 29 |
 | kadr | кадр | harakatli rasmning bitta holati | — | 43 |
@@ -94,6 +95,7 @@ mutaxassis_tekshiruvi: tavsiya
 | voqea | событие | sahifada yuz beradigan narsa: bosish, yozish | event | 33 |
 | xato xabari | сообщение об ошибке | dastur nega to'xtaganini aytadigan yozuv | eror | 4 |
 | xossa | свойство | CSS'da o'zgartiriladigan narsa: rang, o'lcham | — | 28 |
+| yo'l xaritasi | личный план развития | tanlangan kasb, uning sababi va olti oylik o'qish rejasi yozilgan varaq | — | 66 |
 | zaxira nusxa | резервная копия | fayl yo'qolsa kerak bo'ladigan ikkinchi nusxasi | bekap | 2 |
 | o'zgaruvchi | переменная | qiymat saqlanadigan nom | peremennaya | 5 |
 | shart | условие | javobi «ha» yoki «yo'q» bo'ladigan tekshiruv | — | 13 |
