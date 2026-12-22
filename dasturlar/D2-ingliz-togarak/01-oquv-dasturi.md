@@ -23,7 +23,7 @@ Hajmi — 144 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — ing
 
 ### 1.1. Dastur kimga mo'ljallangan
 
-Dastur 15–18 yoshli maktab o'quvchilari uchun tuzilgan (365-son qaror nizomi, 28-band). To'garakka qatnashish ixtiyoriy. Kirish darajasi — A1+ yoki A2: o'quvchi lotin yozuvida o'qib-yozadi, o'zi haqida bir necha inglizcha gap ayta oladi. Daraja qabul kuni besh daqiqalik suhbat bilan aniqlanadi.
+Dastur 15–18 yoshli maktab o'quvchilari uchun tuzilgan (365-son qaror nizomi, 28-band). To'garakka qatnashish ixtiyoriy. Nizom bo'yicha guruhga davlat maktabida o'qiydigan, oilasi Ijtimoiy reyestrga kiritilgan o'quvchilar qabul qilinadi (365-son qaror nizomi, 1- va 2-bandlar), qolganlar pullik guruhda o'qiydi. Kirish darajasi — A1+ yoki A2: o'quvchi lotin yozuvida o'qib-yozadi, o'zi haqida bir necha inglizcha gap ayta oladi. Daraja qabul kuni besh daqiqalik suhbat bilan aniqlanadi.
 
 Dastur maktab darsini takrorlamaydi. O'quvchi maktabda o'tilgan so'z va shakllarni jonli suhbatda, kichik loyiha va o'yinda ishlatadi. Uyida kompyuter yoki internet bo'lmagan o'quvchi ham to'liq o'qiy oladi.
 
@@ -46,28 +46,41 @@ Dastur maktab darsini takrorlamaydi. O'quvchi maktabda o'tilgan so'z va shakllar
 2. Vazirlar Mahkamasining 2025-yil 14-iyundagi 365-son qarori: maktab o'quvchilarini to'garaklarga jalb qilish tartibi — https://lex.uz/uz/docs/-7574489
 3. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: qo'shimcha ta'lim faoliyatining talab va shartlari — https://lex.uz/uz/docs/-5877863
 4. Vazirlar Mahkamasining 2024-yil 27-martdagi 157-son qarori, 1-ilova, 21-band: qo'shimcha ta'limning davlat talabi nimaga qaratilishi — https://lex.uz/uz/docs/-6854214
-5. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 21-modda: voyaga yetmagan shaxs ma'lumotiga ota-ona roziligi — https://lex.uz/uz/docs/-4396419
+5. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 17- va 21-moddalar: voyaga yetmagan shaxs ma'lumotiga ota-ona, vasiy yoki homiyning yozma roziligi, uni qaytarib olish — https://lex.uz/uz/docs/-4396419
 6. O'zbekiston Respublikasining 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonuni, 16-, 17- va 19-moddalar — https://lex.uz/uz/docs/-3333797
-7. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 27- va 44-moddalar — https://lex.uz/uz/docs/-7219502
-8. Vazirlar Mahkamasining 2026-yil 29-sentabrdagi 526-son qarori, 1-ilova, 84-band: ikki akademik soat — uzluksiz 80 daqiqa — https://lex.uz/uz/docs/-8516575
+7. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 11-, 27-, 41- va 44-moddalar: darhol xabar berish, bolalar bilan ishlashdagi cheklov, mas'ul shaxs — https://lex.uz/uz/docs/-7219502
+8. Vazirlar Mahkamasining 2026-yil 29-sentabrdagi 526-son qarori, 1-ilova, 84-band: kasbiy ta'limda ikki akademik soat — 80 daqiqa; to'garakda shu o'lchov markaz qarori bilan olingan — https://lex.uz/uz/docs/-8516575
+9. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 19-yanvardagi 34-8/64-son qarori bilan tasdiqlangan 0063-24-son SanQvaN (sanitariya qoidalari), 11-, 62-, 68- va 73-bandlar: shamollatish, ekran vaqti, to'garakning boshlanishi, har akademik soatdan keyingi tanaffus — https://lex.uz/uz/docs/-6787542
+10. O'zbekiston Respublikasi Prezidentining 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band: bolalar uchun 1246 ishonch telefoni — https://lex.uz/uz/docs/-8537977
+11. O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni, 2- va 3-moddalar: pedagogning ma'lumoti — https://lex.uz/uz/docs/-6786401
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
-Dastur 72 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni uzluksiz 80 daqiqa. Mashg'ulotlar haftasiga ikki marta, 36 o'quv haftasi davomida o'tadi. Nazariy qism 42 soat (29 foiz), amaliy qism 102 soat (71 foiz). Guruhda 10–15 o'quvchi bo'ladi.
+Dastur 72 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni 80 daqiqa: 40 daqiqa dars, 15 daqiqa tanaffus, yana 40 daqiqa dars. Tanaffus 80 daqiqaga ham, 144 soatga ham kirmaydi; bu vaqtda xona shamollatiladi, 3–4 daqiqa harakatli mashq o'tkaziladi (0063-24-son SanQvaN, 11- va 73-bandlar). Mashg'ulotlar haftasiga ikki marta, 36 o'quv haftasi davomida o'tadi. Nazariy qism 42 soat (29 foiz), amaliy qism 102 soat (71 foiz). Guruhda 10–15 o'quvchi bo'ladi.
 
 Har mashg'ulotda to'rt ko'nikma bor: tinglash, gapirish, o'qish va yozish. Grammatika va so'z vaziyat ichida beriladi. Juftlikda suhbat, rolli o'yin, so'rovnoma, bahs va kichik loyiha qo'llanadi. 1–36-mashg'ulotlar A2, 37–72-mashg'ulotlar B1 hajmidagi matnlar bilan o'tadi. Uy vazifasi 20–30 daqiqalik, internetsiz ham bajariladi.
+
+Ekranda slayd bir mashg'ulotda jami 30 daqiqagacha ko'rsatiladi: 0063-24-son SanQvaN 62-bandidagi interfaol doska me'yori proyektorga ham olindi. Guruhga 15 yoshli o'quvchi ham qabul qilinadi, shuning uchun video, o'yin va ilova 12+ belgisidan oshmaydi (O'RQ-444-son Qonun, 17-modda).
+
+Mashg'ulotni ingliz tilidan kamida B2 sertifikati hamda pedagogik oliy ma'lumoti yoki pedagogik qayta tayyorlash kursi hujjati bor o'qituvchi olib boradi (88-son qaror, 6-ilova, 9-band, «m»; O'RQ-901-son Qonun, 3-modda).
 
 ### 1.5. Baholash va yakuniy hujjat
 
 Joriy nazoratda gapirish va yozish mashqi mashg'ulotda bajariladi, 10 savollik testni o'quvchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi. Yakuniy ball uch qismdan yig'iladi: beshta bo'lim testining o'rtachasi — 30 foiz, portfolio (sakkizta oylik ish) — 20 foiz, yakuniy imtihon — 50 foiz.
 
-Har test va imtihon 100 ballik: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Portfoliodagi har ish 20 ball bilan baholanadi, o'rtachasi 5 ga ko'paytiriladi. Yakuniy imtihonga kamida 72 akademik soat qatnashgan o'quvchi qo'yiladi (markaz qoidasi).
+Har test va imtihon 100 ballik: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan. Yakuniy imtihonda tinglash bali — yozma qismdagi savollar (15) va tinglovchi varag'i (5). Yozish bali — imtihon matni va loyihaga qo'shilgan xatning o'rtachasi. Gapirishda taqdimot va juftlik suhbati bitta mezon bilan baholanadi. Portfoliodagi har ish 20 ball bilan baholanadi, o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0. Yakuniy imtihonga kamida 72 akademik soat qatnashgan o'quvchi qo'yiladi (markaz qoidasi).
 
 Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. To'garakni muvaffaqiyatli tugatgan o'quvchiga sertifikat beriladi (365-son qaror nizomi, 21-band). Pullik guruhda uning o'rniga qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma topshiriladi (88-son qaror, 6-ilova, 9-band, «l»). Bu hujjat to'garakni tugatganini bildiradi; til darajasini rasman davlat imtihoni yoki tan olingan xalqaro imtihon tasdiqlaydi.
 
 ### 1.6. O'quvchi xavfsizligi va ota-ona bilan hamkorlik
 
-O'qish boshlanishidan oldin ota-ona shartnoma tuzadi va shaxsga doir ma'lumotga ishlov berish, davomatni qayd etish hamda darsning ovozli videoyozuvi uchun yozma rozilik beradi. O'quvchining ismi, surati, ovozi va telefoni e'lon qilinmaydi; guruh jurnali va podkasti guruh ichida qoladi. O'qituvchi o'quvchi bilan faqat guruh chatida yoki ota-ona ishtirokida yozishadi. Haqoratli laqab, kamsitish va ta'qibga yo'l qo'yilmaydi; zo'ravonlik fakti aniqlansa, markaz vakolatli organlarga darhol xabar beradi (O'RQ-996-son Qonun, 27-modda). Mashg'ulotlar faqat markaz binosida o'tadi. Har oyda ota-onaga o'quvchining bitta tugallangan ishi ko'rsatiladi.
+O'qish boshlanishidan oldin ota-ona yoki boshqa qonuniy vakil (keyingi o'rinlarda — ota-ona) shartnoma tuzadi va yozma rozilik beradi. Rozilikda shaxsga doir ma'lumotga ishlov berish, davomatni qayd etish, darsning ovozli videoyozuvi, ovoz yozuvi va surat alohida belgilanadi. Rozilik 1-mashg'ulotgacha olinadi, usiz o'quvchi mashg'ulotga qo'yilmaydi. 18 ga to'lgan o'quvchi rozilikni o'zi beradi. Rozilik yozma yoki elektron hujjat bilan qaytarib olinsa, ma'lumot yo'q qilinadi (O'RQ-547-son Qonun, 17- va 21-moddalar).
+
+O'quvchining ismi, surati, ovozi va telefoni e'lon qilinmaydi; guruh jurnali va podkasti guruh ichida qoladi. O'qituvchi o'quvchi bilan faqat guruh chatida yoki ota-ona ishtirokida yozishadi. O'quvchi shaxsiy gapini yoki xavfsizlikka oid xabarni yakka yozsa, u guruhga chiqarilmaydi.
+
+Haqoratli laqab, kamsitish va ta'qibga yo'l qo'yilmaydi, qadr-qimmatni kamsituvchi jazo qo'llanmaydi. Markaz bolalarga nisbatan zo'ravonlikning oldini olishga mas'ul shaxsni tayinlaydi va ichki tartibni tasdiqlaydi (O'RQ-996-son Qonun, 27- va 44-moddalar). Zo'ravonlik fakti aniqlansa, markaz vakolatli organga — Ijtimoiy himoya milliy agentligiga — va ichki ishlar organiga darhol xabar beradi (O'RQ-996-son Qonun, 11- va 27-moddalar). Bolalar uchun tunu kun ishlaydigan ishonch telefoni — 1246 (PQ-375-son qaror, 7-band); bu raqam o'quvchilarga 4-mashg'ulotda aytiladi.
+
+Mashg'ulotlar faqat markaz binosida o'tadi. Har oyda ota-onaga o'quvchining bitta tugallangan ishi ko'rsatiladi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -124,6 +137,7 @@ O'qish boshlanishidan oldin ota-ona shartnoma tuzadi va shaxsga doir ma'lumotga 
 |---|---|
 | Boshlanishi va tugashi | guruh ochilganda buyruq bilan belgilanadi |
 | Davomiyligi | 36 o'quv haftasi, haftasiga 2 mashg'ulot (4 akademik soat); ta'tillar bilan birga 9 oydan oshmaydi |
+| Bir mashg'ulot | 40 daqiqa dars, 15 daqiqa tanaffus, 40 daqiqa dars: jadvalda 95 daqiqa. Maktab darslari tugaganidan 50–60 daqiqa keyin boshlanadi (0063-24-son SanQvaN, 68- va 73-bandlar) |
 | Amaliyot | 102 soat, o'quv xonasida, har mashg'ulot ichida |
 | Attestatsiya | 12-, 24-, 36-, 48- va 60-mashg'ulotlarda bo'lim testi, 71- va 72-mashg'ulotlarda yakuniy imtihon |
 | Ta'til | maktab ta'tilida mashg'ulot to'xtatilsa, qoldirilgan mashg'ulot shu 9 oy ichida boshqa kunga ko'chiriladi |
@@ -141,17 +155,17 @@ O'qish boshlanishidan oldin ota-ona shartnoma tuzadi va shaxsga doir ma'lumotga 
 
 ### 1-modul. Kirish: men, maktabim va do'stlarim (24 soat)
 
-**1.1. Tanishuv, to'garak tartibi va internetda xavfsizlik** (2 soat, 1-mashg'ulot). To'garak tartibi va guruh bilan tanishuv. Yo'l-yo'riq: xonada yong'in xavfsizligi va chiqish yo'li, internetda shaxsiy ma'lumotni himoya qilish, guruh jurnali va ovoz yozuvi qoidasi; har o'quvchi imzo varag'iga qo'l qo'yadi. Ism, sinf va qiziqishni aytish iboralari takrorlanadi. O'quvchi o'zini to'rt gapda tanishtiradi va sherigini guruhga tanitadi.
+**1.1. Tanishuv, to'garak tartibi va internetda xavfsizlik** (2 soat, 1-mashg'ulot). To'garak tartibi va guruh bilan tanishuv. Yo'l-yo'riq: xonada yong'in xavfsizligi va chiqish yo'li, internetda shaxsiy ma'lumotni himoya qilish, guruh jurnali va ovoz yozuvi qoidasi; har o'quvchi imzo varag'iga qo'l qo'yadi. Ota-ona roziligi shu mashg'ulotgacha olingan bo'ladi. Ism, sinf va qiziqishni aytish iboralari takrorlanadi. O'quvchi o'zini to'rt gapda tanishtiradi va sherigini guruhga tanitadi.
 
 **1.2. Maktab kuni va yangi sinfdosh** (4 soat, 2-, 3-mashg'ulotlar). Oddiy hozirgi zamon (present simple): darak, inkor va savol. Fanlar, dars jadvali, tanaffus va uy vazifasiga oid so'zlar; chet eldan kelgan sinfdosh bilan tanishuv. Talaffuz: fe'l oxiridagi -s, w va v tovushlari. O'quvchi o'quv kuni haqidagi blogni o'qiydi, o'z kunini aytadi va yangi sinfdoshga olti savol beradi.
 
-**1.3. Guruh chatida odob, yaxshi do'st** (4 soat, 4-, 5-mashg'ulotlar). Takroriylik ravishlari (always, usually, never) va egalik qo'shimchasi 's. Chatdagi xavfli va qo'pol xabar belgilari, haqoratli laqab va ta'qibning oldini olish, kattaga xabar berish yo'li. Do'stning fe'l-atvorini bildiradigan sifatlar. O'quvchi guruh uchun besh chat qoidasini aytadi va do'sti haqida 45–50 so'zlik tavsif yozadi.
+**1.3. Guruh chatida odob, yaxshi do'st** (4 soat, 4-, 5-mashg'ulotlar). Takroriylik ravishlari (always, usually, never) va egalik qo'shimchasi 's. Chatdagi xavfli va qo'pol xabar belgilari, haqoratli laqab va ta'qibning oldini olish, ishongan kattaga yoki 1246 ishonch telefoniga murojaat qilish yo'li. Do'stning fe'l-atvorini bildiradigan sifatlar. O'quvchi guruh uchun besh chat qoidasini aytadi va do'sti haqida 45–50 so'zlik tavsif yozadi.
 
 **1.4. Qiziqishlar, to'garak jadvali va plakat** (6 soat, 6–8-mashg'ulotlar). like, love, hate fe'llari -ing bilan; in, on, at predloglari. Qiziqishlar, to'garak jadvali, maktab xonalari. O'quvchi uch sherigidan so'rov o'tkazadi, maktab radiosidagi e'londan kun, vaqt va xonani yozib oladi. 8-mashg'ulotda to'garak plakati tugaydi: u birinchi oyda ota-onaga ko'rsatiladigan ish.
 
 **1.5. Hozir nima bo'lyapti: maktab hovlisi va yarmarka** (6 soat, 9–11-mashg'ulotlar). Hozirgi davomli zamon (present continuous) va uning oddiy hozirgi zamondan farqi. Maktab hovlisi, yarmarkaga tayyorgarlik, reportaj. O'quvchi radio lavhasini tinglab, kim nima qilayotganini topadi, odatdagi va bugungi ishni solishtiradi, reja asosida 45 soniyalik jonli reportaj qiladi. Oxirgi mashg'ulotda modul shakllari takrorlanadi.
 
-**1.6. 1-bo'lim testi** (2 soat, 12-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N5, N10. Xatolar guruhda ismsiz tahlil qilinadi, natija har ota-onaga alohida aytiladi.
+**1.6. 1-bo'lim testi** (2 soat, 12-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N5, N10. Yakunda o'quvchi tinglash, o'qish va grammatika javoblarini kalit bilan solishtiradi. Xatolar keyingi mashg'ulot boshida guruhda ismsiz tahlil qilinadi, natija har ota-onaga alohida aytiladi. Qolgan bo'lim testlarida ham tartib shunday.
 
 Oraliq nazorat 12-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
@@ -167,7 +181,7 @@ Oraliq nazorat 12-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
 **2.5. His-tuyg'ular va sog'lom hafta** (4 soat, 22-, 23-mashg'ulotlar). His-tuyg'u sifatlari va sababini aytish; qiyosiy shakllar takrorlanadi. O'quvchi uch tengdoshining hikoyasini tinglaydi, yetti kunlik kartasiga qarab eng yaxshi kuni, eng qiyin odati va keyingi maqsadini aytadi. Karta — uchinchi oyda ota-onaga ko'rsatiladigan ish. Vazn va tashqi ko'rinish muhokama qilinmaydi.
 
-**2.6. 2-bo'lim testi** (2 soat, 24-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N2, N4, N11. Natija ota-onaga sog'lom hafta kartasi bilan birga ko'rsatiladi.
+**2.6. 2-bo'lim testi** (2 soat, 24-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N2, N4, N11. Natija varag'i 25-mashg'ulotda uyga beriladi, ota-ona uni sog'lom hafta kartasi bilan birga ko'radi.
 
 Oraliq nazorat 24-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
@@ -183,7 +197,7 @@ Oraliq nazorat 24-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
 **3.5. Sayohat, sarguzasht va minnatdorlik xati** (6 soat, 33–35-mashg'ulotlar). O'tgan davomli zamon (past continuous) va uning oddiy o'tgan zamon bilan birga ishlatilishi. Bir kunlik safar, yo'qolgan buyum, mehmondo'stlik. O'quvchi sayohat hikoyasini tinglab, voqea paytida kim nima qilayotganini aytadi, o'z sarguzashtini bir daqiqada so'zlaydi va yordam bergan odamga 50–60 so'zlik minnatdorlik xati yozadi.
 
-**3.6. 3-bo'lim testi** (2 soat, 36-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N3, N7, N8. Dasturning birinchi yarmi yakunlanadi: o'quvchi o'zini baholash varag'ini to'ldiradi va ikkinchi yarim uchun maqsad qo'yadi.
+**3.6. 3-bo'lim testi** (2 soat, 36-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N3, N7, N8. Dasturning birinchi yarmi yakunlanadi: o'quvchi uyda o'zini baholash varag'ini to'ldiradi va ikkinchi yarim uchun maqsad qo'yadi.
 
 Oraliq nazorat 36-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
@@ -191,15 +205,15 @@ Oraliq nazorat 36-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
 **4.1. Ilovani sozlash va o'yin qoidasi** (4 soat, 37-, 38-mashg'ulotlar). Qo'shma fe'llar (log in, set up, turn off) va nolinchi tur shart gap (zero conditional). Ilovani o'rnatish, bildirishnoma, ruxsatlar, o'yin qoidasi. O'quvchi yo'riqnomadagi qadamlarni tartiblaydi, xavfsiz sozlamani tushuntiradi, o'yin qoidasini aytib, sherigi bilan bir raund o'ynaydi. Shu mashg'ulotdan matnlar B1 hajmida beriladi.
 
-**4.2. Sinab ko'rilgan o'yinlar va halol sharh** (4 soat, 39-, 40-mashg'ulotlar). Present perfect zamoni ever, never bilan; nolinchi tur shart gap takrorlanadi. O'yin va ilova tajribasi, sharh tuzilishi: kuchli tomon, kamchilik, tavsiya, baho. O'quvchi sherigining tajribasini so'raydi va o'zi sinagan ilova yoki o'yinga 90–110 so'zlik halol sharh yozadi. Sharh — beshinchi oyda ota-onaga ko'rsatiladigan ish.
+**4.2. Sinab ko'rilgan o'yinlar va halol sharh** (4 soat, 39-, 40-mashg'ulotlar). Present perfect zamoni ever, never bilan; nolinchi tur shart gap takrorlanadi. O'yin va ilova tajribasi, sharh tuzilishi: kuchli tomon, kamchilik, tavsiya, baho. O'quvchi sherigining tajribasini so'raydi va o'zi sinagan, belgisi 12+ dan oshmaydigan ilova yoki o'yinga 90–110 so'zlik halol sharh yozadi. Sharh — beshinchi oyda ota-onaga ko'rsatiladigan ish.
 
-**4.3. Podkast jamoasi va yosh ijodkor** (4 soat, 41-, 42-mashg'ulotlar). Present perfect zamoni just, already, yet, for, since bilan. Podkast jamoasining ishlar ro'yxati va vazifalari, yosh ijodkorning besh yillik yo'li. Talaffuz: so'z urg'usi. O'quvchi jamoa ishining holatini tekshiradi, jurnal maqolasidagi olti voqeani vaqt chizig'iga joylaydi.
+**4.3. Podkast jamoasi va yosh ijodkor** (4 soat, 41-, 42-mashg'ulotlar). Present perfect zamoni just, already, yet, for, since bilan. Podkast jamoasining ishlar ro'yxati va vazifalari, yosh ijodkorning besh yillik yo'li. Talaffuz: so'z urg'usi. O'quvchi jamoa ishining holatini tekshiradi, qolgan vazifani taklif va rozilik iboralari bilan bo'lishadi, jurnal maqolasidagi olti voqeani vaqt chizig'iga joylaydi.
 
 **4.4. Telefonsiz davr va yosh belgilari** (4 soat, 43-, 44-mashg'ulotlar). Present perfect va oddiy o'tgan zamon farqi; must, have to bilan qoida va majburiyat. Smartfon bo'lmagan davr, axborot mahsulotining yosh belgilari (0+, 7+, 12+, 16+, 18+), to'lov va ma'lumot so'rovi. O'quvchi intervyuni tinglab, tugagan va davom etayotgan ishlarni ajratadi, o'yin tavsifidan muhim shartlarni topadi.
 
-**4.5. Reklama, soxta xabar va mini-podkast** (6 soat, 45–47-mashg'ulotlar). Reklama tili, va'da va yashirin to'lov; shubhali xabar, tarjimon va chatbot javobini tekshirish. O'quvchi uch reklamani tahlil qiladi, xabarni besh savol bilan tekshiradi va juftlikda ikki daqiqalik podkastning o'z qismini yozadi. Ssenariy — oltinchi oyda ota-onaga ko'rsatiladigan ish. Ovoz faqat ota-ona roziligi bilan, markaz qurilmasida yoziladi va guruhdan tashqariga chiqmaydi.
+**4.5. Reklama, soxta xabar va mini-podkast** (6 soat, 45–47-mashg'ulotlar). Reklama tili, va'da va yashirin to'lov; shubhali xabar, tarjimon va chatbot javobini tekshirish. O'quvchi uch reklamani tahlil qiladi, xabarni besh savol bilan tekshirib, sherigi bilan umumiy xulosaga keladi va juftlikda ikki daqiqalik podkastning o'z qismini yozadi. Ssenariy — oltinchi oyda ota-onaga ko'rsatiladigan ish. Ovoz faqat ota-ona roziligi bilan, markaz qurilmasida yoziladi va guruhdan tashqariga chiqmaydi.
 
-**4.6. 4-bo'lim testi** (2 soat, 48-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N6, N9, N10. Natija ota-onaga podkast ssenariysi bilan birga ko'rsatiladi.
+**4.6. 4-bo'lim testi** (2 soat, 48-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N6, N9, N10. Natija varag'i 49-mashg'ulotda uyga beriladi, ota-ona uni podkast ssenariysi bilan birga ko'radi.
 
 Oraliq nazorat 48-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
@@ -213,7 +227,7 @@ Oraliq nazorat 48-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
 **5.4. Ekologik loyiha: vazifa va reja** (4 soat, 55-, 56-mashg'ulotlar). Taklif, rozilik va e'tiroz iboralari. G'oya tanlash, vazifa, budjet, muddat va natija o'lchovi. O'quvchi guruhda vazifalarni kelishadi va maktab uchun 100–120 so'zlik ekologik loyiha rejasini yozadi. Reja — yettinchi oyda ota-onaga ko'rsatiladigan ish. Uni amalda bajarish maktab va ota-ona qaroriga bog'liq.
 
-**5.5. Ko'ngillilar, rasmiy xat va bahs** (6 soat, 57–59-mashg'ulotlar). So'z yasash: un-, re-, -ful, -less. Ko'ngillilar hikoyasi, rasmiy xat tuzilishi, bahs odobi. O'quvchi uch hikoyani tinglab, yasama so'zlarni o'z gapida ishlatadi, maktab direktoriga 90–110 so'zlik rasmiy xat yozadi va plastik idishlar haqidagi bahsda uch dalil aytadi.
+**5.5. Ko'ngillilar, rasmiy xat va bahs** (6 soat, 57–59-mashg'ulotlar). So'z yasash: un-, re-, -ful, -less. Ko'ngillilar hikoyasi, rasmiy xat tuzilishi, bahs odobi. O'quvchi uch hikoyani tinglab, yasama so'zlarni o'z gapida ishlatadi, maktab direktoriga rasmiy xatni darsda boshlab, uyda 90–110 so'zga yetkazadi va plastik idishlar haqidagi bahsda uch dalil aytadi.
 
 **5.6. 5-bo'lim testi** (2 soat, 60-mashg'ulot). Tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N11, N12. Mazmunni yetkazish topshirig'i ham bor: inglizcha e'lon sherigiga o'zbekcha aytiladi.
 
@@ -223,13 +237,13 @@ Oraliq nazorat 60-mashg'ulotda: besh qismli bo'lim testi, 80 daqiqa.
 
 **6.1. Kuchli tomonlar va kasb egasining hikoyasi** (4 soat, 61-, 62-mashg'ulotlar). Fe'l qoliplari (verb patterns) va o'zlashtirma gap (reported speech). Kuchli tomonlar, kasb talablari, veterinar ishi. O'quvchi uch portretga mos kasbni tanlaydi, o'zining uch kuchli tomonini misol bilan aytadi va kasb egasining to'rt gapini guruhga yetkazadi.
 
-**6.2. Kasb haqida intervyu: savollar va taqdimot** (4 soat, 63-, 64-mashg'ulotlar). Intervyu so'raladigan xabar, ochiq va aniqlashtiruvchi savollar. O'quvchi ota-ona roziligi bilan tanish kattadan kasbi haqida intervyu oladi va uni 1,5–2 daqiqada taqdim qiladi. Maosh, manzil va boshqa shaxsiy ma'lumot so'ralmaydi. Intervyu — sakkizinchi oyda ota-onaga ko'rsatiladigan ish.
+**6.2. Kasb haqida intervyu: savollar va taqdimot** (4 soat, 63-, 64-mashg'ulotlar). Intervyu so'raladigan xabar, ochiq va aniqlashtiruvchi savollar. O'quvchi ota-ona roziligi bilan tanish kattadan kasbi haqida o'zbekcha intervyu oladi va uni inglizcha 1,5–2 daqiqada taqdim qiladi. Maosh, manzil va boshqa shaxsiy ma'lumot so'ralmaydi. Intervyu — sakkizinchi oyda ota-onaga ko'rsatiladigan ish.
 
 **6.3. Kelajak kasblari va o'qish yo'li** (4 soat, 65-, 66-mashg'ulotlar). may, might, probably bilan bashorat. Kasblarning o'zgarishi, o'quv dasturi e'loni, talab va muddat. O'quvchi ikki mutaxassis fikrini solishtiradi, bir kasb haqida uch bashorat aytadi, ikki dasturdan o'ziga mosini tanlaydi va ma'lumot beruvchiga to'rt savol beradi.
 
-**6.4. Mening loyiham: reja va taqdimotning kirish qismi** (4 soat, 67-, 68-mashg'ulotlar). Loyiha rejasi: maqsad, sabab, uch qadam, to'siq, yordamchi. Taqdimot tuzilishi, bog'lovchi iboralar, urg'u va pauza. O'quvchi bir betlik rejasining birinchi nusxasini yozadi, taqdimotining kirish qismini bir daqiqada aytadi va sheriklaridan fikr oladi.
+**6.4. Mening loyiham: reja va taqdimotning kirish qismi** (4 soat, 67-, 68-mashg'ulotlar). Loyiha rejasi: maqsad, sabab, uch qadam, to'siq, yordamchi. Taqdimot tuzilishi, bog'lovchi iboralar, urg'u va pauza. O'quvchi bir betlik rejani darsda boshlab, uyda 100–120 so'zga yetkazadi, taqdimotining kirish qismini bir daqiqada aytadi va sheriklaridan fikr oladi.
 
-**6.5. Maslahat xati, savol-javob va juftlik suhbati** (4 soat, 69-, 70-mashg'ulotlar). Maslahatchiga xat, kutilmagan savolga javob. O'quvchi loyihaga qo'shiladigan 80–100 so'zlik xatni yozadi va uch daqiqalik taqdimotini sinab ko'radi. Shu ikki mashg'ulotda juftlik suhbati olinadi: kuniga to'rt juftlik, besh daqiqadan. Uning bali yakuniy imtihonga qo'shiladi.
+**6.5. Maslahat xati, savol-javob va juftlik suhbati** (4 soat, 69-, 70-mashg'ulotlar). Maslahatchiga xat, kutilmagan savolga javob. O'quvchi loyihaga qo'shiladigan xatni darsda boshlab, uyda 80–100 so'zga yetkazadi va uch daqiqalik taqdimotini sinab ko'radi. Shu ikki mashg'ulotda juftlik suhbati olinadi: kuniga to'rt juftlik, besh daqiqadan. Uning bali yakuniy imtihonga qo'shiladi.
 
 **6.6. Yakuniy imtihon: yozma qism** (2 soat, 71-mashg'ulot). Kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 35, yakun 5 daqiqa. O'quvchi 80–100 so'zlik matn yozadi. Asosiy natijalar: N2, N3, N4, N9, N10, N11. Topshiriqlar markazniki, davlat imtihoni varaqlari ko'chirilmaydi.
 
@@ -263,7 +277,7 @@ Bo'lim testi beshala ko'nikmani qamraydi; jadvalda har testning asosiy natijalar
 | O'quv xonasi | kamida 15 m², yoritilganlik 400 lyuks, chiqish sxemasi osilgan | 1 xona |
 | Stol va stul | juftlik va to'rt kishilik guruh uchun suriladi | 16 o'rin |
 | Doska | elektron yoki oddiy, marker bilan | 1 dona |
-| Proyektor | yozuvi oxirgi qatordan o'qiladi | 1 dona |
+| Proyektor | yozuvi oxirgi qatordan o'qiladi; bir mashg'ulotda jami 30 daqiqagacha yoniq turadi | 1 dona |
 | Noutbuk | slayd ko'rsatish uchun, faqat o'qituvchida | 1 dona |
 | Slayd dasturi | istalgan versiya; bepul muqobili — LibreOffice Impress | 1 dona |
 | Videoyozuv qurilmasi | dars ovozi bilan yoziladi, yozuv kamida bir oy saqlanadi | 1 dona |
@@ -275,7 +289,8 @@ Bo'lim testi beshala ko'nikmani qamraydi; jadvalda har testning asosiy natijalar
 | A3 qog'oz | plakat, diagramma, yo'l ko'rsatkich uchun | 75 varaq (5 tadan) |
 | Marker va yelim | plakat uchun, guruhga bittadan to'plam | 5 to'plam |
 | Portfolio papkasi | oylik ishlar uchun | 15 dona |
-| Imzo varag'i va rozilik shakllari | birinchi mashg'ulotda to'ldiriladi | 15 to'plam |
+| Imzo varag'i | birinchi mashg'ulotda to'ldiriladi | 15 dona |
+| Ota-ona roziligi shakli | shartnoma bilan birga, birinchi mashg'ulotgacha imzolanadi | 15 to'plam |
 | Birinchi yordam qutisi va o't o'chirgich | muddati o'tmagan | 1 tadan |
 
 ## 6. Adabiyotlar va manbalar
@@ -293,3 +308,7 @@ Bo'lim testi beshala ko'nikmani qamraydi; jadvalda har testning asosiy natijalar
 11. British Council, EAQUALS. A Core Inventory for General English (B. North, A. Ortega, S. Sheehan). https://www.eaquals.org/wp-content/uploads/EAQUALS_British_Council_Core_Curriculum_April2011.pdf (tekshirilgan: 2026-12-22)
 12. British Council, EAQUALS. Core Inventory Posters. https://www.eaquals.org/wp-content/uploads/Core-Inventory-Posters-2018-update.pdf (tekshirilgan: 2026-12-22)
 13. Cambridge English Support. Guided learning hours. https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours (tekshirilgan: 2026-12-22)
+14. O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun, 2024-yil 1-fevral. https://lex.uz/uz/docs/-6786401 (tekshirilgan: 2026-12-22)
+15. 0063-24-son SanQvaN: ta'lim tashkilotlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalariga qo'yiladigan sanitariya-gigiyena talablari, 2024-yil 19-yanvardagi 34-8/64-son qaror bilan tasdiqlangan. https://lex.uz/uz/docs/-6787542 (tekshirilgan: 2026-12-22)
+16. Prezidentning 2026-yil 14-oktabrdagi PQ-375-son qarori. https://lex.uz/uz/docs/-8537977 (tekshirilgan: 2026-12-22)
+17. Vazirlar Mahkamasining 2026-yil 29-sentabrdagi 526-son qarori, 1-ilova. https://lex.uz/uz/docs/-8516575 (tekshirilgan: 2026-12-22)

@@ -24,7 +24,7 @@ Birinchi ustun — inglizcha atama, ikkinchisi — darsda ishlatiladigan yagona 
 | chatbot | chatbot | savolga yozma javob beradigan dastur; javobi har doim tekshiriladi | robot, AI | 46 |
 | checklist | tekshirish varag'i | ishni topshirishdan oldin belgilab chiqiladigan bandlar | chek-list | 58 |
 | comparatives | qiyosiy daraja | ikki narsani solishtiradi: faster, more tiring | — | 18 |
-| consent form | rozilik varag'i | ota-ona imzolaydigan yozma ruxsat | tilxat | 1 |
+| consent form | rozilik varag'i | ota-ona yoki vasiy 1-darsgacha imzolaydigan yozma ruxsat | tilxat | 1 |
 | contraction | qisqargan shakl | og'zaki nutqdagi qo'shma yozuv: I'm, don't, we'll | — | 1 |
 | countable noun | sanaladigan ot | birlik va ko'plikda ishlatiladi: a snack, two snacks | — | 13 |
 | cue card | tayanch karta | chiqishda qaraladigan, sakkizgacha so'zli karta | shpargalka | 68 |
@@ -39,13 +39,14 @@ Birinchi ustun — inglizcha atama, ikkinchisi — darsda ishlatiladigan yagona 
 | gist | asosiy mazmun | matn yoki suhbat umuman nima haqida ekani | — | 9 |
 | going to | going to shakli | oldindan qilingan reja: We're going to visit … | — | 27 |
 | group chat | guruh chati | to'garak a'zolari, ota-onalar va o'qituvchi turgan umumiy yozishma | gruppa | 4 |
+| helpline | ishonch telefoni | bolalar uchun tunu kun ishlaydigan qisqa raqam: 1246 | — | 4 |
 | imperative | buyruq gap | ko'rsatma beradi: Turn left. Don't run. | — | 25 |
 | info gap | ma'lumot bo'shlig'i mashqi | sherikda bor, sizda yo'q ma'lumotni so'rab topish | — | 3 |
 | interview | intervyu | savol-javob shaklidagi suhbat, keyin undan matn yoziladi | beseda | 41 |
 | irregular verb | noto'g'ri fe'l | o'tgan zamon shakli yodlanadi: go — went | — | 31 |
-| journal, magazine | jurnal | to'garakning oylik soni: faqat guruh ichida o'qiladi | gazeta | 1 |
 | listener's sheet | tinglovchi varag'i | chiqishning asosiy fikri va bitta savol yoziladigan varaq | — | 64 |
 | live report | jonli reportaj | voqea joyidan, hozirgi zamonda aytiladigan xabar | — | 11 |
+| magazine | jurnal | to'garakning oylik soni, faqat guruh ichida o'qiladi. Inglizchasi journal emas: u ilmiy nashr yoki kundalik | gazeta | 1 |
 | main idea | asosiy fikr | muallif aytmoqchi bo'lgan eng muhim gap | — | 2 |
 | mediation | mazmunni yetkazish | eshitgan yoki o'qiganini boshqa odamga tushunarli qilib aytish | tarjima | 4 |
 | mentor | maslahatchi | loyiha bo'yicha tajribasi bor, yo'l ko'rsatadigan odam | ustoz | 67 |

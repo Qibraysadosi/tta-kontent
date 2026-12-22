@@ -7,7 +7,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 # Yangilanadigan raqamlar: Ingliz tili to'garagi
 
-Darslarda qonundan olingan raqam deyarli ishlatilmaydi. Hikoyadagi narx, so'rovnoma va sport natijalari o'ylab topilgan, ular `06-yozuvchi-yoriqnomasi.md` da turadi. Pul miqdori yonida «(2026-yil holatiga)» yoziladi.
+Darslarda qonundan olingan raqam deyarli ishlatilmaydi. Hikoyadagi narx, so'rovnoma va sport natijalari o'ylab topilgan, ular `06-yozuvchi-yoriqnomasi.md` da turadi. Qonundan olingan pul miqdori (BHM, to'lov chegarasi) yonida «(2026-yil holatiga)» yoziladi; hikoyadagi o'quv narxiga bu belgi qo'yilmaydi.
 
 ## Amaldagi raqamlar
 
@@ -20,9 +20,12 @@ Darslarda qonundan olingan raqam deyarli ishlatilmaydi. Hikoyadagi narx, so'rovn
 | 5 | Dars videoyozuvini saqlash | kamida bir oy | 2026-yil 1-iyul | 88-son qaror, 6-ilova, 9-band, «i1»: https://lex.uz/uz/docs/-5877863 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
 | 6 | Xona | kamida 15 m², 400 lyuks | 2026-yil 1-iyul | o'sha ilova, 9-band, «z», «i» | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md` |
 | 7 | Chet tili o'qituvchisi | kamida B2; har uch yilda malaka oshirish | 2026-yil 1-iyul | o'sha ilova, 9-band, «m», «n» | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md` |
-| 8 | Axborot mahsulotining yosh belgilari | 0+, 7+, 12+, 16+, 18+ | 2026-yil holatiga | O'RQ-444-son Qonun, 17-modda: https://lex.uz/uz/docs/-3333797 | 2026-12-22 | `darslar/M44-age-ratings-what-we-have-check/` |
+| 8 | Axborot mahsulotining yosh belgilari | 0+, 7+, 12+, 16+, 18+; darsda 12+ gacha | 2026-yil holatiga | O'RQ-444-son Qonun, 17-modda: https://lex.uz/uz/docs/-3333797 | 2026-12-22 | `darslar/M44-age-ratings-what-we-have-check/`; 12+ chegarasi — `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
 | 9 | Davlat imtihoni vaqti, daqiqa (tinglash, o'qish, yozish, gapirish) | A2: 40, 40, 40, 10; B1: 45, 60, 45, 15 | 2026-yil holatiga | 73-son qaror, 1-ilova, 25-band: https://lex.uz/uz/docs/-5863626 | 2026-12-22 | hozircha darsda yo'q; ota-ona so'rasa, shu qator ko'rsatiladi |
 | 10 | Davlat sertifikati | o'tish — eng yuqori ballning kamida 60 foizi; ikki yil amal qiladi | 2026-yil holatiga | o'sha ilova, 5- va 2-bandlar | 2026-12-22 | `04-manbalar.md` |
+| 11 | Akademik soatdan keyingi tanaffus | kamida 15 daqiqa | 2024-yil 30-aprel | 0063-24-son SanQvaN, 73-band: https://lex.uz/uz/docs/-6787542 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `02-kalendar-reja.md`, `06-yozuvchi-yoriqnomasi.md` |
+| 12 | Interfaol doska vaqti, bir mashg'ulotda | 10 yoshdan kattalarga jami 30, 7–10 yoshga 20 daqiqagacha | 2024-yil 30-aprel | o'sha SanQvaN, 62-band | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
+| 13 | Bolalar uchun ishonch telefoni | 1246, tunu kun | 2026-yil 14-oktabrdagi qarorda ishlayotgani qayd etilgan | PQ-375-son qaror, 7-band: https://lex.uz/uz/docs/-8537977 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` (4-dars) |
 
 ## 2027-yil 1-yanvardan o'zgaradigan raqamlar
 
