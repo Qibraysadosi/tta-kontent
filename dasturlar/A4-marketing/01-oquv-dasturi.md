@@ -155,7 +155,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 ### 1-modul. Kirish: marketing asoslari va xavfsizlik (14 soat)
 
-**1.1. Kasb bilan tanishuv va ish xavfsizligi** (2 soat, 1-mashg'ulot). SMM mutaxassisi, targetolog, kopirayter va dizayner ishining farqi, bir ish kunining tarkibi. Kirish yo'l-yo'rig'i: kompyuter va elektr simlari, ko'z va qomat, yong'in chiqqanda chiqish yo'li; tinglovchi yo'l-yo'riq varag'iga imzo qo'yadi. Amaliy ish: ish joyini tekshiruv varag'i bo'yicha tayyorlash va reklama namunalaridan mutaxassisning beshta vazifasini topish. Tinglovchi to'ldirilgan xavfsizlik varag'ini saqlab qo'yadi.
+**1.1. Kasb bilan tanishuv va ish xavfsizligi** (2 soat, 1-mashg'ulot). SMM mutaxassisi, targetolog, kopirayter va dizayner ishining farqi, bir ish kunining tarkibi. Kirish yo'l-yo'rig'i: kompyuter va elektr simlari, ko'z va qomat, yong'in chiqqanda chiqish yo'li; tinglovchi yo'l-yo'riq varag'iga imzo qo'yadi. Amaliy ish: ish joyini tekshiruv varag'i bo'yicha tayyorlash va reklama namunalaridan mutaxassisning beshta vazifasini topish. Tinglovchi to'ldirilgan varaqni saqlab qo'yadi.
 
 **1.2. Akkaunt va parol xavfsizligi** (2 soat, 2-mashg'ulot). Kuchli parol, ikki bosqichli tekshiruv, tiklash ma'lumotlari, begona qurilmadan chiqish. Firibgarlik xabarining belgilari: shoshiltirish, soxta havola, kod so'rash. Biznes sahifasiga kimlar kira olishi va xodim ketganda nima qilinishi. Amaliy ish: bitta akkauntda himoyani yoqish, uchta soxta xabarni tahlil qilish. Parol va kod hech kimga aytilmaydi, daftarga yozilmaydi.
 
@@ -344,7 +344,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 | Video montaj ilovasi | CapCut, bepul imkoniyatlari; muqobili — Instagram ichidagi muharrir | tinglovchi telefonida |
 | Ijtimoiy tarmoq ilovalari | Instagram va Telegram, bepul | tinglovchi telefonida |
 | Reklama kabineti | Meta Ads Manager; demo va qoralama holatida, to'lov usuli ulanmaydi | o'qituvchi kompyuterida |
-| Tarqatma varaqlar | xavfsizlik varag'i, «Reklama tekshiruv varag'i», «Kampaniya varag'i», buyurtma varag'i | 15 to'plam |
+| Tarqatma varaqlar | ish joyi va akkaunt xavfsizligi varaqlari, «Reklama tekshiruv varag'i», «Kampaniya varag'i», buyurtma varag'i | 15 to'plam |
 | Yozuv ashyolari | 48 varaqli daftar va ruchka | 15 to'plam |
 | Qog'oz | A4 — 600 varaq, A3 — 60 varaq, yopishqoq qog'oz — 300 varaq | guruhga |
 | Birinchi yordam qutisi va o't o'chirgich | yaroqlilik muddati o'tmagan | 1 tadan |

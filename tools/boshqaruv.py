@@ -6,6 +6,7 @@
     python3 tools/boshqaruv.py qabul dasturlar/A1-…/darslar/M07-…   # tekshir.py + tekshiruv.json; joyida bo'lsa holat: tekshirildi
     python3 tools/boshqaruv.py belgi T2-A1-M07 x             # navbatda belgilash: x — tayyor, ! — chiqmadi, _ — qaytarish
     python3 tools/boshqaruv.py navbat-toldir T2              # kalendar-rejalardan T2 (yoki T3) bandlarini aylanma tartibda qo'shish
+    python3 tools/boshqaruv.py bank-yig B1                   # bank/blok-*.json larni 03-nazariy-test-banki.json ga yig'ish
     python3 tools/boshqaruv.py ijara asosiy                  # ijarani olish yoki yangilash; --tugadi — bo'shatish
     python3 tools/boshqaruv.py ijara-holat                   # hozir kim ishlayapti, faolmi
     python3 tools/boshqaruv.py jurnal asosiy "matn"          # JURNAL.md ga yozuv
@@ -205,6 +206,25 @@ def navbat_toldir(bosqich: str) -> None:
     print(f"{bosqich}: {len(qatorlar)} band qo'shildi")
 
 
+def bank_yig(kod: str) -> int:
+    dp = dastur_yoli(kod)
+    savollar, idlar = [], set()
+    for f in sorted((dp / "bank").glob("blok-*.json"), key=lambda x: int(re.search(r"(\d+)", x.stem).group(1))):
+        for q in json.loads(f.read_text(encoding="utf-8"))["savollar"]:
+            if q["id"] in idlar:
+                print(f"takror id: {q['id']} ({f.name})")
+                return 1
+            idlar.add(q["id"])
+            savollar.append(q)
+    if not savollar:
+        print("blok topilmadi")
+        return 1
+    (dp / "03-nazariy-test-banki.json").write_text(
+        json.dumps({"dastur": dp.name, "savollar": savollar}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{dp.name}: {len(savollar)} savol yig'ildi")
+    return 0
+
+
 def ijara(ishchi: str, tugadi: bool) -> int:
     d = json.loads(IJARA.read_text(encoding="utf-8")) if IJARA.exists() else {}
     if d.get("ishchi") not in (None, ishchi) and faolmi(d):
@@ -272,6 +292,7 @@ def main() -> int:
     p = sp.add_parser("qabul"); p.add_argument("yollar", nargs="+")
     p = sp.add_parser("belgi"); p.add_argument("idlar", nargs="+"); p.add_argument("belgi", choices=["x", "!", "_"])
     p = sp.add_parser("navbat-toldir"); p.add_argument("bosqich", choices=["T2", "T3"])
+    p = sp.add_parser("bank-yig"); p.add_argument("kod")
     p = sp.add_parser("ijara"); p.add_argument("ishchi"); p.add_argument("--tugadi", action="store_true")
     sp.add_parser("ijara-holat")
     p = sp.add_parser("jurnal"); p.add_argument("ishchi"); p.add_argument("matn")
@@ -287,6 +308,8 @@ def main() -> int:
         return belgi(a.idlar, a.belgi)
     elif a.buyruq == "navbat-toldir":
         navbat_toldir(a.bosqich)
+    elif a.buyruq == "bank-yig":
+        return bank_yig(a.kod)
     elif a.buyruq == "ijara":
         return ijara(a.ishchi, a.tugadi)
     elif a.buyruq == "ijara-holat":

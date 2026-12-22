@@ -67,7 +67,11 @@ SMM menejeri uchun alohida standart **topilmadi**: reyestrda «SMM» so'zi bo'yi
 
 Kursning o'zagi — A5.04.4, unga A4.4 va A7.4 funksiyalari qo'shiladi. A5.04.4 ning ko'nikmalari orasida ijtimoiy tarmoqda targ'ib qilish, reklama matni va banner tayyorlash, onlayn reklama platformasida kampaniya sozlash, qamrov va konversiyani baholash bor. Texnik talablar ro'yxatida Meta Ads, Google Ads, Google Analytics, elektron jadval va mijozlar bazasi (CRM) turadi (manba: 7). Kursda ulardan Meta kabineti demo tarzda, elektron jadval va oddiy lidlar jadvali amalda o'rgatiladi.
 
-Tarmoq malaka ramkasining 4-darajasida SMM ga oid talablar ham bor (manba: 8): raqamli marketing asoslari, ijtimoiy tarmoqlar ishlashi, auditoriya tahlili va maqsadli reklama; kontentni rejalashtirish va joylash, reklama kampaniyasini boshqarish va tahlil qilish, grafik va video kontent, mijozlar bilan aloqa; kampaniya samaradorligi bo'yicha hisobot.
+Tarmoq malaka ramkasining 4-darajasida SMM ga oid talablar ham bor (manba: 8):
+
+- raqamli marketing asoslari, ijtimoiy tarmoqlar ishlashi, auditoriya tahlili va maqsadli reklama;
+- kontentni rejalashtirish va joylash, grafik va video kontent, mijozlar bilan aloqa;
+- reklama kampaniyasini boshqarish va tahlil qilish, samaradorligi bo'yicha hisobot.
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
@@ -119,7 +123,7 @@ SMM xizmati uchun alohida litsenziya talabini topmadik. Ayrim tovar va xizmatlar
 | Telegram | telefon ilovasi, bepul kanal | xabar maketi qog'ozda | 22 |
 | Canva | bepul tarif, brauzer yoki telefon ilovasi | Google Slaydlar, sahifa o'lchami qo'lda beriladi | 23 |
 | CapCut | telefon ilovasining bepul imkoniyatlari, shablonsiz | Instagram ichidagi video muharriri | 24 |
-| Elektron jadval, matn va slayd | Google Jadvallar, Hujjatlar, Slaydlar (brauzerda, bepul) | LibreOffice | versiyasi tekshirilmagan |
+| Elektron jadval, matn va slayd | Google Jadvallar, Hujjatlar, Slaydlar (brauzerda, Google akkaunti bilan) | LibreOffice 26.8, Windows 10 va undan yangisi uchun, internetsiz ham ishlaydi | 29 |
 
 - Canva bepul tarifiga nimalar kirishini rasmiy tarif sahifasidan ko'ra olmadik: `[TEKSHIRILSIN: Canva bepul tarifining joriy tarkibi]`. O'qituvchi buni guruh boshlanishidan oldin o'z ekranida ko'rib chiqadi.
 - Canva elementini reklama va ijtimoiy tarmoqda ishlatsa bo'ladi. Tovar belgisi yoki logotip uchun faqat shrift, oddiy shakl va chiziq mumkin; mashhur musiqa tijorat ishiga ruxsat etilmagan (manba: 23).
@@ -183,6 +187,7 @@ XMT dasturi bilan qisqa solishtirish:
 | 26 | Yevropa Komissiyasi, ESCO 1.2.1: «online marketer» va «online community manager» | https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/356227b9-2263-4dbd-81e9-7dfc6d3f3af7&language=en, https://esco.ec.europa.eu/en/classification/occupation?uri=http://data.europa.eu/esco/occupation/137b1d11-c4bc-4016-89ba-45345d4c71f0 | 2026-12-22 | ko'nikmalar ro'yxatini solishtirish |
 | 27 | Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori (tadbirkorlik subyektlarini ro'yxatdan o'tkazish) | https://lex.uz/uz/docs/-3111347 | 2026-12-22 | yakka tartibdagi tadbirkor qayerda ro'yxatdan o'tadi (2-, 6-bandlar); 54-mashg'ulot |
 | 28 | «Davlat boji to'g'risida»gi Qonun, O'RQ-600, 2020-yil 6-yanvar | https://lex.uz/uz/docs/-4680944 | 2026-12-22 | ro'yxatdan o'tish boji va imtiyozi (15-, 22¹-moddalar, ilova, 7-band); 54-mashg'ulot |
+| 29 | The Document Foundation: LibreOffice 26.8.3, 2026-yil 12-noyabr | https://blog.documentfoundation.org/blog/2026/11/12/announcement-of-libreoffice-26-8-3/ | 2026-12-22 | bepul jadval, matn va slayd dasturi; 4-mashg'ulotdan boshlab |
 
 ## Topilmagan ma'lumotlar
 
