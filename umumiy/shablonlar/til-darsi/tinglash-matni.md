@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: tinglash-matni
 mashgulot: 1
 modul: 1
-mavzu: "Tanishuv va kasblar: Present Simple"
+mavzu: "Meeting people: jobs and Present Simple"
 soat: 2
 mashgulot_turi: aralash
 holat: qoralama

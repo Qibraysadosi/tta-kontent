@@ -15,7 +15,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 | Kod | Mehnat funksiyasi yoki ko'nikma | Modul | Mashg'ulotlar | Natija | Qanday baholanadi |
 |---|---|---|---|---|---|
-| A.01.4 | elektron hujjatni yaratadi, nomlaydi va saqlaydi | 1, 2 | 2, 3, 9 | N3 | amaliy ish, yakuniy amaliy imtihon |
+| A4.3 | elektron ma'lumotlar va fayllarni boshqarish | 1, 2 | 2, 3, 9 | N3 | amaliy ish, yakuniy amaliy imtihon |
 
 <Standartdagi har talab alohida qatorda; kod va nom standartda qanday bo'lsa, shunday. Standart bo'lmasa, kod o'rniga tartib raqami. Har qatorda kamida bitta mashg'ulot raqami bor. «Qanday baholanadi» — aniq vosita: kuzatuv, amaliy ish, test, loyiha.>
 
@@ -23,9 +23,9 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 | Natija | Qaysi mashg'ulotlarda o'rgatiladi | Qayerda tekshiriladi |
 |---|---|---|
-| N1 | 1, 2, 5 | 6-mashg'ulot (oraliq nazorat), yakuniy amaliy imtihon |
+| N1 | 1, 5 | 6-mashg'ulot (oraliq nazorat), yakuniy amaliy imtihon |
 
-<Pasportdagi hamma kod. Raqamlar kalendar-rejadagi «Natijalar» ustunidan ko'chiriladi, xotiradan yozilmaydi. Har kod kamida ikki mashg'ulotda uchraydi.>
+<Pasportdagi hamma kod. Raqamlar kalendar-rejadagi «Natijalar» ustunidan ko'chiriladi, xotiradan yozilmaydi. Har kod yakuniy test va imtihondan tashqari kamida ikki mashg'ulotda uchraydi.>
 
 ## Bog'lanmagan talablar
 

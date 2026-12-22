@@ -9,9 +9,12 @@ yangilandi: 2026-12-22
 
 Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`.
 
+Bu yerda va til darsi shablonlarida A2, B1, B2, C1 — CEFR darajasi, dastur kodi emas: C2 — A2, C3 — B1, C4 — B2, C5 — C1 darajasi. D2 — birinchi yarmida A2, ikkinchi yarmida B1 hajmlari.
+
 ## Avval o'qing
 
-`dars-yozish.md` («Avval o'qing» bo'limi) dagi hammasi, shablonlar esa `umumiy/shablonlar/til-darsi/` dan.
+`dars-yozish.md` («Avval o'qing» bo'limi) dagi hammasi, shu jumladan shablonlar README si; shablonlar esa `umumiy/shablonlar/til-darsi/` dan. Oldingi mashg'ulotdan `oquvchi-varagi.md` va `gapirish-kartochkalari.md` ko'riladi.
+`06-yozuvchi-yoriqnomasi.md` ning «Darslar xaritasi» bo'limida o'z qatoringiz: grammatika, so'zlar, ko'nikma, matn hajmi shundan.
 
 ## Yozing
 
@@ -19,16 +22,18 @@ Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`.
 
 ## Sifat mezoni
 
+`dars-yozish.md` dagi mezonlar ham amal qiladi (konspekt va video bandlaridan tashqari). Qo'shimcha:
+
 - Darsda to'rt ko'nikma bor: tinglash, gapirish, o'qish, yozish; grammatika va leksika vaziyat ichida beriladi.
 - Inglizcha matn tabiiy, xatosiz va darajaga mos (CEFR): A2 — qisqa sodda gaplar, B1 — bog'langan matn, B2 — fikr va dalil, C1 — nozik ma'no va uslub. Yangi so'z bir darsda 8–12 ta (C1 da 15 gacha), har biri kontekstda.
 - Mavzular ish, IT va kundalik hayotga yaqin; kattalar (D2 da maktab o'quvchilari) uchun hurmatli.
 - Har mashqning to'liq javobi `dars-ishlanma.md` da («Javoblar» ichki bo'limi) — o'qituvchi javob izlamaydi.
 - `tinglash-matni.md`: dialog yoki monolog skripti, 5–8 savol va javoblari, o'qituvchi o'qib berishi uchun eslatma (tezlik, pauza). Audio yo'q.
-- `gapirish-kartochkalari.md`: juftlik va guruh uchun 6–10 kartochka, foydali iboralar bilan.
-- Yozish topshirig'i uchun namunaviy javob va qisqa mezon.
+- `gapirish-kartochkalari.md`: juftlik va guruh uchun 6–10 kartochka, foydali iboralar bilan; darsda 2–3 tasi ishlatiladi, sarlavhasida (in class).
+- Yozish topshirig'i uchun namunaviy javob va qisqa mezon. A2 da matn darsda tugatiladi, B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi.
 - `test.json`: grammatika, leksika, o'qib tushunish; savol matni inglizcha, `izoh` o'zbekcha.
 - **Nashr etilgan darslikdan matn, dialog, mashq yoki uning o'zgartirilgan nusxasi olinmaydi.** Mashhur darslik qahramonlari va mavzu ketma-ketligi takrorlanmaydi.
-- C2–C5 da `## Moslashtirish` bo'limi shart.
+- C2–C5 da `## Moslashtirish` bo'limi va dars jadvalida «Tanaffus» qatori shart.
 
 ## Tekshirish va qaytarish
 

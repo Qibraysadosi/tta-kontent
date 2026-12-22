@@ -2,7 +2,7 @@
 dastur: B1-buxgalter
 tur: amaliy-topshiriq
 topshiriq: B1-AT-01
-mehnat_funksiyasi: "A.01.5"
+mehnat_funksiyasi: "B1.02.5"
 kasb: "Buxgalter (o'rta malakali)"
 malaka_darajasi: 5
 holat: qoralama
@@ -19,7 +19,7 @@ manbalar:
 
 | Ko'rsatkich | Qiymati |
 |---|---|
-| Mehnat funksiyasi | A.01.5 — birlamchi hujjatlarni qabul qilish va tekshirish |
+| Mehnat funksiyasi | B1.02.5 — pul mablag'larini hisobga olish va kassa intizomini ta'minlash |
 | Tekshiriladigan harakatlar | <Standartdagi mehnat harakatlari, 2–5 ta> |
 | Vaqti | 60 daqiqa |
 | Eng ko'p ball | 30 |
@@ -56,7 +56,9 @@ manbalar:
 
 ## Xavfsizlik
 
-<Shu topshiriqdagi haqiqiy xavflar va 2–5 qoida; kerak bo'lsa, himoya vositalari. Ishni darhol to'xtatadigan holatlar alohida sanaladi. B3: muolaja manekenda, bemorga xavfli harakat ko'rilsa, ekspert topshiriqni to'xtatadi.>
+<Shu topshiriqdagi haqiqiy xavflar va 2–5 qoida; kerak bo'lsa, himoya vositalari. Ishni darhol to'xtatadigan holatlar alohida sanaladi.>
+
+<B3: parvarish harakatlari (ag'darish, ko'chirish, gigiyena, ovqatlantirish) manekenda yoki roldagi yordamchida bajariladi. Tashxis, dori, inyeksiya va boshqa muolaja topshiriqqa kirmaydi. «Darhol shifokorga yoki 103» qarori alohida mezon bo'ladi. Bemorga xavfli harakat ko'rilsa, ekspert topshiriqni to'xtatadi.>
 
 ## Kuzatuv varag'i
 

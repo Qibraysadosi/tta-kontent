@@ -20,9 +20,9 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 <Qatorlar soni `mashgulotlar_soni` ga, `Soat` yig'indisi `jami_soat` ga teng. `№` 1 dan boshlab uzluksiz; `Modul` va `Soat` — faqat butun son; `Turi` — nazariy, amaliy yoki aralash. Katak ichida tik chiziq belgisi ishlatilmaydi.>
 
-<Mavzu — 3–8 so'z, eng muhim so'zlar boshida: shu nomdan papka nomi yasaladi. «Davomi», «2-qism», «Takrorlash» kabi nom yozilmaydi. «Nima qila oladi» — bitta gap, sinfda tekshirsa bo'ladigan bitta ish. Uy vazifasi — 30–40 daqiqa, uyda bor narsa (telefon, daftar, suhbat, kuzatuv) bilan. Natijalar — 1–3 ta kod, vergul bilan; yakuniy imtihonda hammasi.>
+<Mavzu — 3–8 so'z, eng muhim so'zlar boshida: shu nomdan papka nomi yasaladi. «Davomi», «2-qism», «Takrorlash» kabi nom yozilmaydi. «Nima qila oladi» — bitta gap, sinfda tekshirsa bo'ladigan bitta ish. Uy vazifasi — 30–40 daqiqa (D da 20–30), uyda bor narsa (telefon, daftar, suhbat, kuzatuv) bilan; ish nomi bilan yoziladi: «… yozish», «… kuzatish», «siz» ga murojaat dars materialida bo'ladi. Natijalar — 1–3 ta kod, vergul bilan; yakuniy imtihonda u yerda haqiqatan tekshiriladigan 3–6 ta asosiy kod. Har kod yakuniy test va imtihondan tashqari kamida ikki mashg'ulotda uchraydi.>
 
-<Ketma-ketlik: har mavzu faqat oldin o'rgatilganiga tayanadi; ko'nikma avval o'qituvchi bilan, keyin mustaqil, keyin loyiha ichida qaytadi. Har modulning oxirgi mashg'ulotida oraliq nazorat bor. Yakuniy loyiha qismlari oldingi modullarda tayyorlanadi. `TZ.md` 3-bo'limidagi har majburiy mavzu ko'rinib tursin.>
+<Ketma-ketlik: har mavzu faqat oldin o'rgatilganiga tayanadi; ko'nikma avval o'qituvchi bilan, keyin mustaqil, keyin loyiha ichida qaytadi. Oraliq nazorat oxirgi moduldan boshqa har modul oxirida bor. Yakuniy loyiha qismlari oldingi modullarda tayyorlanadi. `TZ.md` 3-bo'limidagi har majburiy mavzu ko'rinib tursin.>
 
 <Faqat C va D da. C: 72-mashg'ulot (24-hafta, 144 soat) — mustaqil bosqich yakuni, shu yerda ketgan o'quvchi ham tugallangan natija va hujjat oladi. D: har oyning oxirgi mashg'ulotida ota-onaga ko'rsatsa bo'ladigan natija bo'lsin.>
 
@@ -30,7 +30,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 | Modul | Nomi | Mashg'ulotlar | Hajmi | Nazariy | Amaliy | Oraliq nazorat |
 |---|---|---|---|---|---|---|
-| 1 | Kirish va xavfsizlik | 1–6 | 12 | 5 | 7 | 6-mashg'ulot, 30 daqiqa |
+| 1 | Kirish va xavfsizlik | 1–6 | 12 | 5 | 7 | 6-mashg'ulot, 35 daqiqa |
 | Jami | | 1–60 | 120 | 36 | 84 | |
 
-<Nomlar va sonlar `01-oquv-dasturi.md` dagi modul qatorlari bilan aynan bir xil. Hisob: nazariy mashg'ulot — 2 + 0 soat, aralash — 1 + 1, amaliy — 0 + 2. Ustun nomi «Hajmi» bo'lib qoladi: «Soat» deb yozilsa, skript bu jadvalni ham rejaga qo'shib sanaydi.>
+<Nomlar va sonlar `01-oquv-dasturi.md` dagi modul qatorlari bilan aynan bir xil. Hisob: nazariy mashg'ulot — 2 + 0 soat, aralash — 1 + 1, amaliy — 0 + 2. Oraliq nazorat — mashg'ulot raqami va vaqti, 30–60 daqiqa (`umumiy/shablonlar/README.md`, 8-bo'lim); oxirgi modul qatorida yakuniy test va imtihon. Ustun nomi «Hajmi» bo'lib qoladi: «Soat» deb yozilsa, skript bu jadvalni ham rejaga qo'shib sanaydi.>

@@ -71,7 +71,7 @@
       "savol": "Ekranda uchta oyna ochiq. Boshqa oynaga tez o'tish uchun qayerga qaraysiz?",
       "variantlar": ["Tizim blokining old tomoniga", "Monitorning quvvat tugmasiga", "Ish stolidagi bo'sh joyga", "Pastdagi vazifalar paneliga"],
       "togri": 3,
-      "izoh": "Vazifalar paneli ochiq oynalarni ko'rsatadi: kerakli belgini bir marta bosish kifoya.",
+      "izoh": "Vazifalar paneli ochiq oynalarni ko'rsatadi: kerakli oynaning tugmasini bir marta bosish kifoya.",
       "daraja": "orta",
       "natija": "N1"
     },

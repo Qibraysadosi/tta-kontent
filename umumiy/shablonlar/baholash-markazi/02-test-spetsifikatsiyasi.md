@@ -45,16 +45,24 @@ O'tish bali: 56 dan kam emas.
 
 | Mehnat funksiyasi | Bankdagi savollar | Bitta variantda | Oson | O'rta | Qiyin |
 |---|---|---|---|---|---|
-| A.01.5 | 60 | 8 | 2 | 4 | 2 |
+| B1.02.5 | 60 | 8 | 2 | 4 | 2 |
 | Jami | 300 | 40 | 12 | 20 | 8 |
 
 <Standartdagi hamma funksiya, muhimligi va ko'p bajarilishiga qarab. Har qatorda oson + o'rta + qiyin = bitta variantdagi son; ustunlar yig'indisi «Jami» ga teng. Bankda har funksiyadan variantdagidan kamida 5 barobar ko'p savol bo'ladi, daraja nisbati ham shunday: 30, 50 va 20 foiz. Taqsimot asosi — 2–3 gapda.>
+
+### Bloklar bo'yicha taqsimot
+
+| Blok | Savollar | Mehnat funksiyalari va soni | Oson | O'rta | Qiyin | Amaliy topshiriqlar |
+|---|---|---|---|---|---|---|
+| 1 | 001–050 | B1.01.5 — 20, B1.02.5 — 30 | 15 | 25 | 10 | B1-AT-01 – B1-AT-03 |
+
+<Olti qator. Ustunlar yig'indisi yuqoridagi jadvalga teng. 6-blokda amaliy topshiriq yo'q: 15 tasi 1–5-bloklarda, uchtadan.>
 
 ## 4. Amaliy qism: topshiriqlar taqsimoti
 
 | Raqami | Nomi | Mehnat funksiyasi | Vaqti | Ball |
 |---|---|---|---|---|
-| B1-AT-01 | Kassa hujjatlarini rasmiylashtirish | A.01.5 | 60 daqiqa | 30 |
+| B1-AT-01 | Kassa hujjatlarini rasmiylashtirish | B1.02.5 | 60 daqiqa | 30 |
 
 <Kamida 15 topshiriq, ikki guruhga bo'lingan: talabgor har guruhdan bittasini bajaradi. Bir guruhdagi topshiriqlar vaqti, bali va qiyinligi teng. Har asosiy mehnat funksiyasi kamida bitta topshiriqda uchraydi.>
 

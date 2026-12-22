@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: dars-ishlanma
 mashgulot: 1
 modul: 1
-mavzu: "Tanishuv va kasblar: Present Simple"
+mavzu: "Meeting people: jobs and Present Simple"
 soat: 2
 mashgulot_turi: aralash   # nazariy | amaliy | aralash — kalendar-rejadagidek
 holat: qoralama
@@ -12,7 +12,7 @@ manbalar:
   - "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4 (tekshirilgan: 2026-12-22)"
 ---
 
-# 1-mashg'ulot. Tanishuv va kasblar: Present Simple
+# 1-mashg'ulot. Meeting people: jobs and Present Simple
 
 ## Maqsad va kutilgan natijalar
 
@@ -36,16 +36,19 @@ Dars oxirida o'quvchi:
 
 | Vaqt | Daqiqa | Bosqich | O'qituvchi nima qiladi | O'quvchilar nima qiladi |
 |---|---|---|---|---|
-| 00:00–00:08 | 8 | Chigilyozdi mashqi | <Mavzuga olib kiradigan qisqa o'yin yoki savol; hamma gapiradigan bo'lsin> | <Juftlikda yoki doirada 1–2 gap aytadi> |
-| 00:08–00:15 | 7 | Takrorlash | <Uy vazifasi va oldingi darsdagi 5–6 so'z yoki shakl> | <Sherigi bilan solishtiradi, xatosini tuzatadi> |
-| 00:15–00:30 | 15 | Yangi mavzu | <Yangi so'z va grammatikani vaziyat ichida ochadi, qoidani savol bilan chiqartiradi> | <Misollardan qoidani topadi, birga takrorlaydi> |
-| 00:30–00:50 | 20 | Boshqariladigan mashq: o'qish, tinglash | <Matn va dialog bilan ishlash tartibi, 3-, 4-, 5-topshiriqlar> | <O'qiydi, tinglaydi, belgilaydi, juftlikda tekshiradi> |
-| 00:50–01:10 | 20 | Erkin nutq: gapirish, yozish | <Kartochkalarni tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin 40–60 so'z yozadi> |
+| 00:00–00:07 | 7 | Chigilyozdi mashqi | <Mavzuga olib kiradigan qisqa o'yin yoki savol; hamma gapiradigan bo'lsin> | <Juftlikda yoki doirada 1–2 gap aytadi> |
+| 00:07–00:13 | 6 | Takrorlash | <Uy vazifasi va oldingi darsdagi 5–6 so'z yoki shakl> | <Sherigi bilan solishtiradi, xatosini tuzatadi> |
+| 00:13–00:28 | 15 | Yangi mavzu | <Yangi so'z va grammatikani vaziyat ichida ochadi, qoidani savol bilan chiqartiradi> | <Misollardan qoidani topadi, birga takrorlaydi> |
+| 00:28–00:46 | 18 | Boshqariladigan mashq: o'qish, tinglash | <Matn va dialog bilan ishlash tartibi, 3-, 4-, 5-topshiriqlar> | <O'qiydi, tinglaydi, belgilaydi, juftlikda tekshiradi> |
+| 00:46–00:51 | 5 | Tanaffus | <Xonani shamollatadi, keyingi mashq uchun joylarni tayyorlaydi> | <Dam oladi, qo'l va ko'z uchun yengil mashq qiladi> |
+| 00:51–01:10 | 19 | Erkin nutq: gapirish, yozish | <2–3 kartochkani tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin 8 daqiqada A2 da to'liq matnni, B1–C1 da reja va birinchi qismni yozadi> |
 | 01:10–01:15 | 5 | Xatolar ustida ishlash | <Eshitilgan 3–4 gapni ismsiz doskaga yozadi> | <Xatoni o'zi topib tuzatadi> |
 | 01:15–01:20 | 5 | Yakun va uy vazifasi | <Natijani so'raydi, uy vazifasini tushuntiradi> | <«I can …» ro'yxatini belgilaydi, vazifani yozib oladi> |
 | Jami | 80 | | | |
 
-<Mantiq: chigilyozdi (warm-up), yangi til (presentation), boshqariladigan mashq (practice), erkin nutq (production), xatolar ustida ishlash (feedback). Bosqich nomlari o'zgarmaydi, daqiqalar 2–5 taga siljishi mumkin; yig'indi 80, mashq va erkin nutq birga kamida 35. To'rt ko'nikmaning har biri jadvalda ko'rinsin.>
+<Mantiq: chigilyozdi (warm-up), yangi til (presentation), boshqariladigan mashq (practice), erkin nutq (production), xatolar ustida ishlash (feedback). Bosqich nomlari o'zgarmaydi, daqiqalar 2–5 taga siljishi mumkin; yig'indi 80, mashq va erkin nutq birga kamida 35. To'rt ko'nikmaning har biri jadvalda ko'rinsin. Yuqoridagi taqsimot C2–C5 uchun; D2 da «Tanaffus» qatori yo'q, daqiqalari — `umumiy/shablonlar/README.md`, 5-bo'lim. Bo'lim testi mashg'ulotida taqsimot — `baholash/oraliq.md` shablonidagidek.>
+
+<1-mashg'ulotda «Takrorlash» o'rnini tanishuv, kurs tartibi va daraja uchun 5 ta og'zaki savol egallaydi. Kurs tartibi ichida xona xavfsizligi ham aytiladi: o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`).>
 
 ## Tayanch matn
 
@@ -69,7 +72,7 @@ Dars oxirida o'quvchi:
 
 ### Erkin nutq
 
-<Rollarni tushuntirish, bitta juftlik bilan namuna ko'rsatish, jim qolgan juftlikka beriladigan 2–3 yordamchi savol, yozma ishga o'tish gapi.>
+<Rollarni tushuntirish, bitta juftlik bilan namuna ko'rsatish, jim qolgan juftlikka beriladigan 2–3 yordamchi savol, yozma ishga o'tish gapi: nimasi darsda yoziladi, nimasi uyga qoladi.>
 
 ### Xatolar ustida ishlash
 
@@ -97,7 +100,7 @@ Dars oxirida o'quvchi:
 
 - **Qiynalayotgan o'quvchiga:** <Gap boshlari yozilgan varaq, qisqaroq matn, savolni oldindan ko'rish>
 - **Tez bajargan o'quvchiga:** <Qo'shimcha kartochka yoki savol, sherigiga yordam, 2–3 gap ko'proq yozish>
-- **Yosh guruhlari:** <Faqat D2 da qoladi: pasportdagi yosh guruhlari uchun farqi; kichiklarga o'yin va qisqaroq matn, kattalarga loyiha va muhokama>
+- **Yosh guruhlari:** <Faqat D2 da qoladi: `06-yozuvchi-yoriqnomasi.md` dagi yosh guruhlari uchun farqi; kichiklarga o'yin va qisqaroq matn, kattalarga loyiha va muhokama>
 
 ## Xavfsizlik
 
@@ -114,7 +117,7 @@ Dars oxirida o'quvchi:
 | kartochka bilan juftlikda suhbat | kartochkani ushlab turish, joydan turib sherik topish | kartochka taglikda tik turadi, sherik o'quvchining yoniga keladi |
 | 40–60 so'z yozish | qo'lda uzoq yozish | klaviaturada yoki ovoz bilan kiritish; talab o'sha, vaqt 5 daqiqa ko'proq |
 
-<Shu darsning har mashqiga bitta qator: bir qo'l bilan ishlash, ovoz bilan kiritish, klaviatura yorliqlari, sichqoncha o'rnini bosuvchi usul, jihoz joylashuvi. Keyin tanaffus: qachon va qancha. Ohang ishchan va hurmatli; tashxis so'ralmaydi.>
+<Shu darsning har mashqiga bitta qator: bir qo'l bilan ishlash, ovoz bilan kiritish, tugmalar birikmasi, sichqoncha o'rnini bosuvchi usul, jihoz joylashuvi. Keyin tanaffus: qachon va qancha; u «Darsning borishi» jadvalida ham alohida qator. Ohang ishchan va hurmatli; tashxis so'ralmaydi.>
 
 ## Baholash
 
@@ -122,7 +125,13 @@ Dars oxirida o'quvchi:
 |---|---|---|
 | N1 | o'zi va ishi haqida kamida 5 ta tushunarli gap aytadi | erkin nutq paytida, kuzatuv |
 
-<Har natijaga bitta qator; mezon — ma'no yetib borgani va shu darsdagi shakl to'g'riligi. Keyin 1–2 gap: `test.json` qachon yechiladi, 10 savoldan nechtasi yetarli, yetmaganda nima qilinadi.>
+<Har natijaga bitta qator; mezon — ma'no yetib borgani va shu darsdagi shakl to'g'riligi.>
+
+`test.json` darsda yechilmaydi: o'quvchi uni uyda, darsni takrorlab bo'lgach, 10 daqiqada yechadi. 7 ta to'g'ri javob yetarli. Kam bo'lsa, shu mavzuni qayta o'qiydi.
+
+Keyingi darsning «Takrorlash» bosqichida eng ko'p xato qilingan 1–2 savol ko'riladi.
+
+<Yuqoridagi ikki qator tayyor matn: har darsda shunday, alohida-alohida turadi. Oxirgi mashg'ulotda ikkinchisi o'chiriladi.>
 
 ### Javoblar
 
@@ -134,11 +143,11 @@ Dars oxirida o'quvchi:
 
 ### Yozma ish: namunaviy javob va mezon
 
-<Topshiriq hajmidagi bitta namunaviy javob (ingliz tilida) va 3–4 bandli mezon: vazifa bajarilgani, tushunarliligi, shu darsdagi grammatika, so'z boyligi.>
+<Topshiriq hajmidagi bitta namunaviy javob (ingliz tilida; B1–C1 da darsda yoziladigan birinchi qismi ajratib ko'rsatiladi) va 3–4 bandli mezon: vazifa bajarilgani, tushunarliligi, shu darsdagi grammatika, so'z boyligi.>
 
 ## Uy vazifasi
 
-<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa), keyingi darsda qanday tekshiriladi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
+<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa, D2 da 20–30), keyingi darsda qanday tekshiriladi. B1–C1 da odatda shu darsdagi yozma ish tugatiladi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
 
 ## Keyingi darsga ko'prik
 

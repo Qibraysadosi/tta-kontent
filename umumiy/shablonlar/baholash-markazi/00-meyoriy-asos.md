@@ -77,6 +77,7 @@ Rasmiy tarkib va uning bizdagi joyi:
 | Begona shaxslar | kiritilmaydi; amaliy qism korxonada o'tsa, uning bir xodimi kuzatuvchi bo'ladi | 31 |
 | Natija | Nizomning 4-ilovasidagi shaklda bayonnoma, uni komissiya a'zolari tasdiqlaydi | 32 |
 | Malaka hujjati | besh ish kuni ichida, QR-kodli, platforma orqali; besh yil amal qiladi | 8, 33 |
+| Tasdiqlangan shakllar | sertifikat — 1-ilova, pasport — 2-ilova, imtihon sxemasi — 3-ilova, bayonnoma — 4-ilova. Birinchi uchtasi qayta tuzilmaydi, Nizomdan olinadi | 8, 22, 32 |
 | Apellyatsiya | uch ish kuni ichida beriladi. Kamida uch mutaxassisdan iborat boshqa komissiya o'n ish kuni ichida talabgor ishtirokida ko'radi. Keyin sudga murojaat qilish mumkin | 35–38 |
 
 <Jadval tayyor. Rasmiy matnda o'zgarish topsangiz, qatorni tuzating va 6-bo'limga yozing.>

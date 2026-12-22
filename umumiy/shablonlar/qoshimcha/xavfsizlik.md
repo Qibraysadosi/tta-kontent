@@ -7,7 +7,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 # Xavfsizlik qo'llanmasi: Kompyuter savodxonligi
 
-<O'qituvchi birinchi mashg'ulotda shu fayl bo'yicha tanishtiradi, asosiy betlari xonada ilinib turadi. Me'yor va tartib faqat rasmiy manbadan, bandi bilan. A5–A9 da bu fayl mutaxassis ko'rmaguncha ishlatilmaydi.>
+<O'qituvchi birinchi mashg'ulotda shu fayl bo'yicha tanishtiradi, shuning uchun u 1-modul darslari bilan birga yoziladi, keyin to'ldiriladi. Asosiy betlari xonada ilinib turadi. Me'yor va tartib faqat rasmiy manbadan, bandi bilan. A5–A9 da bu fayl mutaxassis ko'rmaguncha ishlatilmaydi.>
 
 ## Asosiy qoidalar
 

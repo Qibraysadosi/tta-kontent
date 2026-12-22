@@ -13,6 +13,8 @@ Bu fayl — til, atama va formatlash bo'yicha yagona qoida manbasi. Yangi qoida 
 
 O'quvchimiz — katta yoshli odam. U ko'pincha hozir ishsiz, ba'zan kompyuterni birinchi marta ko'rayapti, maktabni tugatganiga ko'p yil bo'lgan. U dangasa ham, qobiliyatsiz ham emas: unga vaqt kerak, aniq qadam kerak, «men ham qila olaman» degan natija kerak.
 
+C-dasturlarda o'quvchi — kasb egallayotgan 18–30 yoshli bo'lajak mutaxassis. Uning nogironligi haqida emas, ishi haqida gapiramiz. D-dasturlarda — 15–18 yoshli maktab o'quvchisi: misollar maktab, sport, do'stlar va kasb tanlashdan. Unga ham «siz» deymiz, bolalarcha ohang yo'q.
+
 O'qituvchimiz — kasbini yaxshi biladigan, lekin har darsga soatlab tayyorlanishga vaqti yo'q odam. U ishlanmani ochib, shu bo'yicha dars o'tib ketishi kerak.
 
 Har gapni yozishdan oldin savol: **bu gap o'quvchiga nima qilishni yoki nimani tushunishni aytyaptimi?** Yo'q bo'lsa, gap keraksiz.
@@ -67,7 +69,7 @@ Har gapni yozishdan oldin savol: **bu gap o'quvchiga nima qilishni yoki nimani t
 
 ## 6. Atamalar
 
-- Atama birinchi uchraganda ruschasi qavsda: `qoldiq (остаток)`. Keyin faqat o'zbekchasi.
+- Atama birinchi uchraganda ruschasi qavsda: `qoldiq (остаток)`. Keyin faqat o'zbekchasi. C2–C5 va D2 da atamaning ruschasi emas, inglizchasi beriladi.
 - Bir tushuncha — bitta atama, butun dastur bo'ylab. Dastur glossariysi: `dasturlar/<kod>/qoshimcha/glossariy.md`. Yozishdan oldin o'sha yerga qarang; u yerda yo'q yangi atama kiritsangiz, xulosangizda ayting.
 - Inglizcha atama tarjimasi yo'q bo'lsa, o'zbekcha izoh bilan beriladi: `lid (ariza qoldirgan odam)`.
 
@@ -87,6 +89,8 @@ Umumiy atamalar (hamma dasturda bir xil):
 | ishlab chiqaruvchi yo'riqnomasi | hamma joyda | instruksiya |
 | nogironligi bo'lgan odam | hamma joyda | nogiron, imkoniyati cheklangan |
 | papka, fayl, ish stoli, oyna, yorliq, sichqoncha | kompyuter mavzulari | jild, darcha, belgi |
+| tugmalar birikmasi | klaviaturada (`Ctrl+C`) | klaviatura yorlig'i |
+| inyeksiya (укол) | A6–A9, B3 | ukol, in'eksiya |
 
 ## 7. Misollar
 
@@ -105,7 +109,7 @@ Umumiy atamalar (hamma dasturda bir xil):
 | JShShIR, STIR | nollar bilan: `00000000000000`, `000000000` |
 | Manzil | `Namuna ko'chasi, 1-uy` |
 
-- Erkak va ayol qahramonlar kasbdan qat'i nazar teng uchraydi (ayol elektromontyor o'quvchisi, erkak sartarosh o'quvchisi — oddiy hol).
+- Erkak va ayol qahramonlar kasbdan qat'i nazar teng uchraydi (elektromontyorlik kursida ayol o'quvchi, sartaroshlikda erkak o'quvchi — oddiy hol).
 
 ## 8. Yozilmaydigan narsalar
 
@@ -139,21 +143,21 @@ Umumiy atamalar (hamma dasturda bir xil):
 
 | Fayl | Hajm | Kimga | Ohang |
 |---|---|---|---|
-| `dars-ishlanma.md` | 900–1800 so'z | o'qituvchi | ishchan, hamkasbga; tayanch matn — sinfda aytiladigan jonli gap |
+| `dars-ishlanma.md` | 900–1800 so'z, C-dasturlar va ingliz tilida 2 200 gacha | o'qituvchi | ishchan, hamkasbga; tayanch matn — sinfda aytiladigan jonli gap |
 | `konspekt.md` | 800–1500 so'z | o'quvchi | yonida o'tirgan tajribali odamdek |
 | `amaliy.md` | 250–700 so'z | o'quvchi | aniq topshiriq |
 | `test.json` | 10 savol | o'quvchi | qisqa, vaziyatli |
 | `slaydlar.md` | 10–15 slayd | o'qituvchi, ekran | slaydda 3–5 qisqa band, har biri 12 so'zdan oshmaydi |
-| `video-ssenariy.md` | 600–900 so'z | kadrdagi o'qituvchi | og'zaki nutq, qisqa gap |
-| `oquvchi-varagi.md` | 400–900 so'z | o'quvchi | ingliz tilida, daraja lug'ati bilan |
-| `tinglash-matni.md` | 200–500 so'z | o'quvchi | tabiiy ingliz nutqi |
+| `video-ssenariy.md` | ovoz matni 600–900 so'z, butun fayl 1 100 so'zgacha | kadrdagi o'qituvchi | og'zaki nutq, qisqa gap |
+| `oquvchi-varagi.md` | 400–900 so'z, B2 va C1 darajasida 1 200 gacha | o'quvchi | ingliz tilida, daraja lug'ati bilan |
+| `tinglash-matni.md` | 200–500 so'z | o'qituvchi; o'quvchiga topshiriqdan keyin | tabiiy ingliz nutqi |
 | `gapirish-kartochkalari.md` | 150–400 so'z | o'quvchi | savol va vaziyatlar |
 
 ## 11. Test savollari
 
 - Aniq 4 variant, bitta to'g'ri javob; izohda nega aynan shu javob to'g'riligi aytiladi.
 - Dars testida 4 oson, 4 o'rta, 2 qiyin; kamida 4 savol vaziyatli («Mijoz … desa, nima qilasiz?»).
-- To'g'ri javob indeksi bir xil joyda to'planmasin; 10 savolda bitta indeks ko'pi bilan 4 marta.
+- To'g'ri javob indeksi bir xil joyda to'planmasin; 10 savolda bitta indeks ko'pi bilan 4 marta. `togri` 0 dan sanaladi: 0 — birinchi variant, 1 — ikkinchi, 2 — uchinchi, 3 — to'rtinchi.
 - Variantlar uzunligi va grammatik shakli yaqin bo'lsin. To'g'ri javob eng uzun yoki eng batafsil variant bo'lib qolmasin.
 - Chalg'ituvchi variant — odam haqiqatan qiladigan xato. Kulgili yoki aniq bema'ni variant yozilmaydi.
 - «Hammasi to'g'ri», «hech biri», «A va B» yo'q. Savolda inkor bo'lsa, `EMAS` bosh harflar bilan ajratiladi va bunday savol bitta testda ko'pi bilan bitta.

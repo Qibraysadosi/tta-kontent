@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: oquvchi-varagi
 mashgulot: 1
 modul: 1
-mavzu: "Tanishuv va kasblar: Present Simple"
+mavzu: "Meeting people: jobs and Present Simple"
 soat: 2
 mashgulot_turi: aralash
 holat: qoralama
@@ -14,7 +14,7 @@ manbalar:
 
 # Meeting people at work
 
-<Butun varaq ingliz tilida, 400–900 so'z. Matn va mashqlar yangi yoziladi, darajaga mos: A2 — qisqa sodda gaplar, B1 — bog'langan matn, B2 — fikr va dalil, C1 — nozik ma'no va uslub. Ko'rsatmalar qisqa; A2 da kerak bo'lsa, qavsda o'zbekchasi. Javoblar bu yerda turmaydi — ular dars ishlanmasidagi «Javoblar» bo'limida.>
+<Butun varaq ingliz tilida, 400–900 so'z, B2 va C1 darajasida 1 200 gacha. Matn va mashqlar yangi yoziladi, darajaga mos: A2 — qisqa sodda gaplar, B1 — bog'langan matn, B2 — fikr va dalil, C1 — nozik ma'no va uslub. Ko'rsatmalar qisqa; A2 da kerak bo'lsa, qavsda o'zbekchasi. Javoblar bu yerda turmaydi — ular dars ishlanmasidagi «Javoblar» bo'limida.>
 
 ## Today you will
 
@@ -77,11 +77,11 @@ Listen to your teacher twice. Do not look at the script.
 
 ## 6. Speaking
 
-<Vaziyat, vazifa va natija 2–3 qatorda: suhbat oxirida o'quvchi nimani bilib olishi kerak. 4–6 foydali ibora. Rollar `gapirish-kartochkalari.md` da.>
+<Vaziyat, vazifa va natija 2–3 qatorda: suhbat oxirida o'quvchi nimani bilib olishi kerak. 4–6 foydali ibora. Rollar `gapirish-kartochkalari.md` dagi (in class) belgili kartochkalarda.>
 
 ## 7. Writing
 
-<Janri, kimga yozilishi va hajmi: A2 — 40–60 so'z, B1 — 80–120, B2 — 140–190, C1 — 200–260. Reja 3–4 bandda. Namunaviy javob bu yerda emas, dars ishlanmasida.>
+<Janri, kimga yozilishi va hajmi. A2 — 40–60 so'z, darsda yoziladi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, to'liq matn uy vazifasida tugatiladi. Reja 3–4 bandda. Namunaviy javob bu yerda emas, dars ishlanmasida.>
 
 ## 8. Check yourself
 

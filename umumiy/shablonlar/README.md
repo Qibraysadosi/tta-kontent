@@ -67,8 +67,8 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 
 | Shablon | Natija fayli | Qachon ishlatiladi |
 |---|---|---|
-| `oraliq.md` | `baholash/oraliq-1.md`, `oraliq-2.md` … | T4, har modulga bitta. Ingliz tilida bo'lim testi, C-dasturlarda 24-hafta nazorati (`oraliq-24-hafta.md`) ham shundan |
-| `yakuniy-test-banki.json` | `baholash/yakuniy-test-banki.json` | T4, kamida 200 savol. C2–C5 dagi `joylashtirish-testi.json` ham shundan |
+| `oraliq.md` | `baholash/oraliq-1.md`, `oraliq-2.md` … | o'z modulining darslari bilan birga, oxirgi moduldan boshqa har modulga bitta. Ingliz tilida bo'lim testi, C-dasturlarda 24-hafta nazorati (`oraliq-24-hafta.md`) ham shundan |
+| `yakuniy-test-banki.json` | `baholash/yakuniy-test-banki.json` | T4, kamida 200 savol. C2–C5 dagi `joylashtirish-testi.json` ham shundan: ariza kuni, guruh tuzilishidan oldin o'tkaziladi, dars soatiga kirmaydi |
 | `yakuniy-amaliy.md` | `baholash/yakuniy-amaliy.md` | T4, yakuniy loyiha va imtihon |
 | `baholash-mezonlari.md` | `baholash/baholash-mezonlari.md` | T4, ballar va o'tish chegarasi |
 
@@ -77,7 +77,7 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 | Shablon | Natija fayli | Qachon ishlatiladi |
 |---|---|---|
 | `glossariy.md` | `qoshimcha/glossariy.md` | T1 da 50–90 atama, T4 da to'liq |
-| `xavfsizlik.md` | `qoshimcha/xavfsizlik.md` | T4 |
+| `xavfsizlik.md` | `qoshimcha/xavfsizlik.md` | 1-modul darslari bilan birga, T4 da to'ldiriladi |
 | `jihozlar.md` | `qoshimcha/jihozlar.md` | T4 |
 | `ish-daftari.md` | `qoshimcha/ish-daftari.md` | T4, chop etiladi |
 | `ishga-joylashish.md` | `qoshimcha/ishga-joylashish.md` | T4, oxirgi modul uchun |
@@ -87,7 +87,7 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 | Shablon | Natija fayli | Qachon ishlatiladi |
 |---|---|---|
 | `eksport/onlinekurs.json` | `eksport/onlinekurs.json` | T4, dasturga bitta (`TZ.md` 4.9-band) |
-| `tekshiruv.json` | dars, dastur yoki kasb papkasida `tekshiruv.json` | har tekshiruvda, faqat tekshiruvchi yozadi |
+| `tekshiruv.json` | dars, dastur yoki kasb papkasida `tekshiruv.json`; B blokida `bank/tekshiruv-blok-<K>.json`; T4 da dastur papkasida `tekshiruv-T4.json`, `tekshiruv-oraliq-<N>.json` | har tekshiruvda, faqat tekshiruvchi yozadi |
 
 ### Malakani baholash vositalari — `baholash-markazi/` (B1–B3)
 
@@ -96,12 +96,14 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 | `00-meyoriy-asos.md` | `00-meyoriy-asos.md` | T1 |
 | `01-kasbiy-standart-tahlili.md` | `01-kasbiy-standart-tahlili.md` | T1 |
 | `02-test-spetsifikatsiyasi.md` | `02-test-spetsifikatsiyasi.md` | T1 |
-| `03-nazariy-test-banki.json` | `03-nazariy-test-banki.json` | T2, har blokda 50 savol, jami kamida 300 |
+| `03-nazariy-test-banki.json` | `bank/blok-<K>.json` → `03-nazariy-test-banki.json` | T2, har blokda 50 savol, jami kamida 300; yig'ma faylni boshqaruvchi tuzadi (`tools/boshqaruv.py bank-yig`) |
 | `04-amaliy-topshiriq.md` | `04-amaliy-topshiriqlar/01-<qisqa-nom>.md` … | T2, har blokda 3 ta, jami kamida 15 |
 | `05-baholash-mezonlari.md` | `05-baholash-mezonlari.md` | T2, oxirgi blok |
 | `06-jarayon-hujjatlari/` (4 shakl) | `06-jarayon-hujjatlari/` | T2, oxirgi blok; hammasida «LOYIHA» belgisi |
 | `07-talabgor-qollanmasi.md` | `07-talabgor-qollanmasi.md` | T2, oxirgi blok |
 | `08-ekspert-qollanmasi.md` | `08-ekspert-qollanmasi.md` | T2, oxirgi blok |
+
+Sertifikat, pasport va imtihon sxemasi Nizomning (369-son qaror, 3-ilova) 1–3-ilovalarida tasdiqlangan: ular qayta tuzilmaydi, `00-meyoriy-asos.md` da havola beriladi.
 
 ## 3. Front matter maydonlari
 
@@ -130,18 +132,30 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 | Joylashtirish testi savoli | `C2-JT-001` | |
 | Markaz banki savoli | `B1-NB-001` | 1-blok — 001–050, 2-blok — 051–100 va hokazo: parallel yozilganda takror chiqmaydi |
 | Markaz amaliy topshirig'i | `B1-AT-01` | fayl nomi shu raqamdan boshlanadi |
+| Kasbiy standartdagi kod | `A4.3`, `B1.5` — funksiya; `B1.02.5` — vazifa | standartda qanday bo'lsa, shunday; undagi `A4` yoki `B1` bizning dastur kodimiz emas |
 
 ## 5. Dars turi va vaqt
 
-2 akademik soat = 80 daqiqa. Ingliz tili darsining taqsimoti boshqacha — `til-darsi/dars-ishlanma.md` da.
+2 akademik soat = 80 daqiqa. Har qatorning yig'indisi — 80.
 
-| Turi | Nazariy + amaliy soat | Tashkiliy qism | Takrorlash | Yangi mavzu | Amaliy ish | Mustahkamlash | Yakun |
-|---|---|---|---|---|---|---|---|
-| nazariy | 2 + 0 | 5 | 10 | 40 | 15 | 5 | 5 |
-| aralash | 1 + 1 | 5 | 10 | 20–25 | 30–35 | 5 | 5 |
-| amaliy | 0 + 2 | 5 | 5 | 10–15 | 45–50 | 5 | 5 |
+| Turi | Nazariy + amaliy soat | Tashkiliy qism | Takrorlash | Yangi mavzu | Tanaffus | Amaliy ish | Mustahkamlash | Yakun |
+|---|---|---|---|---|---|---|---|---|
+| nazariy | 2 + 0 | 5 | 10 | 40 | — | 15 | 5 | 5 |
+| aralash | 1 + 1 | 5 | 10 | 20–25 | — | 30–35 | 5 | 5 |
+| amaliy | 0 + 2 | 5 | 5 | 10–15 | — | 45–50 | 5 | 5 |
+| C1, nazariy | 2 + 0 | 5 | 10 | 35 | 5 | 15 | 5 | 5 |
+| C1, aralash | 1 + 1 | 5 | 8 | 20 | 5 | 32 | 5 | 5 |
+| C1, amaliy | 0 + 2 | 5 | 5 | 10 | 5 | 45 | 5 | 5 |
 
-- Aralash dars taqsimoti `TZ.md` 4.7-banddan; qolgan ikki tur 30/70 nisbatni ushlash uchun shundan chiqarilgan.
+Ingliz tili darsida bosqichlar boshqa:
+
+| Dastur | Chigilyozdi mashqi | Takrorlash | Yangi mavzu | Boshqariladigan mashq | Tanaffus | Erkin nutq | Xatolar ustida ishlash | Yakun |
+|---|---|---|---|---|---|---|---|---|
+| D2 | 8 | 7 | 15 | 20 | — | 20 | 5 | 5 |
+| C2–C5 | 7 | 6 | 15 | 18 | 5 | 19 | 5 | 5 |
+
+- Aralash dars taqsimoti `TZ.md` 4.7-banddan; qolgan ikki tur 30/70 nisbatni ushlash uchun shundan chiqarilgan. C-dasturlarda tanaffus dars vaqtining ichida (`TZ.md` 3.3-band) va jadvalda alohida qator bo'ladi.
+- Dars testi 80 daqiqaga kirmaydi va uy vazifasi hisoblanmaydi: o'quvchi `test.json` ni uyda, o'zini tekshirish uchun yechadi. Darsdagi 2–3 savol ishlanmaning «Mustahkamlash» qismida turadi.
 - 120 soatda 36 + 84 nisbat, masalan, shunday chiqadi: 4 nazariy, 28 aralash, 28 amaliy mashg'ulot.
 - Nazariy darsda 40 daqiqa ikki bo'lakka bo'linadi, orada mashq yoki savol-javob turadi.
 
@@ -151,7 +165,7 @@ Natija: `darslar/M007-<qisqa-nom>/` (D2 da `M07-…`) ichida shu 6 fayl. Qachon:
 |---|---|---|
 | Mavzu, turi, natija kodlari, uy vazifasi | `02-kalendar-reja.md` | darsning 6 fayli |
 | Modul nomi va soati | `02-kalendar-reja.md` | pasport, o'quv dasturi, eksport |
-| Amaliy topshiriq, uning vaqti va jihozi | `amaliy.md` | `dars-ishlanma.md` dagi «Amaliy ish», slayd |
+| Amaliy topshiriq, uning vaqti va jihozi | `amaliy.md` | `dars-ishlanma.md` dagi «Amaliy ish», slayd; nazorat mashg'ulotida — «Takrorlash» (8-bo'lim) |
 | Harakatlar tartibi | `dars-ishlanma.md`, «Ko'rsatib berish qadamlari» | konspektdagi «Qadam-baqadam», video: yo'l bir xil, gaplar boshqa |
 | Atamalar | `qoshimcha/glossariy.md` | konspektdagi «Yangi atamalar» va hamma matn |
 | Qahramon va raqamlar | `06-yozuvchi-yoriqnomasi.md` | hamma misol |
@@ -163,16 +177,36 @@ JSON da izoh yozib bo'lmaydi, shuning uchun ko'rsatma shu yerda. Savol yozish qo
 
 - Kalitlar nomi va tartibi o'zgarmaydi, yangi kalit qo'shilmaydi. Savollarning hammasi yangisiga almashtiriladi.
 - `test.json`: `natija` — shu darsning kodlaridan biri; har kodga kamida 2 savol.
-- `yakuniy-test-banki.json`: har savolda `modul` va `natija`; modul ulushi uning soatiga mutanosib.
-- `03-nazariy-test-banki.json`: `mehnat_funksiyasi` — kasbiy standartdagi kod; son va daraja taqsimoti `02-test-spetsifikatsiyasi.md` dagidek.
+- `yakuniy-test-banki.json`: har savolda `modul` va `natija`; modul ulushi uning soatiga mutanosib; daraja: 40 foiz oson, 40 foiz o'rta, 20 foiz qiyin.
+- `03-nazariy-test-banki.json` va `bank/blok-<K>.json`: `mehnat_funksiyasi` — kasbiy standartdagi vazifa kodi; son va daraja taqsimoti `02-test-spetsifikatsiyasi.md` dagidek.
 - `onlinekurs.json`: `title` — 200, `short_description` — 300 belgigacha; `position` 1 dan boshlanadi; faqat birinchi ikki darsda `is_free_preview: true`.
 - `tekshiruv.json`: namunada `otmadi` hukmi. `otdi` namunasi `umumiy/tekshiruv-royxati.md` 5-bo'limida; unda 12 bandning hammasi `true`.
 
-## 8. Nazorat va imtihon mashg'ulotlari
+## 8. Nazorat, imtihon va o'tish sharti
 
-**Oraliq nazorat bor mashg'ulot** — oddiy to'plam. Nazorat «Amaliy ish» bosqichida o'tadi (30 daqiqa), ishlanmada uni o'tkazish tartibi yoziladi, `amaliy.md` da shunga o'xshash mashq topshirig'i turadi. Haqiqiy nazorat varag'i — `baholash/oraliq-1.md` va keyingilari.
+### Oraliq nazorat bor mashg'ulot
 
-**Yakuniy imtihon mashg'uloti** uchun ham 6 fayl yoziladi:
+Oddiy to'plam, vaqti boshqacha. Nazorat 30–60 daqiqa, aniq vaqti kalendar-rejaning «Modullar» jadvalidan olinadi. U «Amaliy ish» bosqichida o'tadi; dars jadvalida takrorlash va yangi mavzu shunga qarab qisqaradi, jami 80 bo'lib qoladi. Namuna:
+
+| Nazorat | Tashkiliy qism | Takrorlash: tayyorlov mashqi | Yangi mavzu | Amaliy ish: oraliq nazorat | Mustahkamlash: xatolar tahlili | Yakun |
+|---|---|---|---|---|---|---|
+| 30 daqiqa | 5 | 10 | 25 | 30 (savollar 10, topshiriq 20) | 5 | 5 |
+| 35 daqiqa | 5 | 10 | 20 | 35 (10 + 25) | 5 | 5 |
+| 45 daqiqa | 5 | 10 | 10 | 45 (10 + 35) | 5 | 5 |
+| 50 daqiqa | 5 | 10 | — | 50 (10 + 40) | 10 | 5 |
+| 55 daqiqa | 5 | 5 | — | 55 (10 + 45) | 10 | 5 |
+| 60 daqiqa | 5 | 5 | — | 60 (10 + 50) | 5 | 5 |
+
+- «Yangi mavzu» o'rnida loyihaning shu moduldagi qismini tugatish turishi ham mumkin.
+- `amaliy.md` — nazoratga o'xshash mashq. «Vaqt» jadvali «Takrorlash» daqiqasiga teng: sinfda shu qismi bajariladi, davomi — nazoratdan o'tmagan o'quvchi uchun, qayta topshirishga uyda tayyorlanadi. Qaysi qismi sinfda ekani yoziladi.
+- Ishlanmada nazoratni o'tkazish tartibi yoziladi. Haqiqiy varaq faqat `baholash/oraliq-<N>.md` da: undagi savol va topshiriq to'plamning boshqa fayliga ko'chirilmaydi.
+- C1 da 5 daqiqalik tanaffus saqlanadi, shuning uchun nazorat 55 daqiqadan oshmaydi.
+- Ingliz tilida bo'lim testi butun mashg'ulotni oladi, taqsimoti — `baholash/oraliq.md` shablonida. C-dasturlardagi 24-hafta nazorati ham 80 daqiqa.
+- Oxirgi modulda oraliq nazorat yo'q: uning o'rnida yakuniy test va imtihon.
+
+### Yakuniy imtihon mashg'uloti
+
+Bu mashg'ulot uchun ham 6 fayl yoziladi:
 
 | Fayl | Shu mashg'ulotda nima bo'ladi |
 |---|---|
@@ -184,3 +218,15 @@ JSON da izoh yozib bo'lmaydi, shuning uchun ko'rsatma shu yerda. Savol yozish qo
 | `video-ssenariy.md` | imtihonga qanday tayyorlaniladi |
 
 Ingliz tilida ham shunday: o'quvchi varag'i — takrorlash mashqlari, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy topshiriq va kalitlar `baholash/` papkasida turadi.
+
+### O'tish sharti va yakuniy hujjat
+
+Qoida shu yerda, tayyor matni `hujjatlar/00-pasport.md` va `baholash/baholash-mezonlari.md` da.
+
+| Yo'nalish | Yakuniy hujjat uchun shart | Qaysi hujjat |
+|---|---|---|
+| A | bitta: yakuniy testda kamida 71 ball (527-son qaror nizomi, 25-band). Pullik guruhda ham shu shart qo'llanadi (markaz qoidasi) | vaucher guruhida sertifikat (nizom, 1-ilova), pullik guruhda guvohnoma (88-son qaror, 6-ilova, 9-band, «l») |
+| C | yakuniy ball kamida 71; 24-haftada ketadigan o'quvchida — 24-hafta nazorati kamida 71. Bu markazning ichki qoidasi: rasmiy chegara topilmagan | guvohnoma (88-son qaror, 6-ilova, 9-band, «l») |
+| D | C dagidek | sertifikat (365-son qaror nizomi, 21-band) |
+
+A-dasturlarda oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil — 71 ball.

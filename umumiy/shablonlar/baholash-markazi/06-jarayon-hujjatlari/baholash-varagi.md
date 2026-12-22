@@ -4,7 +4,7 @@ tur: baholash-varagi
 kasb: "Buxgalter (o'rta malakali)"
 malaka_darajasi: 5
 holat: qoralama
-mutaxassis_tekshiruvi: tavsiya
+mutaxassis_tekshiruvi: tavsiya   # B3 — shart
 manbalar:
   - "https://lex.uz/uz/docs/-7577924 (tekshirilgan: 2026-12-22)"
 ---
@@ -50,6 +50,7 @@ manbalar:
 | Boshlangan va tugagan vaqt | |
 | To'xtatilgan bo'lsa: vaqti va sababi | |
 | Xavfsizlik qoidasi buzildimi: qaysi biri | |
+| Boshqa holat (begona odam kirdi, jihoz ishdan chiqdi): vaqti va nima qilindi | |
 
 <Bo'sh qoldirilmaydi: holat bo'lmagan bo'lsa, «yo'q» deb yoziladi.>
 

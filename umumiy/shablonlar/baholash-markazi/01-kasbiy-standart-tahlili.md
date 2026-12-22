@@ -23,9 +23,9 @@ manbalar:
 
 | Kod | Mehnat funksiyasi | Mehnat harakatlari | Ko'nikmalar | Bilimlar | Baholash usuli |
 |---|---|---|---|---|---|
-| A.01.5 | birlamchi hujjatlarni qabul qilish va tekshirish | hujjatning majburiy ma'lumotlarini tekshiradi; kamchilikni qaytaradi; hujjatni ro'yxatga oladi | xatoni topish, summani qayta hisoblash | hujjat turlari, majburiy ma'lumotlar | bilim — test; harakat va ko'nikma — amaliy topshiriq |
+| B1.02.5 | pul mablag'larini hisobga olish va kassa intizomini ta'minlash | kassa hujjatining majburiy ma'lumotlarini tekshiradi; kirim va chiqim orderini to'ldiradi; kassa qoldig'ini solishtiradi | xatoni topish, summani qayta hisoblash | kassa hujjatlari turlari, majburiy ma'lumotlar | bilim — test; harakat va ko'nikma — amaliy topshiriq |
 
-<Standartdagi hamma mehnat funksiyasi. Kod va nom standartda qanday bo'lsa, shunday: masalan, harf, tartib raqami va malaka darajasi. Yuqoridagi qator namuna, standartdan olinmagan. Har harakat, ko'nikma va bilim alohida, nuqtali vergul bilan; katak uzayib ketsa, funksiyaga alohida kichik jadval oching.>
+<Standartdagi hamma mehnat funksiyasi. Kod va nom standartda qanday bo'lsa, shunday: `B1.5` — funksiya, `B1.02.5` — uning 02-vazifasi, oxirgi son — malaka darajasi. Har vazifaga alohida qator. Yuqoridagi qatorda kod va nom standart loyihasidan, qolgan kataklar — namuna. Har harakat, ko'nikma va bilim alohida, nuqtali vergul bilan; katak uzayib ketsa, funksiyaga alohida kichik jadval oching.>
 
 <Baholash usuli: bilim — test yoki suhbat; harakat va ko'nikma — amaliy topshiriq; hujjat bilan tasdiqlanadigani — 4-bo'limga.>
 
@@ -33,7 +33,7 @@ manbalar:
 
 | Kod | Bankdagi savollar | Amaliy topshiriqlar | Qamrov |
 |---|---|---|---|
-| A.01.5 | B1-NB-001 – B1-NB-060 | B1-AT-01, B1-AT-04 | to'liq |
+| B1.02.5 | 60 ta: 1- va 2-bloklarda 30 tadan | B1-AT-01, B1-AT-04 | rejada |
 
 <Har funksiyaga bitta qator. Savollar soni `02-test-spetsifikatsiyasi.md` dagi taqsimotga teng. Bank to'ldirilgan sari yangilanadi: «rejada», «qisman», «to'liq».>
 

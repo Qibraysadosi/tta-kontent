@@ -7,7 +7,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 # Yozuvchi yo'riqnomasi: Kompyuter savodxonligi
 
-<Darslarni bir vaqtda, bir-birini ko'rmasdan yozadigan ishchilar shu faylga tayanadi. Shuning uchun tayyor ma'lumot yozing: ism, raqam, fayl nomi, mashg'ulot raqami. «Mos misol tanlang» kabi umumiy gap yozilmaydi.>
+<Darslarni bir vaqtda, bir-birini ko'rmasdan yozadigan ishchilar shu faylga tayanadi. Shuning uchun tayyor ma'lumot yozing: ism, raqam, fayl nomi, mashg'ulot raqami. «Mos misol tanlang» kabi umumiy gap yozilmaydi. Hajmi 5 000 so'zgacha (C2–C5 va D2 da «Darslar xaritasi» hisobga kirmaydi); mashg'ulotga xos ma'lumot modul bo'limida turadi: dars yozuvchi o'quv misoli, xavfsizlik va o'z modulini o'qiydi, qolganini raqam bo'yicha qidiradi.>
 
 ## Doimiy o'quv misoli
 
@@ -58,6 +58,14 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 
 <Keyingi darsda kerak bo'ladigan har fayl, jadval yoki buyum. Nomi hamma darsda bir xil yoziladi. O'quvchi dars qoldirishi mumkin, shuning uchun oxirgi ustun bo'sh qolmaydi.>
 
+## Darslar xaritasi
+
+| Mashg'ulot | Grammatika | Leksik mavzu, 8–12 so'z | Asosiy ko'nikma | Matn turi va uzunligi |
+|---|---|---|---|---|
+| 1 | Present Simple: I, you, he, she | kasblar va ish joyi: colleague, nurse, driver, studio, lunch break … | gapirish | dialog, 120 so'z |
+
+<Faqat C2–C5 va D2 da qoladi, har mashg'ulotga bitta qator; boshqasida sarlavhasi bilan o'chiriladi. So'zlar to'liq yoziladi va qatorlarda takrorlanmaydi, C1 darajasida 15 tagacha. Matn uzunligi darajaga mos: `til-darsi/oquvchi-varagi.md` va `tinglash-matni.md` shablonlaridagidek.>
+
 ## Yakuniy loyiha bosqichlari
 
 <Hajmi 2–3 gap: loyiha tarkibi, kim uchun qilinadi, yakuniy imtihonda nima ko'rsatiladi.>
@@ -67,6 +75,10 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 | 12 | rezyume | bir betli hujjat, PDF nusxasi ham saqlangan |
 
 <Qismlar oldingi modullarda birma-bir tayyorlanadi; oxirgi modulda faqat yig'ish, tuzatish va himoya qoladi. Hamma qism va mashg'ulot raqami yozilsin.>
+
+## Moslashtirish
+
+<Faqat C-dasturlarda qoladi, boshqasida sarlavhasi bilan o'chiriladi. Xona, stol, jihoz, Windows va telefondagi maxsus imkoniyatlar, ish tezligi, tanaffus — 5–8 band. «Nima qulay?» deb so'raladi, tashxis so'ralmaydi.>
 
 ## Xavfsizlik chegaralari
 
@@ -78,7 +90,7 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 
 ## Vakolat chegarasi
 
-<Faqat A5–A9 da qoladi, boshqasida sarlavhasi bilan o'chiriladi. Bitiruvchi nimaga haqli, nimaga haqli emas, qaysi so'zlarni ishlatish mumkin emas (masalan, «davolaydi») — 4–8 band, manba raqami bilan.>
+<Faqat A5–A9 da qoladi, boshqasida sarlavhasi bilan o'chiriladi. Bitiruvchi nimaga haqli, nimaga haqli emas, qaysi so'zlarni ishlatish mumkin emas (masalan, «davolaydi») — 4–8 band, manba raqami bilan. To'liq jadval shu yerda: pasportda undan eng muhim 3–4 qator turadi. A6 va A9 da dars yozuvchi har darsning «Vakolat chegarasi» gapini shu ro'yxatdan oladi.>
 
 ## Har modul bo'yicha eslatma
 
@@ -87,6 +99,6 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 - **Albatta kiradi:** <Mavzu va ko'nikmalar, mashg'ulot raqami bilan>
 - **Boshqa modulga qoldiriladi:** <Nima va qaysi modulga, masalan: arxivlash — 5-modulga>
 - **Ko'p qiynaladigan joy:** <O'quvchi qayerda to'xtab qoladi, nima yordam beradi>
-- **Oraliq nazorat:** <Qaysi mashg'ulotda, nima topshiriladi>
+- **Oraliq nazorat:** <Qaysi mashg'ulotda, necha daqiqa, nima topshiriladi>
 
-<Har modulga shu to'rt band. D-dasturlarda beshinchisi qo'shiladi: «Yosh guruhlari» — topshiriq pasportdagi har yosh guruhi uchun nimasi bilan farq qiladi.>
+<Har modulga shu to'rt band. D-dasturlarda beshinchisi qo'shiladi: «Yosh guruhlari» — topshiriq, vaqt va misol 15–18 yosh hamda kichik guruh uchun nimasi bilan farq qiladi.>

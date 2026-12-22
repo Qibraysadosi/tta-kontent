@@ -43,7 +43,7 @@ manbalar:
 | Tekshirish va ko'rsatish | 5 |
 | Jami | 35 |
 
-<«Jami» dars ishlanmasidagi «Amaliy ish» daqiqasiga teng.>
+<«Jami» dars ishlanmasidagi «Amaliy ish» daqiqasiga teng; nazorat mashg'ulotida — «Takrorlash» daqiqasiga (`umumiy/shablonlar/README.md`, 8-bo'lim).>
 
 ## Tayyor natija
 

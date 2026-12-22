@@ -73,6 +73,6 @@ Talabgorlarga o'qib beriladigan matn:
 | talabgor telefon yoki yozuvdan foydalandi | ishini to'xtatadi, xolislar ishtirokida dalolatnoma tuziladi (Nizom, 30-band) |
 | talabgorning ahvoli yomonlashdi | ish to'xtatiladi, 103 chaqiriladi, vaqt yozib qo'yiladi |
 | jihoz ishdan chiqdi | vaqt to'xtatiladi, zaxirasi beriladi, yo'qotilgan vaqt qaytariladi |
-| begona odam kirdi | chiqarib yuboriladi, bayonnomaga izoh yoziladi (Nizom, 31-band) |
+| begona odam kirdi | chiqarib yuboriladi (Nizom, 31-band); holat baholash varag'ining 3-bo'limiga yoziladi (markaz tartibi) |
 
 <Shu kasbga xos 2–3 holat qo'shiladi.>

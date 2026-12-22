@@ -50,7 +50,7 @@ manbalar:
 
 **Tasvir:** <Oldingi dars natijasi yoki sxemasi, tavsifi>
 
-**O'qituvchi izohi:** <Takrorlash, 10 daqiqa: savollarning javobi va uy vazifasi qanday solishtiriladi>
+**O'qituvchi izohi:** <Takrorlash, 10 daqiqa: savollarning javobi, dars testida ko'p xato qilingan 1–2 savol, uy vazifasi qanday solishtiriladi>
 
 ## Slayd 4
 

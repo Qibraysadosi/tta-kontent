@@ -3,7 +3,7 @@
   "savollar": [
     {
       "id": "B1-NB-001",
-      "mehnat_funksiyasi": "A.01.5",
+      "mehnat_funksiyasi": "B1.02.5",
       "savol": "Korxona kassasidan xodimga xizmat safari uchun naqd pul berildi. Bu operatsiya qaysi hujjat bilan rasmiylashtiriladi?",
       "variantlar": ["Kassa kirim orderi", "Kassa chiqim orderi", "Hisob-faktura", "Yuk xati"],
       "togri": 1,
@@ -12,7 +12,7 @@
     },
     {
       "id": "B1-NB-002",
-      "mehnat_funksiyasi": "A.01.5",
+      "mehnat_funksiyasi": "B1.04.5",
       "savol": "Yuk xatida 52 dona mahsulot yozilgan, omborda esa 50 dona sanaldi. Buxgalter birinchi bo'lib nima qiladi?",
       "variantlar": ["Yuk xatidagi sonni o'zi 50 ga to'g'rilab qo'yadi", "52 dona deb kirim qilib, ikkitasini keyin chiqaradi", "Farq bo'yicha dalolatnoma tuzilishini talab qiladi", "Hujjatni chetga qo'yib, keyingi yetkazishni kutadi"],
       "togri": 2,
@@ -21,7 +21,7 @@
     },
     {
       "id": "B1-NB-003",
-      "mehnat_funksiyasi": "A.02.5",
+      "mehnat_funksiyasi": "B1.01.5",
       "savol": "Ikki yoqlama yozuvda bitta xo'jalik operatsiyasi qanday aks etadi?",
       "variantlar": ["Bir schyot debetida va boshqasi kreditida, bir xil summada", "Faqat bitta schyotning debetida, operatsiyaning to'liq summasida", "Ikki schyotning debetida, summaning yarmidan bo'lib", "Faqat balansda, hisobot davrining oxirgi kunida"],
       "togri": 0,
@@ -30,7 +30,7 @@
     },
     {
       "id": "B1-NB-004",
-      "mehnat_funksiyasi": "A.03.5",
+      "mehnat_funksiyasi": "B1.08.5",
       "savol": "Korxona aktivlari 48 000 000 so'm, majburiyatlari 18 000 000 so'm. Xususiy kapitali qancha?",
       "variantlar": ["18 000 000 so'm", "48 000 000 so'm", "66 000 000 so'm", "30 000 000 so'm"],
       "togri": 3,
@@ -39,7 +39,7 @@
     },
     {
       "id": "B1-NB-005",
-      "mehnat_funksiyasi": "A.03.5",
+      "mehnat_funksiyasi": "B1.05.5",
       "savol": "Stanok 24 000 000 so'mga olindi, foydalanish muddati 5 yil, tugatish qiymati yo'q. To'g'ri chiziqli usulda bir oylik amortizatsiya qancha?",
       "variantlar": ["4 800 000 so'm", "400 000 so'm", "2 000 000 so'm", "480 000 so'm"],
       "togri": 1,

@@ -2,12 +2,12 @@
 dastur: A3-kompyuter-savodxonligi
 tur: ishga-joylashish
 holat: qoralama
-mutaxassis_tekshiruvi: tavsiya
+mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 ---
 
 # Ishga joylashish: Kompyuter savodxonligi
 
-<Oxirgi modul darslari shu faylga tayanadi, o'quvchi kursdan keyin ham undan foydalanadi. Ish haqi raqami va ish topib berish va'dasi yozilmaydi. Ro'yxatdan o'tish, soliq va muddat — faqat rasmiy manbadan, sanasi bilan. C2–C5 da 3-, 5- va 8-bo'limlar namunasi ingliz tilida. D-dasturlarda fayl kasb tanlash haqida bo'ladi: 1-, 4-bo'limlar qoladi, 7- va 9-bo'limlar o'chiriladi.>
+<Oxirgi modul darslari shu faylga tayanadi, o'quvchi kursdan keyin ham undan foydalanadi. Ish haqi raqami va ish topib berish va'dasi yozilmaydi. Ro'yxatdan o'tish, soliq va muddat — faqat rasmiy manbadan, sanasi bilan. C2–C5 da 3-, 5- va 8-bo'limlar namunasi ingliz tilida. D-dasturlarda fayl kasb tanlash haqida bo'ladi: 1-, 3-, 4-, 5-, 6- va 10-bo'limlar 15–18 yoshga moslanadi, 2-, 7-, 8- va 9-bo'limlar o'chiriladi.>
 
 ## 1. Qayerda ishlash mumkin
 

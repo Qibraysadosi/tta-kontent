@@ -13,13 +13,13 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 ________________ M. K. Karimbekova
 
-2026-yil «____» ________________
+20____-yil «____» ________________
 
 <Rekvizitlar `umumiy/tashkilot.yaml` dan: A va D — tta, C — xbba. Unda yo'q rekvizit o'rniga `[EGASI TO'LDIRADI]`. Imzo, sana va muhr joyi bo'sh qoladi.>
 
 # Kompyuter savodxonligi kursining o'quv dasturi
 
-Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2026-yil.
+Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2027-yil.
 
 <Rahbar shu faylni chop etib imzolaydi: uslub rasmiy va sodda («tinglovchi», «mashg'ulot»), ichki izoh va fayl yo'llari matnda qolmaydi. Modul nomi, soat va natija kodlari pasport hamda kalendar-reja bilan aynan bir xil.>
 
@@ -47,13 +47,21 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 <Hajmi 4–6 gap: jami soat, mashg'ulotlar soni va davomiyligi, haftalik jadval, guruh hajmi, nazariya va amaliyot nisbati, qo'llanadigan faol usullar (juftlikda ish, vaziyat tahlili, loyiha).>
 
+Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar).
+
+<Yuqoridagi gap faqat A-dasturlarda qoladi. Namunaviy dastur hali olinmagani bu hujjatda aytilmaydi.>
+
 ### 1.5. Baholash va yakuniy hujjat
 
-<Hajmi 4–6 gap: joriy, oraliq va yakuniy nazorat, ularning ulushi, o'tish chegarasi, imtihonga kirish sharti, beriladigan hujjat. Raqamlar pasportdagidek. Sertifikat «davlat namunasidagi hujjat» deb atalmaydi.>
+<Hajmi 4–6 gap: joriy (amaliy ish — darsda, 10 savollik test — uyda, o'zini tekshirish uchun), oraliq va yakuniy nazorat, ularning ulushi, o'tish sharti, imtihonga kirish sharti, beriladigan hujjat. O'tish sharti va hujjat nomi pasportdagi tayyor matn bilan yoziladi, boshqa chegara qo'shilmaydi. Sertifikat yoki guvohnoma «davlat namunasidagi hujjat» deb atalmaydi.>
 
 ### 1.6. Vakolat chegarasi
 
 <Faqat A5–A9 da qoladi, boshqasida sarlavhasi bilan o'chiriladi. 3–5 gap: bitiruvchi nimaga haqli, nimaga haqli emas, qaysi holatda mutaxassisga murojaat qiladi — manbasi bilan.>
+
+### 1.7. Moslashtirish
+
+<Faqat C-dasturlarda qoladi, boshqasida sarlavhasi bilan o'chiriladi (C da 1.6 yo'q, shuning uchun raqami 1.6 bo'ladi). 4–6 gap: dastur nogironligi bo'lgan yoshlar uchun maxsus tuzilgan («Ta'lim to'g'risida»gi Qonun, 34-modda); xona va ish o'rni, dasturlarning maxsus imkoniyatlari, ish tezligi, tanaffus. Talab o'sha, bajarish yo'li moslanadi. Tashxis so'ralmaydi.>
 
 ## 2. O'quv-mavzu rejasi
 
@@ -75,7 +83,7 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 | Boshlanishi va tugashi | guruh ochilganda buyruq bilan belgilanadi |
 | Davomiyligi | <Necha hafta, haftasiga necha mashg'ulot, bir mashg'ulot necha soat> |
 | Amaliyot | 84 soat, o'quv xonasida |
-| Attestatsiya | har modul oxirida oraliq nazorat, oxirgi ikki mashg'ulotda yakuniy imtihon |
+| Attestatsiya | oxirgi moduldan boshqa har modul oxirida oraliq nazorat, oxirgi ikki mashg'ulotda yakuniy imtihon |
 
 <To'rt qator ham qoladi: «Ta'lim to'g'risida»gi Qonunning 35-moddasi o'quv rejasida jadval, muddat, haftalar, modullar, soatlar, amaliyot va attestatsiya bo'lishini aytadi. Ish joyidagi amaliyot bo'lsa, joyi va soati alohida yoziladi.>
 
@@ -85,7 +93,7 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 **1.1. Kompyuterni yoqish, o'chirish va ish stoli** (2 soat, 1-mashg'ulot). <Jami 3–6 qator: qaysi tushunchalar beriladi, qanday amaliy ish bajariladi, tinglovchi nima tayyorlaydi. Umumiy so'z emas, mavzuning aniq tarkibi.>
 
-<Hamma modul shu ko'rinishda. Har modul oxirida bir qator: oraliq nazorat qaysi mashg'ulotda va qanday shaklda.>
+<Hamma modul shu ko'rinishda. Har modul oxirida bir qator: oraliq nazorat (oxirgi modulda — yakuniy test va imtihon) qaysi mashg'ulotda va qanday shaklda.>
 
 ## 4. O'qitish natijalari va ularni baholash usullari
 

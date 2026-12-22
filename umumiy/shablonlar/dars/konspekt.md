@@ -14,7 +14,7 @@ manbalar:
 
 # Kompyuterni yoqish, o'chirish va ish stoli
 
-<Butun fayl 800–1500 so'z. O'quvchi buni uyda, o'qituvchisiz o'qiydi, darsga kelmagan odamga ham yetsin. Ohang — yonida o'tirgan tajribali odamdek, «siz»lab. Test savollarining javobi shu matndan topiladi.>
+<Butun fayl 800–1500 so'z. O'quvchi buni uyda, o'qituvchisiz o'qiydi, darsga kelmagan odamga ham yetsin. Ohang — yonida o'tirgan tajribali odamdek, «siz»lab. Test savollarining javobi shu matndan topiladi. A5–A9 da matn uyda xavfli ishga chorlamaydi: qadamlar sinfdagi ishni eslash uchun beriladi.>
 
 ## Bu darsda nimani o'rganasiz
 
@@ -38,6 +38,8 @@ Bu darsdan keyin siz:
 > **Esda tuting.** <Ikkinchi asosiy fikr. Konspektda bunday blok kamida ikkita, ko'pi bilan to'rtta.>
 
 ## Qadam-baqadam
+
+> **Xavfsizlik.** <Faqat A5–A9 da, majburiy, qadamlardan oldin turadi; boshqa dasturda blok o'chiriladi. A5: bu qadamlar faqat o'quv stendida, kuchlanish o'chirilgan va yo'qligi tekshirilgan holatda, o'qituvchi nazoratida bajariladi; uyda rozetka, shchit va simga tegilmaydi. A6, A9: qachon qilinmaydi, xavfli belgilar, «darhol shifokorga» qoidasi; uyda birovda nazoratsiz mashq qilinmaydi. A7, A8: ishlab chiqaruvchi yo'riqnomasi, allergiya sinovi, qo'lqop, shamollatish.>
 
 1. Tizim blokidagi quvvat tugmasini bir marta bosing. Chiroq yonadi.
 2. Ish stoli ochilguncha kuting. Bu paytda hech narsa bosmang.

@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: gapirish-kartochkalari
 mashgulot: 1
 modul: 1
-mavzu: "Tanishuv va kasblar: Present Simple"
+mavzu: "Meeting people: jobs and Present Simple"
 soat: 2
 mashgulot_turi: aralash
 holat: qoralama
@@ -16,6 +16,8 @@ manbalar:
 
 <Butun fayl ingliz tilida, 150–400 so'z, 6–10 kartochka: juftlik va guruh uchun. Har kartochka chop etilib qirqiladi, shuning uchun boshqasiga ishora qilmaydi. Vaziyat aniq, vazifa 2–3 gap, oxirida bilib olinadigan ma'lumot yoki qaror bor. Real telefon, manzil va shaxsiy sir so'ralmaydi.>
 
+<Darsda 2–3 kartochka ishlatiladi, sarlavhasiga (in class) yoziladi. Qolgani zaxira: tez tugatgan juftlik va keyingi darsdagi takrorlash uchun.>
+
 ## Useful phrases
 
 - Nice to meet you.
@@ -23,7 +25,7 @@ manbalar:
 - I work in … / I work with …
 - <Yana 3–5 ibora, shu darsdagi so'z va grammatika bilan>
 
-## Card 1. Pair work: new colleagues
+## Card 1 (in class). Pair work: new colleagues
 
 **Student A.** You are new at the studio. Say your name and your job. Ask your partner two questions about work.
 
@@ -31,7 +33,7 @@ manbalar:
 
 <Rolli suhbat: vaziyat va rollar shu dars mavzusidan. Ikki o'quvchi ham savol berishi kerak, bittasi faqat javob beruvchi bo'lib qolmaydi.>
 
-## Card 2. Pair work: find the missing information
+## Card 2 (in class). Pair work: find the missing information
 
 **Student A.** Timur is a programmer. He starts work at 9:00. Lunch: ______. Ask your partner about his lunch break.
 

@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: slaydlar
 mashgulot: 1
 modul: 1
-mavzu: "Tanishuv va kasblar: Present Simple"
+mavzu: "Meeting people: jobs and Present Simple"
 soat: 2
 mashgulot_turi: aralash
 holat: qoralama
@@ -12,7 +12,7 @@ manbalar:
   - "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4 (tekshirilgan: 2026-12-22)"
 ---
 
-# Slaydlar: Tanishuv va kasblar: Present Simple
+# Slaydlar: Meeting people: jobs and Present Simple
 
 <Jami 10–15 slayd, tartibi darsning borishiga mos. Slayddagi matn ingliz tilida, izoh o'zbekcha. Har slaydda 3–5 band, har band 12 so'zgacha. Mashqlar to'liq ko'chirilmaydi — o'quvchi varag'idagi raqami aytiladi. Tasvir so'z bilan tavsiflanadi.>
 
@@ -38,7 +38,7 @@ manbalar:
 
 **Tasvir:** <Oddiy manzara, suhbatga turtki beradigan>
 
-**O'qituvchi izohi:** <Chigilyozdi mashqi, 8 daqiqa: namuna javob va tartib>
+**O'qituvchi izohi:** <Chigilyozdi mashqi, 7 daqiqa: namuna javob va tartib>
 
 ## Slayd 3
 
@@ -62,7 +62,7 @@ manbalar:
 
 **Tasvir:** <Oldingi dars so'zlaridan ikki-uch buyum>
 
-**O'qituvchi izohi:** <Takrorlash, 7 daqiqa: javoblar va tekshirish tartibi>
+**O'qituvchi izohi:** <Takrorlash, 6 daqiqa: javoblar, dars testida ko'p xato qilingan 1–2 savol va tekshirish tartibi>
 
 ## Slayd 5
 
@@ -142,7 +142,7 @@ manbalar:
 
 - <Kimga, nima yoziladi>
 - <Hajmi, uch bandli reja>
-- Time: 8 minutes
+- Time: 8 minutes (A2: full text; B1–C1: plan and first part)
 
 **Tasvir:** <Yozma ish shakli: xat, xabar yoki e'lon ko'rinishi>
 

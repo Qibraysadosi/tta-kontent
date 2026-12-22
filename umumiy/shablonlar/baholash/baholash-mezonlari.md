@@ -29,19 +29,20 @@ Har nazorat 100 ballik shkalada baholanadi, keyin ulushiga ko'paytiriladi.
 | 91–100 | a'lo | ishni mustaqil bajaradi, xatosini o'zi topadi |
 | 81–90 | yaxshi | ishni mustaqil bajaradi, ba'zan eslatma kerak bo'ladi |
 | 71–80 | qoniqarli | asosiy ishni bajaradi, murakkab joyda yordam so'raydi |
-| 0–70 | o'tmadi | qayta tayyorlanadi va qayta topshiradi |
+| 0–70 | yetarli emas | qo'shimcha mashq va qayta topshirish; A da sertifikat faqat testga bog'liq |
 
 <Shkala — markazning ichki qoidasi, pastki chegarasi rasmiy test chegarasiga tenglashtirilgan. «Ma'nosi» ustunini shu kasbning ishiga moslang: bitiruvchi aynan nimani mustaqil qiladi.>
 
 ## Imtihonga kirish va o'tish sharti
 
 - 120 soatdan kamida 60 soat qatnashgan tinglovchi yakuniy imtihonga qo'yiladi: yarmidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi (29-band).
-- Yakuniy testdan kamida 71 ball olgan tinglovchi imtihondan o'tgan hisoblanadi (25-band). Vaucher guruhida bu test ecosys.mehnat.uz da o'tadi.
-- <Markaz qo'shadigan shart, masalan: xavfsizlik bo'yicha oraliq nazoratdan o'tgan bo'lishi>
+- Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball (25-band). Test 100 ballik shkalada baholanadi. Vaucher guruhida u ecosys.mehnat.uz da o'tadi. Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi).
+- Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
+- <Amaliyotga ruxsat sharti, kerak bo'lsa. A da imtihonga qo'shimcha shart qo'yilmaydi, shart faqat amaliyotga ruxsatga tegishli: masalan, 1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi>
 
 Manba: Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori bilan tasdiqlangan nizom — https://lex.uz/uz/docs/-7694451 (tekshirilgan: 2026-12-22).
 
-<Ikki shart va manba A-dasturlar uchun tayyor. C va D uchun rasmiy chegara topilmagan: 71 ball markazning ichki qoidasi sifatida qoladi, manba qatori o'chiriladi, davomat sharti pasportdan olinadi.>
+<Birinchi uch band va manba A-dasturlar uchun tayyor. C va D uchun rasmiy chegara topilmagan: ikkinchi va uchinchi band o'rniga «Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi» deb yoziladi, manba qatori o'chiriladi, davomat sharti pasportdan olinadi. Asosi — `umumiy/shablonlar/README.md`, 8-bo'lim.>
 
 ## Qaysi natija qayerda tekshiriladi
 
@@ -58,13 +59,13 @@ Manba: Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori bilan tasdiq
 
 | Mezon | 5 ball | 3 ball | 1 ball |
 |---|---|---|---|
-| Vazifa bajarilgani | hamma band ochilgan, o'quvchi maqsadiga yetgan | asosiy bandlar bor, bittasi tushib qolgan | mavzuga oid bir necha gap bor, vazifa bajarilmagan |
+| Vazifa bajarilgani | hamma band ochilgan, matnni o'qigan yoki gapni tinglagan odam kerakli ma'lumotni oladi | asosiy bandlar bor, bittasi tushib qolgan | mavzuga oid bir necha gap bor, vazifa bajarilmagan |
 
 <Yozish uchun 4 mezon: vazifa, izchillik, so'z boyligi, grammatika. Gapirish uchun 4 mezon: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 5 balldan, jami 20; ball 5 ga ko'paytirilib, 100 ballik shkalaga o'tkaziladi.>
 
 ## Qayta topshirish va norozilik
 
-<Hajmi 4–6 gap: necha kun ichida va necha marta qayta topshiriladi; natijadan norozi tinglovchi kimga va qancha vaqtda murojaat qiladi, ishni birinchi marta baholamagan o'qituvchi qayta ko'radi. Muddatlarni markaz tasdiqlaydi: `[EGASI TO'LDIRADI]`.>
+<Hajmi 4–6 gap: necha kun ichida va necha marta qayta topshiriladi; natijadan norozi tinglovchi kimga va qancha vaqtda murojaat qiladi, ishni birinchi marta baholamagan o'qituvchi qayta ko'radi. Muddatlarni markaz tasdiqlaydi: `[EGASI TO'LDIRADI]`. A da bu markazning ichki qoidasi: vaucher nizomida qayta imtihon tartibi yo'q.>
 
 ## Yakuniy qaydnoma
 

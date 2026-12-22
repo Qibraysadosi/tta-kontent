@@ -24,19 +24,19 @@ manbalar:
 | Joy va jihoz | <Xona, stol, ko'rsatiladigan buyum yoki ekran yozuvi> |
 | Qo'llanishi | uyda ko'rish uchun qo'shimcha material, sinf soatiga kirmaydi |
 
-<Video 5–8 daqiqa, butun fayl 600–900 so'z. Mavzuning hammasi emas, bitta ko'nikma olinadi — darsga kelmagan odam ham shuni takrorlay oladigan bo'lsin. AI-avatar va sun'iy ovoz ishlatilmaydi.>
+<Video 5–8 daqiqa, «Ovoz matni» ustunida jami 600–900 so'z. To'liq matn faqat jadvalda; «Kirish» va «Yakun» bo'limlarida bittadan gap, «Reja» da qisqa bandlar — g'oyasi. Mavzuning hammasi emas, bitta ko'nikma olinadi — darsga kelmagan odam ham shuni takrorlay oladigan bo'lsin (A5–A9 da — tushunadigan: xavfli ish uyda takrorlanmaydi). AI-avatar va sun'iy ovoz ishlatilmaydi.>
 
 ## Kirish
 
-<Birinchi 5–10 soniya, 10–20 so'z: tanish vaziyat yoki savol. Salomlashish undan keyin. Namuna: «Kompyuteringiz sekin yonsa, tugmani yana bosgingiz keladimi? Shoshilmang, hozir sababini ko'rsataman».>
+<Bitta gap — birinchi 5–10 soniyaning g'oyasi: tanish vaziyat yoki savol, salomlashish undan keyin. Aytiladigan matn (10–20 so'z) jadvalning birinchi qatorida. Namuna: sekin yonayotgan kompyuterning tugmasini yana bosish istagi.>
 
 ## Reja
 
 1. Yoqish: qaysi tugma va qancha kutish.
-2. <Videoning ikkinchi qismi, bitta gap>
+2. <Videoning ikkinchi qismi, qisqa band>
 3. <Uchinchi qismi — xato yoki xavfsizlik>
 
-<Jami 3–4 band. Kadrda 15–20 soniyada aytiladi, sanab o'tirilmaydi.>
+<Jami 3–4 band, har biri 3–7 so'z. Kadrda 15–20 soniyada aytiladi, sanab o'tirilmaydi.>
 
 ## Kadrlar jadvali
 
@@ -54,7 +54,9 @@ manbalar:
 
 ## Yakun va amaliy chaqiriq
 
-<Hajmi 2–3 gap: bitta asosiy fikr va hoziroq qilib ko'riladigan bitta ish. Namuna: «Hozir kompyuteringizni menyudan o'chirib, qaytadan yoqing». Obuna, reklama va daromad va'dasi yo'q.>
+<Bitta gap — xulosa va hoziroq qilib ko'riladigan bitta ish; aytiladigan matn jadvalning oxirgi qatorida. Namuna: kompyuterni hozir menyudan o'chirib, qaytadan yoqib ko'rish. Obuna, reklama va daromad va'dasi yo'q.>
+
+<A5–A9 da chaqiriq xavfsiz bo'ladi: kuzatish, sanash, chizish yoki savolga javob. Namuna (A5): «Xonangizdagi rozetkalarga tegmasdan qarang: nechtasida himoya kontakti bor? Daftarga yozing». Rozetka ochishga, birovga massaj qilishga yoki vosita surtishga chaqirilmaydi.>
 
 ## Suratga olish uchun eslatma
 

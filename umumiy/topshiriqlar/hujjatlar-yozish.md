@@ -13,8 +13,8 @@ Boshqaruvchi sizga beradi: `KOD` (masalan, `A1`), papka nomi, tashkilot, hajm va
 
 1. `umumiy/ishchi-yoriqnoma.md` — taqiqlar va qoidalar (to'liq).
 2. `umumiy/uslub-qollanma.md` (to'liq).
-3. `umumiy/shablonlar/hujjatlar/` — hamma shablonlar.
-4. `TZ.md`: 3-bo'limdan **faqat o'z dasturingiz** bandi; 4.3–4.6 va 5.6-bandlar; E-ilova.
+3. `umumiy/shablonlar/README.md` va `umumiy/shablonlar/hujjatlar/` — hamma shablonlar.
+4. `umumiy/topshiriqlar/dasturga-xos.md` — yo'nalish umumiy qismi va o'z dasturingiz bo'limi; `TZ.md` 3-bo'limdan o'z dasturingiz bandi va yo'nalishning umumiy gaplari (C — 3.3, D — 3.4 to'liq); 4.3–4.6 va 5.6-bandlar; E-ilova.
 5. `umumiy/meyoriy-baza.md` va `umumiy/kasblar-klassifikatori.md` — o'z dasturingizga tegishli joylari. Bu fayllar bo'lmasa yoki kerakli narsa yo'q bo'lsa, rasmiy manbadan o'zingiz toping.
 6. `SAVOLLAR.md` va `QARORLAR.md` — dasturingizga tegishli qaror va taxminlar. `kirish/` papkasida dasturga oid fayl bo'lsa, u ustuvor manba.
 
@@ -35,19 +35,19 @@ Boshqaruvchi sizga beradi: `KOD` (masalan, `A1`), papka nomi, tashkilot, hajm va
 
 - Mashg'ulotlar soni va soat yig'indisi topshiriqda berilganidek aniq chiqsin. Bir mashg'ulot — 2 akademik soat (80 daqiqa).
 - 5–8 modul. Birinchi modulda kirish va xavfsizlik (A5 da birinchi modul to'liq elektr xavfsizligi). Oxirgi modulda yakuniy loyiha, ishga joylashish va o'zini o'zi band qilish, yakuniy imtihon.
-- Har modul oxirida oraliq nazorat o'z ichiga olgan mashg'ulot bo'lsin.
+- Oraliq nazorat oxirgi moduldan boshqa har modul oxirida bor. Vaqti 30–60 daqiqa, «Modullar» jadvalida ko'rsatiladi (`umumiy/shablonlar/README.md`, 8-bo'lim).
 - Mavzu nomi aniq va qisqa (3–8 so'z): shu nomdan papka nomi yasaladi. «Mavzu (davomi)», «2-qism» kabi nomlar ishlatilmaydi — har mashg'ulotning o'z natijasi bor.
 - «Dars oxirida o'quvchi nima qila oladi» — bitta gap, bitta tekshirsa bo'ladigan ish.
 - Ketma-ketlik: har mavzu oldingi mavzularda o'rgatilgan narsagagina tayanadi. Bitta ko'nikma avval o'qituvchi bilan, keyin mustaqil, keyin loyiha ichida qaytadi.
 - Kasb kurslarida vaqtning taxminan 70 foizi amaliyot; «nazariy» turdagi mashg'ulotlar kam bo'lsin, ko'pchiligi «aralash» yoki «amaliy».
-- Uy vazifasi 30–40 daqiqalik va uyda bajarsa bo'ladigan: o'quvchining uyida kompyuter, asbob yoki maxsus material bo'lmasligi mumkin — telefon, daftar, kuzatuv, suhbat bilan bajariladigan qilib o'ylang.
+- Uy vazifasi 30–40 daqiqalik (D da 20–30) va uyda bajarsa bo'ladigan: o'quvchining uyida kompyuter, asbob yoki maxsus material bo'lmasligi mumkin — telefon, daftar, kuzatuv, suhbat bilan bajariladigan qilib o'ylang. Ish nomi bilan yoziladi: «… yozish», «… kuzatish».
 - `TZ.md` dagi «Majburiy» ro'yxatining har bir bandi rejada ko'rinib tursin.
-- `Natijalar` ustunida har mashg'ulotga 1–3 ta `N` kodi; har kod kamida ikki mashg'ulotda uchraydi.
+- `Natijalar` ustunida har mashg'ulotga 1–3 ta `N` kodi; yakuniy imtihonda u yerda haqiqatan tekshiriladigan 3–6 ta asosiy kod. Har kod yakuniy test va imtihondan tashqari kamida ikki mashg'ulotda uchraydi.
 - Yakuniy loyiha oxirida birdan paydo bo'lmasin: qismlari oldingi modullarda tayyorlanib boradi.
 
 ## `06-yozuvchi-yoriqnomasi.md` ga talablar
 
-Bu fayl sifatni belgilaydi: 60 yoki 120 ta dars turli ishchilar tomonidan yoziladi va bir kursdek o'qilishi kerak.
+Bu fayl sifatni belgilaydi: 60 yoki 120 ta darsni turli ishchilar yozadi, natija esa bir kursdek o'qilishi kerak. Hajmi 5 000 so'zgacha.
 
 - **Doimiy o'quv misoli:** o'ylab topilgan bitta korxona yoki vaziyat, 3–5 qahramon (ismi, roli, xarakteri bir qatorda), kerakli raqamlar (narx, miqdor, sana) — qaysi darsda qanday holatda bo'lishi bilan. Raqamlar bir-biriga mos va hisoblab chiqilgan bo'lsin.
 - **Dastur va jihozlar:** darslarda aynan qaysi dastur, asbob, versiya ishlatiladi; pullik bo'lsa, bepul muqobili.
@@ -55,6 +55,7 @@ Bu fayl sifatni belgilaydi: 60 yoki 120 ta dars turli ishchilar tomonidan yozila
 - **Yakuniy loyiha bosqichlari:** mashg'ulot raqamlari bilan.
 - **Har modul bo'yicha eslatma:** nimalar albatta kiradi, nimalar boshqa modulga qoldiriladi, o'quvchi qayerda ko'p qiynaladi.
 - **Xavfsizlik chegaralari:** nimani o'rgatmaymiz, qayerda to'xtaymiz.
+- **Moslashtirish** (C) va **Darslar xaritasi** (C2–C5, D2): shablondagi bo'limlar to'liq to'ldiriladi.
 
 ## Xavfsizlik bilan bog'liq dasturlar
 

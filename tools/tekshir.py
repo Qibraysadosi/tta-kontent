@@ -112,6 +112,19 @@ IMLO_XATOLARI = re.compile(
     re.IGNORECASE,
 )
 
+# --- Qo'shimcha tekshiruvlar, 2-to'plam (2026-12-22): xavfsizlik, B to'plami, pasport, C-dasturlar, eksport ---
+PASPORT_KODI = re.compile(r"\bN(?:[1-9]|1\d)\b")  # pasportda 8–15 natija bo'ladi: «N95 niqob» natija kodi emas
+UY_XAVFI = ("A5", "A6", "A9")  # konspektda «Xavfsizlik» bloki shart; A7, A8 da — kimyo yoki sanitariya bo'lsa
+HUJJATI_SHART = ("A7", "A8")  # bularda darslarning bir qismi, hujjatlarning hammasi mutaxassisga ko'rsatiladi
+YAKUNIY_MASHGULOT = re.compile(r"\b(?:yakuniy\s+(?:test|imtihon|sinov)|final\s+(?:exam|test))", re.IGNORECASE)
+MARKAZ_FAYLLARI = (
+    "00-meyoriy-asos.md", "01-kasbiy-standart-tahlili.md", "02-test-spetsifikatsiyasi.md", "03-nazariy-test-banki.json",
+    "05-baholash-mezonlari.md", "06-jarayon-hujjatlari/ariza.md", "06-jarayon-hujjatlari/baholash-varagi.md",
+    "06-jarayon-hujjatlari/bayonnoma.md", "06-jarayon-hujjatlari/ekspert-yoriqnomasi.md",
+    "07-talabgor-qollanmasi.md", "08-ekspert-qollanmasi.md",
+)
+KURS_DARAJALARI = {"beginner", "intermediate", "advanced"}
+
 
 class Hisobot:
     def __init__(self) -> None:
@@ -253,7 +266,7 @@ def pasport_kodlari(papka: Path | None) -> set[str]:
         return set()
     if papka not in _KOD_KESHI:
         f = papka / "00-pasport.md"
-        _KOD_KESHI[papka] = set(NATIJA_KODI.findall(f.read_text(encoding="utf-8"))) if f.exists() else set()
+        _KOD_KESHI[papka] = set(PASPORT_KODI.findall(f.read_text(encoding="utf-8"))) if f.exists() else set()
     return _KOD_KESHI[papka]
 
 
@@ -297,6 +310,19 @@ def dars_fayli_tekshiruvi(fayl: Path, sarlavha: dict, tanasi: str, h: Hisobot) -
     yoq = [k for k in kerakli if not any(b.startswith(k.lower()) for b in bolimlar)]
     if yoq:
         h.xato(fayl, f"majburiy bo'lim yo'q: {'; '.join(yoq)}")
+    if fayl.name == "konspekt.md" and kod in (*UY_XAVFI, *HUJJATI_SHART):
+        blok = tanasi.find("**Xavfsizlik")
+        qadam = re.search(r"^##\s+Qadam-baqadam[^\n]*\n(?:(?!^##\s).*\n)*?\s*1[.)]\s", tanasi, flags=re.MULTILINE | re.IGNORECASE)
+        if blok < 0 and kod in UY_XAVFI:
+            h.xato(fayl, "«Xavfsizlik» bloki yo'q (5.4-band)")
+        elif blok < 0:
+            h.ogoh(fayl, "«Xavfsizlik» bloki yo'q: kimyoviy vosita yoki sanitariya bo'lsa, shart (5.4-band)")
+        elif qadam and blok > qadam.end():
+            h.ogoh(fayl, "«Xavfsizlik» bloki qadamlardan keyin turibdi — «Qadam-baqadam» boshiga qo'ying")
+    if fayl.name == "dars-ishlanma.md" and kod in ("A6", "A9"):
+        for ibora in ("Vakolat chegarasi", "Xavfli belgilar"):
+            if ibora.lower() not in tanasi.lower():
+                h.ogoh(fayl, f"«{ibora}» topilmadi (5.4-band: A6 va A9 ning har darsida bo'ladi)")
     tur = sarlavha.get("mashgulot_turi")
     if tur and tur not in MASHGULOT_TURLARI:
         h.xato(fayl, f"mashgulot_turi «{tur}» — faqat {sorted(MASHGULOT_TURLARI)}")
@@ -330,6 +356,8 @@ def dars_fayli_tekshiruvi(fayl: Path, sarlavha: dict, tanasi: str, h: Hisobot) -
                 h.xato(fayl, f"dars borishi {jami:g} daqiqa — {kutilgan} bo'lishi kerak")
             if tur in ("amaliy", "aralash") and amaliy < 30:
                 h.ogoh(fayl, f"amaliy bosqichlarga {amaliy:g} daqiqa ajratilgan — kamida 30 kerak")
+            if kod.startswith("C") and not any("tanaffus" in " ".join(q).lower() for q in qatorlar):
+                h.ogoh(fayl, "«Darsning borishi» jadvalida «Tanaffus» qatori yo'q (C-dasturlarda dars vaqtining ichida)")
             break
         if not topildi:
             h.xato(fayl, "«Darsning borishi» jadvalida «Daqiqa» ustuni topilmadi")
@@ -342,15 +370,36 @@ def dars_fayli_tekshiruvi(fayl: Path, sarlavha: dict, tanasi: str, h: Hisobot) -
     elif fayl.name == "video-ssenariy.md":
         if not any(ustun_raqami(b, "Ovoz matni") is not None for b, _ in jadvallar(tanasi)):
             h.xato(fayl, "kadrlar jadvalida «Ovoz matni» ustuni topilmadi")
+        for bosh, qatorlar in jadvallar(tanasi):
+            u = ustun_raqami(bosh, "Ovoz matni")
+            if u is not None:
+                ovoz = sum(soz_soni(q[u]) for q in qatorlar if u < len(q))
+                if not 600 <= ovoz <= 900:
+                    h.ogoh(fayl, f"«Ovoz matni» ustunida {ovoz} so'z — 600–900 bo'lishi kerak")
+                break
     elif fayl.name == "slaydlar.md":
         for i, slayd in enumerate(re.split(r"^##\s+Slayd\b", tanasi, flags=re.MULTILINE | re.IGNORECASE)[1:], 1):
             if not re.search(r"tasvir", slayd, re.IGNORECASE) or not re.search(r"izoh", slayd, re.IGNORECASE):
                 h.ogoh(fayl, f"{i}-slaydda tasvir g'oyasi yoki o'qituvchi izohi yo'q")
 
 
+def nazorat_vaqti_tekshiruvi(kr: Path, h: Hisobot) -> None:
+    """«Modullar» jadvalidagi oraliq nazorat 30–60 daqiqa (ingliz tilida va 24-haftada — butun mashg'ulot)."""
+    if dastur_kodi(kr) in TIL_DASTURLARI:
+        return
+    for bosh, qatorlar in jadvallar(sarlavha_va_matn(kr.read_text(encoding="utf-8"))[1]):
+        u = ustun_raqami(bosh, "Oraliq nazorat")
+        for q in qatorlar if u is not None else []:
+            m = re.search(r"(\d+)\s*daqiqa", q[u]) if u < len(q) else None
+            if m and not 30 <= int(m.group(1)) <= 60 and not re.search(r"24-hafta|yakuniy", q[u], flags=re.IGNORECASE):
+                h.ogoh(kr, f"{q[0]}-modul: oraliq nazorat {m.group(1)} daqiqa — 30–60 bo'lishi kerak")
+
+
 def reja_tekshiruvi(papka: Path, h: Hisobot) -> None:
     """Kalendar-reja va o'quv dasturi jadvallarining ichki izchilligi."""
     kodlar = pasport_kodlari(papka)
+    if (papka / "00-pasport.md").exists() and not 8 <= len(kodlar) <= 15:
+        h.xato(papka / "00-pasport.md", f"{len(kodlar)} ta natija kodi (N1, N2 …) — 8 dan 15 gacha bo'lishi kerak (TZ 4.3)")
     kr = papka / "02-kalendar-reja.md"
     if kr.exists():
         for bosh, qatorlar in jadvallar(sarlavha_va_matn(kr.read_text(encoding="utf-8"))[1]):
@@ -361,7 +410,7 @@ def reja_tekshiruvi(papka: Path, h: Hisobot) -> None:
             if yoq:
                 h.xato(kr, f"kalendar jadvalida ustun yo'q: {', '.join(yoq)}")
                 break
-            raqam, mavzular, uchradi = 0, {}, {}
+            raqam, mavzular, uchradi, oddiy = 0, {}, {}, {}
             for q in qatorlar:
                 if not q or q[0].replace("*", "").strip().lower().startswith("jami") or len(q) < len(bosh):
                     continue
@@ -381,7 +430,11 @@ def reja_tekshiruvi(papka: Path, h: Hisobot) -> None:
                 topilgan = set(NATIJA_KODI.findall(q[u["Natijalar"]]))
                 if not topilgan:
                     h.xato(kr, f"{raqam}-mashg'ulotda natija kodi (N…) yo'q")
+                yakuniy = bool(YAKUNIY_MASHGULOT.search(q[u["Mavzu"]]))
+                if len(topilgan) > (6 if yakuniy else 3):
+                    h.ogoh(kr, f"{raqam}-mashg'ulotda {len(topilgan)} ta natija kodi — {'yakuniy nazoratda 3–6' if yakuniy else '1–3'} ta bo'lishi kerak")
                 for k in topilgan:
+                    oddiy[k] = oddiy.get(k, 0) + (0 if yakuniy else 1)
                     uchradi[k] = uchradi.get(k, 0) + 1
                     if kodlar and k not in kodlar:
                         h.xato(kr, f"{raqam}-mashg'ulotdagi {k} kodi pasportda yo'q")
@@ -390,7 +443,10 @@ def reja_tekshiruvi(papka: Path, h: Hisobot) -> None:
                     h.xato(kr, f"pasportdagi {k} natijasi hech bir mashg'ulotda yo'q")
                 elif uchradi[k] == 1:
                     h.ogoh(kr, f"{k} natijasi faqat bitta mashg'ulotda uchraydi")
+                elif oddiy.get(k, 0) < 2:
+                    h.ogoh(kr, f"{k} natijasi yakuniy test va imtihondan tashqari {oddiy.get(k, 0)} ta mashg'ulotda uchraydi — kamida ikkita kerak")
             break
+        nazorat_vaqti_tekshiruvi(kr, h)
     od = papka / "01-oquv-dasturi.md"
     ps = papka / "00-pasport.md"
     if od.exists():
@@ -481,6 +537,10 @@ def md_tekshir(fayl: Path, kerakli: list[str], h: Hisobot) -> dict:
     mt = sarlavha.get("mutaxassis_tekshiruvi")
     if mt and mt not in ("shart", "tavsiya"):
         h.xato(fayl, f"mutaxassis_tekshiruvi «{mt}» — faqat shart yoki tavsiya")
+    kod = dastur_kodi(fayl)
+    if mt != "shart" and not re.match(r"^M\d{2,3}-", fayl.parent.name):
+        if kod in MUTAXASSIS_SHART or (kod in HUJJATI_SHART and fayl.name in (*DASTUR_HUJJATLARI, "06-yozuvchi-yoriqnomasi.md")):
+            h.xato(fayl, "bu dasturda mutaxassis_tekshiruvi: shart bo'lishi kerak (5.4-band)")
     chegara = SOZ_CHEGARALARI.get(fayl.name)
     if chegara:
         n = soz_soni(tanasi)
@@ -577,6 +637,8 @@ def test_tekshir(fayl: Path, h: Hisobot, dars_testi: bool) -> int:
             darajalar[dr] += 1
         if dars_testi and not s.get("natija"):
             h.xato(joy, "«natija» (o'qitish natijasi kodi) yo'q")
+        elif s.get("natija") and not NATIJA_KODI.search(str(s["natija"])):
+            h.xato(joy, f"natija «{s['natija']}» — N1, N2 … ko'rinishida bo'lishi kerak")
         if not dars_testi and not (s.get("modul") or s.get("mehnat_funksiyasi") or s.get("natija")):
             h.xato(joy, "bank savolida «modul», «mehnat_funksiyasi» yoki «natija» bo'lishi kerak")
         umumiy_matn_tekshiruvi(fayl, json.dumps(s, ensure_ascii=False), h)
@@ -679,6 +741,10 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
             h.ogoh(papka, f"«{qoshimcha}» yo'q (dars yozuvchilar uchun kerak)")
     reja_tekshiruvi(papka, h)
     natija["hukm"] = hukm_tekshiruvi(papka / "tekshiruv.json", h)
+    for f in sorted(papka.glob("tekshiruv-*.json")):
+        hukm_tekshiruvi(f, h)
+    hujjat_tekshiruvi(papka, h)
+    eksport_tekshiruvi(papka, natija["reja"], h)
     takror_tekshiruvi(papka, h)
     darslar = papka / "darslar"
     if darslar.is_dir():
@@ -688,7 +754,9 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
             natija["toliq"] += 1 if r["toliq"] else 0
             natija["otdi"] += 1 if r["hukm"] == "otdi" else 0
     for bank in sorted((papka / "baholash").glob("*.json")) if (papka / "baholash").is_dir() else []:
-        test_tekshir(bank, h, dars_testi=False)
+        n = test_tekshir(bank, h, dars_testi=False)
+        if bank.name == "yakuniy-test-banki.json" and n < 200:
+            h.ogoh(bank, f"to'liq emas: {n}/200 savol")
     for boshqa in sorted(papka.rglob("*.md")):
         if "darslar" in boshqa.parts or boshqa.name in DASTUR_HUJJATLARI or "ru" in boshqa.relative_to(papka).parts:
             continue
@@ -696,9 +764,87 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
     return natija
 
 
+def hujjat_tekshiruvi(papka: Path, h: Hisobot) -> None:
+    """Pasport hajmi; C-dasturlarda «Moslashtirish», ingliz tilida «Darslar xaritasi» bo'limi."""
+    kod = dastur_kodi(papka)
+    matnlar = {n: (papka / n).read_text(encoding="utf-8") for n in ("00-pasport.md", "01-oquv-dasturi.md", "06-yozuvchi-yoriqnomasi.md") if (papka / n).exists()}
+    if "00-pasport.md" in matnlar:
+        n = soz_soni(sarlavha_va_matn(matnlar["00-pasport.md"])[1])
+        chegara = 1200 if kod in (*MUTAXASSIS_SHART, *HUJJATI_SHART) else 900
+        if n > chegara * 1.2:  # so'z sanog'i taxminiy, shuning uchun 20 foiz zaxira bilan
+            h.ogoh(papka / "00-pasport.md", f"{n} so'z — {chegara} gacha bo'lishi kerak (1–2 bet)")
+    for nom, matn in matnlar.items():
+        if kod.startswith("C") and not re.search(r"^#{2,3}\s.*moslashtirish", matn, flags=re.MULTILINE | re.IGNORECASE):
+            h.xato(papka / nom, "«Moslashtirish» bo'limi yo'q (C-dasturlarda shart)")
+        if kod in TIL_DASTURLARI and nom.startswith("06") and not re.search(r"^##\s+Darslar xaritasi", matn, flags=re.MULTILINE | re.IGNORECASE):
+            h.xato(papka / nom, "«Darslar xaritasi» bo'limi yo'q (ingliz tili dasturlarida shart)")
+
+
+def eksport_tekshiruvi(papka: Path, reja: int | None, h: Hisobot) -> None:
+    """eksport/onlinekurs.json: TZ 4.9-banddagi maydonlar, tartib va ochiq darslar."""
+    f = papka / "eksport" / "onlinekurs.json"
+    if not f.exists():
+        return
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        kurs, bolimlar = d["course"], d["sections"]
+        darslar = [(b, dars) for b in bolimlar for dars in b["lessons"]]
+    except Exception as e:  # noqa: BLE001
+        h.xato(f, f"tuzilma o'qilmadi (course, sections, lessons): {e!r}")
+        return
+    for k, chegara in (("title", 200), ("short_description", 300)):
+        if not 0 < len(str(kurs.get(k) or "")) <= chegara:
+            h.xato(f, f"course.{k} bo'sh yoki {chegara} belgidan uzun")
+    for k in ("description", "what_you_learn", "requirements", "language"):
+        if not kurs.get(k):
+            h.xato(f, f"course.{k} yo'q yoki bo'sh")
+    if kurs.get("level") not in KURS_DARAJALARI:
+        h.xato(f, f"course.level «{kurs.get('level')}» — faqat {sorted(KURS_DARAJALARI)}")
+    if not isinstance(kurs.get("price"), (int, float)):
+        h.xato(f, "course.price son bo'lishi kerak")
+    if [b.get("position") for b in bolimlar] != list(range(1, len(bolimlar) + 1)):
+        h.xato(f, "bo'limlarning position qiymati 1 dan boshlab uzluksiz emas")
+    for b in bolimlar:
+        if [x.get("position") for x in b["lessons"]] != list(range(1, len(b["lessons"]) + 1)):
+            h.xato(f, f"«{b.get('title')}»: darslarning position qiymati 1 dan boshlab uzluksiz emas")
+    for _, dars in darslar:
+        if not 0 < len(str(dars.get("title") or "")) <= 200 or not dars.get("description") or not dars.get("duration_minutes"):
+            h.xato(f, f"dars «{str(dars.get('title'))[:50]}»: title, description yoki duration_minutes to'liq emas")
+    if [i for i, (_, dars) in enumerate(darslar, 1) if dars.get("is_free_preview") is True] != [1, 2]:
+        h.xato(f, "is_free_preview: true faqat birinchi ikki darsda bo'lishi kerak")
+    if reja and len(darslar) != reja:
+        h.xato(f, f"{len(darslar)} ta dars — rejada {reja} ta")
+
+
+def savollar_lugati(fayl: Path) -> dict:
+    """id -> savol. O'qib bo'lmasa, bo'sh lug'at: xatoning o'zini test_tekshir aytadi."""
+    try:
+        return {str(s.get("id")): s for s in json.loads(fayl.read_text(encoding="utf-8"))["savollar"]}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def markaz_tekshir(papka: Path, h: Hisobot) -> dict:
     natija = {"kod": papka.name, "savollar": 0, "amaliy": 0, "hujjatlar": 0}
     natija["hukm"] = hukm_tekshiruvi(papka / "tekshiruv.json", h)
+    for f in sorted((papka / "bank").glob("tekshiruv-blok-*.json")):
+        hukm_tekshiruvi(f, h)
+    bloklar = sorted((papka / "bank").glob("blok-*.json"))
+    yakun = {f"blok-{k}.json" for k in range(1, 7)} <= {b.name for b in bloklar}  # olti blok ham yozilgan
+    keyin = []
+    for nom in MARKAZ_FAYLLARI:
+        if (papka / nom).exists():
+            continue
+        if nom[:2] in ("00", "01", "02") or (yakun and nom[:2] != "03"):
+            h.xato(papka, f"«{nom}» yo'q")
+        else:
+            keyin.append(nom)
+    if keyin:
+        h.ogoh(papka, f"hali yo'q (T2 da yoziladi): {', '.join(keyin)}")
+    for f in sorted((papka / "06-jarayon-hujjatlari").glob("*.md")):
+        md_tekshir(f, HUJJAT_SARLAVHA_MAYDONLARI, h)
+        if "LOYIHA" not in f.read_text(encoding="utf-8"):
+            h.xato(f, "«LOYIHA» belgisi yo'q")
     for f in sorted(papka.glob("*.md")):
         natija["hujjatlar"] += 1
         md_tekshir(f, HUJJAT_SARLAVHA_MAYDONLARI, h)
@@ -711,6 +857,19 @@ def markaz_tekshir(papka: Path, h: Hisobot) -> dict:
         natija["amaliy"] = len(fayllar)
         for f in fayllar:
             md_tekshir(f, HUJJAT_SARLAVHA_MAYDONLARI, h)
+    yigma = savollar_lugati(bank)
+    yangi = [b for b in bloklar if not savollar_lugati(b) or any(yigma.get(i) != s for i, s in savollar_lugati(b).items())]
+    if yangi:  # yig'ma bankka hali tushmagan bloklar; id lari undagi bilan takror sanalmasin
+        eski, h.savol_idlari = h.savol_idlari, {}
+        for b in yangi:
+            test_tekshir(b, h, dars_testi=False)
+        h.savol_idlari = {**h.savol_idlari, **eski}
+        if bank.exists():
+            h.ogoh(bank, f"{', '.join(b.name for b in yangi)} yig'ma bankda yo'q yoki o'zgargan — tools/boshqaruv.py bank-yig {dastur_kodi(papka)}")
+        natija["savollar"] = len(set(yigma).union(*(savollar_lugati(b) for b in bloklar)))
+    if natija["savollar"] < 300 or natija["amaliy"] < 15:
+        matn = f"to'liq emas: {natija['savollar']}/300 savol, {natija['amaliy']}/15 amaliy topshiriq"
+        (h.xato if yakun else h.ogoh)(papka, matn)
     return natija
 
 

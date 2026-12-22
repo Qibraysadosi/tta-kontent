@@ -13,7 +13,7 @@ Boshqaruvchi sizga beradi: `KOD` va blok raqami `K` (1–6).
 
 1. `umumiy/ishchi-yoriqnoma.md` va `umumiy/uslub-qollanma.md` (ayniqsa 11-bo'lim).
 2. `umumiy/shablonlar/README.md` 4- va 7-bo'limlar; `umumiy/shablonlar/baholash-markazi/` dagi kerakli shablonlar.
-3. `baholash-markazi/<papka>/00`, `01`, `02` — to'liq. Blokka tushadigan funksiyalar va sonlar `02` da.
+3. `baholash-markazi/<papka>/00`, `01`, `02` — to'liq. Blokka tushadigan funksiyalar va sonlar `02` ning «Bloklar bo'yicha taqsimot» jadvalida. `umumiy/topshiriqlar/dasturga-xos.md` dan — o'z kasbingiz bo'limi.
 4. Kasbiy standart matnining shu funksiyalarga oid qismi.
 5. Oldingi bloklar yozilgan bo'lsa: ulardagi savol va topshiriq nomlarini ko'zdan kechiring, takrorlamang.
 
@@ -34,6 +34,7 @@ Boshqaruvchi sizga beradi: `KOD` va blok raqami `K` (1–6).
 - Hisobli savolning javobini python bilan tekshiring.
 - Amaliy topshiriq ko'rsatilgan vaqt va jihoz bilan bajariladi; kuzatuv varag'idagi har mezon ko'zga ko'rinadigan harakat yoki natija; ikki ekspert bir xil ball qo'ya oladi; boshlang'ich ma'lumot va to'g'ri natija (kalit) to'liq berilgan.
 - Hammasi original: mavjud test to'plamlaridan olinmaydi.
+- B3: `umumiy/ishchi-yoriqnoma.md` 3-bo'limi. Tashxis, dori, doza, inyeksiya va boshqa muolajani bajarish so'ralmaydi; vakolat chegarasi va «darhol shifokorga yoki 103» qarori so'raladi.
 
 ## Tekshirish va qaytarish
 

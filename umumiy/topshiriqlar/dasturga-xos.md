@@ -7,17 +7,19 @@ yangilandi: 2026-12-22
 
 # Dasturga xos ko'rsatmalar (T1)
 
-`hujjatlar-yozish.md` (A, C, D) va `b-hujjatlar-yozish.md` (B) ga qo'shimcha. Ishchi faqat «Yo'nalish bo'yicha umumiy» qismni va o'z dasturi bo'limini o'qiydi. TZ dagi majburiy mazmun qatorlari: `TZ.md` 3-bo'lim. Bajarilgan A1–A5 namunalarini ko'rib chiqish mumkin (tuzilma va chuqurlik uchun, matni ko'chirilmaydi).
+`hujjatlar-yozish.md` (A, C, D) va `b-hujjatlar-yozish.md` (B) ga qo'shimcha. Ishchi faqat «Yo'nalish bo'yicha umumiy» qismni va o'z dasturi bo'limini o'qiydi. TZ dagi majburiy mazmun qatorlari: `TZ.md` 3-bo'lim. Bajarilgan A1–A5 namunalarini ko'rib chiqish mumkin (tuzilma va chuqurlik uchun, matni ko'chirilmaydi); shablon bilan farq qilsa, shablon ustun.
+
+Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yozuvchi shu faylni o'qimaydi.
 
 ## Yo'nalish bo'yicha umumiy
 
 **A (vaucher, TTA, 120 soat = 60 × 2).** `umumiy/meyoriy-baza.md` 5-, 6-, 8-, 9-, 10-bo'limlardan albatta kiritiladi:
 
-1. Vaucher asosi — VM 527-son qarori; vaucher guruhida vazirlikning namunaviy dasturi majburiy, u hali qo'limizda yo'q: pasport va `01` da ochiq aytiladi.
-2. Yakuniy testda o'tish chegarasi 71 ball (100 dan); me'yoriy soatning 50 foizidan ko'pini uzrsiz qoldirgan chetlashtiriladi.
+1. Vaucher asosi — VM 527-son qarori; vaucher guruhida vazirlikning namunaviy dasturi majburiy. U hali olinmagani faqat pasport va `04-manbalar.md` da yoziladi, `01` da — shablondagi rasmiy gap (1.4-band).
+2. Sertifikat sharti bitta — yakuniy testda kamida 71 ball; oraliq nazorat va amaliy imtihon ichki baho (`umumiy/shablonlar/README.md`, 8-bo'lim; tayyor matn — pasport shablonida). Me'yoriy soatning 50 foizidan ko'pini uzrsiz qoldirgan chetlashtiriladi.
 3. Nazariy va amaliy soat alohida; video dars sinf soatiga kirmaydi.
-4. Birinchi mashg'ulotda xavfsizlik yo'l-yo'rig'i va imzo varag'i; 12 kishidan katta guruh ikkiga bo'linadi.
-5. Pasportda «Ish beruvchi ishtiroki» qatori; sertifikat «davlat namunasidagi» deb atalmaydi.
+4. Birinchi mashg'ulotda tanishuv, boshlang'ich bilim so'rovi va xavfsizlik yo'l-yo'rig'i, imzo varag'i bilan. Amaliyot stendda yoki korxonada bo'lsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi (819-son qaror, 2-ilova, 8-band).
+5. Pasportda «Ish beruvchi ishtiroki» qatori; pullik guruhda sertifikat emas, guvohnoma beriladi; ikkalasi ham «davlat namunasidagi» deb atalmaydi.
 6. Oxirgi modul: rezyume, suhbat, vakansiya qidirish (kasbegasi.uz), narx belgilash, mijoz topish, o'zini o'zi band qilish va YaTT (meyoriy-baza 10-bo'lim jadvali, 2026-yil holatiga).
 
 **C (XBBA, 240 soat = 120 × 2, 40 hafta × 3).** Asos: VM 341-son qarori (meyoriy-baza 3-bo'lim): 14–30 yosh, bitta kurs turi, 12 oygacha, to'lov oyma-oy. TZ bo'yicha asosiy tinglovchi 18–30 yosh, qo'l yoki oyog'ida nuqsoni borlar.
@@ -25,7 +27,7 @@ yangilandi: 2026-12-22
 1. Har oy (12 mashg'ulot) oxirida ko'rsatsa bo'ladigan natija bo'lsin.
 2. 72-mashg'ulot (24-hafta, 144 soat) — mustaqil yakunlanadigan bosqich: shu yerda ketgan odam ham tugallangan natija oladi.
 3. 8 tagacha modul: 1–5-modullar 72-mashg'ulotgacha tugaydi.
-4. Pasport va `06` da «Moslashtirish» bo'limi: xona, stol, jihoz, dasturdagi maxsus imkoniyatlar (Windows va telefon), ish tezligi, tanaffus. Tashxis so'ralmaydi, «nima qulay?» deb so'raladi. Tanaffus dars vaqtiga kiritilgan bo'lsin.
+4. Pasport, `01` va `06` da «Moslashtirish» bo'limi: xona, stol, jihoz, dasturdagi maxsus imkoniyatlar (Windows va telefon), ish tezligi, tanaffus. Tashxis so'ralmaydi, «nima qulay?» deb so'raladi. Tanaffus dars vaqtining ichida, jadvali — `umumiy/shablonlar/README.md`, 5-bo'lim.
 5. Ohang: hurmat bilan, achinishsiz; «nogironligi bo'lgan odam»; qahramonlar orasida nogironligi bo'lgan mutaxassislar oddiy hamkasb sifatida uchraydi.
 6. C1 va C2–C5 bir-biridan mustaqil: bittasi ikkinchisiga shart qilinmaydi.
 
@@ -65,7 +67,7 @@ yangilandi: 2026-12-22
 ## A9 — Bemor parvarishi
 
 - Papka: `dasturlar/A9-hamshiralik`. TZ nomi: «Hamshiralik ishi asoslari (bemor parvarishi)». Klassifikator: «A9, B3 — Parvarishlash xodimi» (53220, 3-daraja, standart 0158). Hujjatlarda TZ dagi nom yoziladi, yonida standartdagi nomga o'tish taklifi (SAVOLLAR 3-savol).
-- 5.4-band to'liq, hamma faylda `mutaxassis_tekshiruvi: shart`. «Vakolat chegarasi» dastur boshida va har tegishli darsda: ukol, tomchi dori, dori tanlash va doza, tashxis, jarohatni davolash — **o'rgatilmaydi**; bitiruvchi hamshira emas. Nimaga haqli — standart va rasmiy manbadan.
+- 5.4-band to'liq, hamma faylda `mutaxassis_tekshiruvi: shart`. «Vakolat chegarasi» dastur boshida va har tegishli darsda: inyeksiya, tomchi dori, dori tanlash va doza, tashxis, jarohatni davolash — **o'rgatilmaydi**; bitiruvchi hamshira emas. Nimaga haqli — standart va rasmiy manbadan.
 - Tibbiy faktlar JSST, Qizil Xoch/Qizil Yarim Oy federatsiyasi yoki Sog'liqni saqlash vazirligi manbasidan: qo'l gigiyenasi, bosim va harorat o'lchash tartibi, bemorni ko'chirish, yotoq yarasining oldini olish, ovqatlantirishda tiqilib qolish xavfi, birinchi yordam.
 - Har darsda «Xavfli belgilar: darhol 103» bloki, shu mavzuga oid.
 - Amaliyot: maneken va bir-birida (rozilik bilan); real bemor bilan mustaqil ish yo'q.
@@ -86,7 +88,7 @@ yangilandi: 2026-12-22
 ## B3 — Parvarishlash xodimi, 3-daraja
 
 - Papka: `baholash-markazi/B3-parvarishlash-xodimi`. Kod 53220, standart 0158 (tasdiqlangan). 5.4-band to'liq, `mutaxassis_tekshiruvi: shart`. Tarmoq kengashi noaniq: №17 yoki №2 — `[TEKSHIRILSIN]`.
-- Amaliy topshiriqlar manekenda yoki roldagi yordamchida; tashxis, dori, ukol baholanmaydi; «darhol shifokorga yoki 103» qarori baholanadi.
+- Amaliy topshiriqlar manekenda yoki roldagi yordamchida; tashxis, dori, inyeksiya va boshqa muolaja baholanmaydi; «darhol shifokorga yoki 103» qarori baholanadi.
 
 ## C1 — Axborot texnologiyalari va sun'iy intellekt
 
@@ -103,9 +105,10 @@ yangilandi: 2026-12-22
 - Asos: Yevropa Kengashining CEFR shkalalari (rasmiy sayt); «can do» natijalari o'z so'zingiz bilan. Kirish darajasi: C2 — A1, C3 — A2, C4 — B1, C5 — B2.
 - `Mavzu` ustuni inglizcha, 3–7 so'z (papka nomi shundan yasaladi), «qila oladi» va uy vazifasi o'zbekcha. `Turi` — odatda `amaliy` yoki `aralash`.
 - Har modul: 12–16 dars, oxirida bo'lim testi; 72-mashg'ulotda 24-hafta nazorati; 119–120-mashg'ulotlarda yakuniy imtihon (to'rt ko'nikma).
-- `06` da har mashg'ulot uchun jadval: grammatika · leksik mavzu (8–12 so'z) · asosiy ko'nikma · matn turi va uzunligi. Dars yozuvchi shu qatorga qarab yozadi, takror bo'lmaydi.
+- `06` ning «Darslar xaritasi» bo'limida har mashg'ulotga bitta qator: grammatika · leksik mavzu (8–12 so'z) · asosiy ko'nikma · matn turi va uzunligi. Dars yozuvchi shu qatorga qarab yozadi, takror bo'lmaydi.
+- B1–C1 darajasida «Writing» bor darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).
 - Mavzular ish, IT, kundalik hayot. Nashr etilgan darslik tuzilmasi, qahramoni, matni takrorlanmaydi.
-- Yakuniy hujjatda «xalqaro sertifikat» deyilmaydi: bu markaz sertifikati.
+- Yakuniy hujjatda «xalqaro sertifikat» deyilmaydi: bu markaz guvohnomasi.
 
 ## D1 — IT to'garagi
 
@@ -116,5 +119,5 @@ yangilandi: 2026-12-22
 ## D2 — Ingliz tili to'garagi
 
 - Papka: `dasturlar/D2-ingliz-togarak`. 15–18 yosh, kirish A1+/A2, yakun B1 ga yaqin. `umumiy/ingliz-tili-xaritasi.md` ga tayanadi, lekin mavzular o'smirlarga mos: maktab, do'stlik, sport, texnologiya, sayohat, kasb tanlash, ekologiya. Matn va mashqlar C2–C3 dan boshqa.
-- Til dars to'plami (`til-darsi` shablonlari); og'zaki nutq ulushi ko'p, o'yin va loyiha har oyda.
+- Til dars to'plami (`til-darsi` shablonlari), hajmlar: birinchi yarmida A2, ikkinchi yarmida B1 darajasi; og'zaki nutq ulushi ko'p, o'yin va loyiha har oyda. `06` da «Darslar xaritasi» bo'limi bo'ladi.
 - 10–14 yosh uchun moslashtirish yo'riqnomasi.

@@ -4,7 +4,7 @@ tur: ariza
 kasb: "Buxgalter (o'rta malakali)"
 malaka_darajasi: 5
 holat: qoralama
-mutaxassis_tekshiruvi: tavsiya
+mutaxassis_tekshiruvi: tavsiya   # B3 — shart
 manbalar:
   - "https://lex.uz/uz/docs/-7577924 (tekshirilgan: 2026-12-22)"
 ---

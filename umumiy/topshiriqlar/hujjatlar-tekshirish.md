@@ -5,17 +5,17 @@ holat: qoralama
 yangilandi: 2026-12-22
 ---
 
-# Topshiriq: dastur hujjatlari to'plamini tekshirish (T1)
+# Topshiriq: dastur hujjatlari to'plamini tekshirish (T1; A, C, D)
 
-Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz — faqat natija va mezonlar. Boshqaruvchi sizga `KOD` va papka nomini beradi.
+Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz — faqat natija va mezonlar. Boshqaruvchi sizga `KOD` va papka nomini beradi. B uchun — `b-tekshirish.md`.
 
 ## O'qing
 
 1. `umumiy/ishchi-yoriqnoma.md` — 1–3-bo'limlar.
-2. `umumiy/tekshiruv-royxati.md` — 1-, 3- (B kasblari uchun 4-) va 5-bo'limlar.
-3. `umumiy/uslub-qollanma.md` — 4–8-bo'limlar.
-4. `TZ.md` 3-bo'limdan shu dastur bandi (majburiy mazmun va hajm).
-5. `dasturlar/<papka>/` dagi hamma fayllar (B uchun `baholash-markazi/<papka>/`).
+2. `umumiy/tekshiruv-royxati.md` — 1-, 3- va 5-bo'limlar.
+3. `umumiy/uslub-qollanma.md` — 4–8-bo'limlar, C va D da 1- va 13-bo'limlar ham.
+4. `TZ.md` 3-bo'limdan shu dastur bandi (majburiy mazmun va hajm; C va D da yo'nalishning umumiy gaplari ham); `umumiy/shablonlar/README.md` 5- va 8-bo'limlar (vaqt, nazorat, o'tish sharti).
+5. `dasturlar/<papka>/` dagi hamma fayllar.
 
 ## Tekshiring
 

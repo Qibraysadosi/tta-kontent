@@ -19,11 +19,11 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 | Kod | Mehnat funksiyasi |
 |---|---|
-| A.01.4 | <Standartdagi nomi, so'zma-so'z> |
+| A4.3 | <Standartdagi nomi, so'zma-so'z> |
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
-<Davlat talabi yoki namunaviy dastur bormi va nimani belgilaydi: hajm, mavzular, yakuniy hujjat (A da — vaucher uchun vazirlik dasturi). Dasturimiz qayerda mos, qayerda farq qiladi — 3–6 gap.>
+<Davlat talabi yoki namunaviy dastur bormi va nimani belgilaydi: hajm, mavzular, yakuniy hujjat (A da — vaucher uchun vazirlik dasturi; olinmagan bo'lsa, shu yerda yoziladi). Dasturimiz qayerda mos, qayerda farq qiladi — 3–6 gap.>
 
 ## 4. Xavfsizlik, sanitariya va litsenziyalash
 

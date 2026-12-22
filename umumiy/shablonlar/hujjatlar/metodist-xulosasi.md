@@ -48,7 +48,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 | O'quv dasturi | 120 | 36 | 84 |
 | Kalendar-reja | 120 | 36 | 84 |
 
-<Farq bo'lsa, qaysi qatorda ekanini yozing. Dars ishlanmalaridagi daqiqalar ham yig'iladi: 60 × 80 = 4 800 daqiqa; amaliy bosqichlarning haqiqiy ulushi foizda ko'rsatiladi.>
+<Farq bo'lsa, qaysi qatorda ekanini yozing. Dars ishlanmalaridagi daqiqalar ham yig'iladi: 60 × 80 = 4 800 daqiqa; amaliy bosqichlarning haqiqiy ulushi foizda ko'rsatiladi. Soat bo'yicha ulush 70 foiz, daqiqa bo'yicha 45–51 foiz normal: tashkiliy qism, takrorlash va yakun ham amaliy soat ichida. 45 foizdan past bo'lsa — kamchilik.>
 
 ## Atamalar birligi
 
