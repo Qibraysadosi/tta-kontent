@@ -1,0 +1,232 @@
+{
+  "hukm": "otmadi",
+  "kamchiliklar": [
+    {
+      "joy": "«MMK-2025 nima», 1- va 3-bandlar (55-, 57-qatorlar); «Topilmagan narsalar», 1-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "«Oldingi klassifikator» deb 795-son qaror ko'rsatilgan. Aslida MMK-2025 boshqa ikki hujjat o'rniga kelgan: O'z DT 008:2000 va O'zMSt 346:2024 (XALIKK-2024). Ishchi XALIKK-2024 kodi eskirganini bilmaydi va uni ishlatib qo'yishi mumkin. Tasdiqlangan sana ham topildi, [TEKSHIRILSIN] yopiladi.",
+      "manba": "MMK-2025 so'z boshi, 2- va 3-bandlar: https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom (norma.uz bazasi, davlat sayti emas; 2026-12-22 brauzerda ochildi, to'liq matni pullik)",
+      "tuzatish": "MMK-2025 ni O'zbekiston standartlar instituti 2025-yil 18-iyuldagi N 94/MSt-sonli buyruq bilan tasdiqlagan. U ikki hujjat o'rniga kelgan: O'z DT 008:2000 tasniflagichi va O'zMSt 346:2024 klassifikatori (XALIKK-2024). Undan ham eski 795-son qaror 2021-yil 1-martda kuchini yo'qotgan (M4). Uchalasining kodlarini ishlatmang. (Manbalar jadvaliga yangi qator: MMK-2025 so'z boshi, nrm.uz havolasi, «davlat sayti emas» izohi bilan.)"
+    },
+    {
+      "joy": "Umumiy jadval, A4 qatorlari (33-, 34-qatorlar); A4 bo'limi: kodlar jadvali, «Kasbiy standart» (288-qator), «Mehnat funksiyalari», «Xulosa»; «Topilmagan narsalar» (676-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "Tasdiqlangan ikkinchi marketing standarti ko'rilmagan: UZ-KS-2026-T1.0-0100 «Marketing va brend boshqaruvi». Unda 24311005 Marketolog (4-daraja) bor, SMM va target esa alohida vazifa: B2.02.4 «Ijtimoiy tarmoqlarda marketing faoliyatini boshqarish» — kontent-kalendar, post va stori, auditoriya bilan muloqot, Meta Ads va Google Ads da target, natija tahlili. Fayl «alohida standart topilmadi, ular 0191 ning A5.04.4 vazifasi ichida» deydi. Reyestrda «marketing» so'zi bergan uch standartdan biri aynan shu edi. Xato A4 hujjatlariga ko'chgan.",
+      "manba": "https://mmtri.uz/uz/pdf-opke/254/ — 4-bet (funksional xarita), 13–14-betlar (talablar), 18-bet (B2.02.4), 28-bet (rekvizit); reyestrda «Tasdiqlangan»",
+      "tuzatish": "Umumiy jadvalga: | A4 — asosiy | marketing, SMM va target bo'yicha mutaxassis | 24311005 | Marketolog | 4 | bor: UZ-KS-2026-T1.0-0100 | 2431 | M34 | — 0191 dagi 24311 esa «A4 — yaqin» bo'ladi. A4 bo'limiga: «Marketing va brend boshqaruvi», UZ-KS-2026-T1.0-0100 — tasdiqlangan. Investitsiyalar, bank va savdo sohalari tarmoq kengashining 2026-yil 13-fevraldagi 2-son bayoni, Institutning 2026-yil 29-yanvardagi KS-0021-son xulosasi. Ishlab chiquvchi — Savdo-sanoat palatasi (M34). Funksiyalar: B1.4 «Bozor tahlili va marketing strategiyalarini ishlab chiqish» (01 bozor va iste'molchi ehtiyoji tahlili; 02 marketing kampaniyasini rejalashtirish) — to'liq, kichik biznes uchun; B2.4 «Reklama va promoushn faoliyatlarini amalga oshirish» (01 reklama materialini tayyorlash va tarqatish; 02 ijtimoiy tarmoqda marketing va target) — to'liq, reklama demo rejimda. Talab: o'rta professional ta'lim; yoki umumiy o'rta (o'rta maxsus) yoki boshlang'ich professional ta'lim va norasmiy ta'lim yoki amaliy tajriba; marketing, reklama yoki bozor tahlilida kamida 1–2 yil tajriba; 18 yosh. (Agar A4 ning asosiy kasbi almashtirilmasa, eng kami — B2.02.4 matritsaga ikkinchi asos qilib qo'shiladi.)"
+    },
+    {
+      "joy": "A2, «Kod va malaka darajasi» jadvali, 35212009 Videooperator, «Talab» ustuni (170-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "Ta'lim talabi tushib qolgan. «18 yosh; staj so'ralmaydi» degan yozuvdan boshqa shart yo'q degan xulosa chiqadi. Bu A2 ning asosiy kasbi, darajasi 5.",
+      "manba": "0235-standart (M18, https://mmtri.uz/uz/pdf-opke/660/), 24-bet",
+      "tuzatish": "o'rta maxsus professional ta'lim; yoki boshlang'ich yoki o'rta professional ta'lim va norasmiy ta'lim yoki amaliy tajriba; 18 yosh; staj so'ralmaydi"
+    },
+    {
+      "joy": "A2, «Mehnat funksiyalari» jadvali, D2.5 qatori (201-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "D2.5 ichida ikki vazifa bor, faqat birinchisi yozilgan. Ikkinchisi tushib qolgan: D2.02.5 «Obyektni badiiy yoritish, keskinlik chuqurligi va keng dinamik diapazon imkoniyatlaridan maksimal foydalanish». Xato A2 matritsasiga ko'chgan, A2 tekshiruvchisi ham buni topgan.",
+      "manba": "0235-standart (M18), 7–8-betlar, funksional xarita",
+      "tuzatish": "| Videooperator | D2.5 | Videotasvirga olish va vizual hikoya yaratish | 01 kamera harakati va kadr orqali hikoya qurish; 02 badiiy yoritish, keskinlik chuqurligi va dinamik diapazondan foydalanish | asosi |"
+    },
+    {
+      "joy": "A5, «Kod va malaka darajasi» jadvali, «Ta'lim» ustuni (320–325-qatorlar)",
+      "ogirlik": "jiddiy",
+      "muammo": "Faqat asosiy yo'l yozilgan. Muqobil yo'l oltala kasbning kartasida ham bor, faylda tushib qolgan. Natijada maktab ma'lumotli tinglovchi 3-daraja imtihoniga to'g'ri kelmaydi degan xato xulosa chiqadi. Bu faylning o'zidagi darajalar jadvaliga ham (82-qator) zid.",
+      "manba": "0090-standart (M22, https://mmtri.uz/uz/pdf-opke/301/), kasb kartalari: 10-, 17-, 25–26-, 33-, 40–41- va 47-betlar",
+      "tuzatish": "3-darajali to'rt kasb: boshlang'ich professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim va norasmiy ta'lim yoki amaliy tajriba. 74121002: o'rta professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim va norasmiy ta'lim yoki amaliy tajriba. 74121003: o'rta professional ta'lim; yoki umumiy o'rta (o'rta maxsus) yoki boshlang'ich professional ta'lim va norasmiy ta'lim yoki amaliy tajriba."
+    },
+    {
+      "joy": "A5, «Daraja, razryad va elektr xavfsizligi guruhi» jadvali, 3-qator (360-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "«I–V guruhni korxona komissiyasi beradi: bilim sinovi va guvohnoma» degan gap I guruh uchun noto'g'ri. Qaror guvohnomani II–V guruhga beradi, I guruhning tartibi boshqa. Qator pastdagi «I guruh… guvohnoma kerak emas» bandiga ham zid. Xato A5 glossariysiga ko'chgan.",
+      "manba": "712-son qaror (M7, https://lex.uz/uz/docs/-5091758), 1-ilova, 35-, 36-, 37- va 38-bandlar",
+      "tuzatish": "Qatorni ikkiga bo'ling. | Elektr xavfsizligi guruhi, II–V | xodim ishlaydigan korxonaning komissiyasi: bilim sinovi va guvohnoma | M7, 1-ilova, 35- va 36-bandlar | va | Elektr xavfsizligi guruhi, I | korxonaning elektr xo'jaligiga javobgar shaxs yoki uning yozma ko'rsatmasi bilan kamida III guruhli xodim: tekshiruv va jurnalda imzo, guvohnomasiz. Yangi ishga kirgan elektrik bilim sinovidan o'tguncha I guruhli hisoblanadi | M7, 1-ilova, 37- va 38-bandlar |"
+    },
+    {
+      "joy": "A5, «Mehnat funksiyalari» jadvali, montajchi (74110010) qatorlari va ostidagi izoh (347–350-qatorlar)",
+      "ogirlik": "jiddiy",
+      "muammo": "Loyihadagi uchinchi funksiya B3.3 tushib qolgan. B1.3 va B2.3 nomlari qisqartirilgan, fayl boshida esa «nomi standartdagidek berilgan» deyilgan. A5 matritsasida ham B3.3 yo'q.",
+      "manba": "M23 loyihasi (https://mmtri.uz/uz/pdf-opke/458/), 7–8-betlar",
+      "tuzatish": "B1.3 — «Past kuchlanishli elektr jihozlarini montaj qilish»; B2.3 — «Past kuchlanishli elektr jihozlarini sozlash va sinovdan o'tkazish». Yangi qator: | Montajchi, 3, loyiha | B3.3 | Past kuchlanishli elektr jihozlariga texnik xizmat ko'rsatish | 01 texnik holatni nazorat qilish; 02 texnik xizmat; 03 nosozlikni bartaraf etish; 04 yaroqlilikni yakuniy tekshirish | asosi, kuchlanishsiz stendda |. «Funksiya nomi qisqartirib berilgan» degan izohni o'chiring."
+    },
+    {
+      "joy": "A5, «Chegaralar» jadvali, megaommetr qatori (386-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "Faqat 638-son qarorning 410-bandi berilgan: III guruhli bir kishi o'lchashi mumkin. Bu qaror elektr tarmog'i tashkilotlari uchun. Iste'molchi qurilmasida esa 1000 V gacha ham ikki kishi, farmoyish bilan o'lchaydi. Bitiruvchi ko'proq shunday joyda ishlaydi, demak xavfsizlik talabi pasaytirib o'rgatiladi. A5 pasportiga ko'chgan.",
+      "manba": "712-son qaror (M7), 2-ilova (XTQ), 10-ilova, 113- va 116-bandlar; 638-son qaror (M6), 410-band",
+      "tuzatish": "| megaommetr bilan izolyatsiyani o'lchash | iste'molchi qurilmasida 1000 V gacha ham ikki kishi farmoyish bilan o'lchaydi, bittasida kamida III guruh bo'ladi; elektr tarmog'i tashkilotida III guruhli bir kishi o'lchashi mumkin; kursda faqat o'qituvchi ko'rsatadi | M7, 2-ilova, 10-ilova, 113-band; M6, 410-band |"
+    },
+    {
+      "joy": "A6, «Kasbiy standart» (409-qator), «O'quv dasturi uchun xulosa», 2-band (425-qator), «Chegaralar»",
+      "ogirlik": "jiddiy",
+      "muammo": "Standart kim uchun yozilgani aytilmagan. 0058 — sog'liqni saqlash tizimining reabilitatsiya va fizioterapiya bo'linmalarida ishlaydigan o'rta va kichik tibbiyot xodimlari uchun, maqsadi — bemorga shifokor ko'rsatmasi asosida muolaja. Faylda esa istalgan kollej yoki texnikum diplomi MBM uchun yetadigandek yozilgan. Bu vakolat chegarasi, u dasturga ko'chadi.",
+      "manba": "0058-standart (M24, https://mmtri.uz/uz/pdf-opke/166/), 4-bet, pasport, 2- va 4-qatorlar",
+      "tuzatish": "Standart sog'liqni saqlash tizimining reabilitatsiya va fizioterapiya bo'linmalarida ishlaydigan o'rta va kichik tibbiyot xodimlari uchun yozilgan (M24, 4-bet). Kurs sog'lom odamga gigiyenik massaj ko'nikmasini beradi, tibbiyot muassasasida massajchi bo'lib ishlash huquqini bermaydi. 5-daraja imtihoniga kollej yoki texnikum diplomi kerak. [TEKSHIRILSIN: tibbiyotdan boshqa yo'nalish diplomi bilan massajchi imtihoniga qo'yiladimi]"
+    },
+    {
+      "joy": "A7, «Kod va malaka darajasi» jadvali (447-qator) va «O'quv dasturi uchun xulosa», 1-band (472-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "«Standart maktab ma'lumoti va kurs bilan baholashga yo'l ochadi» — oshirib yozilgan. Standartning staj qatori umumiy o'rta ma'lumotli odamdan 1 yillik amaliy tajribani alohida so'raydi, norasmiy ta'lim qatori esa norasmiy ta'limni. Fayl bularni «yoki» bilan bog'lagan. Standartning ta'lim qatorida ham «yoki» bor, ya'ni qatorlar bir-biriga to'liq mos emas: ehtiyot uchun qattiqrog'i yoziladi.",
+      "manba": "0145-standart (M25, https://mmtri.uz/uz/pdf-opke/277/), 24-bet; 369-son qaror nizomi (M2), 24-band",
+      "tuzatish": "Jadvalga: boshlang'ich professional yoki o'rta maxsus ta'lim; umumiy o'rta ta'lim bilan — norasmiy ta'lim va 1 yillik amaliy tajriba; 18 yosh; dastlabki tibbiy ko'rik. Xulosaga: Faqat maktab ma'lumoti bor odamdan standart kursdan tashqari 1 yillik amaliy tajriba ham so'raydi (M25, 24-bet). «Maktab ma'lumoti va kurs yetadi» deb yozmang. MBM arizani faqat hujjat to'liq yoki to'g'ri bo'lmasa rad etadi (M2, 24-band)."
+    },
+    {
+      "joy": "A8, «Kod va malaka darajasi» jadvali (490-qator) va «O'quv dasturi uchun xulosa», oxirgi band (518-qator)",
+      "ogirlik": "jiddiy",
+      "muammo": "A7 dagi xato shu yerda ham bor: standart umumiy o'rta ma'lumotli sartaroshdan 1 yillik amaliy tajribani alohida talab qiladi, fayl esa «maktab ma'lumoti va kurs bilan yo'l ochadi» deydi. Jadvalda boshlang'ich professional va o'rta maxsus ta'lim yo'li ham yozilmagan.",
+      "manba": "0143-standart (M26, https://mmtri.uz/uz/pdf-opke/272/), 8-bet; 369-son qaror nizomi (M2), 24-band",
+      "tuzatish": "Jadvalga: boshlang'ich professional yoki o'rta maxsus ta'lim; umumiy o'rta ta'lim bilan — norasmiy ta'lim va 1 yillik amaliy tajriba; 18 yosh; tibbiy ko'rik. Xulosaga: Faqat maktab ma'lumoti bor odamdan standart kursdan tashqari 1 yillik amaliy tajriba ham so'raydi (M26, 8-bet). «Maktab ma'lumoti va kurs yetadi» deb yozmang. MBM arizani faqat hujjat to'liq yoki to'g'ri bo'lmasa rad etadi (M2, 24-band)."
+    },
+    {
+      "joy": "A9, B3 — «Kasbiy standart» va «O'quv dasturi uchun xulosa»",
+      "ogirlik": "jiddiy",
+      "muammo": "Standart atamalarida parvarishlovchi xodimning ikki sertifikat pog'onasi bor: birinchi darajali — 62 soatlik, ikkinchi darajali — 144 soatlik tayyorgarlik. Faylda bu yo'q. Kurs 120 soat, ya'ni ikkinchi pog'onaga yetmaydi. Ishchi buni bilmasa, dasturda va B3 da ortiqcha va'da yozib yuboradi.",
+      "manba": "0158-standart (M27, https://mmtri.uz/uz/pdf-opke/336/), 3-bet, atamalar",
+      "tuzatish": "Standart parvarishlovchi xodim sertifikatining ikki pog'onasini ajratadi: birinchi darajali — 62 soatlik, ikkinchi darajali — 144 soatlik tayyorgarlik (M27, 3-bet). Bu malaka darajasi (3) emas. 120 soatlik kurs birinchisidan katta, ikkinchisidan kichik: «ikkinchi darajali sertifikat beradi» deb yozmang. [TEKSHIRILSIN: 62 va 144 soatlik sertifikatni kim beradi — 123-son qaror matnida yo'q, Ijtimoiy himoya milliy agentligidan so'raladi]"
+    },
+    {
+      "joy": "«Kod tuzilishi» jadvali (64–69-qatorlar)",
+      "ogirlik": "mayda",
+      "muammo": "Pog'ona nomlari rasmiy emas: «yirik guruh», «kichik yirik guruh».",
+      "manba": "MMK-2025, 5-bo'lim (nrm.uz nusxasi)",
+      "tuzatish": "1 xona — asosiy guruh; 2 xona — o'rtacha guruh; 3 xona — kichik guruh; 4 xona — boshlang'ich guruh; 5 xona — mashg'ulotlar guruhi; 8 xona — kasb (lavozim) nomi"
+    },
+    {
+      "joy": "«Kod tuzilishi», oxirgi band (73-qator); umumiy jadvaldagi 53220, 24311, 41320 va 25112 qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "Bu nomlar standartdan olingan, MMK ning 8 xonali ro'yxatida bunday kasb yo'q, guruhlarning esa o'z nomi bor. Izoh yo'qligi uchun o'quvchi nomni MMK dan topolmaydi. 25112 sanoqqa kirmay qolgan.",
+      "manba": "M33 nusxasi va nrm.uz dagi MMK matni: 53220, 24311, 41320, 25112",
+      "tuzatish": "Ayrim standartlarda faqat 5 xonali kod bor (53220, 24311, 41320, 25112). Bu kasblar nomi MMK ning 8 xonali ro'yxatida yo'q: standart ularga guruh kodini bergan. Kodni shundayligicha yozing, uch xonani o'zingiz qo'shmang."
+    },
+    {
+      "joy": "A1, B1 — 26-, 117- va 119-qatorlar (33130001 nomi)",
+      "ogirlik": "mayda",
+      "muammo": "«Hujjatlarda TMR dagi nomni yozing» degan tavsiya shubhali. Pasport qatori MMK nomini so'raydi, MMK nusxasida ham, standart loyihasida ham nom — «Buxgalter (o'rta ma'lumotli)». «O'rta malakali» faqat ramkada.",
+      "manba": "M33 nusxasi, 33130001 (davlat sayti emas); M16; M11",
+      "tuzatish": "Pasportda MMK nomini yozing: «Buxgalter (o'rta ma'lumotli)». Tarmoq ramkasida u «o'rta malakali» deb berilgan. [TEKSHIRILSIN: rasmiy MMK matnidagi nom]"
+    },
+    {
+      "joy": "Umumiy jadval, 29-qator (A2 — yaqin, fotosuratchi)",
+      "ogirlik": "mayda",
+      "muammo": "«Fotosuratchi» degan aniq kasb MMK da bor, faylda faqat Fotooperator berilgan.",
+      "manba": "https://mmtri.uz/uz/pdf-opke/658/, pasport sahifasi (loyiha); M33 nusxasi, 34310003",
+      "tuzatish": "34310003 Fotosuratchi — 3-daraja, standarti loyiha: «Fotosuratchilik faoliyati» (Madaniyat sohasi tarmoq kengashi). Tasdiqlangan standart hozircha faqat Fotooperatorda."
+    },
+    {
+      "joy": "A3, kodlar jadvali, 230-qator",
+      "ogirlik": "mayda",
+      "muammo": "41201003 nomi qisqartirilgan.",
+      "manba": "M13",
+      "tuzatish": "41201003 — Kotib (umumiy yo'nalish), 5-daraja"
+    },
+    {
+      "joy": "A4, 34- va 277-qatorlar, [TEKSHIRILSIN: SMM menejerining MMK-2025 dagi kodi]",
+      "ogirlik": "mayda",
+      "muammo": "Savolga javob topildi: MMK-2025 nusxasida «SMM» so'zli kasb yo'q, 25231 esa bulutli texnologiyalar guruhi (to'rttala kasbi ham IT).",
+      "manba": "M33 nusxasi: «SMM» so'rovi natijasiz, 25231 guruhi; nrm.uz dagi MMK matni 25231 ni shunday ataydi",
+      "tuzatish": "MMK-2025 da «SMM menejeri» degan kasb yo'q. Tarmoq ramkasidagi 25231 kodi xato: bu bulutli texnologiyalar guruhi. Pasportga yozmang."
+    },
+    {
+      "joy": "A4, kodlar jadvali, 275-qator va 280-qator",
+      "ogirlik": "mayda",
+      "muammo": "Maktab ma'lumotli tinglovchiga eng yaqin 3-darajali kasb izohsiz qolgan: ramkada 52440001 yonida «Digital Marketing Specialist» deb yozilgan. Ikki tegishli standart loyihasi ham aytilmagan.",
+      "manba": "M12, daraja jadvali; https://mmtri.uz/uz/pdf-opke/558/, 5-bet; https://mmtri.uz/uz/pdf-opke/535/, 3-bet",
+      "tuzatish": "52440001 «Internet orqali sotuvchi» (ramkadagi izohi — Digital Marketing Specialist), 3-daraja; standarti loyiha: «Elektron savdo (e-commerce)». Shu loyihada 52440 «E-Commerce mutaxassisi» ham bor, 4-daraja. Piarchi va Reklama agenti uchun «Axborot, PR va reklama materiallarini tayyorlash» loyihasi bor, ikkalasi 3-daraja."
+    },
+    {
+      "joy": "A5, «Mehnat funksiyalari» jadvali, E1.3 qatori, 03 (340-qator)",
+      "ogirlik": "mayda",
+      "muammo": "E1.03.3 torroq yozilgan: «almashtiriladigan qismlar ro'yxati». Standartda natijalar tahlili va kerakli ishlar ro'yxati.",
+      "manba": "0090-standart (M22), 35-bet",
+      "tuzatish": "03 natijani tahlil qilish; kerakli ishlar, material va ehtiyot qismlar ro'yxatini tuzish"
+    },
+    {
+      "joy": "A5, «Mehnat funksiyalari» jadvali, 346-qator; «Xulosa», 2-band (373-qator)",
+      "ogirlik": "mayda",
+      "muammo": "Maishiy jihoz elektromontyorining uch funksiyasidan faqat A3.3 berilgan. Xulosada bu kasb tavsiya qilingani uchun qolgan ikkitasi ham kerak.",
+      "manba": "0090-standart (M22), 6-bet",
+      "tuzatish": "Shu kasbda yana ikki funksiya bor: A1.3 «Maishiy elektr jihozlarini diagnostika qilish» va A2.3 «Maishiy elektr jihozlarini ta'mirlash va tiklash». Ular E1.3 va E2.3 ga yaqin."
+    },
+    {
+      "joy": "A5, 368-qator, [TEKSHIRILSIN: bu qoida nodavlat markazning 120 soatlik kursiga tegishlimi]",
+      "ogirlik": "mayda",
+      "muammo": "Savolga nizomning o'zida asos bor: 35-band faqat kasbiy ta'lim tashkiloti bitiruvchisi haqida, 5-band esa bunday tashkilotga ta'rif beradi.",
+      "manba": "526-son qaror (M3), nizom, 5- va 35-bandlar",
+      "tuzatish": "Qoida kasbiy ta'lim tashkiloti bitiruvchisiga tegishli. Bunday tashkilot — milliy malakalar ramkasining 3, 4 va 5-darajasiga mos dasturlar bo'yicha o'rta bo'g'in kadrlarini tayyorlaydigan ta'lim tashkiloti (M3, 5-band). Markazimiz qo'shimcha ta'lim beradi, shuning uchun bu qoidaga tayanmang. Bu — bizning xulosa, yurist tasdiqlasin."
+    },
+    {
+      "joy": "A6, 397-qator; «Topilmagan narsalar», 678-qator",
+      "ogirlik": "mayda",
+      "muammo": "«Alohida kod topilmadi» — to'g'ri (MMK nusxasida «massaj» so'zi faqat 32550006 ni beradi). Lekin sog'lomlashtiruvchi massajga eng yaqin ishora aytilmagan.",
+      "manba": "MMK-2025, 514-guruh tavsifi (nrm.uz nusxasi); M13, 51420008",
+      "tuzatish": "MMK ning 514-guruhi tavsifida hammomga keluvchilarga yordam va oddiy massaj aytilgan; shu guruhda 51420008 «Vanna xizmati ishchisi» bor, 2-daraja (M13). Bu massajchi kasbi emas, faqat ma'lumot uchun."
+    },
+    {
+      "joy": "A7, 452-qator (51420009 nomi)",
+      "ogirlik": "mayda",
+      "muammo": "Hujjatlarda faqat «Vizajist-stilist» deb yozish tavsiya qilingan. Pasport MMK nomini so'raydi, MMK nusxasida esa nom uzun — ramkadagidek.",
+      "manba": "M33 nusxasi, 51420009 (davlat sayti emas); M13",
+      "tuzatish": "Pasportning MMK qatorida: 51420009 — Vizajist (vizajist-stilist-kosmetolog); standartdagi nomi — Vizajist-stilist. Kurs kosmetolog ishini o'rgatmaydi."
+    },
+    {
+      "joy": "A7, «Chegaralar», 2-band (479-qator)",
+      "ogirlik": "mayda",
+      "muammo": "«Massaj — kosmetolog funksiyasi» to'liq emas: vizajistning B3.02.3 vazifasida makiyajdan oldingi qisqa yuz massaji bor.",
+      "manba": "0145-standart (M25), 48–49-betlar",
+      "tuzatish": "Standartda vizajist makiyajdan oldin 3 daqiqalik yengil yuz massajini ham qiladi (B3.02.3). Kurs buni o'rgatmaydi — bu bizning qaror."
+    },
+    {
+      "joy": "A8, 511- va 523-qatorlar (allergiya sinovi)",
+      "ogirlik": "mayda",
+      "muammo": "Qat'iy qoida standart talabi sifatida berilgan, standartda esa «zarur hollarda» deyilgan. Qoidani yumshatmang, manbasini to'g'ri yozing.",
+      "manba": "0143-standart (M26), 10-bet, A1.02.3, 5-harakat; TZ.md, 5.4-band",
+      "tuzatish": "Standart allergiya sinovini zarur hollarda so'raydi. Kursda u har bo'yashdan oldin majburiy — bu bizning xavfsizlik qoidamiz (`TZ.md`, 5.4-band)."
+    },
+    {
+      "joy": "A9, 531- va 535-qatorlar (5322 guruhi kodlari)",
+      "ogirlik": "mayda",
+      "muammo": "5322 guruhida 8 xonali to'rt kasb borligi aytilmagan. Ishchi ularni ko'rib, pasportga 53220001 ni yozib qo'yishi mumkin.",
+      "manba": "M14, 29-bet; M33 nusxasi, 53220",
+      "tuzatish": "MMK da 53220001 «Individual parvarishlash xizmatlarini ko'rsatuvchi xodim», 53220002 «Kasallarga uyda qarovchi», 53220003 va 53220004 ham bor, lekin standart ularni ishlatmaydi. Pasportga standartdagi 53220 ni yozing."
+    },
+    {
+      "joy": "A9, «O'rgatilishi shart» bandi (565-qator) va «Chegaralar», 2-qator (573-qator)",
+      "ogirlik": "mayda",
+      "muammo": "Tana harorati va qon bosimini o'lchash ro'yxatda yo'q, standart ko'nikmalarida va TZ da bor. Dori qabulini eslatish A2.01.3 ga bog'langan, u yerda esa faqat yetkazib berish; qabul rejimini kuzatish — A3.01.3.",
+      "manba": "0158-standart (M27), 15- va 17-betlar; TZ.md, 3.1, A9",
+      "tuzatish": "Ro'yxatga: tana harorati va qon bosimini o'lchab, yozib borish (A3.01.3, A3.02.3). Jadvalda: tayinlangan dorini olib keladi (A2.01.3), qabul rejimiga rioyani kuzatadi (A3.01.3)."
+    },
+    {
+      "joy": "Umumiy jadval, 46-qator; C1, kodlar jadvali, 588-qator («qidirilmadi»)",
+      "ogirlik": "mayda",
+      "muammo": "Standart bor: reyestrda «call» so'zi uchta tasdiqlangan standart beradi, bittasida aynan 42220003 turibdi.",
+      "manba": "https://mmtri.uz/uz/pdf-opke/580/, 4-, 11- va 14-betlar; reyestr (M10), «call» so'rovi",
+      "tuzatish": "bor: UZ-KS-2026-T1.0-0263 «Call-markaz operatori» — Transport va avtomobilsozlik tarmoq kengashining 2026-yil 25-noyabrdagi 13-son bayoni, Institutning 2026-yil 11-sentabrdagi KS-0224-son xulosasi. 42220003 — 3-daraja, D1.3 «Mijozlarga call-markaz orqali axborot va xizmat ko'rsatish»; staj so'ralmaydi. Standart avtovokzal ishi uchun yozilgan; bank uchun alohida — UZ-KS-2026-T1.0-0007."
+    },
+    {
+      "joy": "C1, kodlar jadvali, 587-qator (41320 Kompyuter grafikasi operatori)",
+      "ogirlik": "mayda",
+      "muammo": "Ta'lim va yosh talabi yozilmagan, xulosada esa bu kasb ikkinchi yo'l qilib ko'rsatilgan.",
+      "manba": "0068-standart (M30), 41320 kasb kartasi",
+      "tuzatish": "41320: o'rta professional ta'lim; yoki umumiy o'rta (o'rta maxsus) yoki boshlang'ich professional ta'lim va norasmiy ta'lim yoki amaliy tajriba; 18 yosh; tibbiy ko'rik; staj so'ralmaydi"
+    },
+    {
+      "joy": "C1, 595-qator, [TEKSHIRILSIN: 35120001–35120003 kasblarining malaka darajasi]; «Topilmagan narsalar», 679-qator",
+      "ogirlik": "mayda",
+      "muammo": "Javob topildi: standart loyihasi reyestrda bor («foydalanuv» so'rovi).",
+      "manba": "https://mmtri.uz/uz/pdf-opke/672/, funksional xarita",
+      "tuzatish": "35120001, 35120002 va 35120003 — 5-daraja: «AKT foydalanuvchilarini qo'llab-quvvatlash bo'yicha mutaxassis-texniklar» standarti loyihasida ularning hamma funksiyasi shu darajada."
+    }
+  ],
+  "tekshirildi": 254,
+  "tekshirib_bolmadi": [
+    "MMK-2025 ning rasmiy to'liq matni: lex.uz da yo'q, nrm.uz da kasblar ro'yxati (III bo'lim) pullik. 8 xonali kodlar tarmoq ramkalari va standartlar bilan, yana 25 tasi va 9 ta guruh M33 dagi to'liq nusxa bilan (davlat sayti emas) solishtirildi.",
+    "M32: ILO sahifasining o'zi ochilmadi. 24 ta inglizcha guruh nomi Lyuksemburg davlat saytidagi ISCO-08 ro'yxati bilan solishtirildi (https://ccss.public.lu/en/codes-citp.html), mos chiqdi.",
+    "M12 va M14 ning reyestr raqamlari (UZ-TMR-2026-T1.0-023 va -016): ramkalar sahifasida raqam ko'rsatilmagan.",
+    "Sog'lomlashtiruvchi massajga tibbiy litsenziya kerakmi: O'RQ-701 va sog'liqni saqlashga oid topilgan qarorlarda aniq javob yo'q. Faylda savol to'g'ri ochiq qoldirilgan.",
+    "O'zini o'zi band qilgan elektrik guruhni qayerdan oladi: 712-son qarorning 35-bandi faqat ish joyidagi korxona komissiyasini biladi, boshqa yo'l topilmadi. Faylda savol to'g'ri ochiq qoldirilgan.",
+    "Parvarishlovchi xodimning 62 va 144 soatlik sertifikatini kim beradi: standartda aytilmagan; 123-, 316-, 461- va 484-son qarorlarda ham yo'q."
+  ],
+  "tekshiruvchi_izohi": "Hisob: jiddiy — 12, mayda — 19. 254 da'vo: umumiy jadval 25 qator, 72 mehnat funksiyasi, 35 qo'shimcha kod, 13 rekvizit, 44 huquqiy band va raqam, 15 talab kartasi, 12 reyestr holati, 12 vazifa va chegara, 24 ISCO-08 nomi, M33 ga oid 2 da'vo. To'g'ri chiqqani: hamma kod, daraja, standart raqami, bayon va xulosa rekvizitlari, funksiya kodlari; umumiy jadval bilan bo'limlar bir-biriga mos. Muammo — tushib qolgan qismlar va oshirib yozilgan xulosalarda. Xato ko'chgan joylar (men tegmadim): dasturlar/A4-marketing — 00-pasport.md 20-qator, 03-kompetensiya-matritsasi.md 12-qator, 04-manbalar.md 16-, 19-, 33-, 196- va 197-qatorlar (0100 va 24311005 yo'q); dasturlar/A5-elektromontyor — qoshimcha/glossariy.md 56-qator (I–V guruh), 03-kompetensiya-matritsasi.md (B3.3 yo'q; 22-qatorda E1.03.3 tor yozilgan), 00-pasport.md 126-qator (megaommetr); dasturlar/A2-mobilografiya/03-kompetensiya-matritsasi.md 22-qator (D2.02.5 yo'q). A7, A8, A9, B3 va C1 hali yozilmagan: ularni boshlashdan oldin shu bo'limlar tuzatilsa, xato ko'chmaydi. Uzunlik: fayl 683 qator, lekin ishchi umumiy qism (108 qator) va o'z bo'limini o'qiydi, qayta yozish shart emas. Foydali: M33 sayti endi ochiladi va MMK-2025 ning 10 910 kasbini kod va nom bo'yicha qidiradi; davlat manbasi emas, pasportga manba qilib yozilmaydi. Reyestr qidiruvi kasb nomini ham topadi, shuning uchun har dastur boshida 3–4 so'z bilan qidirib, chiqqan hamma standartni ochib ko'rish kerak: 0100 va 0263 shu qadam qilinmagani uchun tushib qolgan. WebSearch va WebFetch jami 12 marta; qolgani bulut brauzerida (faqat o'qish) va tools/lexmatn.py bilan."
+}
