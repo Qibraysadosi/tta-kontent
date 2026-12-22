@@ -143,7 +143,7 @@ Umumiy atamalar (hamma dasturda bir xil):
 
 | Fayl | Hajm | Kimga | Ohang |
 |---|---|---|---|
-| `dars-ishlanma.md` | 900–1800 so'z, C-dasturlar va ingliz tilida 2 200 gacha | o'qituvchi | ishchan, hamkasbga; tayanch matn — sinfda aytiladigan jonli gap |
+| `dars-ishlanma.md` | 900–1800 so'z, C-dasturlar va ingliz tilida 2 200 gacha; 1-mashg'ulotda 400 so'z ko'proq (yo'l-yo'riq, so'rov va imzo varag'i) | o'qituvchi | ishchan, hamkasbga; tayanch matn — sinfda aytiladigan jonli gap |
 | `konspekt.md` | 800–1500 so'z | o'quvchi | yonida o'tirgan tajribali odamdek |
 | `amaliy.md` | 250–700 so'z | o'quvchi | aniq topshiriq |
 | `test.json` | 10 savol | o'quvchi | qisqa, vaziyatli |

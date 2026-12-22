@@ -16,7 +16,7 @@ Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`. Qolgan hammasi shu ye
 3. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` — o'quv misoli, «Xavfsizlik chegaralari» (A5–A9 da «Vakolat chegarasi», C da «Moslashtirish» ham) va o'z modulingiz bo'limi; qolganini jadvaldan mashg'ulot raqami bo'yicha qidiring.
 4. `dasturlar/<papka>/04-manbalar.md` — «Manbalar jadvali» va mavzuga oid bo'lim; `00-pasport.md` — «Xona, jihoz va sarf materiallari». Fakt faqat shu manbalardan yoki rasmiy saytlardan.
 5. `dasturlar/<papka>/qoshimcha/glossariy.md` — faqat shu mavzu atamalari.
-6. `umumiy/namuna-dars/` — sifat va hajm namunasi. Tuzilmani va chuqurlikni oling, matnni ko'chirmang.
+6. `umumiy/namuna-dars/` — sifat namunasi. Tuzilmani va chuqurlikni oling, matnni ko'chirmang. Hajmni undan olmang: u 1-mashg'ulot; me'yor — uslub qo'llanmasining 10-bo'limi.
 7. `umumiy/shablonlar/README.md` 3–8-bo'limlar (nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'lim albatta) va `umumiy/shablonlar/dars/` — shu yozayotgan faylingiz shabloni.
 8. Oldingi mashg'ulot papkasi yozilgan bo'lsa, uning `konspekt.md` va `amaliy.md` fayllarini ko'zdan kechiring: takrorlamang, unga tayaning.
 

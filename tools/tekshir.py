@@ -55,10 +55,10 @@ SOZ_CHEGARALARI = {
     "dars-ishlanma.md": (900, None),
     "konspekt.md": (800, 1800),
     "video-ssenariy.md": (600, 1100),
-    "amaliy.md": (250, None),
-    "oquvchi-varagi.md": (400, None),
-    "tinglash-matni.md": (200, None),
-    "gapirish-kartochkalari.md": (150, None),
+    "amaliy.md": (250, 900),
+    "oquvchi-varagi.md": (400, 1350),
+    "tinglash-matni.md": (200, 600),
+    "gapirish-kartochkalari.md": (150, 500),
 }
 DARS_SARLAVHA_MAYDONLARI = [
     "dastur", "tur", "mashgulot", "modul", "mavzu", "soat",
@@ -542,6 +542,12 @@ def md_tekshir(fayl: Path, kerakli: list[str], h: Hisobot) -> dict:
         if kod in MUTAXASSIS_SHART or (kod in HUJJATI_SHART and fayl.name in (*DASTUR_HUJJATLARI, "06-yozuvchi-yoriqnomasi.md")):
             h.xato(fayl, "bu dasturda mutaxassis_tekshiruvi: shart bo'lishi kerak (5.4-band)")
     chegara = SOZ_CHEGARALARI.get(fayl.name)
+    if chegara and fayl.name == "dars-ishlanma.md":
+        # uslub qo'llanmasi 10-bo'lim: 1 800, C va ingliz tilida 2 200, 1-mashg'ulotda +400; 10 foizcha zaxira bilan
+        yuqori = 2400 if (kod or "").startswith(("C", "D2")) else 2000
+        if re.match(r"^M0{1,2}1-", fayl.parent.name):
+            yuqori += 400
+        chegara = (chegara[0], yuqori)
     if chegara:
         n = soz_soni(tanasi)
         if n < chegara[0]:
