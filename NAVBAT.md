@@ -30,6 +30,8 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 - [ ] T1-D1 — IT to'garagi: hujjatlar to'plami
 - [ ] T1-D2 — Ingliz tili to'garagi: hujjatlar to'plami
 
+> **Band qilingan.** T1-C2, T1-C3, T1-C4, T1-C5, T1-D1, T1-D2 ustida `soatlik-0304` ishlayapti (egasi so'radi; belgi: `holat/ijara-soatlik-0304.json`). Asosiy ishchi bu bandlarni boshlamaydi.
+
 ## T2 — chuqurlik: A dars to'plamlari va B baholash vositalari
 T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulot — bitta band; aylanma tartib: TZ.md 6.3-band).
 - [ ] T2-A1-INT — A1: 02b-kalendar-reja-intensiv.md (40 mashg'ulot × 3 soat)
