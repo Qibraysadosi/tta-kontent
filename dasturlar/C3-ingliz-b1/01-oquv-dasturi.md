@@ -57,9 +57,11 @@ Kurs mijozlar bilan muloqot, jamoada ishlash, ish xati va ariza hujjatlari uchun
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
-Dastur 120 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni uzluksiz 80 daqiqa. Kurs 40 hafta, haftasiga 3 mashg'ulot davom etadi. Nazariy qism 72 soat (30 foiz), amaliy qism 168 soat (70 foiz): 72 mashg'ulot aralash, 48 mashg'ulot amaliy. Guruhda 10–12 kishi o'qiydi.
+Dastur 120 mashg'ulotdan iborat, har biri 2 akademik soat (80 daqiqa), shundan 5 daqiqasi tanaffus. Kurs 40 hafta, haftasiga 3 mashg'ulot davom etadi. Nazariy qism 72 soat (30 foiz), amaliy qism 168 soat (70 foiz): 72 mashg'ulot aralash, 48 mashg'ulot amaliy. Guruhda 10–12 kishi o'qiydi.
 
 Har mashg'ulotda to'rt ko'nikma mashq qilinadi: tinglash, gapirish, o'qish va yozish. Grammatika va so'zlar ish vaziyati ichida beriladi. Juftlikda ish, rolli suhbat, vaziyat tahlili va kichik loyiha qo'llanadi. Uy vazifasi 30–40 daqiqaga mo'ljallangan.
+
+Yozish asosiy bo'lgan mashg'ulotda tinglovchi matnning rejasini va birinchi qismini (40–60 so'z) yozadi, 80–120 so'zlik to'liq matn uy vazifasida tugatiladi. Portfolio ishining to'liq qoralamasi mashg'ulotda yoziladi, uyga toza nusxasi qoladi.
 
 Dastur ikki bosqichli. 1–72-mashg'ulotlar (24 hafta, 144 soat) mustaqil bosqich bo'lib, 24-hafta nazorati bilan tugaydi. 73–120-mashg'ulotlar ikkinchi bosqich bo'lib, yakuniy imtihon bilan tugaydi.
 
@@ -69,9 +71,11 @@ Birinchi mashg'ulotda xona va internet xavfsizligi bo'yicha yo'l-yo'riq o'tkazil
 
 Joriy nazoratda suhbat va yozma ish mashg'ulotda kuzatiladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi. Yakuniy ball uch qismdan yig'iladi: bo'lim testlari va 24-hafta nazoratining o'rtachasi — 30 foiz, portfolio — 20 foiz, yakuniy imtihon — 50 foiz.
 
-Bo'lim testi va 24-hafta nazorati 80 daqiqa davom etadi va besh qismdan iborat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball. Portfolioga sakkizta ish kiradi, ular 12-, 24-, 36-, 48-, 60-, 84-, 96- va 108-mashg'ulotlarda topshiriladi. Yakuniy imtihonning yozma qismi 118-mashg'ulotda, loyiha himoyasi va gapirish qismi 119- va 120-mashg'ulotlarda o'tkaziladi.
+Bo'lim testi va 24-hafta nazorati 80 daqiqa davom etadi va besh qismdan iborat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball. Portfolioga sakkizta ish kiradi, ular 12-, 24-, 36-, 48-, 60-, 84-, 96- va 108-mashg'ulotlarda topshiriladi. Har ish 20 ball, o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0 ball. Yakuniy imtihonning yozma qismi 118-mashg'ulotda, loyiha himoyasi va gapirish qismi 119- va 120-mashg'ulotlarda o'tkaziladi.
 
 Yozma ish vazifa, izchillik, so'z boyligi va grammatika bo'yicha, og'zaki javob vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz bo'yicha baholanadi. Har mezon 5 ballgacha.
+
+Yakuniy imtihon bali: tinglash — yozma qismdagi savollar 15 va tinglovchi varag'i 5 ball; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihadagi murojaat xatining o'rtachasi, 20; gapirish — chiqish va juftlik suhbati bitta mezon bilan, 20 ball.
 
 Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. Birinchi bosqichdan keyin o'qishni yakunlaydigan tinglovchiga hujjat 24-hafta nazoratida kamida 71 ball olganda beriladi. Yakuniy imtihonga mashg'ulotlarning kamida yarmida qatnashgan tinglovchi qo'yiladi (markaz qoidasi).
 
@@ -187,77 +191,77 @@ Modullar haftalar bo'yicha shunday taqsimlanadi:
 
 **1.2. Jamoadagi rollar va yengil suhbat** (4 soat, 3–4-mashg'ulotlar). Vazifa va mas'uliyat haqidagi iboralar. Egani va to'ldiruvchini so'raydigan who savollarining farqi. Ish oldidan yengil suhbat: boshlash, davom ettirish, mavzuni almashtirish, muloyim tugatish. Tinglovchi jamoa sahifasidan kim nimaga javob berishini topadi va hamkasbi bilan uch daqiqalik suhbatni o'zi boshlaydi.
 
-**1.3. Birinchi hafta, jamoadagi ishonch va umumiy qiziqishlar** (6 soat, 5–7-mashg'ulotlar). Taassurotni -ed va -ing sifatlari bilan aytish. Daraja so'zlari: quite, really, too, enough. Fikrga qo'shilish: so do I, neither do I. Tinglovchi do'stiga birinchi hafta haqida 80–90 so'zlik xabar yozadi, jamoa suhbatidan muammo va kelishuvlarni ajratadi, sherigi bilan umumiy jihatlarini topadi.
+**1.3. Birinchi hafta, jamoadagi ishonch va umumiy qiziqishlar** (6 soat, 5–7-mashg'ulotlar). Taassurotni -ed va -ing sifatlari bilan aytish. Daraja so'zlari: quite, really, too, enough. Fikrga qo'shilish: so do I, neither do I. Tinglovchi do'stiga birinchi hafta haqidagi xabarning rejasini va birinchi qismini yozadi, jamoa suhbatidan muammo va kelishuvlarni ajratadi, sherigi bilan umumiy jihatlarini topadi.
 
-**1.4. Kasbiy profil va odamni ta'riflash** (4 soat, 8–9-mashg'ulotlar). Qisqa profil matnining tuzilishi, tajribani aytish, -able, -ful, -ive qo'shimchalari bilan so'z yasash. Tashqi ko'rinish va kiyimni hurmat bilan ta'riflash. Tinglovchi ikki profilni solishtiradi va haydovchiga mijozni kutib olish haqida 80–90 so'zlik xabar yozadi.
+**1.4. Kasbiy profil va odamni ta'riflash** (4 soat, 8–9-mashg'ulotlar). Qisqa profil matnining tuzilishi, tajribani aytish, -able, -ful, -ive qo'shimchalari bilan so'z yasash. Tashqi ko'rinish va kiyimni hurmat bilan ta'riflash. Tinglovchi ikki profilni solishtiradi va haydovchiga mijozni kutib olish haqidagi xabarning rejasini va birinchi qismini yozadi.
 
-**1.5. Masofaviy qo'ng'iroq va jamoani tanishtirish** (6 soat, 10–12-mashg'ulotlar). Video qo'ng'iroq tili: aloqa uzilishi, navbat bilan gapirish, vaqt farqi. Odam haqida qisqa matn va chiqish tuzilishi: kirish, asosiy fikrlar, yakun. Tinglovchi sherigi haqida tanishtiruv matni yozadi, keyin kichik guruhini 1,5–2 daqiqada tanishtiradi. Bu birinchi portfolio ishi.
+**1.5. Masofaviy qo'ng'iroq va jamoani tanishtirish** (6 soat, 10–12-mashg'ulotlar). Video qo'ng'iroq tili: aloqa uzilishi, navbat bilan gapirish, vaqt farqi. Odam haqida qisqa matn va chiqish tuzilishi: kirish, asosiy fikrlar, yakun. Tinglovchi sherigi haqidagi tanishtiruv matnining rejasini va birinchi qismini yozadi, keyin kichik guruhini 1,5–2 daqiqada tanishtiradi. Bu birinchi portfolio ishi.
 
 **1.6. Turli xarakterlar bilan ishlash** (2 soat, 13-mashg'ulot). Xarakter so'zlari, tushunmovchilikni hal qilish iboralari. Maqoladan asosiy fikr va maslahatni topish. Tinglovchi to'rt xil xarakterning kuchli tomonini aytadi va har biri bilan qanday ishlash haqida maslahat beradi. Modul shakllari takrorlanadi.
 
-**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). 1-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N5, N10. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**1.7. 1-bo'lim testi** (2 soat, 14-mashg'ulot). 1-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N5, N10. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 2-modul. Ish kuni, qoida va odatlar (28 soat)
 
 **2.1. Ish joyi qoidalari va smena jadvali** (4 soat, 15–16-mashg'ulotlar). Qoida, ruxsat va taqiqni aytish: must, mustn't, be allowed to. Must bilan have to, mustn't bilan don't have to farqi. Smena, navbatchilik va dam olish kuni so'zlari. Tinglovchi yo'riqnomadan kerakli qoidani topadi va qo'ng'iroqni tinglab, bir haftalik jadvalni to'ldiradi.
 
-**2.2. Smena almashish va kechikish haqida xabar** (4 soat, 17–18-mashg'ulotlar). Iltimos, sabab, muqobil taklif va kelishuv iboralari. Rahbarga yoziladigan qisqa xabar tuzilishi: sabab, yetib kelish vaqti, ishni kim davom ettirishi. Tinglovchi hamkasbi bilan smena almashishni kelishadi va kechikish haqida 80 so'zlik xabar yozadi.
+**2.2. Smena almashish va kechikish haqida xabar** (4 soat, 17–18-mashg'ulotlar). Iltimos, sabab, muqobil taklif va kelishuv iboralari. Rahbarga yoziladigan qisqa xabar tuzilishi: sabab, yetib kelish vaqti, ishni kim davom ettirishi. Tinglovchi hamkasbi bilan smena almashishni kelishadi va kechikish haqidagi xabarning rejasini va birinchi qismini yozadi.
 
 **2.3. Eski odatlar va ish joyi xavfsizligi** (4 soat, 19–20-mashg'ulotlar). O'tmishdagi odat: used to, didn't use to. Xavfsizlik belgilari, yong'in paytida binodan chiqish tartibi. Tinglovchi ish usuli qanday o'zgargani haqidagi hikoyani tushunadi, o'z hayotidagi o'zgarishlarni aytadi va chiqish yo'riqnomasidagi olti qadamni tartiblaydi.
 
-**2.4. Ish tajribasi, muddat va kundalik odatlar** (6 soat, 21–23-mashg'ulotlar). Present perfect: for va since; uning past simple bilan farqi. Muddat, topshiriq va hisobot so'zlari. Ish va dam olish muvozanati. Tinglovchi hamkasbidan tajribasini so'raydi, rahbariga ish holati haqida 90 so'zlik xabar yozadi va maqoladan foydali odatlarni topadi.
+**2.4. Ish tajribasi, muddat va kundalik odatlar** (6 soat, 21–23-mashg'ulotlar). Present perfect: for va since; uning past simple bilan farqi. Muddat, topshiriq va hisobot so'zlari. Ish va dam olish muvozanati. Tinglovchi hamkasbidan tajribasini so'raydi, rahbariga ish holati haqidagi xabarning rejasini va birinchi qismini yozadi, maqoladan foydali odatlarni topadi.
 
-**2.5. Ish kuni haqida xat va haftalik yig'ilish** (4 soat, 24–25-mashg'ulotlar). Norasmiy xat tuzilishi va iboralari. Yig'ilish tili: kun tartibi, qaror, mas'ul, muddat. Tinglovchi do'stiga ish kuni haqida 100–120 so'zlik xat yozadi, bu ikkinchi portfolio ishi. Yig'ilishni tinglab, qarorlar jadvalini to'ldiradi va kichik guruhda bitta ish bo'yicha kelishadi.
+**2.5. Ish kuni haqida xat va haftalik yig'ilish** (4 soat, 24–25-mashg'ulotlar). Norasmiy xat tuzilishi va iboralari. Yig'ilish tili: kun tartibi, qaror, mas'ul, muddat. Tinglovchi do'stiga ish kuni haqidagi 100–120 so'zlik xatning to'liq qoralamasini yozadi, bu ikkinchi portfolio ishi. Yig'ilishni tinglab, qarorlar jadvalini to'ldiradi va kichik guruhda bitta ish bo'yicha kelishadi.
 
-**2.6. Yangi hamkasb va umumiy xona qoidalari** (4 soat, 26–27-mashg'ulotlar). Ish joyini ko'rsatish, qoida va odatni tushuntirish iboralari. Muloyim e'lon: muammo, qoida, sabab, iltimos. Tinglovchi yangi hamkasbiga ish joyini 1,5 daqiqada tushuntiradi va umumiy xona uchun 80–90 so'zlik e'lon yozadi, uning mazmunini o'zbekcha ham beradi.
+**2.6. Yangi hamkasb va umumiy xona qoidalari** (4 soat, 26–27-mashg'ulotlar). Ish joyini ko'rsatish, qoida va odatni tushuntirish iboralari. Muloyim e'lon: muammo, qoida, sabab, iltimos. Tinglovchi yangi hamkasbiga ish joyini 1,5 daqiqada tushuntiradi va umumiy xona uchun e'lonning rejasini va birinchi qismini yozadi. Uyda e'lonni tugatib, mazmunini o'zbekcha ham beradi.
 
-**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). 2-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N2, N4, N11. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**2.7. 2-bo'lim testi** (2 soat, 28-mashg'ulot). 2-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N2, N4, N11. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 3-modul. Raqamli vositalar va internetda xavfsizlik (28 soat)
 
 **3.1. Yangi tizim va ish akkaunti** (4 soat, 29–30-mashg'ulotlar). Jarayonni ta'riflash: hozirgi zamon passive shakli. Ko'p uchraydigan phrasal verbs: set up, back up, plug in va olmoshning o'rni. Tinglovchi so'rov qanday qabul qilinib, yopilishini aytib beradi va telefondagi ko'rsatma bo'yicha akkaunt ochish qadamlarini yozib oladi.
 
-**3.2. Yo'qolgan fayllar va foydali ilovalar** (4 soat, 31–32-mashg'ulotlar). O'tgan zamon passive shakli bilan voqeani aytish. Narsa va odamni aniqlashtirish: who, which, that. Tinglovchi yo'qolgan fayllar voqeasini tartib bilan aytib beradi, savollarga javob qaytaradi va ikki ilova yoki qurilma haqida 90 so'zlik tavsiya yozadi.
+**3.2. Yo'qolgan fayllar va foydali ilovalar** (4 soat, 31–32-mashg'ulotlar). O'tgan zamon passive shakli bilan voqeani aytish. Narsa va odamni aniqlashtirish: who, which, that. Tinglovchi yo'qolgan fayllar voqeasini tartib bilan aytib beradi, savollarga javob qaytaradi va ikki ilova yoki qurilma haqidagi tavsiyaning rejasini va birinchi qismini yozadi.
 
 **3.3. Firibgar xat va undan himoya** (4 soat, 33–34-mashg'ulotlar). Shart ma'nosidagi unless. Firibgar xat belgilari: shoshiltirish, qo'rqitish, begona havola, xato imlo. Tinglovchi ikki xatni solishtirib, xavf belgilarini ko'rsatadi va mas'ul xodimga telefonda xabar beradi. Mashqda faqat o'quv namunasi ishlatiladi.
 
-**3.4. Ma'lumotni xavfsiz saqlash va qo'llanma yozish** (4 soat, 35–36-mashg'ulotlar). Joyni aniqlashtirish: where. Saqlash usullari, parol va ikki bosqichli kirish so'zlari. Qo'llanma tuzilishi: sarlavha, qoida, sabab. Tinglovchi podkastdan uch maslahatni ajratadi va sayohatchilar uchun 100–120 so'zlik internet xavfsizligi qo'llanmasini yozadi. Bu uchinchi portfolio ishi.
+**3.4. Ma'lumotni xavfsiz saqlash va qo'llanma yozish** (4 soat, 35–36-mashg'ulotlar). Joyni aniqlashtirish: where. Saqlash usullari, parol va ikki bosqichli kirish so'zlari. Qo'llanma tuzilishi: sarlavha, qoida, sabab. Tinglovchi podkastdan uch maslahatni ajratadi va sayohatchilar uchun 100–120 so'zlik internet xavfsizligi qo'llanmasining to'liq qoralamasini yozadi. Bu uchinchi portfolio ishi.
 
 **3.5. Shaxsiy ma'lumot va tarjima vositalari** (4 soat, 37–38-mashg'ulotlar). Shaxsiy ma'lumotni so'rash, berish va rad etish iboralari, rozilik qoidasi. Tarjimon va sun'iy intellekt javobini lug'at va ikkinchi manba bilan tekshirish. Tinglovchi qoidani o'zbekcha tushuntirib beradi, uch tarjimadagi xatolarni topadi va ikkitasini tuzatadi.
 
-**3.6. Jonli chat, texnik yordam va raqamli odatlar** (6 soat, 39–41-mashg'ulotlar). Yozma chat va telefon orqali yordam iboralari, nosozlikni ta'riflash, uzun so'zlarda urg'u. Tinglovchi mijozning to'rt xabariga javob yozadi, texnik yordamga qo'ng'iroq qilib, muammoni tushuntiradi. Ekran oldidagi vaqt haqidagi podkast mazmunini aytadi va o'z odatlari bilan solishtiradi.
+**3.6. Jonli chat, texnik yordam va raqamli odatlar** (6 soat, 39–41-mashg'ulotlar). Yozma chat va telefon orqali yordam iboralari, nosozlikni ta'riflash, uzun so'zlarda urg'u. Tinglovchi mijozning to'rt xabariga jami 50–60 so'zlik javob yozadi, texnik yordamga qo'ng'iroq qilib, muammoni tushuntiradi. Ekran oldidagi vaqt haqidagi podkast mazmunini aytadi va o'z odatlari bilan solishtiradi.
 
-**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). 3-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N3, N5, N8. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**3.7. 3-bo'lim testi** (2 soat, 42-mashg'ulot). 3-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N3, N5, N8. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 4-modul. Tajriba va erishilgan natijalar (28 soat)
 
 **4.1. Davom etayotgan ish va onlayn kurs** (4 soat, 43–44-mashg'ulotlar). Present perfect continuous: davom etayotgan ish va tugagan natija farqi. O'qish va kursga oid so'zlar. Tinglovchi oxirgi haftalardagi ishlari haqida uch daqiqa suhbatlashadi va uch kishining kurs haqidagi hikoyasidan qiyinchilik va yechimni ajratadi.
 
-**4.2. Loyiha hisoboti va muvaffaqiyat hikoyasi** (4 soat, 45–46-mashg'ulotlar). Past perfect: ikki o'tgan voqeaning tartibi. Qarama-qarshi fikrni although va however bilan bog'lash. Tinglovchi loyiha hisobotidan voqealar ketma-ketligini tiklaydi va qiyin boshlanib, yaxshi tugagan voqea haqida 90–100 so'zlik hikoya yozadi.
+**4.2. Loyiha hisoboti va muvaffaqiyat hikoyasi** (4 soat, 45–46-mashg'ulotlar). Past perfect: ikki o'tgan voqeaning tartibi. Qarama-qarshi fikrni although va however bilan bog'lash. Tinglovchi loyiha hisobotidan voqealar ketma-ketligini tiklaydi va qiyin boshlanib, yaxshi tugagan voqea haqidagi hikoyaning rejasini va birinchi qismini yozadi.
 
 **4.3. Ish yo'li va tajriba chizig'i** (4 soat, 47–48-mashg'ulotlar). Ish yo'li haqida so'zlash: boshlash, o'zgartirish, burilish nuqtasi. O'tgan zamon shakllarini birga ishlatish. Tinglovchi hikoyadagi olti voqeani tartiblaydi va o'z tajriba chizig'ini ko'rsatib, 1,5–2 daqiqa gapiradi. Bu to'rtinchi portfolio ishi, u rezyumega asos bo'ladi.
 
-**4.4. Xato, saboq va reja o'zgarishi** (4 soat, 49–50-mashg'ulotlar). Xatoni tan olish va tuzatish iboralari. Sabab va maqsadni bildirish: because of, so that. Tinglovchi blog yozuvidan xato, sabab va tuzatish yo'lini topadi, hamkorga reja o'zgargani haqida 90 so'zlik xabar yozadi: sabab, yangi vaqt va maqsad.
+**4.4. Xato, saboq va reja o'zgarishi** (4 soat, 49–50-mashg'ulotlar). Xatoni tan olish va tuzatish iboralari. Sabab va maqsadni bildirish: because of, so that. Tinglovchi blog yozuvidan xato, sabab va tuzatish yo'lini topadi, hamkorga reja o'zgargani haqidagi xabarning rejasini va birinchi qismini yozadi: sabab, yangi vaqt va maqsad.
 
 **4.5. Sayohat hikoyasi, ish bahosi va ko'nikmalar** (6 soat, 51–53-mashg'ulotlar). Voqeani tartib bilan aytish, tinglovchi savoliga javob berib, hikoyani davom ettirish. Ish bahosi matnidan kuchli tomon va vazifani topish. Har ishda kerak ko'nikmalar va ularga dalil. Tinglovchi 1,5–2 daqiqalik hikoya aytadi, o'z ko'nikmalari ro'yxatini tuzadi.
 
-**4.6. Fikr-mulohaza va loyiha xulosasi** (4 soat, 54–55-mashg'ulotlar). Fikr so'rash, tanqidga xotirjam javob berish, aniqlashtirish. Uzun hisobotni qisqa xulosaga aylantirish: maqsad, natija, saboq. Tinglovchi hamkasbi bilan ishi haqida gaplashib, keyingi qadamni kelishadi va hisobotdan 90–100 so'zlik sodda xulosa yozadi.
+**4.6. Fikr-mulohaza va loyiha xulosasi** (4 soat, 54–55-mashg'ulotlar). Fikr so'rash, tanqidga xotirjam javob berish, aniqlashtirish. Uzun hisobotni qisqa xulosaga aylantirish: maqsad, natija, saboq. Tinglovchi hamkasbi bilan ishi haqida gaplashib, keyingi qadamni kelishadi va hisobot asosidagi sodda xulosaning rejasini va birinchi qismini yozadi.
 
-**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). 4-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N7, N9, N12. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**4.7. 4-bo'lim testi** (2 soat, 56-mashg'ulot). 4-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N7, N9, N12. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 5-modul. Muammo, maslahat va yechim (32 soat)
 
 **5.1. Yo'qolgan bron va sayohat maslahati** (4 soat, 57–58-mashg'ulotlar). Second conditional: tasavvurdagi vaziyat va uning natijasi. Maslahat: If I were you. Sayohat, turar joy va hujjat so'zlari. Tinglovchi broni topilmagan mijozga ikki yechim taklif qiladi, uch sayohatchining muammosini tinglab, har biriga mos maslahat beradi.
 
-**5.2. Pul qaytarish qoidasi va mijozga javob** (4 soat, 59–60-mashg'ulotlar). Maslahat va ogohlantirish: ought to, had better. Pul qaytarish qoidasini o'qish va summani hisoblash. Shikoyatga javob xati tuzilishi: uzr, sabab, yechim, keyingi qadam. Tinglovchi mijozga 100–120 so'zlik javob yozadi. Bu beshinchi portfolio ishi.
+**5.2. Pul qaytarish qoidasi va mijozga javob** (4 soat, 59–60-mashg'ulotlar). Maslahat va ogohlantirish: ought to, had better. Pul qaytarish qoidasini o'qish va summani hisoblash. Shikoyatga javob xati tuzilishi: uzr, sabab, yechim, keyingi qadam. Tinglovchi mijozga 100–120 so'zlik javobning to'liq qoralamasini yozadi. Bu beshinchi portfolio ishi.
 
 **5.3. Shikoyat qo'ng'irog'i va yo'qolgan yuk** (4 soat, 61–62-mashg'ulotlar). Asabiy mijoz bilan xotirjam gaplashish iboralari, muhim faktlarni yozib olish. Taxmin: must, might, can't. Tinglovchi qo'ng'iroqdan besh faktni ajratadi va javob beradi, yozishmalarni o'qib, yo'qolgan yuk qayerda bo'lishi mumkinligini dalillab aytadi.
 
 **5.4. Hamkor bilan kelishuv, his-tuyg'u va ish tahlili** (6 soat, 63–65-mashg'ulotlar). Muzokara tili: taklif, muqobil, o'rtadagi yechim. Qiyin suhbatdan keyin o'zini bosish usullari haqida gapirish. O'tgan ishni tahlil qilish: should have, might have. Tinglovchi hamkor bilan zararni bo'lishishni kelishadi va xatodan yangi qoida chiqaradi.
 
-**5.5. Shikoyat xati, uzr va ta'mirlash xizmati** (6 soat, 66–68-mashg'ulotlar). Xatdan fakt, his va talabni ajratish. Uzr xati: nima bo'ldi, qanday tuzatildi, nima taklif qilinadi. Nosozlikni telefonda tushuntirish, vaqt va narxni kelishish. Tinglovchi uch xatni tartiblaydi, 100 so'zlik uzr xati yozadi va ta'mirlash xizmatiga qo'ng'iroqni bajaradi.
+**5.5. Shikoyat xati, uzr va ta'mirlash xizmati** (6 soat, 66–68-mashg'ulotlar). Xatdan fakt, his va talabni ajratish. Uzr xati: nima bo'ldi, qanday tuzatildi, nima taklif qilinadi. Nosozlikni telefonda tushuntirish, vaqt va narxni kelishish. Tinglovchi uch xatni tartiblaydi, uzr xatining rejasini va birinchi qismini yozadi, ta'mirlash xizmatiga qo'ng'iroqni bajaradi.
 
-**5.6. Tinglash va o'qish usullari, voqea hisoboti** (6 soat, 69–71-mashg'ulotlar). E'lon, qo'ng'iroq, xat va maqola bilan vaqt ichida ishlash usullari, davlat imtihonining tinglash va o'qish bo'limlari shakli bilan tanishuv. Hisobot tuzilishi: vaqt, sabab, chora, taklif. Tinglovchi savollarga matndan dalil topadi va 90–100 so'zlik voqea hisoboti yozadi.
+**5.6. Tinglash va o'qish usullari, voqea hisoboti** (6 soat, 69–71-mashg'ulotlar). E'lon, qo'ng'iroq, xat va maqola bilan vaqt ichida ishlash usullari, davlat imtihonining tinglash va o'qish bo'limlari shakli bilan tanishuv. Hisobot tuzilishi: vaqt, sabab, chora, taklif. Tinglovchi savollarga matndan dalil topadi, voqea hisobotining rejasini va birinchi qismini yozadi.
 
 **5.7. 24-hafta nazorati** (2 soat, 72-mashg'ulot). 1–5-modullar bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N2, N3, N6, N9, N10, N11. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Birinchi bosqich shu yerda yakunlanadi: tinglovchining qo'lida beshta portfolio ishi va nazorat natijasi bo'ladi. Natija va xatolar tahlili har tinglovchiga yozma beriladi.
 
@@ -265,41 +269,41 @@ Modullar haftalar bo'yicha shunday taqsimlanadi:
 
 **6.1. Intervyu va xabar yetkazish** (4 soat, 73–74-mashg'ulotlar). Boshqa odamning gapini yetkazish: reported speech, darak gaplar. Say va tell farqi. Intervyu va ovozli xabar so'zlari. Tinglovchi intervyudagi besh fikrni yetkazadi, hamkasbiga qoldirilgan uch xabarni kim, kimga, nima degani bilan aytib beradi.
 
-**6.2. Yangilik matni va maqola yozish** (4 soat, 75–76-mashg'ulotlar). Sarlavha va qisqa xabar tuzilishi: kim, nima, qayerda, qachon, nega. Savollarni yetkazish: reported questions. Maqola qismlari: kirish, asosiy qism, yakun. Tinglovchi sarlavhalarni xabarlarga moslaydi va intervyu asosida 90–100 so'zlik maqola yozadi.
+**6.2. Yangilik matni va maqola yozish** (4 soat, 75–76-mashg'ulotlar). Sarlavha va qisqa xabar tuzilishi: kim, nima, qayerda, qachon, nega. Savollarni yetkazish: reported questions. Maqola qismlari: kirish, asosiy qism, yakun. Tinglovchi sarlavhalarni xabarlarga moslaydi va intervyu asosidagi maqolaning rejasini va birinchi qismini yozadi.
 
-**6.3. Fakt, topshiriq va xatoni tuzatish** (6 soat, 77–79-mashg'ulotlar). Fakt bilan fikrni ajratish, faktni tekshirish yo'li. Iltimos va buyruqni yetkazish: asked me to, told me not to. Maqoladagi xatoni tuzatishni so'rab, muharrirga muloyim xat yozish. Tinglovchi ovozli xabardagi topshiriqlarni yozib oladi va hamkasbiga yetkazadi.
+**6.3. Fakt, topshiriq va xatoni tuzatish** (6 soat, 77–79-mashg'ulotlar). Fakt bilan fikrni ajratish, faktni tekshirish yo'li. Iltimos va buyruqni yetkazish: asked me to, told me not to. Maqoladagi xatoni tuzatishni so'raydigan muloyim xat tuzilishi. Tinglovchi ovozli xabardagi topshiriqlarni yozib olib, hamkasbiga yetkazadi, muharrirga xatning rejasini va birinchi qismini yozadi.
 
-**6.4. Reklama va halol sharh** (4 soat, 80–81-mashg'ulotlar). Question tags bilan fikrni tekshirish va suhbatni davom ettirish, ohangning ma'nosi. Sharh tuzilishi: yaxshi tomon, kamchilik, tavsiya. Tinglovchi ikki reklamani sherigi bilan muhokama qiladi va foydalangan xizmati haqida 90–100 so'zlik halol sharh yozadi.
+**6.4. Reklama va halol sharh** (4 soat, 80–81-mashg'ulotlar). Question tags bilan fikrni tekshirish va suhbatni davom ettirish, ohangning ma'nosi. Sharh tuzilishi: yaxshi tomon, kamchilik, tavsiya. Tinglovchi do'kon xodimi bilan reklamadagi taklif haqida suhbatni o'zi boshlab, shartini aniqlashtiradi, foydalangan xizmati haqidagi halol sharhning rejasini va birinchi qismini yozadi.
 
-**6.5. Chatbot, fikr bildirish va maqola xulosasi** (6 soat, 82–84-mashg'ulotlar). Ehtimol: may, might, probably. Fikr bildirish tartibi: fikr, sabab, misol, xulosa; e'tirozga muloyim javob. Tinglovchi betaraf mavzuda 1,5 daqiqa gapiradi, maqola mazmuni va o'z fikrini 100–120 so'zda yozib, guruhga aytib beradi. Bu oltinchi portfolio ishi.
+**6.5. Chatbot, fikr bildirish va maqola xulosasi** (6 soat, 82–84-mashg'ulotlar). Ehtimol: may, might, probably. Fikr bildirish tartibi: fikr, sabab, misol, xulosa; e'tirozga muloyim javob. Tinglovchi betaraf mavzuda 1,5 daqiqa gapiradi, maqola mazmuni va o'z fikri haqida 100–120 so'zlik matnning to'liq qoralamasini yozib, sherigiga aytib beradi. Bu oltinchi portfolio ishi.
 
 **6.6. Bashorat, reklama usullari va podkast** (6 soat, 85–87-mashg'ulotlar). Bashoratda will va going to farqi. Reklamadagi ta'sir usullari, mayda shart va yashirin xarajat. Podkast mazmunini boshqa odamga yetkazish. Tinglovchi bashoratlarni asosiga qarab ajratadi, uch reklamadan shartni topadi, eshitgan suhbatini inglizcha va o'zbekcha aytib beradi.
 
-**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). 6-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N7, N12. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**6.7. 6-bo'lim testi** (2 soat, 88-mashg'ulot). 6-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N1, N7, N12. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 7-modul. Shahar, tabiat va jamoaviy ishlar (32 soat)
 
 **7.1. Chiqindi, suv va mahalla** (4 soat, 89–90-mashg'ulotlar). Miqdor so'zlari: too much, plenty of, hardly any, none of. Artikllar: a, the va artiklsiz holatlar, joy nomlari. Tinglovchi ofisdagi chiqindi haqidagi matndan ortiqcha sarfni topib, uch o'zgarish taklif qiladi va hikoyani tinglab, xaritada sakkiz joyni belgilaydi.
 
-**7.2. Transport va ko'chalarni solishtirish** (4 soat, 91–92-mashg'ulotlar). Solishtirish: as … as, not as … as, much more, by far. Vaqt, narx va qulaylik so'zlari. Tinglovchi mehmonga uch yo'ldan birini asoslab tavsiya qiladi va ikki ko'chani solishtirib, 90–100 so'zlik matn yozadi.
+**7.2. Transport va ko'chalarni solishtirish** (4 soat, 91–92-mashg'ulotlar). Solishtirish: as … as, not as … as, much more, by far. Vaqt, narx va qulaylik so'zlari. Tinglovchi mehmon rolida yo'l so'raydi, xodim rolida uch yo'ldan birini asoslab tavsiya qiladi, ikki ko'chani solishtiradigan matnning rejasini va birinchi qismini yozadi.
 
-**7.3. Ko'ngillilar tadbiri va jamoa loyihasi** (6 soat, 93–95-mashg'ulotlar). Ko'ngillilar e'lonini o'qish, tadbir kuni jadvalini tuzish. Belgilangan paytda davom etadigan ish: future continuous. Loyiha taklifi: muammo, reja, vazifalar, byudjet hisobi. Tinglovchi jadvalni to'ldiradi va taklifning 100–120 so'zlik qoralamasini yozadi.
+**7.3. Ko'ngillilar tadbiri va jamoa loyihasi** (6 soat, 93–95-mashg'ulotlar). Ko'ngillilar e'lonini o'qish, tadbir kuni jadvalini tuzish. Belgilangan paytda davom etadigan ish: future continuous. Loyiha taklifi: muammo, reja, vazifalar, budjet hisobi. Tinglovchi jadvalni to'ldiradi, taklifning rejasini va birinchi qismini yozadi.
 
 **7.4. Loyiha taklifi himoyasi va iqlim** (4 soat, 96–97-mashg'ulotlar). Taklifni 1,5–2 daqiqada himoya qilish, savolga dalil bilan javob berish, sonlarni to'g'ri talaffuz qilish. Bu yettinchi portfolio ishi. Iqlim va ob-havo so'zlari. Tinglovchi maqoladan issiq yozga moslashish yo'llarini topadi va o'z shahriga mosini asoslaydi.
 
-**7.5. Shahar uchun reja, iltimos xati va qulay xarita** (6 soat, 98–100-mashg'ulotlar). Real reja va orzuni farqlash: first va second conditional. Do'kon egasiga iltimos xati: tadbir, ehtiyoj, foyda. Hammaga qulay yo'l xaritasi va shartli belgilar. Tinglovchi bo'sh binodan foydalanishni muhokama qiladi, 90–100 so'zlik xat yozadi va mos yo'lni tushuntiradi.
+**7.5. Shahar uchun reja, iltimos xati va qulay xarita** (6 soat, 98–100-mashg'ulotlar). Real reja va orzuni farqlash: first va second conditional. Do'kon egasiga iltimos xati: tadbir, ehtiyoj, foyda. Hammaga qulay yo'l xaritasi va shartli belgilar. Tinglovchi bo'sh binodan foydalanishni muhokama qiladi, iltimos xatining rejasini va birinchi qismini yozadi, mehmonga mos yo'lni tushuntiradi.
 
-**7.6. Radio lavhasi, umumiy yig'ilish va natija hisoboti** (6 soat, 101–103-mashg'ulotlar). Tadbir haqidagi eshittirishni tushunish. Yig'ilishda o'z fikrini himoya qilish, boshqanikini aniqlashtirish va qarorga kelish. Natijani raqam bilan ko'rsatish: oldin va keyin. Tinglovchi yig'ilishda berilgan rolni bajaradi va loyiha natijasi haqida 100 so'zlik hisobot yozadi.
+**7.6. Radio lavhasi, umumiy yig'ilish va natija hisoboti** (6 soat, 101–103-mashg'ulotlar). Tadbir haqidagi eshittirishni tushunish. Yig'ilishda o'z fikrini himoya qilish, boshqanikini aniqlashtirish va qarorga kelish. Natijani raqam bilan ko'rsatish: oldin va keyin. Tinglovchi yig'ilishda berilgan rolni bajaradi va loyiha natijasi haqidagi hisobotning rejasini va birinchi qismini yozadi.
 
-**7.7. 7-bo'lim testi** (2 soat, 104-mashg'ulot). 7-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N4, N6, N8. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Xatolar keyingi mashg'ulotda tahlil qilinadi.
+**7.7. 7-bo'lim testi** (2 soat, 104-mashg'ulot). 7-modul bo'yicha yozma va og'zaki nazorat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — har biri 20 ball, jami 80 daqiqa. Asosiy natijalar: N4, N6, N8. Tinglovchi 70–90 so'zlik matn yozadi va juftlikda gapiradi. Tinglash, o'qish va grammatika javoblari shu kuni kalit bilan solishtiriladi, yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi.
 
 ### 8-modul. Ishga joylashish, yakuniy loyiha va imtihon (32 soat)
 
-**8.1. Rasmiy va norasmiy xat** (4 soat, 105–106-mashg'ulotlar). Ikki uslub belgilari: murojaat, to'liq shakllar, yakunlash. Rasmiy so'rov xati qoliplari va tuzilishi. Tinglovchi bir mazmundagi ikki xatni solishtiradi, norasmiy gaplarni rasmiyga o'giradi va ish haqida ma'lumot so'rab, 90–100 so'zlik rasmiy xat yozadi.
+**8.1. Rasmiy va norasmiy xat** (4 soat, 105–106-mashg'ulotlar). Ikki uslub belgilari: murojaat, to'liq shakllar, yakunlash. Rasmiy so'rov xati qoliplari va tuzilishi. Tinglovchi bir mazmundagi ikki xatni solishtiradi, norasmiy gaplarni rasmiyga o'giradi, ish haqida ma'lumot so'raydigan rasmiy xatning rejasini va birinchi qismini yozadi.
 
-**8.2. Ish e'loni, rezyume va murojaat xati** (4 soat, 107–108-mashg'ulotlar). E'londagi talab, vazifa va shartni ajratish, o'z tajribasidan dalil topish. Bir betlik rezyume bo'limlari, murojaat xati tuzilishi. Tinglovchi e'lon tanlaydi, unga mos rezyume va 100–120 so'zlik xat yozadi. Bu sakkizinchi portfolio ishi va yakuniy loyihaning asosi.
+**8.2. Ish e'loni, rezyume va murojaat xati** (4 soat, 107–108-mashg'ulotlar). E'londagi talab, vazifa va shartni ajratish, o'z tajribasidan dalil topish. Bir betlik rezyume bo'limlari, murojaat xati tuzilishi. Tinglovchi e'lon tanlaydi, unga mos 100–120 so'zlik xatning to'liq qoralamasini yozadi va ma'lumotini rezyume qolipiga joylaydi. Bu sakkizinchi portfolio ishi va yakuniy loyihaning asosi.
 
-**8.3. Muloyim savollar va onlayn profil** (4 soat, 109–110-mashg'ulotlar). Bilvosita savollar: Could you tell me, Do you know if. Ish haqida telefonda ma'lumot olish. Kasbiy profil matni, tarjimon yoki sun'iy intellekt taklifini tekshirish. Tinglovchi oltita muloyim savol beradi va 80–100 so'zlik profil matni yozadi; matn e'lon qilinmaydi.
+**8.3. Muloyim savollar va onlayn profil** (4 soat, 109–110-mashg'ulotlar). Bilvosita savollar: Could you tell me, Do you know if. Ish haqida telefonda ma'lumot olish. Kasbiy profil matni, tarjimon yoki sun'iy intellekt taklifini tekshirish. Tinglovchi oltita muloyim savol beradi, profil matnining rejasini va birinchi qismini yozadi; matn e'lon qilinmaydi.
 
 **8.4. Ish suhbati** (4 soat, 111–112-mashg'ulotlar). Third conditional: o'tgan ishning boshqacha natijasi. Fe'ldan keyingi shakllar: enjoy doing, want to do. Suhbat savollari, kuchli tomonni misol bilan ko'rsatish. Tinglovchi ikki suhbat haqidagi hikoyani tahlil qiladi, olti savolga javob beradi va o'zi ikki savol so'raydi.
 
@@ -319,7 +323,7 @@ Modullar haftalar bo'yicha shunday taqsimlanadi:
 | N2 | qo'ng'iroq, e'lon va yig'ilishdan vaqt, sana, summa, sabab va kelishuvni yozib oladi: 10 savoldan kamida 7 tasiga to'g'ri javob beradi | tinglash savollari, jadval to'ldirish | 28, 72, 118 |
 | N3 | 150–220 so'zlik maqola, hikoya yoki sharhdan asosiy fikrni, voqealar tartibini va fakt bilan fikr farqini topadi | o'qish savollari, matndan dalil ko'rsatish | 42, 72, 118 |
 | N4 | ish matnidan (qoida, e'lon, shikoyat xati, ish taklifi) kerakli shart va muddatni topib, nima qilish kerakligini aytadi | ish matni bo'yicha topshiriq | 28, 104, 118 |
-| N5 | mijoz yoki xizmat xodimi bilan suhbatni o'zi boshlaydi, kutilmagan savolga javob beradi va yechimgacha olib boradi | rolli suhbat, gapirish mezoni | 14, 42, 119, 120 |
+| N5 | kundalik va xizmat vaziyatida (yangi tanish, mijoz, xizmat xodimi) suhbatni o'zi boshlaydi, kutilmagan savolga javob beradi va yechimgacha olib boradi | rolli suhbat, gapirish mezoni | 14, 42, 119, 120 |
 | N6 | hamkasblari bilan smena, vazifa va muammoni muhokama qiladi: taklif beradi, sababi bilan rozi bo'ladi yoki rad etadi | rolli suhbat, gapirish mezoni | 72, 104, 119, 120 |
 | N7 | tanish mavzuda reja bo'yicha 1,5–2 daqiqa, himoyada 3 daqiqa gapiradi, voqeani tartib bilan aytadi va savolga javob beradi | yakka chiqish, loyiha himoyasi | 56, 88, 119, 120 |
 | N8 | 80–120 so'zlik xabar va xat yozadi, rasmiy yoki norasmiy uslubni vaziyatga qarab tanlaydi | yozma ish, yozish mezoni | 42, 104, 119, 120 |

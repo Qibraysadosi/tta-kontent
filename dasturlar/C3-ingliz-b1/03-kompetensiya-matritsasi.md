@@ -24,10 +24,10 @@ Til kursi uchun kasbiy standart yo'q, shuning uchun matritsa CEFR Companion Volu
 | 7 | Ma'lumot va dalil uchun o'qish (Reading for information and argument) | 1, 2, 4–7 | 13, 23, 45, 49, 70, 75, 77, 82, 89, 97 | N3 | o'qish savollari, 24-hafta nazorati, yakuniy imtihon |
 | 8 | Yo'riqnomani o'qish (Reading instructions) | 2–4 | 15, 20, 29, 52 | N4 | qadamlarni tartiblash, bo'lim testi |
 | 9 | Suhbat (Conversation) | 1, 4 | 1, 4, 7, 43 | N5, N6 | juftlik suhbatini kuzatish, bo'lim testi |
-| 10 | Norasmiy muhokama (Informal discussion) | 6, 7 | 80, 83, 98 | N5, N6 | guruh muhokamasini kuzatish |
+| 10 | Norasmiy muhokama (Informal discussion) | 6, 7 | 83, 98 | N6 | guruh muhokamasini kuzatish |
 | 11 | Yig'ilish va rasmiy muhokama (Formal discussion, meetings) | 2, 5, 7 | 25, 65, 102 | N6 | rolli yig'ilish |
 | 12 | Maqsadli hamkorlik (Goal-oriented co-operation) | 2, 5, 7, 8 | 17, 63, 96, 113 | N6 | kelishuv natijasi, bo'lim testi |
-| 13 | Xizmat ko'rsatish va olish (Obtaining goods and services) | 3, 5 | 39, 40, 57, 61, 68 | N5 | rolli suhbat, yakuniy imtihon |
+| 13 | Xizmat ko'rsatish va olish (Obtaining goods and services) | 3, 5–7 | 39, 40, 57, 61, 68, 80, 91 | N5 | rolli suhbat, yakuniy imtihon |
 | 14 | Ma'lumot almashish (Information exchange) | 2, 3, 7 | 21, 31, 34, 91 | N5, N6 | ma'lumot bo'shlig'i mashqi |
 | 15 | Suhbat olish va berish (Interviewing and being interviewed) | 8 | 109, 112, 117 | N5, N6 | rolli ish suhbati, yakuniy imtihon |
 | 16 | Telefon va onlayn aloqa (Using telecommunications) | 1, 3, 5, 8 | 10, 34, 40, 68, 109 | N5, N6 | rolli qo'ng'iroq |
