@@ -1,7 +1,7 @@
 ---
 dastur: A1-buxgalteriya
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -74,17 +74,19 @@ Dars qaysi oyda o'tilsa ham, sanalar o'zgarmaydi. Noyabrda 21, dekabrda 22 ish k
 Kurs 2027-yilda ham o'qitiladi, «Moviy ip» misoli esa 2026-yil noyabr va dekabrida kechadi. Shuning uchun yondashuv bitta:
 
 - **Qoida** 2027-yilda amal qiladigan holatida o'rgatiladi. Eskisi bir qator eslatma bo'ladi: «2026-yil oxirigacha — …», aniq sanasi pastdagi jadvalda.
-- **«Moviy ip»ning raqami, hujjati va hisobot shakli** 2026-yil qoidasi bo'yicha qoladi: yopilgan davr yangi tartibda qayta tuzilmaydi.
+- **«Moviy ip»ning raqami, hujjati va hisobot shakli** 2026-yil qoidasi bo'yicha qoladi, Umidaning noyabr daftari ham. 2027-yilda stavka o'zgarsa ham, bu raqamlar qayta hisoblanmaydi. 2026-yil hisoboti yangi tartibda qayta topshirilmaydi. Uning summalari faqat 2027-yil hisobotidagi «o'tgan yil» ustuni uchun yangi toifalarga qayta guruhlanadi (1-sonli moliyaviy hisobotning milliy standarti — MHMS, 24–26-bandlar). Buni 55-mashg'ulotda bir gap bilan aytamiz.
+
+**MHMS kichik MCHJga ham majburiy.** U jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlaridan boshqa hamma yuridik shaxsga tegishli (1- va 2-sonli MHMS, kirish qismi). YaTTga tegishli emas: u yuridik shaxs emas. Kichik korxona topshiradigan hisobotlar esa hozircha o'zgarmagan: Qonun undan yiliga bir marta faqat balans va moliyaviy natijalar hisobotini so'raydi (O'RQ-404-son, 25-modda).
 
 | Mavzu | Darsdagi asosiy qoida | Eslatma: avvalgi tartib | Mashg'ulotlar |
 |---|---|---|---|
-| Hisob siyosati | 2-sonli moliyaviy hisobotning milliy standarti (MHMS), 2027-yil 1-yanvardan | 2026-yil oxirigacha — 1-sonli BHMS: «Moviy ip»ning 2026-yilgi varag'i shu bo'yicha, 2027-yil uchun qayta tasdiqlanadi | 22, 49 |
+| Hisob siyosati | 2-sonli MHMS, 2027-yil 1-yanvardan: o'xshash operatsiyalarga bitta usul tanlanadi va izchil qo'llanadi (14-, 15-bandlar) | 2026-yil oxirigacha — 1-sonli BHMS: «Moviy ip»ning 2026-yilgi varag'i shu bo'yicha, 2027-yil uchun qayta tasdiqlanadi | 22, 49 |
 | Moliyaviy hisobot | 1-sonli MHMS, 2027-yil 1-yanvardan: balansda majburiy moddalar bor, qat'iy shakl yo'q (44-, 46-bandlar); daromad va xarajat besh toifaga ajraladi (49-band) | 2026-yil oxirigacha — 1-sonli BHMS; 2026-yil hisoboti 3567-son nizom shakllarida to'ldiriladi | 37–39, 55 |
 | Kassadagi pul chegarasi | korxona rahbari belgilaydi, 2027-yil 19-fevraldan (3977-son yo'riqnoma, 32-band) | 2027-yil 18-fevralgacha — bank korxona bilan kelishib, har yili (3003-son yo'riqnoma, 17-band) | 12, 13 |
 | Kompyuterda ishlash | 0113-26-son sanitariya qoidasi, 2027-yil 15-martdan: ekran ko'zdan 600–700 mm, har ish joyiga kamida 6 m² | 2027-yil 14-martgacha — 0224-07-son qoida. Yangisida tanaffus haqida band yo'q: 15 daqiqalik tanaffus markaz qoidasi bo'lib qoladi | 1, 4 |
 | Umumiy rejimga birinchi marta o'tgan korxonaga chegirma | oyiga MHEKMning 7 baravarigacha, 2027-yil 1-yanvardan (Soliq kodeksi, 483-modda) | 2026-yil oxirigacha — 3,5 baravarigacha | 40 (faqat eslatma) |
 
-Amaliy ishda 2026-yil hisoboti to'ldiriladi, shuning uchun 37–39- va 55-mashg'ulotlarda 3567-son shaklning satr kodlari kerak. Yangi qoidaga 22-, 38- va 55-mashg'ulotlarda besh daqiqalik «2027-yildan nima o'zgaradi» bo'lagi ajratiladi. 5-sonli BHMS «Asosiy vositalar» 2027-yilda ham amal qiladi, uning o'rniga 2028-yil 1-yanvardan 22-sonli MHMS keladi.
+Amaliy ishda 2026-yil hisoboti to'ldiriladi, shuning uchun 37–39- va 55-mashg'ulotlarda 3567-son shaklning satr kodlari kerak. Yangi qoidaga 22-, 37-, 38- va 55-mashg'ulotlarda besh daqiqalik «2027-yildan nima o'zgaradi» bo'lagi ajratiladi, mazmuni «Mashg'ulotlar bo'yicha raqamlar» jadvalida. 5-sonli BHMS «Asosiy vositalar» 2027-yilda ham amal qiladi, uning o'rniga 2028-yil 1-yanvardan 22-sonli MHMS keladi.
 
 ### O'quv kelishuvlari
 
@@ -348,7 +350,7 @@ Rasmiy shakldagi faqat to'ldiriladigan satrlar berilgan. Bo'sh satrlar darsda ch
 
 Tengliklar: 010 − 020 = 030; 030 − 040 + 090 = 100; 100 + 110 − 170 = 220; 220 ± 230 = 240; 240 − 250 = 270. 110-, 170- va 230-satrlar bo'sh. Noyabr sof foydasi balansdagi 450-satr o'sishiga teng: 40 545 − 30 600 = 9 945. Dekabrda ham shunday: 52 445 − 40 545 = 11 900.
 
-2027-yildan natija 1-sonli MHMS bo'yicha uch oraliq yig'indi bilan ko'rsatiladi (68-band), yonida o'tgan yil raqami turadi (24-band). Demak, 2026-yil hisobi yangi toifalarda ham kerak bo'ladi. «Moviy ip»da kredit ham, investitsiya ham yo'q: hamma daromad va xarajat operatsion toifaga tushadi. Jadval 38- va 55-mashg'ulotlardagi besh daqiqalik izoh uchun:
+2027-yildan natija 1-sonli MHMS bo'yicha uch oraliq yig'indi bilan ko'rsatiladi (68-band), yonida o'tgan yil raqami ham yangi toifalarda turadi (24–26-bandlar). Demak, 2026-yil summalari shu ustun uchun qayta guruhlanadi, hisobotning o'zi qayta topshirilmaydi. «Moviy ip»da kredit ham, investitsiya ham yo'q: hamma daromad va xarajat operatsion toifaga tushadi. Jadval 38- va 55-mashg'ulotlardagi besh daqiqalik izoh uchun:
 
 | 1-sonli MHMS bo'yicha, ming so'm | Noyabr | Dekabr | 2026-yil |
 |---|---|---|---|
@@ -489,7 +491,7 @@ Har mashg'ulotning misoli va nazorat javobi. «Mashq» deb yozilgani jurnalga ki
 | 19 | `noy-12`: 1 000 juft × 6 000, QQS 720 000 | ustama 3 000 so'm, ya'ni 50 foiz; sotish narxi 9 000, QQS bilan 10 080 |
 | 20 | besh buyum: overlok 12 000 000 (5 yil), kompyuter 9 600 000 (4 yil), dazmol 4 500 000 (3 yil), bichish stoli 3 200 000 (5 yil), qaychi 130 000 (2 yil). Keyin `noy-10` | overlok va kompyuter — asosiy vosita, qolgan uchtasi — inventar |
 | 21 | `noy-13`, `noy-14`: mashina 11 400 000, yetkazish 350 000, o'rnatish 250 000. Qabul dalolatnomasi 1-dekabr sanasi bilan to'ldiriladi (`dek-26`) | boshlang'ich qiymat 12 000 000; QQS 1 440 000 unga kirmaydi; EHF jami 13 440 000. Noyabrda mashina 0820 da turadi, Dt 0130 Kt 0820 — 12 000 000 yozuvi 1-dekabrda paydo bo'ladi |
-| 22 | mashinalar 36 000 000 ÷ 60 oy; kompyuter 9 600 000 ÷ 48 oy; overlok 12 000 000 ÷ 60 oy, 1-dekabrdan. Mashq: u 10-noyabrda ishga tushirilganida noyabrga qancha tushardi | oyiga 600 000; 200 000; 200 000. `noy-34` — 800 000. 30-noyabrda qoldiq qiymat 27 200 000, 0820 da yana 12 000 000. Mashq: 21 kun, 200 000 × 21 ÷ 30 = 140 000 |
+| 22 | mashinalar 36 000 000 ÷ 60 oy; kompyuter 9 600 000 ÷ 48 oy; overlok 12 000 000 ÷ 60 oy, 1-dekabrdan. Mashq: u 10-noyabrda ishga tushirilganida noyabrga qancha tushardi. 2027-yildan nima o'zgaradi (5 daqiqa) | oyiga 600 000; 200 000; 200 000. `noy-34` — 800 000. 30-noyabrda qoldiq qiymat 27 200 000, 0820 da yana 12 000 000. Mashq: 21 kun, 200 000 × 21 ÷ 30 = 140 000. 2027-yildan hisob siyosatining asosi — 2-sonli MHMS, u kichik MCHJga ham majburiy. O'xshash operatsiyalarga bitta usul tanlanadi va izchil qo'llanadi (14-band). Usul faqat standart talab qilsa yoki hisobot foydaliroq va ishonchliroq chiqsa almashtiriladi (15-band). AVECO va to'g'ri chiziqli usul 2027-yilda ham qoladi (4- va 5-sonli BHMS) |
 | 23 | Mashq: eski mashina 10 000 000, eskirishi 7 500 000, sotildi 3 200 000 + QQS 384 000 | qoldiq qiymat 2 500 000, foyda 700 000. Dt 9210 Kt 0130 — 10 000 000; Dt 0230 Kt 9210 — 7 500 000; Dt 4010 Kt 9210 — 3 584 000; Dt 9210 Kt 6410 — 384 000; Dt 9210 Kt 9310 — 700 000 |
 | 24 | `noy-35`. Sanoq: mato 200 m, furnitura 100 to'plam, xalat 120 dona, qo'lqop 200 juft. O'quv ombori: hisobda 40 ruchka (3 000 so'mdan), 12 papka (15 000), 5 pachka qog'oz (60 000); sanoqda 38, 13 va 5. Mashq: 3 m mato kam chiqdi. Loyihaning 2-qismi: `dek-1`, `dek-2`, `dek-3`, `dek-6` | O'quv ombori: 2 ruchka kamomad (6 000), 1 papka ortiqcha (15 000), qog'oz teng. Mashq: 3 × 30 000 = 90 000; Dt 5910 Kt 1010, aybdor to'lasa Dt 4730 Kt 5910; me'yordan ortiq kamomadda 10 800 so'm QQS ham tuzatiladi (Soliq kodeksi, 269-modda) |
 | 25 | «Gazlama Ulgurji»: 13 440 000 + 31 248 000 − 30 000 000. Xizmatlar: `noy-23`, `noy-24`, `noy-27`–`noy-29`. Mashq: 5 000 000 bo'nak berildi, 11 200 000 so'mlik mato keldi | 14 688 000; hamma yetkazib beruvchi — 16 368 000. Mashq: Dt 4310 Kt 5110 — 5 000 000; Dt 6010 Kt 4310 — 5 000 000; qarz 6 200 000 |
@@ -504,7 +506,7 @@ Har mashg'ulotning misoli va nazorat javobi. «Mashq» deb yozilgani jurnalga ki
 | 34 | o'n besh satr: xalat sotuvi 76 800 000; qo'lqop sotuvi 7 200 000; sotilganlar tannarxi 52 800 000; yetkazish 800 000; banner 500 000; Jasurning ish haqi 3 600 000 va ijtimoiy solig'i 432 000; ofis qog'ozi 240 000; ofis ijarasi 1 500 000; internet 300 000; Sardor va Malikaning ish haqi 10 500 000 va ijtimoiy solig'i 1 260 000; kompyuter amortizatsiyasi 200 000; bank haqi 198 000; topilgan papkalar 30 000 | daromad 84 000 000; tannarx 52 800 000; sotish xarajatlari 5 332 000; ma'muriy xarajatlar 14 000 000; boshqa xarajat 198 000; boshqa daromad 30 000 |
 | 35 | bitta xalat: mato 60 000, furnitura 2 000, ish haqi 24 000, ijtimoiy soliq 2 880, umumiy xarajat 5 560 000 ÷ 500 = 11 120 | 100 000 so'm; 500 donasi 50 000 000 |
 | 36 | `noy-y3`, `noy-y4`, `noy-y5` | 84 000 000 − 52 800 000 − 19 530 000 + 30 000 = 11 700 000 |
-| 37 | `Qaydnoma` varag'idan balans, ming so'm; overlok 012-satrda emas, 100-satrda | 27 200 + 12 000 = 39 200; 39 200 + 76 440 = 115 640; 70 545 + 45 095 = 115 640 |
+| 37 | `Qaydnoma` varag'idan balans, ming so'm; overlok 012-satrda emas, 100-satrda. 2027-yildan nima o'zgaradi (5 daqiqa) | 27 200 + 12 000 = 39 200; 39 200 + 76 440 = 115 640; 70 545 + 45 095 = 115 640. 2027-yildan 1-sonli MHMS bo'yicha qat'iy shakl yo'q (46-band), lekin majburiy moddalar alohida ko'rsatiladi (44-band). «Moviy ip»da uchraydiganlari — asosiy vositalar, tovar-moddiy zaxiralar, debitorlik qarzi, pul mablag'lari, kreditorlik qarzi, joriy soliq bo'yicha majburiyat. Bu kichik MCHJga ham tegishli |
 | 38 | moliyaviy natijalar hisoboti, ming so'm; 2027-yildan nima o'zgaradi (5 daqiqa) | yalpi foyda 31 200; soliqqacha 11 700; foyda solig'i 1 755; sof foyda 9 945. 1-sonli MHMS bo'yicha operatsion foyda ham 11 700 |
 | 39 | loyihaning 4-qismi; `dek-y6` summasi (2 100 000 so'm) tayyor beriladi | tannarx 102 480, o'rtacha narx 102 000; soliqqacha foyda 14 000 000; sof foyda 11 900 000; balans 128 646 ming |
 | 40 | uch tadbirkor: «Moviy ip»; Umida — yiliga 492 000 000 so'm tushum; «Toza Oshxona» — yiliga 6 000 000 000 so'm tushum | chegara: 12 000 × 440 000 = 5 280 000 000 so'm. Umida — aylanmadan 1 foiz. «Toza Oshxona» aylanmadan soliqda qola olmaydi: umumiy rejim yoki ovqatlanish sohasiga berilgan ixtiyoriy tartib (QQS 6 foiz, foyda solig'i 0 foiz). Hozir u umumiy rejimda. «Moviy ip»: umumiy rejimda 4 140 000 + 1 755 000 = 5 895 000, aylanmadan 4 foiz esa 3 360 000. Lekin ikkinchi holda xariddagi 5 940 000 so'm QQS qaytmaydi, xaridorlar ham QQSni hisobga ola olmaydi |
@@ -522,7 +524,7 @@ Har mashg'ulotning misoli va nazorat javobi. «Mashq» deb yozilgani jurnalga ki
 | 52 | `noy-31`–`noy-34` | ish haqi 26 100 000, qo'lga 10 968 000, amortizatsiya 800 000 |
 | 53 | o'qituvchi bazasi: noyabrning hamma operatsiyasi kiritilgan, oy yopilmagan | soliqqacha foyda 11 700 000; balans 115 640 ming |
 | 54 | loyihaning 6-qismi: ikki xatosi bor nusxa | pastdagi «Ataylab qilingan ikki xato» |
-| 55 | loyihaning 7-qismi: `dek-y7`, `dek-y8`; 2027-yil hisobotida nima o'zgaradi (5 daqiqa) | 2026-yil: tushum 800 100; soliqqacha 45 700; foyda solig'i 6 855; sof foyda 38 845; balans 70 000 → 128 646 (ming so'm). Muddat — 2027-yil 1-mart. 1-sonli MHMS bo'yicha operatsion foyda 45 700; yangi shakl hali e'lon qilinmagan (`05-yangilanadigan-raqamlar.md`) |
+| 55 | loyihaning 7-qismi: `dek-y7`, `dek-y8`; 2027-yil hisobotida nima o'zgaradi (5 daqiqa) | 2026-yil: tushum 800 100; soliqqacha 45 700; foyda solig'i 6 855; sof foyda 38 845; balans 70 000 → 128 646 (ming so'm). Muddat — 2027-yil 1-mart. 1-sonli MHMS bo'yicha operatsion foyda 45 700. 2026-yil hisoboti qayta topshirilmaydi, summalari 2027-yil hisobotining «o'tgan yil» ustuniga yangi toifalarda o'tadi (24–26-bandlar). Yangi shakl hali e'lon qilinmagan (`05-yangilanadigan-raqamlar.md`) |
 | 56 | «Toza Oshxona» e'loni va uch savol (pastda) | bir betli rezyume, uch javob |
 | 57 | kichik mijoz: oyiga 10 soat × 50 000 so'm (shartli). Oylik majburiy xarajat: ijtimoiy soliq 440 000 + dastur va internet 200 000, to'rt mijozga bo'linadi | 500 000 + 160 000 = 660 000; 1 foiz soliq bilan 660 000 ÷ 0,99 ≈ 667 000, yaxlitlab 670 000 so'm |
 | 58 | loyihaning yetti qismi va nazorat varag'i | 12 raqam yuqoridagi jadvalda |
@@ -785,10 +787,10 @@ Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim
 
 ### 3-modul. Zaxiralar va asosiy vositalar (16–24-mashg'ulotlar)
 
-- **Albatta kiradi:** QQSni ustiga qo'shish va ichidan ajratish (16); AVECO va FIFO (17); talabnoma va ombor kartochkasi (18); ustama (19); inventar chegarasi, 014-hisobvaraq (20); boshlang'ich qiymat tarkibi (21); amortizatsiya ishga tushirilgan sanadan boshlanishi, hisob siyosati varag'i (22); sotishdagi foyda yoki zarar (23); sanoq va solishtirish (24).
+- **Albatta kiradi:** QQSni ustiga qo'shish va ichidan ajratish (16); AVECO va FIFO (17); talabnoma va ombor kartochkasi (18); ustama (19); inventar chegarasi, 014-hisobvaraq (20); boshlang'ich qiymat tarkibi (21); amortizatsiya ishga tushirilgan sanadan boshlanishi, hisob siyosati varag'i (22); 2-sonli MHMS: bitta usul izchil qo'llanadi, qachon almashtirsa bo'ladi (22, 5 daqiqa); sotishdagi foyda yoki zarar (23); sanoq va solishtirish (24).
 - **Boshqa modulga qoldiriladi:** budjetga to'lanadigan QQS — 41-mashg'ulotga; xalat tannarxi — 35-mashg'ulotga; yetkazib beruvchining umumiy qarzi — 25-mashg'ulotga; soliq hisobidagi amortizatsiya normalari — 43-mashg'ulotga, faqat eslatma sifatida.
 - **Ko'p qiynaladigan joy:** QQSni material narxiga qo'shib yuborish va 12 foizni jami summadan olish. Yordam: «jami — 112 qism, narx — 100, soliq — 12» chizmasi. 23-darsda 9210 ikki tomonlama ishlashi qiyin: avval oddiy hisob (sotuv narxi − qoldiq qiymat), keyin provodka.
-- **Oraliq nazorat:** 24-mashg'ulot, 30 daqiqa: savollar 10, loyihaning 2-qismi 20 daqiqa. Shunda yangi mavzuga 25 daqiqa qoladi. Loyihada amortizatsiya tayyor yozilgan, shuning uchun kamida uch savol amortizatsiyadan bo'ladi (N7). Sanoq uchun o'quv ombori kerak: raqamlangan qutilarda ruchka, papka, qog'oz.
+- **Oraliq nazorat:** 24-mashg'ulot, 30 daqiqa: savollar 10, loyihaning 2-qismi 20 daqiqa. Shunda yangi mavzuga 25 daqiqa qoladi. Loyihada asosiy vosita yozuvlari tayyor, shuning uchun kamida uchta hisob-kitobli savol N7 dan bo'ladi: boshlang'ich qiymat, oylik amortizatsiya, qoldiq qiymat. Sanoq uchun o'quv ombori kerak: raqamlangan qutilarda ruchka, papka, qog'oz.
 
 ### 4-modul. Hisob-kitoblar va ish haqi (25–33-mashg'ulotlar)
 
@@ -799,7 +801,7 @@ Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim
 
 ### 5-modul. Daromad, xarajat va moliyaviy natija (34–39-mashg'ulotlar)
 
-- **Albatta kiradi:** daromad pul kelganda emas, mahsulot jo'natilganda tan olinishi (34); bevosita va umumiy ishlab chiqarish xarajatlari (35); yopish ketma-ketligi (36); balansning satr kodlari, 100- va 601-satrlar, ming so'mga yaxlitlash (37); yalpi foyda, soliqqacha foyda, sof foyda, 220-satr (38); 1-sonli MHMS: besh toifa va uch yig'indi (38); nazorat tengliklari (39).
+- **Albatta kiradi:** daromad pul kelganda emas, mahsulot jo'natilganda tan olinishi (34); bevosita va umumiy ishlab chiqarish xarajatlari (35); yopish ketma-ketligi (36); balansning satr kodlari, 100- va 601-satrlar, ming so'mga yaxlitlash (37); yalpi foyda, soliqqacha foyda, sof foyda, 220-satr (38); 1-sonli MHMS: balansning majburiy moddalari, qat'iy shakl yo'qligi (37, 5 daqiqa), besh toifa va uch yig'indi (38, 5 daqiqa); nazorat tengliklari (39).
 - **Boshqa modulga qoldiriladi:** foyda solig'ini hisoblash — 43-mashg'ulotga, bu yerda 1 755 000 (36) va 2 100 000 so'm (39) tayyor beriladi; yillik yopish (`dek-y7`, `dek-y8`) — 55-mashg'ulotga.
 - **Ko'p qiynaladigan joy:** foyda bilan pulni bir narsa deb o'ylash. Yordam: noyabrda sof foyda 9 945 000, bankdagi pul esa 41 400 000 dan 34 030 000 ga kamaydi — sababini birga topish. 36-darsda yopish tartibini doskada olti qadam qilib qoldiring.
 - **Oraliq nazorat:** 39-mashg'ulot, 50 daqiqa: test va loyihaning 4-qismi.
@@ -820,7 +822,7 @@ Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim
 
 ### 8-modul. Yillik hisobot, yakuniy loyiha va ishga joylashish (55–60-mashg'ulotlar)
 
-- **Albatta kiradi:** yillik yopish va hisobot muddati (55); bir betli rezyume, uch kasbiy savol (56); YaTT ochish qadamlari, xizmat narxi, shartnoma, vakolat chegarasi (57); yetti qismni yig'ish (58); test va variant (59); himoya (60).
-- **Boshqa modulga qoldiriladi:** bu oxirgi modul, yangi hisob mavzusi berilmaydi. Pul oqimlari hisoboti faqat nomi bilan aytiladi: 2026-yil uchun kichik korxona balans va moliyaviy natijalar hisobotini topshiradi (3567-son nizom, 10-band). 1-sonli MHMS bo'yicha to'liq to'plam kengroq (6-band), bu 55-darsda bir gap bilan aytiladi.
+- **Albatta kiradi:** yillik yopish va hisobot muddati (55); 2026-yil summalari 2027-yil hisobotining «o'tgan yil» ustunida (55, 5 daqiqa); bir betli rezyume, uch kasbiy savol (56); YaTT ochish qadamlari, xizmat narxi, shartnoma, vakolat chegarasi (57); yetti qismni yig'ish (58); test va variant (59); himoya (60).
+- **Boshqa modulga qoldiriladi:** bu oxirgi modul, yangi hisob mavzusi berilmaydi. Pul oqimlari hisoboti faqat nomi bilan aytiladi: kichik korxona balans va moliyaviy natijalar hisobotini topshiradi (O'RQ-404-son Qonun, 25-modda; 2026-yil uchun 3567-son nizom, 10-band ham). 1-sonli MHMS bo'yicha to'liq to'plam kengroq (6-band), bu 55-darsda bir gap bilan aytiladi.
 - **Ko'p qiynaladigan joy:** himoyada raqamlarni birma-bir o'qib berish. Yordam: uch gaplik qolip — «nima bo'ldi, nega bo'ldi, endi nima qilish kerak». 58-darsda yetishmagan qismi bor o'quvchiga nazorat raqamlari berilmaydi, avval o'sha qism tugatiladi.
 - **Oraliq nazorat:** o'rnida yakuniy imtihon: 59-mashg'ulotda 40 savolli test (o'tish chegarasi — 71 ball) va variant, 60-mashg'ulotda himoya (ikki stolda, 48 daqiqa).

@@ -3,7 +3,7 @@ dastur: A1-buxgalteriya
 tur: pasport
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

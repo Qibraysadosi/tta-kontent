@@ -1,7 +1,7 @@
 ---
 dastur: A1-buxgalteriya
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -9,7 +9,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 ## 1. Kasbning MMK-2025 dagi o'rni
 
-- **Asosiy kasb:** 33130002 «Buxgalter yordamchisi», malaka darajasi — 3 (manba: 3, 4). Bu ishga staj so'ralmaydi, umumiy o'rta ta'lim va qisqa kurs yetadi.
+- **Asosiy kasb:** 33130002 «Buxgalter yordamchisi», malaka darajasi — 3 (manba: 3, 4). Bu ishga staj so'ralmaydi, umumiy o'rta ta'lim va qisqa kurs yetadi, ishga kirishda tibbiy ko'rik ham so'raladi (loyiha bo'yicha, manba: 4).
 - **Keyingi bosqich:** 33130001 «Buxgalter (o'rta ma'lumotli)», 5-daraja; tarmoq ramkasida nomi «o'rta malakali» (manba: 3, 4). Loyiha o'rta maxsus professional ta'limni yoki umumiy o'rta ta'lim bilan buxgalteriya bo'yicha qisqa kursni so'raydi. Boshlang'ich yoki o'rta professional ta'limi bor odam norasmiy ta'lim yoki amaliy tajriba bilan keladi. Hammadan yordamchidan past bo'lmagan lavozimda kamida bir yil staj talab qilinadi (manba: 4, 25-bet).
 - **Yaqin kasblar:** 33130004 «Buxgalter-kassir» — 5-daraja; 42119007 «Tashkilotlar kassiri» — 4; 43111005 «Hisob yurituvchi» — 3; 24112002 «Buxgalter» — 6 (manba: 3).
 
@@ -180,8 +180,8 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 37 | Vazirlar Mahkamasining 2021-yil 5-apreldagi 183-son qarori | https://lex.uz/uz/docs/-5354947 | 2026-12-22 | kurs muddati va guruh hajmi |
 | 38 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | xona yorug'ligi 400 lyuks; pullik guruhda beriladigan guvohnoma («l») |
 | 39 | Prezidentning 2026-yil 26-maydagi PF-100-son farmoni | https://lex.uz/uz/docs/-8236831 | 2026-12-22 | umumiy rejim chegarasi (2-band), soddalashtirilgan QQS tartibi (5–7-bandlar): 40-mashg'ulot |
-| 40 | 1-sonli MHMS «Moliyaviy hisobotlarda axborotlarni taqdim etish va yoritib berish», ro'yxat raqami 3923; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8405084 | 2026-12-22 | moliyaviy hisobotning yangi qoidasi: 37–39-, 55-mashg'ulotlar |
-| 41 | 2-sonli MHMS «Moliyaviy hisobotlarni tayyorlash asoslari: hisob siyosati va hisob baholari», ro'yxat raqami 3810; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8130039 | 2026-12-22 | hisob siyosatining yangi qoidasi: 22-, 49-mashg'ulotlar |
+| 40 | 1-sonli MHMS «Moliyaviy hisobotlarda axborotlarni taqdim etish va yoritib berish», ro'yxat raqami 3923; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8405084 | 2026-12-22 | moliyaviy hisobotning yangi qoidasi, kichik MCHJga ham majburiy (kirish qismi): 37–39-, 55-mashg'ulotlar |
+| 41 | 2-sonli MHMS «Moliyaviy hisobotlarni tayyorlash asoslari: hisob siyosati va hisob baholari», ro'yxat raqami 3810; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8130039 | 2026-12-22 | hisob siyosatining yangi qoidasi, kichik MCHJga ham majburiy (kirish qismi): 22-, 49-mashg'ulotlar |
 | 42 | Moliyaviy hisobotni tuzish va taqdim etishning konseptual asoslari, ro'yxat raqami 3854; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8261487 | 2026-12-22 | yangi standartlarning umumiy tushunchalari, dars yozuvchi uchun |
 | 43 | Prezidentning 2025-yil 15-sentabrdagi PQ-282-son qarori, 2-ilova | https://lex.uz/uz/docs/-7728924 | 2026-12-22 | MHMSga 2027-yil 1-yanvardan bosqichma-bosqich o'tish |
 | 44 | Markaziy bankning naqd pul bo'yicha avvalgi yo'riqnomasi, ro'yxat raqami 3003; 2027-yil 18-fevralgacha amalda | https://lex.uz/uz/docs/-3716827 | 2026-12-22 | kassadagi pul chegarasini bank korxona bilan kelishib belgilaydi (17-, 21-bandlar): 12- va 13-mashg'ulotlar |
@@ -199,9 +199,9 @@ lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — h
 | Vazirlikning buxgalteriya bo'yicha namunaviy dasturi | veb-qidiruv, 527-son qaror matni | 2026-12-22 | dastur `TZ.md` va kasbiy standart loyihasi bo'yicha tuzildi; namunaviy dastur olingach solishtiriladi |
 | «Buxgalterlar» standartining tasdiqlangan matni | mmtri.uz, kasbiy standartlar reyestri | 2026-12-22 | yakuniy loyihadagi funksiyalar olindi, matritsada shunday belgilandi |
 | MMK-2025 dagi kasblar ro'yxatining rasmiy matni | lex.uz va mmtri.uz da yo'q, nrm.uz da pullik | 2026-12-22 | kod tarmoq ramkasi va standart loyihasidan olindi |
-| 2027-yil uchun yangi stavka, eng kam ish haqi va bazaviy hisoblash miqdori | Soliq kodeksining 2027-yil 1-yanvardagi tahriri, lex.uz | 2026-12-22 | asosiy stavkalar o'zgarmagan; `05-yangilanadigan-raqamlar.md` da alohida jadval |
+| 2027-yil uchun yangi stavka, eng kam ish haqi va bazaviy hisoblash miqdori | Soliq kodeksining 2027-yil 1-yanvardagi tahriri, lex.uz | 2026-12-22 | asosiy stavkalar hozircha o'zgarmagan, yillik soliq qonuni chiqqach qayta tekshiriladi; `05-yangilanadigan-raqamlar.md` da alohida jadval |
 | Sinfdagi 1C relizi | markazdan so'raladi | 2026-12-22 | 7-modul umumiy tamoyil bilan yoziladi, menyu nomi taxminiy deb belgilanadi |
 | Buxgalterlar daromadi bo'yicha rasmiy statistika | qidirilmadi | 2026-12-22 | raqam yozilmaydi |
-| 2026-yil hisoboti uchun MHMSga o'tish tartibi, yangi hisobot shakllari, kichik korxona hisoboti tarkibi | lex.uz, 1- va 2-sonli MHMS, 3567-son nizom matni; buxgalter.uz sharhi, 2026-yil 15-oktabr: alohida standart kutilmoqda (https://buxgalter.uz/publish/doc/text217811_nsbu_i_nsfo_kakie_standarty_budut_deystvovat_ichtoizmenitsya) | 2026-12-22 | 2026-yil hisoboti 3567-son shakllarda tuziladi; `05-yangilanadigan-raqamlar.md` da belgi qo'yilgan |
+| 2026-yil hisoboti uchun MHMSga o'tish tartibi, yangi hisobot shakllari, kichik korxona hisoboti tarkibi | lex.uz, 1- va 2-sonli MHMS, 3567-son nizom matni; buxgalter.uz sharhi, 2026-yil 15-oktabr: alohida standart kutilmoqda (https://buxgalter.uz/publish/doc/text217811_nsbu_i_nsfo_kakie_standarty_budut_deystvovat_ichtoizmenitsya) | 2026-12-22 | 2026-yil hisoboti 3567-son shakllarda tuziladi, hisobot tarkibi Qonunning 25-moddasidan olinadi (manba: 5); `05-yangilanadigan-raqamlar.md` da belgi qo'yilgan |
 | Soliq organi hisobotni shakllantirish tartibi (Vazirlar Mahkamasi qarori) | lex.uz, veb-qidiruv | 2026-12-22 | Soliq kodeksining 81-moddasidagi qoidaning o'zi o'rgatiladi |
 | Birinchi yarim oy bo'nagi va 50 foizlik chegara haqida rasmiy tushuntirish | lex.uz, Mehnat kodeksiga tushuntirishlar | 2026-12-22 | bo'nak ish haqining birinchi qismi deb olindi (`06-yozuvchi-yoriqnomasi.md`, 15-kelishuv) |

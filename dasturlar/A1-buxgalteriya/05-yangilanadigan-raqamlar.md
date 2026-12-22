@@ -1,7 +1,7 @@
 ---
 dastur: A1-buxgalteriya
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -92,23 +92,25 @@ Qisqartmalar: SK — Soliq kodeksi (https://lex.uz/uz/docs/-4674902, 2026-yil 14
 
 | Ko'rsatkich | 2026-yil oxirigacha | 2027-yil 1-yanvardan | Manba | Yangilanadigan fayllar |
 |---|---|---|---|---|
-| Moliyaviy hisobot va hisob siyosati standarti | 1-sonli BHMS (ro'yxat raqami 3544) | 1-sonli MHMS — hisobotni taqdim etish: besh toifa va uch oraliq yig'indi (49-, 68-bandlar); 2-sonli MHMS — hisob siyosati; konseptual asoslar | ro'yxat raqamlari 3923, 3810 va 3854: https://lex.uz/uz/docs/-8405084, https://lex.uz/uz/docs/-8130039, https://lex.uz/uz/docs/-8261487 | M22, M36–M39, M49, M55; `06-…` |
+| Moliyaviy hisobot va hisob siyosati standarti | 1-sonli BHMS (ro'yxat raqami 3544) | 1-sonli MHMS — balansda majburiy moddalar, qat'iy shakl yo'q (44-, 46-bandlar); natijalar hisobotida besh toifa va uch oraliq yig'indi (49-, 68-bandlar); yonida o'tgan yil raqami yangi toifalarda (24–26-bandlar). 2-sonli MHMS — hisob siyosati: bitta usul izchil qo'llanadi (14-, 15-bandlar). Konseptual asoslar | ro'yxat raqamlari 3923, 3810 va 3854: https://lex.uz/uz/docs/-8405084, https://lex.uz/uz/docs/-8130039, https://lex.uz/uz/docs/-8261487 | M22, M37–M39, M49, M55; `06-…` |
 | Kassadagi pul chegarasini kim belgilaydi | bank korxona bilan kelishib | 2027-yil 19-fevraldan — korxona rahbari | yuqoridagi jadval, 30-qator | M12, M13; `06-…` |
 | Birinchi marta umumiy rejimga (QQS va foyda solig'iga) o'tgan korxonaga chegirma: olti oy davomida hisob yuritish xarajati QQS yoki mol-mulk solig'idan ayriladi | oyiga MHEKMning 3,5 baravarigacha (4 760 000 so'm), faqat hisob yuritish xarajati | oyiga MHEKMning 7 baravarigacha (9 520 000 so'm), soliq maslahatchisi xizmati ham kiradi | SK, 483-modda, 2027-yil 1-yanvardagi tahrir; O'RQ-1205-son Qonun, 2026-yil 11-dekabr: https://lex.uz/uz/docs/-8663065 | M40 |
 | Kompyuterda ishlash sanitariya qoidasi | 0224-07-son qoida, 2007-yil: https://lex.uz/docs/1886332 | 2027-yil 15-martdan 0113-26-son qoida: ekran ko'zdan 600–700 mm (28-band), har ish joyiga kamida 6 m² (2-band), tanaffus haqida band yo'q | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: https://lex.uz/uz/docs/-8667602, matni: https://lex.uz/pdffile/-8667602 | M01, M04, `00-pasport.md`, `01-oquv-dasturi.md`, `04-manbalar.md` |
-| Asosiy vositalar standarti | 5-sonli BHMS | 2027-yilda ham 5-sonli BHMS; 2028-yil 1-yanvardan 22-sonli MHMS (ro'yxat raqami 3990) | 5-sonli BHMS sahifasidagi izoh: https://lex.uz/uz/docs/-7058293 | M21–M23 |
+| Asosiy vositalar va zaxiralar standarti | 5-sonli va 4-sonli BHMS | 2027-yilda ham shu ikkisi: to'g'ri chiziqli usul (5-sonli, 39-band), AVECO va FIFO (4-sonli, 62-band) qoladi. Asosiy vositalarga 2028-yil 1-yanvardan 22-sonli MHMS keladi (ro'yxat raqami 3990); 4-sonli BHMS sahifasida bekor qilish haqida izoh yo'q (2026-yil 22-dekabr holatiga) | 5-sonli BHMS sahifasidagi izoh: https://lex.uz/uz/docs/-7058293; 4-sonli BHMS: https://lex.uz/uz/docs/-4890446 | M17, M21–M23 |
 | O'zbek lotin alifbosi | 26 harf, 3 harf birikmasi: o', g', sh, ch | 2027-yil 22-apreldan 28 harf: Ö, Ğ, Ş, Ç | O'RQ-1184-son Qonun: https://lex.uz/uz/docs/-8548754 | M10, M11; hamma matn imlosi keyin skript bilan o'tkaziladi |
 
-**O'zgarmaydigan stavkalar.** Soliq kodeksining 2027-yil 1-yanvardagi tahriri hozirgisi bilan solishtirildi. QQS, foyda solig'i, aylanmadan olinadigan soliq, JShDS, ijtimoiy va mol-mulk solig'i stavkalari hamda hisobot muddatlari o'sha-o'sha qolgan.
+**Hozircha o'zgarmagan stavkalar (2026-yil 22-dekabr holatiga).** Soliq kodeksining 2027-yil 1-yanvardagi tahriri hozirgisi bilan solishtirildi. QQS, foyda solig'i, aylanmadan olinadigan soliq, JShDS, ijtimoiy va mol-mulk solig'i stavkalari hamda hisobot muddatlari o'sha-o'sha qolgan. Lekin yillik soliq qonuni odatda dekabr oxirida imzolanadi. 2026-yilgisi 2025-yil 25-dekabrda chiqqan (O'RQ-1108-son) va 17-qatordagi eng kam qiymatni ham o'zgartirgan (SK, 412-modda izohi).
 
-**Hali e'lon qilinmagan.** 2026-yil 22-dekabr holatiga 2027-yil uchun yangi MHEKM va BHM topilmadi. 2027-yil budjeti to'g'risidagi qonun ham lex.uz da ko'rinmadi: [TEKSHIRILSIN: 2027-yil yanvarda yangi MHEKM, BHM va budjet qonunidagi soliq o'zgarishlari].
+**Hali e'lon qilinmagan.** 2026-yil 22-dekabr holatiga 2027-yil uchun yangi MHEKM va BHM topilmadi. 2027-yil budjeti va soliqlari to'g'risidagi qonunlar ham lex.uz da ko'rinmadi: [TEKSHIRILSIN: 2027-yil yanvarda yangi MHEKM, BHM va yillik soliq qonunidagi o'zgarishlar, shu jumladan mol-mulk solig'i uchun 1 m² eng kam qiymati (17-qator)].
 
-3567-son nizomning hisobot shakllari 2026-yil 22-dekabr holatiga o'zgarmagan. MHMSni birinchi marta qo'llash tartibi ham hali chiqmagan: [TEKSHIRILSIN: 2027-yil yanvarda — 2026-yil hisoboti uchun o'tish tartibi, yangi shakllar va kichik korxona hisoboti tarkibi].
+**MHMS kimga majburiy.** Jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlaridan boshqa hamma yuridik shaxsga, kichik MCHJga ham (1- va 2-sonli MHMS, kirish qismi). YaTT yuridik shaxs emas, unga tegishli emas. Qonun kichik korxonadan yiliga bir marta faqat balans va moliyaviy natijalar hisobotini so'raydi (O'RQ-404-son, 25-modda: https://lex.uz/uz/docs/-2931253).
+
+3567-son nizomning hisobot shakllari 2026-yil 22-dekabr holatiga o'zgarmagan. MHMSni birinchi marta qo'llash tartibi ham hali chiqmagan, unda o'tgan yil raqamlariga boshqa qoida qo'yilishi mumkin (konseptual asoslar, 31-band): [TEKSHIRILSIN: 2027-yil yanvarda — 2026-yil hisoboti uchun o'tish tartibi, o'tgan yil raqamlari, yangi shakllar va kichik korxona hisoboti tarkibi].
 
 ## Qanday yangilanadi
 
 1. Har yil yanvar va iyulda jadvaldagi har manba qayta ochiladi.
 2. Raqam o'zgargan bo'lsa, avval shu jadval, keyin «Qayerda ishlatilgan» dagi fayllar tuzatiladi.
-3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi.
-4. Soliq stavkasi yoki MHEKM o'zgarsa, «Moviy ip» misolining noyabr va dekabr hisobi butunlay qayta hisoblanadi: bitta raqam jurnal, qaydnoma, balans va loyiha variantlarining hammasiga ta'sir qiladi.
+3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi («Moviy ip» va Umidaning 2026-yil raqamlaridan tashqari, 4-bandga qarang).
+4. 2027-yilda stavka, MHEKM yoki BHM o'zgarsa, «Moviy ip»ning 2026-yil noyabr va dekabr raqamlari ham, Umidaning noyabr daftari ham o'zgarmaydi (`06-yozuvchi-yoriqnomasi.md`, «Qaysi yilning qoidasi»). Qoida matni va bugungi kunga oid misollar yangilanadi: 20-mashg'ulotdagi inventar chegarasi, 40-mashg'ulotdagi rejim chegarasi, 46-mashg'ulotdagi bino va penya mashqlari, 57-mashg'ulotdagi xizmat narxi. Misol boshqa yilga ko'chirilsagina jurnal, qaydnoma, balans va loyiha variantlari butunlay qayta hisoblanadi.
 5. Hisobvaraqlar rejasiga o'zgartirish kiritilsa, `06-yozuvchi-yoriqnomasi.md` dagi ishchi reja birinchi bo'lib tekshiriladi.

@@ -1,7 +1,7 @@
 ---
 dastur: A1-buxgalteriya
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -24,7 +24,7 @@ A harfli vazifalar «Buxgalter yordamchisi» kasbiga (33130002, 3-daraja) tegish
 | A2.03.3 | Kontragentlar bilan o'zaro hisob-kitoblarni solishtirish dalolatnomalarini shakllantirish | 4 | 28 | N8 | tuzilgan solishtirma dalolatnoma |
 | A3.01.3 | Tovar-moddiy zaxiralar (TMZ) harakatini hisobga olish | 3 | 16, 17, 18, 19 | N6 | ombor kartochkasi, 3-oraliq nazorat |
 | A3.02.3 | Mahsulot ishlab chiqarish va bevosita xarajatlarni hisobdan chiqarish hisobini yuritish | 3, 5 | 18, 35 | N6, N10 | tannarx hisob-kitobi, loyihaning 4-qismi |
-| A3.03.3 | Asosiy vositalar (AV) harakati hisobini yuritish | 3 | 21, 22, 23 | N7 | hisob-kitob topshirig'i, 3-oraliq nazorat |
+| A3.03.3 | Asosiy vositalar (AV) harakati hisobini yuritish | 3 | 21, 22, 23 | N7 | darsdagi amaliy ish, 3-oraliq nazoratdagi hisob-kitobli savollar |
 | A4.01.3 | Aktivlarni inventarizatsiya qilishda ishtirok etish | 3 | 24 | N6, N7 | kuzatuv, inventarizatsiya ro'yxati va solishtirish qaydnomasi |
 | A4.02.3 | Majburiyatlarni inventarizatsiya qilishda ishtirok etish | 2, 4 | 15, 28 | N5, N8 | qoldiqlarni solishtirish amaliy ishi |
 | A5.01.3 | QQS bo'yicha EHAni texnik kuzatib borish | 4, 6 | 26, 41, 42 | N8, N12, N13 | to'ldirilgan hisobvaraq-faktura va hisobot shakli |
@@ -34,7 +34,7 @@ A harfli vazifalar «Buxgalter yordamchisi» kasbiga (33130002, 3-daraja) tegish
 | A5.05.3 | Soliq ma'muriyatchiligining axborot tizimi bilan ma'lumotlar almashinuvini amalga oshirish | 6 | 46, 47 | N13 | yuborish qadamlarini namunada bajarish |
 | A6.01.3 | Hujjatlarni tizimlashtirish va saqlash | 2, 8 | 11, 58 | N4 | tartiblangan loyiha papkasi |
 | A7.01.3 | Boshqaruv hisobotlari hamda ma'lumotnomalari uchun ma'lumotlarni texnik tayyorlash | 5, 8 | 38, 55 | N11 | rahbar uchun qisqa xulosa |
-| B1.01.5 | Buxgalteriya hisobi va hujjatlar aylanishi tizimini yuritish | 1, 2, 7 | 6, 11, 49 | N3, N4, N14 | ishchi hisobvaraqlar rejasi va hisob siyosati varag'i |
+| B1.01.5 | Buxgalteriya hisobi va hujjatlar aylanishi tizimini yuritish | 1, 2, 3, 7 | 6, 11, 22, 49 | N3, N4, N7, N14 | ishchi hisobvaraqlar rejasi va hisob siyosati varag'i |
 | B1.02.5 | Pul mablag'larini hisobga olish va kassa intizomini ta'minlash | 2 | 12, 13, 14, 15 | N5 | kassa daftari, 2-oraliq nazorat |
 | B1.03.5 | Kontragentlar bilan hisob-kitoblarni hisobga olish hamda debitor va kreditor qarzdorlikni nazorat qilish | 4 | 25, 27, 28, 33 | N8 | 4-oraliq nazorat, loyihaning 3-qismi |
 | B1.04.5 | Tovar-moddiy zaxiralarni hisobga olish, baholash va nazorat qilish | 3 | 16, 17, 18, 19, 20, 24 | N6 | 3-oraliq nazorat, loyihaning 2-qismi |
@@ -82,7 +82,7 @@ Standartdagi qisqartmalar: EHA — elektron hujjat aylanishi, JSHDS — jismoniy
 | B2.06.5 Soliq solish masalalari bo'yicha tushuntirishlar va ma'lumotnomalar tayyorlash | soliq maslahatiga yaqin ish, bitiruvchi vakolatidan tashqarida | malaka oshirish kursida, soliq maslahatchisi rahbarligida |
 | B3.02.5 Rejali hisob-kitoblar va budjet loyihalarini tayyorlash | hajm yetmaydi, avval haqiqiy hisobni yuritish kerak | keyingi bosqich kursida |
 | B3.03.5 Ichki boshqaruv hisobotini tayyorlash | faqat rahbar uchun qisqa xulosa o'rgatiladi (55-mashg'ulot) | ish joyida |
-| B3.04.5 Likvidlik ko'rsatkichlarini hisoblash va pul oqimlari to'g'risidagi hisobotni tuzish | kichik korxona pul oqimlari hisobotini topshirmaydi | keyingi bosqich kursida |
+| B3.04.5 Likvidlik ko'rsatkichlarini hisoblash va pul oqimlari to'g'risidagi hisobotni tuzish | kichik korxona pul oqimlari hisobotini topshirmaydi (O'RQ-404-son Qonun, 25-modda) | keyingi bosqich kursida |
 | B3.05.5 Rentabellik ko'rsatkichlarini hisoblash va samaradorlikni baholash uchun ma'lumotlarni tayyorlash | moliyaviy tahlil alohida ko'nikma | keyingi bosqich kursida |
 | B5.01.5 Statistik hisobotlarni shakllantirish | shakllar har yili va faoliyat turiga qarab o'zgaradi | ish joyida, statistika organi yo'riqnomasi bilan |
 | B5.02.5 Statistika hisobotlarini taqdim etish va statistika organlari bilan hamkorlik qilish | yuqoridagi sabab | ish joyida |

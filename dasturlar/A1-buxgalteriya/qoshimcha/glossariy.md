@@ -1,7 +1,7 @@
 ---
 dastur: A1-buxgalteriya
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -124,7 +124,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | JShShIR | jismoniy shaxsning shaxsiy identifikatsiya raqami | ruscha ПИНФЛ; darsda faqat nollar bilan yoziladi |
 | MCHJ | mas'uliyati cheklangan jamiyat | ruscha ООО; «Moviy ip» ham shu shakldagi korxona |
 | MHEKM | mehnatga haq to'lashning eng kam miqdori | 1 360 000 so'm (2026-yil 1-sentabrdan) |
-| MHMS | moliyaviy hisobotning milliy standarti | ruscha НСФО; 2027-yil 1-yanvardan BHMS o'rniga birin-ketin kiritiladi |
+| MHMS | moliyaviy hisobotning milliy standarti | ruscha НСФО; 2027-yil 1-yanvardan BHMS o'rniga birin-ketin kiritiladi, kichik MCHJga ham majburiy, YaTTga emas |
 | MMK | Mashg'ulotlar milliy klassifikatori | kasb kodi va malaka darajasi yozilgan ro'yxat |
 | MXIK | mahsulot va xizmatlar identifikatsiya kodi | ruscha ИКПУ; hisobvaraq-faktura va chekda yoziladi |
 | NKT | nazorat-kassa texnikasi | ruscha ККТ; xaridorga chek beradi |

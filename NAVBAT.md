@@ -10,7 +10,7 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 - [ ] T0-04 — umumiy/namuna-dars/M01-…/: A3 dan bitta to'liq mashg'ulot, ikki mustaqil tekshiruvchi bilan
 
 ## T1 — kenglik: hamma dasturlar uchun hujjatlar to'plami
-- [ ] T1-A1 — Buxgalteriya hisobi (0 dan): hujjatlar to'plami
+- [x] T1-A1 — Buxgalteriya hisobi (0 dan): hujjatlar to'plami
 - [x] T1-A2 — Mobilografiya va videomontaj: hujjatlar to'plami
 - [x] T1-A3 — Kompyuter savodxonligi: hujjatlar to'plami
 - [ ] T1-A4 — Marketing: SMM va target reklama: hujjatlar to'plami

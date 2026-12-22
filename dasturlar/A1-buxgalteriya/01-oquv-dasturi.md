@@ -3,7 +3,7 @@ dastur: A1-buxgalteriya
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -182,7 +182,7 @@ Oraliq nazorat: 15-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 1-qismi.
 
 **3.4. Inventar va xo'jalik jihozlari** (2 soat, 20-mashg'ulot). Inventar va asosiy vosita o'rtasidagi chegara: xizmat muddati va qiymat, korxona uni hisob siyosatida belgilaydi. Inventarni foydalanishga berish va balansdan tashqari hisob. Tinglovchi beshta buyumni guruhlaydi va provodka tuzadi.
 
-**3.5. Asosiy vositalar va amortizatsiya** (4 soat, 21–22-mashg'ulotlar). Boshlang'ich qiymat tarkibi, qabul qilish-topshirish dalolatnomasi, foydali xizmat muddati. To'g'ri chiziqli usul, boshqa usullar bilan qisqa tanishuv. Amortizatsiya obyekt ishga tushirilgan sanadan boshlanadi (5-sonli BHMS, 33-band). Tinglovchi mashina kirimini yozadi, amortizatsiyani hisoblaydi va tanlangan usullarni hisob siyosati varag'iga kiritadi.
+**3.5. Asosiy vositalar va amortizatsiya** (4 soat, 21–22-mashg'ulotlar). Boshlang'ich qiymat tarkibi, qabul qilish-topshirish dalolatnomasi, foydali xizmat muddati. To'g'ri chiziqli usul, boshqa usullar bilan qisqa tanishuv. Amortizatsiya obyekt ishga tushirilgan sanadan boshlanadi (5-sonli BHMS, 33-band). Hisob siyosatida usulni tanlash va izchil qo'llash: 2027-yil 1-yanvardan 2-sonli moliyaviy hisobotning milliy standarti (MHMS) bo'yicha. Tinglovchi mashina kirimini yozadi, amortizatsiyani hisoblaydi va tanlangan usullarni hisob siyosati varag'iga kiritadi.
 
 **3.6. Asosiy vositaning chiqib ketishi** (2 soat, 23-mashg'ulot). Sotish va hisobdan chiqarish tartibi, qoldiq qiymat, foyda yoki zarar. Tinglovchi eski mashina sotuvi bo'yicha natijani hisoblaydi va provodkalarini tuzadi.
 
@@ -216,7 +216,7 @@ Oraliq nazorat: 33-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 3-qismi.
 
 **5.3. Oyni yopish va moliyaviy natija** (2 soat, 36-mashg'ulot). Yopish tartibi: tannarx, soliqni hisobga olish, daromad va xarajat hisobvaraqlarini yakuniy natijaga o'tkazish. Tinglovchi oyning soliqqacha foydasini chiqaradi.
 
-**5.4. Buxgalteriya balansini tuzish** (2 soat, 37-mashg'ulot). Rasmiy shakl, satr kodlari, qaysi hisobvaraq qaysi satrga tushishi, ming so'mda yaxlitlash. 2027-yil 1-yanvardan amaldagi 1-sonli moliyaviy hisobotning milliy standarti (MHMS) bo'yicha balansning majburiy moddalari. Tinglovchi aylanma-saldo qaydnomasidan balansni to'ldiradi va ikki tomonni tekshiradi.
+**5.4. Buxgalteriya balansini tuzish** (2 soat, 37-mashg'ulot). Rasmiy shakl, satr kodlari, qaysi hisobvaraq qaysi satrga tushishi, ming so'mda yaxlitlash. 2027-yil 1-yanvardan amaldagi 1-sonli MHMS bo'yicha balansning majburiy moddalari. Tinglovchi aylanma-saldo qaydnomasidan balansni to'ldiradi va ikki tomonni tekshiradi.
 
 **5.5. Moliyaviy natijalar to'g'risidagi hisobot** (2 soat, 38-mashg'ulot). Yalpi foyda, asosiy faoliyat foydasi, soliqqacha foyda va sof foyda. 1-sonli MHMS bo'yicha daromad va xarajat toifalari, operatsion foyda. Tinglovchi hisobot shaklini to'ldiradi va foyda qayerdan chiqqanini izohlaydi.
 
@@ -282,7 +282,7 @@ Bu modulda oraliq nazorat o'rniga yakuniy imtihon o'tkaziladi: 59- va 60-mashg'u
 | N4 | boshlang'ich hujjatni majburiy rekvizitlari bilan to'ldiradi, tekshiradi va xatosini qoidaga ko'ra tuzatadi | to'ldirilgan hujjatni tekshirish | 2-oraliq nazorat, loyihaning 1-qismi |
 | N5 | kassa va bank operatsiyalarini rasmiylashtiradi, kassa daftari va bank ko'chirmasi qoldig'ini solishtiradi | kassa daftari va ko'chirmani solishtirish | 2-oraliq nazorat, loyihaning 1-qismi |
 | N6 | tovar-moddiy zaxiralar kirimi, sarfi va qoldig'ini AVECO va FIFO usullarida hisoblaydi | hisob-kitob topshirig'i, ombor kartochkasi | 3-oraliq nazorat, loyihaning 2-qismi |
-| N7 | asosiy vositaning boshlang'ich qiymati, oylik amortizatsiyasi va qoldiq qiymatini hisoblaydi | hisob-kitob topshirig'i | 3-oraliq nazorat, loyihaning 2-qismi |
+| N7 | asosiy vositaning boshlang'ich qiymati, oylik amortizatsiyasi va qoldiq qiymatini hisoblaydi | hisob-kitobli savollar, tayyor yozuvlarni tekshirish | 3-oraliq nazorat, loyihaning 2-qismi |
 | N8 | xaridor va yetkazib beruvchilar bilan hisob-kitobni yuritadi, elektron hisobvaraq-faktura to'ldiradi, solishtirma dalolatnoma tuzadi | to'ldirilgan hisobvaraq-faktura va dalolatnoma | 4-oraliq nazorat, loyihaning 3-qismi |
 | N9 | ish haqini, undan ushlanmalarni va ijtimoiy soliqni hisoblaydi, hisob-kitob qaydnomasini to'ldiradi | hisob-kitob qaydnomasini tekshirish | 4-oraliq nazorat, loyihaning 3-qismi |
 | N10 | daromad va xarajatlarni guruhlaydi, mahsulot tannarxini hisoblaydi, oyni yopib moliyaviy natijani aniqlaydi | oyni yopish topshirig'i, og'zaki izoh | 5-oraliq nazorat, yakuniy amaliy imtihon |
