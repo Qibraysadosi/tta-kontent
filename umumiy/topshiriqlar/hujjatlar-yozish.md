@@ -66,5 +66,5 @@ A5, A6, A9 to'liq, A7 va A8 kimyoviy vositalar va sanitariya qismida: `umumiy/is
 - `python3 tools/tekshir.py dasturlar/<papka>` — XATO qolmasin.
 - `python3 tools/boshqaruv.py topshiriq <KOD> 1` va yana ikki xil raqam bilan ishga tushirib ko'ring: dars yozuvchi shu ma'lumot bilan savol bermasdan ishlay oladimi?
 - O'zingizni rahbar o'rniga qo'yib `01-oquv-dasturi.md` ni o'qing: imzolasa bo'ladimi?
-- Veb-chaqiruvlar (WebSearch + WebFetch) 20 tadan oshmasin; `tools/lexmatn.py` hisobga kirmaydi.
+- Veb-chaqiruvlar (WebSearch va brauzer) 20 tadan oshmasin; `tools/lexmatn.py` hisobga kirmaydi.
 - Boshqaruvchiga 150 so'zgacha javob: fayllar, `tekshir.py` natijasi, modullar ro'yxati (soatlari bilan bir qatorda), egasiga savollar (bo'lsa), `[TEKSHIRILSIN]` lar soni.
