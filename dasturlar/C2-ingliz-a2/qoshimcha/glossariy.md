@@ -26,7 +26,7 @@ O'zbekcha atama hamma darsda shu jadvaldagidek yoziladi. Grammatika nomi inglizc
 | comparative | qiyosiy daraja | ikki narsani solishtiradi: cheaper than, more modern than | — | 22 |
 | countable noun | sanaladigan ot | bitta, ikkita deb sanasa bo'ladigan narsa: an onion, two onions | — | 29 |
 | cue card | kalit so'zli kartochka | chiqishda qarab olinadigan, bir necha so'z yozilgan kartochka | shpargalka | 117 |
-| customer | xaridor | do'kon yoki kafeda sotib oladigan odam | klient | 36 |
+| customer | xaridor (do'konda), mijoz (kafe va buyurtmada) | do'kon yoki kafeda sotib oladigan odam; inglizchada client bilan almashtirilmaydi | klient | 36 |
 | CV | rezyume | o'qish, tajriba va ko'nikma yozilgan bir betlik hujjat | tarjimayi hol | 108 |
 | designer | dizayner | sahifa, rasm yoki buyumning ko'rinishini ishlab chiqadigan mutaxassis | — | 1 |
 | draft | qoralama | birinchi, hali tuzatiladigan matn | chernovik | 12 |
@@ -37,7 +37,7 @@ O'zbekcha atama hamma darsda shu jadvaldagidek yoziladi. Grammatika nomi inglizc
 | full stop | nuqta | gap oxiridagi belgi, Britaniya inglizchasida shunday ataladi | — | 12 |
 | gerund | harakat nomi | -ing bilan yasalgan, ot kabi ishlatiladigan shakl: Swimming is … | — | 76 |
 | going to | niyat shakli | oldindan o'ylab qo'yilgan ishni aytadi: I'm going to learn … | — | 89 |
-| ground floor | birinchi qavat | ko'cha bilan bir tekisdagi qavat, Britaniyada first floor — ikkinchi qavat | nolinchi qavat | 16 |
+| ground floor | birinchi qavat | ko'cha bilan bir tekisdagi qavat, Britaniyada first floor — ikkinchi qavat | nolinchi qavat | 15 |
 | have to | shartlik shakli | qoida yoki sharoit talab qilgan ish: You have to pay | — | 39 |
 | headline | sarlavha | maqola yoki profilning birinchi, eng ko'zga tashlanadigan qatori | zagolovok | 70 |
 | imperative | buyruq gap | yo'l-yo'riq beradigan gap: Turn left. Don't cross here | — | 20 |

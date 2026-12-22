@@ -72,15 +72,19 @@ Butunlay nazariy mashg'ulot yo'q: 72 mashg'ulot aralash, 48 tasi amaliy. Grammat
 |---|---|---|---|
 | Joriy | har mashg'ulotda | mashq va suhbat — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
 | Bo'lim testlari va 24-hafta nazorati | 14-, 28-, 42-, 56-, 72-, 88-, 104-mashg'ulotlar | besh qism: tinglash, o'qish, grammatika va leksika, yozish, gapirish; 80 daqiqa | 30 % (o'rtachasi) |
-| Portfolio | 12-, 24-, 36-, 48-, 60-, 84-, 96-, 108-mashg'ulotlar | sakkizta ish, har biri 20 ball; o'rtachasi 5 ga ko'paytiriladi | 20 % |
+| Portfolio | 12-, 24-, 36-, 48-, 60-, 84-, 96-, 108-mashg'ulotlar | sakkizta ish, har biri 20 ball, topshirilmagan ish — 0 ball; o'rtachasi 5 ga ko'paytiriladi | 20 % |
 | Yakuniy imtihon | 118-mashg'ulot — yozma qism; 119, 120 — himoya va gapirish | yozma ish, shaxsiy sahifa himoyasi, juftlik suhbati | 50 % |
 
-Har nazorat 100 ballik: besh qism, 20 balldan. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan tinglovchiga 24-hafta nazorati kamida 71 ball bo'lsa beriladi. Bu markazning ichki qoidasi. Yakuniy imtihonga soatlarning kamida yarmida qatnashgan tinglovchi qo'yiladi; davolanish yoki boshqa uzrli sabab bilan ko'proq qoldirganga alohida reja tuziladi (markaz qoidasi).
+Har nazorat 100 ballik: besh qism, 20 balldan.
+
+**Yakuniy imtihon bali:** tinglash 20 (yozma qismdagi savollar 15, tinglovchi varag'i 5), o'qish 20, grammatika va leksika 20, yozish 20 (118-mashg'ulotdagi matn va loyihaga qo'shilgan xatning o'rtachasi), gapirish 20 (chiqish va juftlik suhbati bitta mezon bilan).
+
+Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan tinglovchiga 24-hafta nazorati kamida 71 ball bo'lsa beriladi. Bu markazning ichki qoidasi. Yakuniy imtihonga soatlarning kamida yarmida qatnashgan tinglovchi qo'yiladi; davolanish yoki boshqa uzrli sabab bilan ko'proq qoldirganga alohida reja tuziladi (markaz qoidasi).
 
 ## Xona, jihoz va sarf materiallari
 
 - **Xona:** 12 o'rin, zinasiz kirish yoki lift, stollar orasida keng o'tish joyi; kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinadi va kamida bir oy saqlanadi (manba: 10, 9-band, «z», «i», «i1»).
-- **Jihoz:** Windows 11 o'rnatilgan mikrofonli noutbuk — 4 dona, kartochka tagligi — 12, balandligi sozlanadigan stol — 2, lug'at — 4.
+- **Jihoz:** Windows 11 o'rnatilgan mikrofonli noutbuk — 4 dona, kartochka tagligi — 12, balandligi sozlanadigan stol — 2, lug'at — 4, A3 shahar xaritasi — 6.
 - **Dasturlar:** brauzer va istalgan matn muharriri; bepul muqobili — LibreOffice Writer.
 - **Sarf materiallari:** bir tinglovchiga taxminan 300 varaq A4 qog'oz, bitta papka va bitta daftar.
 
@@ -96,6 +100,7 @@ Har nazorat 100 ballik: besh qism, 20 balldan. Yakuniy hujjat yakuniy ball kamid
 
 ## O'qituvchiga talablar
 
+- Pedagogik oliy ma'lumot, u bo'lmasa — qayta tayyorlash kursidan o'tganlik (manba: 17, 3-modda).
 - B2 yoki undan yuqori darajadagi amaldagi milliy yoki tan olingan xalqaro sertifikat; har uch yilda malaka oshirish (manba: 10, 9-band, «m», «n»).
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50, o'rta maxsus yoki kasbiy — 40, o'rta — 10 foiz (manba: 10, 9-band, «yo»).
 - Kattalarga til o'rgatish tajribasi, har o'quvchining ish usuliga moslasha olish (markaz talabi).
