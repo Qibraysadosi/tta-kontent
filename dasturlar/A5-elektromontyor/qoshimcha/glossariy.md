@@ -13,13 +13,16 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
+| ajratuvchi transformator | разделительный трансформатор | 12 V tomonini 220 V tarmog'idan ajratib turadigan transformator | — | 9 |
 | asosiy himoya vositasi | основное защитное средство | kuchlanishga o'zi chidaydigan vosita: dielektrik qo'lqop, ko'rsatkich, izolyatsiyalangan asbob | — | 4 |
 | avtomat o'chirgich | автоматический выключатель | ortiqcha yuklama yoki qisqa tutashuvda zanjirni o'zi uzadigan apparat | probka, viklyuchatel | 5 |
 | aylanish chastotasi | частота вращения | dvigatel vali bir daqiqada necha marta aylanishi | — | 45 |
 | bilim sinovi | проверка знаний | elektr xodimi har yili o'z korxonasida topshiradigan xavfsizlik imtihoni | attestatsiya | 8 |
 | bir chiziqli sxema | однолинейная схема | liniyadagi hamma tola bitta chiziq bilan ko'rsatilgan sxema | — | 22 |
 | birinchi yordam | первая помощь | shifokor kelguncha qilinadigan oddiy va xavfsiz harakatlar | — | 7 |
-| dielektrik gilamcha | диэлектрический коврик | oyoq ostiga qo'yiladigan, tok o'tkazmaydigan rezina to'shama | — | 4 |
+| boshqaruv shchiti | щит управления | ustaxonadagi doimiy, yopiq shchit; undan kuchlanishni faqat o'qituvchi beradi va oladi | — | 1 |
+| defibrillyator (AED) | автоматический наружный дефибриллятор | yurak ritmini o'zi tekshirib, nima qilishni ovoz bilan aytadigan asbob | — | 7 |
+| dielektrik gilamcha | диэлектрический коврик | oyoq ostiga qo'yiladigan, tok o'tkazmaydigan rezina to'shama; kamida 6 oyda bir ko'zdan kechiriladi | — | 4 |
 | dielektrik qo'lqop | диэлектрические перчатки | tok o'tkazmaydigan, har 6 oyda sinovdan o'tadigan qo'lqop | rezina qo'lqop | 4 |
 | DIN-reyka | DIN-рейка | shchit ichida avtomatlar ilinadigan metall tayanch | relsa | 35 |
 | elektr zanjiri | электрическая цепь | manba, sim va asbobdan iborat, tok aylanadigan yopiq yo'l | — | 9 |
@@ -29,18 +32,20 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | faza (L) | фаза | yerga nisbatan kuchlanishi bor o'tkazgich | «plyus» | 5 |
 | gilza | гильза | ikki yoki uch tolani siqib ulaydigan metall naycha | — | 19 |
 | guruhli liniya | групповая линия | xonadon shchitidan rozetka yoki yoritgichlarga boradigan liniya | — | 16 |
-| guvohnoma | удостоверение | xodimning malaka guruhi va bilim sinovi sanasi yozilgan hujjat | — | 8 |
+| guvohnoma | удостоверение | xodimning II–V malaka guruhi va bilim sinovi sanasi yozilgan hujjat | — | 8 |
 | himoya kontakti | заземляющий контакт | rozetkada himoya simi ulanadigan kontakt | — | 28 |
 | himoya simi (PE) | защитный проводник | asbob korpusini himoya shinasiga ulaydigan sariq-yashil tola | «yer», zazemleniye | 5 |
 | himoya vositalari | средства защиты | odamni tokdan, uchqundan va jarohatdan saqlaydigan buyumlar | SIZ | 4 |
+| himoya vositalari jurnali | журнал учёта средств защиты | vositaning raqami, sinov va ko'rik sanalari yoziladigan daftar | — | 4 |
 | himoya o'chirish qurilmasi (HO'Q) | устройство защитного отключения (УЗО) | tok yerga yoki odam orqali oqsa, zanjirni tez uzadigan apparat | UZO, sezgir avtomat | 35 |
 | hisobiy tok | расчётный ток | liniyadagi asboblar quvvatidan hisoblab topilgan tok | — | 16 |
 | hisoblagich | счётчик | sarflangan energiyani o'lchaydigan, plombalangan asbob | schyotchik | 13 |
 | issiqlik relesi | тепловое реле | dvigatelni ortiqcha yuklamadan himoya qiladigan apparat | — | 47 |
 | izolyatsiya | изоляция | tokni o'tkazmaydigan qoplama | — | 4 |
 | izolyatsiya qarshiligi | сопротивление изоляции | izolyatsiya sog'lom ekanini ko'rsatadigan kattalik, megaommetr bilan o'lchanadi | — | 15 |
-| izolyatsiyalangan asbob | изолированный инструмент | dastagi tok o'tkazmaydigan qoplamali, sinov tamg'asi bor asbob | — | 4 |
+| izolyatsiyalangan asbob | изолированный инструмент | dastagi tok o'tkazmaydigan qoplamali asbob, sinov sanasi jurnalda | — | 4 |
 | ish bajaruvchi | производитель работ | brigadani joyida boshqaradigan va xavfsizligiga javob beradigan xodim | — | 5 |
+| ishga ijozat berish | допуск к работе | ish joyi tayyorligini tekshirib, brigadaga ish boshlashga ruxsat berish | — | 5 |
 | kabel | кабель | umumiy himoya qobig'idagi bir yoki bir necha tola | — | 14 |
 | kabel-kanal | кабель-канал | kabel yotqiziladigan qopqoqli plastik quti | korob | 25 |
 | kasbiy standart | профессиональный стандарт | kasb egasi nima qila olishi kerakligi yozilgan rasmiy hujjat | — | 56 |
@@ -53,7 +58,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | magnit ishga tushirgich | магнитный пускатель | dvigatelni tugma orqali ulaydigan va uzadigan apparat | puskatel | 47 |
 | mahkamlash oralig'i | шаг крепления | kabelning ikki mahkamlagichi orasidagi masofa | — | 25 |
 | malaka darajasi | уровень квалификации | kasbdagi bilim va mustaqillik pog'onasi, baholash markazi tasdiqlaydi | — | 56 |
-| malaka guruhi | группа по электробезопасности | elektr xavfsizligi bo'yicha I–V guruh, korxona komissiyasi beradi | dopusk, razryad | 8 |
+| malaka guruhi | группа по электробезопасности | elektr xavfsizligi bo'yicha I–V guruh; II–V ni korxona komissiyasi beradi, I ga guvohnoma kerak emas | dopusk, razryad | 8 |
 | malaka razryadi | квалификационный разряд | ishchi kasbdagi mahorat belgisi, imtihondan keyin beriladi | guruh | 56 |
 | manba | источник питания | zanjirga energiya beradigan qurilma | — | 9 |
 | markirovka | маркировка | kabel yoki apparat ustidagi yozuv | — | 17 |
@@ -75,6 +80,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | qavat shchiti | этажный щит | hisoblagich va xonadon kirishi turadigan umumiy shchit | — | 22 |
 | qisqa tutashuv | короткое замыкание | faza boshqa tola bilan asbobsiz, to'g'ridan-to'g'ri tutashib qolishi | zamikaniye | 15 |
 | qisqich | зажим | tolalarni ishonchli ulaydigan moslama | klemnik | 19 |
+| qoldiq zaryad | остаточный заряд | manba uzilgandan keyin kabelda qoladigan zaryad, o'lchovdan so'ng olinadi | — | 15 |
 | quvvat | мощность | asbob energiyani qanchalik tez sarflashi, vattda | — | 13 |
 | ruxsat etilgan davomiy tok | допустимый длительный ток | kabel qizib ketmasdan uzoq vaqt ko'taradigan eng katta tok | — | 24 |
 | sim | провод | qalin umumiy qobig'i yo'q, bir yoki bir necha tola | — | 17 |
@@ -90,9 +96,11 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | uchburchak ulanish | соединение треугольником | dvigatel chulg'amlari uchma-uch yopiq halqa qilib ulanishi | — | 46 |
 | yerga ulagich (ko'chma) | переносное заземление | yanglish kuchlanish berilganda himoya qiladigan vaqtinchalik ulagich; guruhli xodim o'rnatadi | — | 5 |
 | yerga ulash | заземление | qurilma korpusini yer bilan ataylab ulash | zazemleniye | 38 |
+| yonbosh holat | устойчивое боковое положение | hushsiz, lekin normal nafas olayotgan odam yotqiziladigan holat | — | 7 |
 | yoritgich | светильник | lampa, patron va korpusdan iborat yoritish buyumi | lyustra (umumiy ma'noda) | 30 |
 | yuklama | нагрузка | liniyaga ulangan asboblar quvvati yoki toki | — | 16 |
 | yulduz ulanish | соединение звездой | dvigatel chulg'amlarining bir uchi bitta nuqtada birlashtirilishi | — | 46 |
+| yurak-o'pka jonlantirish | сердечно-лёгочная реанимация | nafasi yo'q yoki normal bo'lmagan odamga 30 bosish va 2 nafasni navbat bilan berish | yurak massaji | 7 |
 | yo'l-yo'riq | инструктаж | xavfsiz ish qoidalarini tushuntirish va imzo bilan tasdiqlash | instruktaj | 1 |
 | o'rnatish qutisi | монтажная коробка | rozetka yoki o'chirgich mahkamlanadigan devor qutisi | podrozetnik | 28 |
 | o'tish o'chirgichi | проходной выключатель | bitta yoritgichni ikki joydan boshqarishga xizmat qiladigan o'chirgich | — | 32 |
@@ -124,6 +132,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | In | nominal tok | avtomat ustidagi raqam: 16 A, 25 A |
 | CAT III | o'lchov toifasi | multimetr qaysi tarmoqda xavfsizligini bildiradi |
 | LED | yorug'lik diodi | tejamkor yoritgich turi |
+| AED | avtomatik defibrillyator | yurak ritmini o'zi tekshiradigan asbob, 7-darsda rasmda ko'rsatiladi |
 | TEQQ | Iste'molchilar elektr qurilmalarini texnik ekspluatatsiya qilish qoidalari | 712-son qaror, 1-ilova |
 | XTQ | Iste'molchilar elektr qurilmalarini ekspluatatsiya qilishda xavfsizlik texnikasi qoidalari | 712-son qaror, 2-ilova |
 | EQTQ | Elektr qurilmalarining tuzilishi qoidalari | ruscha ПУЭ |

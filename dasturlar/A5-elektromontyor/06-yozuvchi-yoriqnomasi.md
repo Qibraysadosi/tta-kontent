@@ -9,6 +9,8 @@ mutaxassis_tekshiruvi: shart
 
 Darsni shu fayldagi ism, raqam, belgi va chegaralar bilan yozing. Bu yerda yo'q me'yoriy raqam darsga kirmaydi: kerak bo'lsa, o'rniga `[TEKSHIRILSIN: nima]` qo'ying va xulosangizda ayting. (manba: 5) kabi raqamlar — `04-manbalar.md` jadvalining qatori.
 
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshi, «Xavfsizlik chegaralari», «Vakolat chegarasi» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
+
 ## Doimiy o'quv misoli
 
 «Namuna elektr xizmati» (o'quv misoli) — kichik brigada, xonadonlarda eski simni yangilaydi va shchit yig'adi. Brigada Malika opaning ikki xonali xonadoniga yangi shchit va uchta liniya qiladi: yoritish, rozetka, oshxona. O'quvchilar shu ishni o'quv stendida, kichraytirilgan holda takrorlaydi. Yakuniy loyiha ham shu.
@@ -29,7 +31,18 @@ Darsni shu fayldagi ism, raqam, belgi va chegaralar bilan yozing. Bu yerda yo'q 
 | Karim aka, 52 yosh | brigada boshlig'i, ish bajaruvchi; IV guruh, guvohnomasi amalda | shoshmaydi, har ishni o'chirish va tekshirishdan boshlaydi | 1-, 3-, 5-, 6-, 7-modullar |
 | Malika opa, 45 yosh | xonadon egasi, buyurtmachi | ko'p savol beradi, narx va muddat aniq bo'lishini xohlaydi | 2-, 4-, 6-, 7-modullar |
 
-Misolda kuchlanishni doim Karim aka oladi va tekshiradi. Nilufar bilan Jasur faqat kuchlanishsiz joyda, uning nazoratida yordam beradi. O'qituvchi va elektr xo'jaligiga javobgar shaxs ismsiz, vazifasi bilan yoziladi.
+Brigadada besh kishi bor: Karim aka, III guruhli ikki katta montajchi, Nilufar va Jasur. Nilufar bilan Jasurning har biri bitta katta montajchiga biriktirilgan va faqat kuchlanishsiz joyda yordam beradi. Tarkib qoidadan olingan: I guruhli har bir xodimga III guruhli bitta brigada a'zosi kerak, I guruhlilar ikki kishidan oshmaydi (5: XTQ 79-band). Naryadni korxonaning elektr xo'jaligiga javobgar shaxs beradi. U, katta montajchilar va o'qituvchi ismsiz, vazifasi bilan yoziladi.
+
+### Kirish kabeli: kim nima qiladi
+
+Tartib hamma darsda bir xil, uni mutaxassis tasdiqlaydi:
+
+1. Kirish kabelidan kuchlanishni qavat shchitida uyni boshqaradigan tashkilotning elektrigi oladi: o'chiradi, qulflaydi, plakat osadi (18: 319-son, 116-band).
+2. Karim aka kuchlanish yo'qligini kirish kabelining o'zida, ko'rsatkich bilan tekshiradi. Shundan keyingina eski shchitga tegiladi.
+3. Brigada yangi 8 m kabelni yotqizadi va xonadon shchitiga ulaydi. Qavat shchitidagi uchini o'sha tashkilot elektrigi ulaydi.
+4. Hisoblagich va plombaga faqat elektr ta'minoti korxonasi tegadi (18: 65-, 71-bandlar).
+
+5-, 6- va 41-darslarda majburiy gap: **ish joyida QF1 o'chiq bo'lsa ham, uning kirish qisqichi va kirish kabeli kuchlanish ostida.** O'quv stendida esa kirish kabeli uzilgan turadi.
 
 ### Xonadon nuqtalari
 
@@ -190,11 +203,11 @@ Smeta: 3 786 000 + 2 455 000 = 6 241 000 so'm. Kutilmagan xarajatga materialning
 
 | Dars | Holat |
 |---|---|
-| 5–6 | Karim aka kirishni o'chiradi, qulflaydi, tekshiradi. Jasur qulfni unutadi, Karim aka ishni to'xtatadi |
-| 8 | Nilufar va Jasurda guruh yo'q: I guruhga tenglashtirilgan, faqat nazorat ostida yordam beradi |
+| 5–6 | kirish kabeli qavat shchitida o'chirilgan va qulflangan, Karim aka uni kabelning o'zida tekshiradi. Jasur avtomat qulfini osishni unutadi, Karim aka ishni to'xtatadi |
+| 8 | Nilufar va Jasurda guvohnoma yo'q: I guruhga tenglashtirilgan, har biri o'z katta montajchisi nazoratida yordam beradi |
 | 13, 16 | energiya sarfi va H1 tayyor |
 | 22, 24, 26 | H2, H3 (kesim ustunlari) va H4 tayyor |
-| 27 | dastlabki rejadagi ikki xato topiladi: hammom ichidagi o'chirgich, yuvgich ustidagi rozetka |
+| 27 | dastlabki rejadagi ikki xato topiladi: hammom ichidagi o'chirgich (31-qator), yuvgich ustidagi rozetka (45-qator) |
 | 35–37 | H3 tugaydi (avtomat, HO'Q), H5 chiziladi |
 | 43–44 | H6 «Liniyalar jadvali» va H7 «Tekshiruv bayonnomasi» shakli |
 | 48 | topshirilgandan ikki oy keyin: «Mehmonxonadagi ikki chiroqdan bittasi yonmayapti» — S2 da ikkinchi klavish simi bo'shagan |
@@ -206,24 +219,27 @@ Smeta: 3 786 000 + 2 455 000 = 6 241 000 so'm. Kutilmagan xarajatga materialning
 
 | Nima | Aniq nomi, versiyasi | Bepul muqobili | Mashg'ulotlar |
 |---|---|---|---|
-| O'quv stendi «2 xonali xonadon» | yuqoridagi o'lchamlarda, 5 dona; kirish kabeli uzilgan turadi | — | 5, 6, 25, 26, 39–44, 50, 53–55, 60 |
+| O'quv stendi «2 xonali xonadon» | yuqoridagi o'lchamlarda, 5 dona; kirish kabeli uzilgan, patronlari bo'sh turadi | — | 5, 6, 8, 25, 26, 39–44, 50, 53–55, 60 |
+| Boshqaruv shchiti | xonaning doimiy, yopiq shchiti: qulflanadigan kirish avtomati, 30 mA li HO'Q, favqulodda o'chirish tugmasi; faqat o'qituvchi ishlatadi | — | 1, 5, 37, 55 |
 | Mashq taxtasi | 60 × 80 sm, 8 dona; 220 V ga hech qachon ulanmaydi | karton maket | 9, 12, 19, 20, 28–34, 49, 51 |
-| Ochiq o'quv shchiti | o'qituvchiniki, H5 bo'yicha yig'ilgan | rangli eskiz | 35–38, 43 |
-| O'quv manbai | 12 V o'zgarmas tok, 2 A, qisqa tutashuvdan himoyali; qiymatini mutaxassis tasdiqlaydi | — | 6, 9, 11, 12, 30–32, 34 |
-| Lampa | 12 V, 5 Vt cho'g'lanma — 9- va 12-darslar; 12 V LED, sariq «12 V» yorlig'i bilan — 30–32- va 34-darslar | — | 9, 12, 30–32, 34 |
-| Rezistorlar | 100 Ohm (5 Vt), 220 Ohm (2 Vt), 470 Ohm (1 Vt) | — | 11, 12 |
-| Multimetr | raqamli, CAT III 600 V, butunlik signali bilan | — | 11, 12, 15, 19, 28, 29, 34, 39, 44, 46, 47, 49–51, 53, 55 |
-| Kuchlanish ko'rsatkichi | zavodda yasalgan, ikki qutbli, 12 V dan ko'rsatadi | — | 4, 6, 8, 41, 44, 53, 60 |
-| Megaommetr | sinov kuchlanishi 1000 V; faqat o'qituvchi ishlatadi | o'lchov natijasi yozilgan jadval | 15, 44 |
-| Qo'l asboblari | izolyatsiyalangan tekis va xochsimon otvyortka, ombur, kesgich, tola tozalagich, kabel pichog'i, gilza omburi | — | 18–20, 25–34, 39–44, 49–55, 60 |
-| Trassa asboblari | ruletka, shovun, shayton, akkumulyatorli burg'i-shurupovyort | ip va yuk | 25, 26, 33, 40, 53, 54 |
-| Himoya vositalari | ko'zoynak, dielektrik qo'lqop, gilamcha, qulf moslamasi, plakatlar | — | 4–6, 8, 18–20, 25, 26, 40–44, 53–55, 60 |
-| Dvigatel | uch fazali asinxron, 0,55 kVt, olti uchi chiqarilgan, 3 dona; tarmoqqa ulanmaydi | klemma qutisi maketi | 45, 46 |
-| Magnit ishga tushirgich to'plami | issiqlik relesi, «Ishga tushirish» va «To'xtatish» tugmalari, 5 to'plam | sxema va kartochkalar | 47 |
+| Ochiq o'quv shchiti | o'qituvchiniki, H5 bo'yicha yig'ilgan; unga kuchlanish hech qachon berilmaydi | rangli eskiz | 35–38, 43 |
+| O'quv manbai | 12 V o'zgarmas tok, 2 A; zavodda yasalgan, yopiq korpusli, ajratuvchi transformatorli, qisqa tutashuvdan himoyali. Tarmoqqa faqat o'qituvchi ulaydi, o'quvchi faqat 12 V tomoni bilan ishlaydi. Turi va qiymatini mutaxassis tasdiqlaydi | — | 5, 6, 8, 9, 11, 12, 16, 25, 26, 30–32, 34, 39–44, 50, 53–55, 60 |
+| Lampa | 12 V, 5 Vt cho'g'lanma — 9- va 12-darslar; 12 V LED, sariq «12 V» yorlig'i bilan — 30–32- va 34-darslar, faqat mashq taxtasida; 220 V LED, «220 V» yorlig'i bilan, 3 dona — o'qituvchida, faqat 55-darsdagi namoyishga | — | 9, 12, 30–32, 34, 55 |
+| Rezistorlar | 100 Ohm (5 Vt), 220 Ohm (2 Vt), 470 Ohm (1 Vt) | — | 11, 12, 16 |
+| Multimetr | raqamli, CAT III 600 V, butunlik signali bilan | — | 11, 12, 15, 16, 19, 28, 29, 31, 32, 34, 39, 44, 46, 47, 49–51, 53, 55, 60 |
+| Kuchlanish ko'rsatkichi | zavodda yasalgan, ikki qutbli, 12 V dan ko'rsatadi | — | 4–6, 8, 25, 26, 39–44, 50, 53–55, 60 |
+| Megaommetr | sinov kuchlanishi 1000 V; faqat o'qituvchi ishlatadi: 15-darsda stendga ulanmagan kabel namunasida, 44- va 55-darslarda ikkinchi xodim bilan | o'lchov natijasi yozilgan jadval | 15, 44, 55 |
+| Qo'l asboblari | izolyatsiyalangan tekis va xochsimon otvyortka, ombur, kesgich, tola tozalagich, kabel pichog'i, gilza omburi | — | 18–20, 25, 26, 28–34, 39–44, 46, 47, 49–51, 53–55, 60 |
+| Trassa asboblari | ruletka, shovun, shayton, akkumulyatorli burg'i-shurupovyort; metall bo'lmagan, ustki pog'onasi 1 m dan past zina — 33- va 54-darslar | ip va yuk | 25, 26, 33, 40, 53, 54 |
+| Himoya vositalari | dielektrik qo'lqop, gilamcha, qulf moslamasi, plakatlar | — | 4–6, 8, 25, 26, 39–44, 50, 53–55, 60 |
+| Himoya ko'zoynagi | har o'quvchiga bittadan | — | 4, 18–20, 25, 26, 28–34, 40–42, 49, 51, 53, 54, 60 |
+| Ko'rik namunalari to'plami | 1 ta: yaroqli dielektrik kalish; yirtiq qo'lqop, sinov muddati o'tgan ko'rsatkich, dastagi yorilgan otvyortka. Yaroqsiz uchtasi «ISHLATILMAYDI» yozuvi bilan alohida qutida saqlanadi | rasm | 4 |
+| Dvigatel | uch fazali asinxron, 0,55 kVt, olti uchi chiqarilgan, klemma gaykasiga kalit bilan, 3 dona; tarmoqqa ulanmaydi | klemma qutisi maketi | 45, 46 |
+| Magnit ishga tushirgich to'plami | issiqlik relesi, «Ishga tushirish» va «To'xtatish» tugmalari, uchi tozalangan tayyor simlar; 5 to'plam | sxema va kartochkalar | 47 |
 | Jonlantirish mulyaji | katta yoshli odam mulyaji, 2 dona | — | 7, 8, 51, 60 |
-| Telefon | brauzer va kalkulyator; ikki kishiga kamida bitta | bosma ko'chirma | 10, 13, 16, 23, 24, 59 |
+| Telefon | brauzer va kalkulyator; ikki kishiga kamida bitta | bosma ko'chirma | 10, 13, 16, 23, 24, 57, 59 |
 
-Ro'yxatda yo'q asbob darsda talab qilinmaydi. Marka va do'kon nomi yozilmaydi. Dvigatelning o'quv pasporti: 0,55 kVt; 220/380 V, uchburchak/yulduz; 2,68/1,55 A; 1370 ayl/min; cosφ 0,76; FIK 71 foiz. 380 V li tarmoqda u yulduz ulanadi. Himoya: 1,25 × 1,55 = 1,94 A (manba: 8, 4-ilova).
+Ro'yxatda yo'q asbob darsda talab qilinmaydi. Ko'rsatkich, 12 V li manba, qulf va plakat bir xil darslarda turadi: X1 dagi uch tekshiruv shular bilan bajariladi. Marka va do'kon nomi yozilmaydi. Dvigatelning o'quv pasporti: 0,55 kVt; 220/380 V, uchburchak/yulduz; 2,68/1,55 A; 1370 ayl/min; cosφ 0,76; FIK 71 foiz. 380 V li tarmoqda u yulduz ulanadi. Himoya: 1,25 × 1,55 = 1,94 A (manba: 8, 4-ilova).
 
 O'lchash mashqlarida chiqadigan natijalar (hisoblangan, asbobda biroz farq qiladi):
 
@@ -273,19 +289,19 @@ Darsdagi har me'yor shu jadvaldan olinadi va manbasi bilan yoziladi. Band raqami
 | 6 | Xona namligi | quruq — 60 % gacha; nam — 60–75 %; zax — uzoq vaqt 75 % dan ko'p; o'ta zax — 100 % ga yaqin | 6: 1.1.6–1.1.9 | 3 |
 | 7 | Yuqori xavfli xona | bitta shart yetarli: zaxlik yoki tok o'tkazuvchi chang; tok o'tkazuvchi pol; +35 °C dan yuqori; yerga ulangan metallga va asbob korpusiga bir vaqtda tegish | 6: 1.1.10, 1.1.13 | 3 |
 | 8 | O'ta xavfli xona | o'ta zaxlik, kimyoviy muhit yoki yuqoridagi shartlardan ikkitasi | 6: 1.1.13 | 3 |
-| 9 | Himoya vositalari sinovi | qo'lqop — 6 oyda; ko'rsatkich, kalish, izolyatsiyalangan asbob — 12 oyda; gilamcha ko'rigi — 6 oyda | 10: 5-ilova | 4 |
+| 9 | Himoya vositalari sinovi | qo'lqop — 6 oyda; ko'rsatkich, kalish, izolyatsiyalangan asbob — 12 oyda; gilamcha sinalmaydi, kamida 6 oyda bir ko'zdan kechiriladi. Tamg'a qo'lqop va kalishda bo'ladi, asbob va ko'rsatkichda bo'lmaydi: ularning muddati jurnaldan o'qiladi | 10: 1.2.14, 1.2.17, 3.1.48, 5-ilova | 4 |
 | 10 | Qo'lqop va asbob dastagi | uzunligi kamida 350 mm; izolyatsiya kamida 100 mm | 10: 2.1.52, 2.1.64 | 4 |
 | 11 | Kuchlanishni olish tartibi | o'chirish va qayta ulanishdan himoya; plakat; tekshirish; yerga ulagich (tayinlansa); to'siq va ko'rsatma plakat | 5: XTQ 9-ilova | 5, 6 |
 | 12 | Kuchlanish yo'qligi qayerda tekshiriladi | fazalar orasida, har faza bilan nol va korpus orasida; nazorat lampasi taqiqlangan | 5: XTQ 9-ilova, 24-band | 6 |
 | 13 | Kim tekshiradi | 1000 V gacha — kamida III guruh | 5: XTQ 9-ilova, 26-band | 6, 8 |
 | 14 | Jabrlanuvchini ajratish | manbani uzish; bo'lmasa quruq, tok o'tkazmaydigan narsa bilan, bir qo'llab; simdan kamida 8 m olib chiqish | 11 | 7 |
-| 15 | Yurak-o'pka jonlantirish | 30 bosish va 2 nafas; daqiqasiga 100–120; chuqurligi 5 sm atrofida, 6 sm dan oshmaydi | 12 | 7 |
+| 15 | Yurak-o'pka jonlantirish | 30 bosish va 2 nafas; daqiqasiga 100–120; chuqurligi kamida 5 sm, 6 sm dan oshmaydi | 12, 27 | 7, 8, 51, 60 |
 | 16 | Kuygan joy | oqar suvda kamida 10, yaxshisi 20 daqiqa, faqat tokdan ajratilgandan keyin; muz, yog', pasta surilmaydi | 12, 13 | 7 |
 | 17 | Chaqiruv | 103 — tez tibbiy yordam, 112 — yagona raqam | 15 | 7 |
-| 18 | Guruhga staj, o'rta ma'lumotli xodim | II — kamida 1 oy; III — II da 2 oy; IV — III da 3 oy; V — IV da 12 oy | 5: XTQ 1-ilova | 8, 56 |
+| 18 | Guruhga staj: o'rta ma'lumotli, maxsus tayyorgarlikdan o'tgan xodim | II — kamida 1 oy; III — II da 2 oy; IV — III da 3 oy; V — IV da 12 oy. `[TEKSHIRILSIN: 120 soatlik kurs maxsus tayyorgarlik hisoblanadimi]` | 5: XTQ 1-ilova | 8, 56 |
 | 19 | Bilim sinovi | yiliga 1 marta, kamida 3 kishilik komissiya, faqat o'z korxonasida | 5: TEQQ 32, 34, 35 | 8, 56 |
 | 20 | Tarmoq kuchlanishi | 380/220 V, neytrali yerga ulangan | 7: 7.1.13 | 14 |
-| 21 | Izolyatsiya qarshiligi | kamida 0,5 MOm; megaommetr 1000 V; lampalar burab kiritilmagan | 6: 1.8.39-jadval | 15, 44 |
+| 21 | Izolyatsiya qarshiligi | kamida 0,5 MOm; megaommetr 1000 V; lampalar burab kiritilmagan | 6: 1.8.39-jadval | 15, 44, 55 |
 | 22 | Eng kichik mis kesim | guruh liniyasida 1,5 mm² | 9: 55-band, 2-jadval | 17, 24 |
 | 23 | Kirish kabeli | qavat shchitidan xonadon shchitigacha kamida 2,5 mm² mis | 7: 7.1.1-jadval | 24 |
 | 24 | Tola materiali | binoda mis tolali kabel; alyumin faqat 16 mm² da | 9: 54-band | 17 |
@@ -294,11 +310,11 @@ Darsdagi har me'yor shu jadvaldan olinadi va manbasi bilan yoziladi. Band raqami
 | 27 | Mahkamlash oralig'i | yashirin yakka kabel — 0,9 m gacha; ochiq: gorizontal 0,5 m, vertikal 1 m; qutidan 50–100 mm; egilishdan 10–15 mm oldin | 9: 66-band | 25, 26 |
 | 28 | O'chirgich balandligi | 1,5 m; maktab va bog'chada bolalar xonasida 1,8 m; eshik dastasi tomonda | 7: 7.1.40; 8: 12.26 | 27 |
 | 29 | Rozetka balandligi | yashash xonasi va oshxonada me'yorlanmaydi | 8: 12.26 | 27 |
-| 30 | Rozetkadan quvur va rakovinagacha | kamida 0,5 m; oshxonada me'yorlanmaydi | 7: 7.1.37 | 27 |
-| 31 | Hammom, dush, hojatxona | rozetka va o'chirgich qo'yilmaydi | 7: 7.1.37, 7.1.39; 8: 8.15 | 27 |
+| 30 | Rozetkadan quvur va rakovinagacha | kamida 0,5 m; oshxonada me'yorlanmaydi, lekin yuvgich osti va ustiga qo'yilmaydi (45-qator) | 7: 7.1.37 | 27 |
+| 31 | Hammom, dush, hojatxona | rozetka va o'chirgich qo'yilmaydi. Istisno: xonadon vannaxonasida ajratuvchi transformator orqali ulangan rozetka; kursda bunday rozetka o'rnatilmaydi | 7: 7.1.37, 7.1.39; 8: 8.15, 12.39 | 27 |
 | 32 | O'chirgich va avtomat qaysi simda | faqat fazada; nolga avtomat, saqlagich yoki bir qutbli o'chirgich qo'yilmaydi | 7: 6.1.19, 6.5.27, 7.1.21; 8: 7.4 | 30, 36, 41 |
 | 33 | Patron | vintli gilza nolga, markaziy kontakt fazaga | 7: 6.5.4 | 33 |
-| 34 | Balandlik | 1 m va undan yuqori — balandlikdagi ish; metall narvon elektr ishida taqiqlangan | 5: XTQ 10-ilova 152, 42-band | 33 |
+| 34 | Balandlik va narvon | 1 m va undan yuqori — balandlikdagi ish; metall narvon elektr ishida taqiqlangan; narvonda ikki kishi ishlaydi, biri pastda turadi | 5: XTQ 42-band; 10-ilova, 152-band | 33, 54 |
 | 35 | Liniya tarkibi | bir fazali liniya uch simli: L, N, PE; turli liniyalarning N va PE si birlashtirilmaydi | 8: 7.1 | 20, 42 |
 | 36 | Himoya simi | har qism alohida ulanadi, ketma-ket ulash taqiqlangan; himoya simiga hech qanday uzgich qo'yilmaydi | 5: TEQQ 13-ilova; 9: 413-band; 6: 1.7.82 | 29, 38, 39 |
 | 37 | Katta quvvatli asbob va oshxona | 1,3 kVt dan ortiq asbob korpusiga faza kesimiga teng alohida himoya simi; oshxona rozetkalariga himoya simi shchitdan alohida keladi | 8: 15.4; 7: 6.1.21 | 38, 42 |
@@ -307,12 +323,16 @@ Darsdagi har me'yor shu jadvaldan olinadi va manbasi bilan yoziladi. Band raqami
 | 40 | Avtomat tavsifi | B — 3–5 nominal tokda, C — 5–10 nominal tokda darhol uzadi | 25 | 36 |
 | 41 | HO'Q | 30 mA gacha, 100 ms gacha, xonadon kirishida; bu tavsiya | 8: 15.6 | 37 |
 | 42 | Shchit | shovun va shayton bo'yicha; old tomonida aniq yozuvlar; N va PE qisqichlari faza yonida | 9: 354-, 356-, 362-bandlar | 40, 43 |
-| 43 | Dvigatelda ish | to'xtatiladi, ishga tushirish joyiga taqiqlovchi plakat osiladi | 5: XTQ 10-ilova, 1-band | 45 |
+| 43 | Dvigatelda ish | to'xtatiladi, o'chiriladi, ishga tushirish joyiga taqiqlovchi plakat osiladi, kuchlanish yo'qligi tekshiriladi | 5: XTQ 10-ilova, 1- va 2-bandlar; 9-ilova, 7- va 8-bandlar | 45–47 |
 | 44 | Dvigatelni darhol o'chirish | odam xavf ostida, tutun yoki olov, kuchli titrash, taqillash, podshipnik qizishi | 5: TEQQ 5-ilova | 45, 48 |
+| 45 | Yuvgich osti va usti | rozetka o'rnatilmaydi. Bandda plita va konditsioner rozetkalari aytilgan, kurs talabni oshxonadagi hamma rozetkaga qo'llaydi | 8: 12.27 | 27 |
+| 46 | Hushsiz odamda nafasni tekshirish | ko'pi bilan 10 soniya. Nafasi yo'q yoki normal emas — 30:2 va AED; normal nafas — yonbosh holat va kuzatish | 12, 27 | 7, 8, 51, 60 |
+| 47 | Kim nimaga vakolatli (1000 V gacha) | naryad va farmoyish berish — vakolatli, kamida IV guruhli shaxs; ijozat berish, ishni boshqarish, kuchlanish yo'qligini tekshirish — kamida III guruh | 5: XTQ 58, 59, 62; 9-ilova, 26-band | 5, 8, 56 |
+| 48 | Megaommetr bilan o'lchash | iste'molchi qurilmasida farmoyish bilan ikki kishi, bittasi kamida III guruh; ulangan qismlarga tegilmaydi, keyin qoldiq zaryad olinadi | 5: XTQ 10-ilova, 113-, 115- va 117-bandlar | 15, 44, 55 |
 
 Mis kabelning ruxsat etilgan davomiy toki, A (manba: 6, 1.3.4- va 1.3.6-jadvallar; havo 25 °C):
 
-| Kesim, mm² | Darsda ishlatiladi: ikki tolali kabel, quvur yoki kabel-kanalda | Faqat ma'lumot uchun: ikki tolali kabel, ochiq havoda |
+| Kesim, mm² | Darsda ishlatiladi: quvurdagi bitta ikki tolali sim (1.3.4) | Faqat ma'lumot uchun: ikki tolali kabel, ochiq havoda (1.3.6) |
 |---|---|---|
 | 1,5 | 18 | 19 |
 | 2,5 | 25 | 27 |
@@ -321,7 +341,8 @@ Mis kabelning ruxsat etilgan davomiy toki, A (manba: 6, 1.3.4- va 1.3.6-jadvalla
 | 10 | 55 | 70 |
 
 - Himoya tolasi hisobga olinmaydi (manba: 6, 1.3.10-band). Shuning uchun L, N, PE li uch tolali kabel ikki tolali ustundan tanlanadi.
-- 24-dars uy vazifasi uchun to'rt liniya: konditsioner 1500 Vt — 7,10 A; kir mashinasi 2200 Vt — 10,42 A; suv isitgich 2000 Vt — 9,47 A; ustaxona isitgichi 5000 Vt — 23,67 A.
+- Kabel-kanal uchun manbada boshqa jadval — 1.3.6 ko'rsatilgan (1.3.10-band), kurs ataylab kichik qiymatni oladi.
+- 24-dars uy vazifasi uchun to'rt liniya: konditsioner 1500 Vt — 7,10 A; kir mashinasi 2200 Vt — 10,42 A; suv isitgich 2000 Vt — 9,47 A; ustaxona isitgichi 5000 Vt — 23,67 A. Kurs hamma liniyaga 0,96 ni oladi. Konditsionerli xonadon uchun me'yor 0,92 (manba: 8, 4.12-band): 1500 / (220 × 0,92) = 7,41 A, tanlangan kesim o'zgarmaydi.
 - 27-qator bo'yicha reglamentda ochiq kabel uchun «kam emas» deb yozilgan, ma'nosi esa eng katta oraliq. Kursda 0,5 m va 1 m ni eng katta oraliq deb olamiz; mutaxassis tasdiqlaydi.
 
 ## Atamalar
@@ -346,7 +367,8 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 | Mashg'ulot | Nima yaratiladi, qanday nomlanadi | Keyin qayerda ishlatiladi | Kelmagan o'quvchiga nima beriladi |
 |---|---|---|---|
 | 1 | imzo varag'i; qog'oz «Loyiha papkasi» | hamma darsda | yo'l-yo'riqdan alohida o'tadi va imzo qo'yadi, busiz amaliyotga qo'yilmaydi |
-| 6 | «Tekshirish kartochkalari», 6 dona | 8, 41, 44, 53, 60 | tayyor to'plam va 5 daqiqalik takror |
+| 6 | «Tekshirish kartochkalari», 6 dona | 8, 25, 26, 39–44, 50, 53–55, 60 | tayyor to'plam va 5 daqiqalik takror |
+| 6, 7 | kuzatuv varag'i: ko'rsatkich bilan olti qadam va birinchi yordam qabul qilingan | 8 | ikkalasini 8-darsda topshiradi |
 | 8 | 1-oraliq nazorat natijasi | 9-darsdan boshlab amaliyotga ruxsat | xavfsizlik topshirig'ini keyingi darsdan oldin topshiradi |
 | 11 | «O'lchov jadvali»: №, nima o'lchandi, rejim, natija, xulosa | 12, 15, 28, 39, 44, 51, 55 | bo'sh shakl |
 | 16 | H1 «Yuklama jadvali» | 24, 36, 52 | shu fayldagi tayyor H1 |
@@ -367,6 +389,8 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 
 H7 ning 10 bandi: 1) shikast yo'q; 2) yorliqlar joyida; 3) hamma qisqich tortib ko'rilgan; 4) L va N orasida tutashuv yo'q; 5) L va PE orasida yo'q; 6) N va PE orasida yo'q; 7) himoya simi har rozetka va korpusgacha uzluksiz; 8) o'chirgich fazani uzadi; 9) HO'Q dan keyingi nol alohida shinada; 10) avtomat toki kabelga mos. O'lchovdan oldin lampalar burab olinadi.
 
+10 banddan keyin alohida qator turadi, uni o'qituvchi to'ldiradi: «Izolyatsiya qarshiligi, MOm». 44-darsda u ikkinchi xodim bilan bitta shchitda o'lchab ko'rsatadi, 55-darsda har stendni o'lchaydi. Kamida 0,5 MOm bo'lishi kerak (21- va 48-qatorlar).
+
 ## Yakuniy loyiha bosqichlari
 
 Loyiha — stenddagi xonadon shchiti va uchta liniya hamda to'qqiz hujjatli papka (H1–H9). Uni uch kishilik brigada bajaradi. Rollar har darsda almashadi: ish bajaruvchi, montajchi, nazoratchi — shunda har kim uch rolda ham baholanadi.
@@ -386,43 +410,64 @@ Loyiha — stenddagi xonadon shchiti va uchta liniya hamda to'qqiz hujjatli papk
 | 54 | uchta liniya | 9 nuqta o'rnatilgan, 3 quti yopilgan |
 | 55 | tekshirish va topshirish | to'ldirilgan H7, o'qituvchi imzosi |
 | 58 | H9 smeta | yakuniy summa 6 619 600 so'm |
-| 60 | himoya | 3 daqiqalik nutq va 3 savolga javob |
+| 60 | himoya, brigadaga 10 daqiqagacha | 3 daqiqalik nutq va har a'zoga bittadan savol |
 
-Stendga 220 V berish loyihaning majburiy qismi emas. O'qituvchi H7 ni o'zi qayta tekshirgach, xohlasa beradi; o'quvchilar bu paytda 2 m nariroqda turadi.
+### Stendga 220 V berish tartibi
+
+Loyiha H7 bilan tugaydi, 220 V berish shart emas. Markaz namoyish qilmoqchi bo'lsa, faqat shu tartib qo'llanadi va uni avval mutaxassis yozma tasdiqlaydi. Namoyish 55-darsda, amaliy ishning oxirgi 10 daqiqasida, bitta stendda o'tadi. Uni kamida III guruhli o'qituvchi ikkinchi xodim bilan bajaradi, o'quvchi faqat kuzatadi.
+
+1. **O'chirish va tekshirish.** Kirish kabeli uzilgan, boshqaruv shchitidagi avtomat qulflangan, plakat osilgan. O'qituvchi kuchlanish yo'qligini ko'rsatkich bilan tekshiradi va H7 ni o'zi qaytadan o'tkazadi.
+2. **O'lchash.** Patronlar bo'sh. Izolyatsiya qarshiligini ikki kishi megaommetr bilan o'lchaydi, keyin qoldiq zaryadni oladi. 0,5 MOm dan kam chiqsa, kuchlanish berilmaydi.
+3. **Yopish.** Shchit, quti, rozetka va o'chirgich qopqoqlari joyida, asbob va sim bo'laklari olingan. Patronga faqat «220 V» yorliqli lampa buraladi, 12 V li lampa stendda qolmaydi.
+4. **Masofa va belgi.** O'quvchilar kamida 2 m nariga, chiziq ortiga o'tadi (markaz qoidasi), «TO'XTA! KUCHLANISH!» plakati osiladi. Ikkinchi xodim favqulodda tugma yonida turadi. O'qituvchi ovoz chiqarib ogohlantiradi va hamma eshitganiga ishonch hosil qiladi.
+5. **Berish.** Avtomat hali qulfda turganda kirish kabeli ulanadi. Keyin qulf va plakat olinadi, kuchlanish boshqaruv shchitidan, 30 mA li HO'Q orqali beriladi. HO'Q dars oldidan «Sinov» tugmasi bilan tekshirilgan bo'ladi. O'chirgichni faqat o'qituvchi bosadi, qopqoq ochilmaydi.
+6. **Qayta o'chirish.** Avtomat o'chiriladi va qulflanadi, «ULANMASIN! ODAMLAR ISHLAMOQDA!» plakati osiladi, ko'rsatkich bilan tekshiriladi, kirish kabeli uziladi, lampa olinadi. Shundan keyingina o'quvchi yaqinlashadi. 60-darsdan oldin kuchlanish yo'qligi yana tekshiriladi.
+
+Asosi — manba: 5, XTQ 94-band (sinash uchun ulash, keyin ish joyini qayta tayyorlash); 10-ilova, 109-, 113-, 115- va 117-bandlar. Yozuvchi tartibni faqat 55-dars ishlanmasining «Xavfsizlik» bo'limiga, qisqartirmasdan qo'yadi. Konspekt, amaliy topshiriq, slayd va videoda 220 V berish ko'rsatilmaydi.
 
 ## Xavfsizlik chegaralari
 
 | O'rgatiladi | O'rgatilmaydi | Shunday holat chiqsa |
 |---|---|---|
 | kuchlanishsiz taxta va stendda yig'ish | kuchlanish ostida ishlash, «bir qo'l bilan tez tegib ko'rish» | o'quvchi qo'lini oladi, o'qituvchi favqulodda tugmani bosadi |
-| 12 V li zanjirda o'lchash va lampa yoqish | uy rozetkasida yoki 220 V tarmoqda o'lchash | dars to'xtatiladi, sabab tushuntiriladi |
-| ko'rsatkich bilan tekshirishning olti qadami | nazorat lampasi, qo'lbola asbob, faqat kontaktsiz indikatorga ishonish | asbob olib qo'yiladi |
-| ish joyini tayyorlash ketma-ketligi | naryad va ijozat berish, yerga ulagich o'rnatish: faqat nomi va kim qilishi aytiladi | «buni III–IV guruhli xodim qiladi» deb javob beriladi |
-| manbani uzish, chaqiruv, 30:2, suv bilan sovutish | dori berish, tashxis qo'yish, pufakni yorish, sim uzish | 103 chaqiriladi |
-| xonadon shchiti va guruh liniyalari | hisoblagich, plomba, qavat shchiti va kirish kabeli | ta'minotchiga murojaat qilinadi |
+| 12 V li zanjirda o'lchash va lampa yoqish | uy rozetkasida yoki 220 V tarmoqda o'lchash, megaommetrni o'quvchi ishlatishi | dars to'xtatiladi, sabab tushuntiriladi |
+| ko'rsatkich bilan tekshirishning olti qadami | nazorat lampasi, qo'lbola asbob, faqat kontaktsiz indikatorga ishonish, ko'rsatkichni uydagi rozetkada sinash | asbob olib qo'yiladi |
+| ish joyini tayyorlash ketma-ketligi | naryad va ijozat berish, yerga ulagich o'rnatish: faqat nomi va kim qilishi aytiladi | «naryadni kamida IV, qolganini kamida III guruhli xodim qiladi» deb javob beriladi |
+| manbani uzish, chaqiruv, nafasni tekshirish, 30:2, yonbosh holat, suv bilan sovutish | dori berish, tashxis qo'yish, pufakni yorish, sim uzish | 103 chaqiriladi |
+| xonadon shchiti va guruh liniyalari | hisoblagich, plomba, qavat shchiti, kuchlanish ostidagi kirish kabeli | hisoblagich va plomba — ta'minotchiga, qavat shchiti — uyni boshqaradigan tashkilotga murojaat qilinadi |
 | tarmoqqa ulanmagan dvigatel qutisi | dvigatelni tarmoqqa ulash, aylanayotgan qismga yaqinlashish | o'qituvchi sxemada ko'rsatadi |
-| zina ustida 1 m dan past ish | balandlikdagi ish, yashik yoki stul ustida turish | ish polda, taxtada bajariladi |
+| zina ustida 1 m dan past ish, ikkinchi odam pastda turadi | balandlikdagi ish, yashik yoki stul ustida turish | ish polda, taxtada bajariladi |
 
 Tayyor ogohlantirishlar. Matnini o'zgartirmasdan qo'ying:
 
 | Belgi | Matn | Qaysi darslarda |
 |---|---|---|
-| X1 | > **Xavfsizlik.** Stend kuchlanishsiz turadi, kuchlanishni faqat o'qituvchi beradi. Ish oldidan uch narsani tekshiring: o'chirilgan, qulflangan, kuchlanish yo'q. | 5, 6, 25, 26, 39–44, 50, 53–55, 60 |
-| X2 | > **Xavfsizlik.** Uyda rozetka, shchit, sim va hisoblagichga tegmang. Kuzating, hisoblang, chizing. Nosozlik ko'rsangiz, elektrik chaqiring. | hamma konspekt, uy vazifasi yonida |
+| X1 | > **Xavfsizlik.** Stend kuchlanishsiz turadi, kuchlanishni faqat o'qituvchi beradi. Ish oldidan uch narsani tekshiring: o'chirilgan, qulflangan, kuchlanish yo'q. | 5, 6, 8, 25, 26, 39–44, 50, 53–55, 60 |
+| X2 | > **Xavfsizlik.** Uyda rozetka, shchit, sim va hisoblagichga tegmang. Kuzating, hisoblang, chizing. Nosozlik ko'rsangiz, elektrik chaqiring. | konspekt: qo'l ishi yo'q darslar — 1–3, 10, 13, 14, 21–24, 27, 35–38, 48, 52, 56–59; ishlanma va video: hamma darsda |
 | X3 | > **Xavfsizlik.** Tok urgan odamga tegmang: avval manbani uzing. Keyin 103 yoki 112 ga qo'ng'iroq qiling. O'zini yaxshi his qilsa ham, uni shifokor ko'rsin. | 2, 7, 8, 51, 60 |
-| X4 | > **Xavfsizlik.** Multimetr bilan bu kursda faqat 12 V li manba va uzilgan zanjir o'lchanadi. Qarshilikni o'lchashdan oldin manbani ajrating. | 11, 12, 15, 19, 28, 34, 39, 44, 46, 51 |
-| X5 | > **Xavfsizlik.** Sariq yorliqli lampa 12 V ga mo'ljallangan. Uni 220 V patronga buramang: portlashi mumkin. | 30–32, 34 |
-| X6 | > **Xavfsizlik.** Kesishdan oldin himoya ko'zoynagini taqing. Pichoqni o'zingizdan nariga yuriting, bo'sh qo'lingizni tig' yo'lidan oling. | 17–20, 26, 28 |
-| X7 | > **Xavfsizlik.** Bu dvigatel tarmoqqa ulanmagan. Ishlab turgan mashina avval to'xtatiladi, o'chiriladi va ishga tushirish joyiga taqiqlovchi plakat osiladi. | 45–47 |
+| X4 | > **Xavfsizlik.** Multimetr bilan bu kursda faqat 12 V li manba va uzilgan zanjir o'lchanadi. Qarshilikni o'lchashdan oldin manbani ajrating. | 11, 12, 15, 16, 19, 28, 29, 31, 32, 34, 39, 44, 46, 47, 49–51, 53, 55, 60 |
+| X5 | > **Xavfsizlik.** Sariq yorliqli lampa 12 V ga mo'ljallangan. Uni 220 V patronga buramang: portlashi mumkin. | 30–32, 34, 53–55, 60 |
+| X6 | > **Xavfsizlik.** Kesish yoki burg'ilashdan oldin himoya ko'zoynagini taqing. Pichoqni o'zingizdan nariga yuriting, bo'sh qo'lingizni tig' yo'lidan oling. | 18–20, 25, 26, 28–34, 40–42, 49, 51, 53, 54, 60 |
+| X7 | > **Xavfsizlik.** Bu dvigatel tarmoqqa ulanmagan. Ish joyida mashina avval to'xtatiladi, o'chiriladi, ishga tushirish joyiga taqiqlovchi plakat osiladi va kuchlanish yo'qligi tekshiriladi. | 45–47 |
+| X8 | > **Xavfsizlik.** Megaommetr 1000 V beradi, uni faqat o'qituvchi ishlatadi. O'lchov paytida tola uchlariga, shina va shchitga hech kim tegmaydi. Keyin qoldiq zaryad olinadi. | 15, 44, 55 |
+| X9 | > **Xavfsizlik.** Bu ish faqat ustaxonada, o'qituvchi nazoratida, 220 V ulanmagan stend, taxta yoki jihozda bajariladi. Uyda rozetka, shchit, sim va hisoblagichga tegmang. | 4–6, 8, 9, 11, 12, 15–20, 25, 26, 28–34, 39–47, 49–51, 53–55, 60 |
+
+Qayerga qo'yiladi:
+
+- **Konspekt** — «Qadam-baqadam» sarlavhasidan keyin, qadamlardan oldin. Qo'l ishi bor darsda X9, 7-darsda X3, qolganida X2.
+- **Ishlanma** — X2 hamma darsda «Uy vazifasi» yonida, qolganlari «Xavfsizlik» bo'limida.
+- **Amaliy topshiriq** — darsga tegishli X1, X3–X8, «Xavfsizlik» bo'limida.
+- **Video** — yakunda X2 mazmuni aytiladi. Video oxiridagi chaqiriq faqat kuzatish, sanash, chizish yoki savolga javob: «Xonangizdagi rozetkalarga tegmasdan qarang: nechtasida himoya kontakti bor?»
 
 ## Vakolat chegarasi
 
-- Bitiruvchi matnda «elektrik yordamchisi» yoki «elektromontyor yordamchisi» deb yoziladi. Kurs 3-daraja funksiyalariga tayyorlaydi, darajani va razryadni bermaydi (manba: 1, 23).
-- Elektr xavfsizligi guruhini ish beruvchining malaka komissiyasi beradi. Yangi xodim sinovgacha I guruhga tenglashtiriladi (manba: 5, TEQQ 34–37-bandlar).
-- Guvohnomagacha u faqat biriktirilgan xodim ruxsati va nazorati bilan ishlaydi (manba: 5, TEQQ 28- va 29-bandlar). 18 yoshgacha mustaqil ishlash mumkin emas (24- va 25-bandlar).
-- Naryad va farmoyish bermaydi, ish joyiga ijozat bermaydi, kuchlanish yo'qligini mustaqil tekshirmaydi: bunga kamida III guruh kerak (manba: 5, XTQ 58–63-bandlar; 9-ilova, 26-band).
+- Bitiruvchi matnda «elektrik yordamchisi» yoki «elektromontyor yordamchisi» deb yoziladi. Kurs 3-daraja funksiyalariga tayyorlaydi, darajani va razryadni bermaydi (manba: 1, 23). Bitiruvchi o'zini razryadli yoki «3-darajali» elektromontyor deb tanishtirmaydi (manba: 4, O'RQ-642, 80-modda).
+- 18 yoshgacha bu kasbga ishga olish taqiqlangan (manba: 17, 290-son qaror ilovasi). 17 yoshli o'quvchi o'qishi mumkin: u kamida III guruhli o'qituvchining doimiy nazoratida bo'ladi (manba: 5, TEQQ 25-band), ishga 18 yoshdan keyin kiradi.
+- Yangi elektrik bilim sinovigacha I guruhga tenglashtiriladi va faqat biriktirilgan xodim ruxsati hamda nazorati bilan ishlaydi. II–V guruhni va guvohnomani korxona komissiyasi sinovdan keyin beradi (manba: 5, TEQQ 28-, 29-, 34–37-bandlar).
+- Naryad, farmoyish va ish joyiga ijozat bermaydi, kuchlanish yo'qligini mustaqil tekshirmaydi. Naryad va farmoyishni vakolatli, kamida IV guruhli shaxs beradi (manba: 5, XTQ 58-band). Ishga ijozat berish, ishni boshqarish va kuchlanish yo'qligini tekshirish uchun kamida III guruh kerak (XTQ 59-, 62-bandlar; 9-ilova, 26-band).
+- Megaommetr bilan mustaqil o'lchamaydi: iste'molchi qurilmasida 1000 V gacha ham ikki kishi farmoyish bilan o'lchaydi, bittasida kamida III guruh bo'ladi (manba: 5, XTQ 10-ilova, 113-band). Rasmiy sinov xulosasi — akkreditatsiyalangan laboratoriya ishi (manba: 9, 439-band).
 - Mijoz uyida elektr montaj ishini o'z nomidan faqat elektr xavfsizligi bo'yicha ruxsati bo'lganda qiladi (manba: 19, 9-band). Ruxsatni kim berishi aniq emas: darsda «O'zenergoinspeksiyadan so'rang» deb yoziladi.
-- Hisoblagich, plomba va kirish kabeli — ta'minotchi ishi (manba: 18). Rasmiy sinov xulosasi — akkreditatsiyalangan laboratoriya ishi (manba: 9, 439-band).
+- Hisoblagich va plomba — elektr ta'minoti korxonasi ishi (manba: 18, 319-son, 65-, 71-, 72-bandlar). Qavat shchiti — uyni boshqaradigan tashkilot ishi (116-band). Kirish kabelidagi tartib — «Kirish kabeli: kim nima qiladi» bo'limida.
 - Yozilmaydigan iboralar: «razryad olasiz», «guruh beramiz», «ruxsatnoma beriladi», «mustaqil elektrik bo'lasiz», «uyingizda sinab ko'ring».
 
 8-dars uchun o'nta vaziyat va javobi:
@@ -433,8 +478,8 @@ Tayyor ogohlantirishlar. Matnini o'zgartirmasdan qo'ying:
 | 2 | Kuchlanishsiz o'quv stendida, o'qituvchi topshirig'i bilan rozetka ulash | o'zim |
 | 3 | Kabel kesimini jadvaldan hisoblab, brigada boshlig'iga taklif qilish | o'zim, qarorni u qabul qiladi |
 | 4 | Ishga kirgan birinchi hafta ish joyida kabel-kanal mahkamlash | nazorat ostida |
-| 5 | Kuchlanish olingan shchitda biriktirilgan xodim bilan avtomat almashtirish | nazorat ostida |
-| 6 | Naryad bo'yicha brigadada yordamchi bo'lish | nazorat ostida, ish bajaruvchi buyrug'i bilan |
+| 5 | Kuchlanish olingan shchitda biriktirilgan xodim bilan avtomat almashtirish | nazorat ostida, uning ruxsati bilan (5: TEQQ 29-band). Farmoyishdagi ikkinchi xodim o'rniga o'tmayman: unga kamida II guruh kerak (XTQ 118-band) |
+| 6 | Naryad bo'yicha brigadada yordamchi bo'lish | nazorat ostida, brigadada menga III guruhli xodim biriktirilgan bo'lsa (5: XTQ 79-band) |
 | 7 | Korxona shchitida kuchlanish yo'qligini yakka tekshirish | bajarmayman: kamida III guruh kerak |
 | 8 | Qo'shnining xonadonida, ruxsatsiz, pul evaziga shchit yig'ish | bajarmayman |
 | 9 | «Tez bo'ladi» deb, kuchlanish ostida qisqich tortish | bajarmayman, hech qachon |
@@ -444,23 +489,48 @@ Tayyor ogohlantirishlar. Matnini o'zgartirmasdan qo'ying:
 
 Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni turadi: o'z darsingiz qatorini to'liq bajaring, qo'shni qatordagini olib qo'ymang.
 
+Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim. `amaliy.md` da nazoratga o'xshash mashq turadi: sinfda «Takrorlash» daqiqasiga sig'adigan qismi, davomi — qayta topshiradigan o'quvchi uchun uyda. Haqiqiy varaq faqat `baholash/` papkasida.
+
 ### 1-modul. Elektr xavfsizligi (1–8-mashg'ulotlar)
 
 - **Albatta kiradi:** quyidagi jadval. Har darsda «Loyiha papkasi»ga bitta varaq qo'shiladi.
 - **Boshqa modulga qoldiriladi:** tok va kuchlanish formulalari — 2-modulga. Faza, nol va himoya simi bu yerda faqat nomi va rangi bilan, sababi — 14-darsga. HO'Q — 37-darsga.
 - **Ko'p qiynaladigan joy:** o'quvchi «o'chirdim, bo'ldi» deb o'ylaydi. Qulf va tekshirish nega alohida qadam ekanini Jasurning xatosi bilan ko'rsating. Mulyajga bosish kuchi yetmaydi: navbat bilan bir daqiqadan mashq qiladi.
-- **Oraliq nazorat:** 8-mashg'ulot, 35 daqiqa. 10 daqiqa test, 25 daqiqa uch stansiya: ish joyini tayyorlash, ko'rsatkich bilan olti qadam, mulyajda birinchi yordam. Bundan o'tmagan o'quvchi amaliyotga qo'yilmaydi.
+- **Oraliq nazorat:** 8-mashg'ulot, 35 daqiqa. 10 daqiqa test, 25 daqiqa ish joyini tayyorlash: brigada bo'lib, har biriga 5 daqiqa. Ko'rsatkich bilan olti qadam 6-darsda, birinchi yordam 7-darsda, amaliy ish paytida kuzatuv varag'i bo'yicha qabul qilinadi. Ulardan o'tmagan o'quvchi 8-darsda ikkinchi baholovchiga qayta topshiradi; baholovchi bitta bo'lsa (12 kishigacha), oxirgi 5 daqiqada. Uch qismdan birortasi qabul qilinmagan o'quvchi stendga qo'yilmaydi.
 
 | Dars | Albatta kiradi |
 |---|---|
 | 1 | kirish yo'l-yo'rig'i (12 kishidan katta guruh ikkiga bo'linadi), 8 ta og'zaki savol, imzo varag'i, ustaxona rejasi; Karim aka brigadasining bir ish kuni |
 | 2 | to'rt vaziyat: ho'l qo'l bilan vilka; bir qo'l fazada, ikkinchisi quvurda; ikki qo'l faza va nolda; yerga tushgan sim yonida yurish. Me'yoriy jadvalning 1–4-qatorlari |
 | 3 | misoldagi besh xona va toifa sabablari; namlik asbobsiz, belgilariga qarab baholanadi |
-| 4 | to'qqiz namuna: qo'lqop, gilamcha, kalish, ko'rsatkich, otvyortka, ombur, ko'zoynak, qulf, plakat. Yaroqsizi: yirtiq qo'lqop, sinov muddati o'tgan ko'rsatkich, dastagi yorilgan otvyortka |
-| 5 | besh qadam: o'chirish, qulflash, plakat, tekshirish, to'siq. Naryad, farmoyish va yerga ulagich — faqat tanishuv. Mashq o'qituvchi oldindan o'rnatgan shchitda |
-| 6 | olti qadam: ko'rsatkichni ko'zdan kechirish; 12 V li manbada sinash; faza–nol; faza–himoya simi; nol–himoya simi; ko'rsatkichni qayta sinash. Kirish avtomati nolni uzmaydi, shuning uchun nol ham tekshiriladi |
-| 7 | sakkiz qadam: atrofga qarash; manbani uzish; uzib bo'lmasa, quruq narsa bilan ajratish; chaqiruv; hushi va nafasi; 30:2; kuygan joyni sovutish; shifokorgacha kuzatish |
-| 8 | I–V guruh jadvali, o'nta vaziyat. Nilufarning yo'li: ishga kirish, I guruh, kamida 1 oy ish, sinov, II guruh |
+| 4 | to'qqiz namuna: qo'lqop, gilamcha, kalish, ko'rsatkich, otvyortka, ombur, ko'zoynak, qulf, plakat. Yaroqsizi: yirtiq qo'lqop, sinov muddati o'tgan ko'rsatkich, dastagi yorilgan otvyortka. Muddat quyidagi jurnal sahifasidan o'qiladi |
+| 5 | besh qadam: o'chirish, qulflash, plakat, tekshirish, to'siq. Naryad, farmoyish va yerga ulagich — faqat tanishuv. Mashq o'qituvchi oldindan o'rnatgan shchitda. Majburiy gap: ish joyida QF1 o'chiq bo'lsa ham, uning kirish qisqichi va kirish kabeli kuchlanish ostida |
+| 6 | olti qadam: ko'rsatkichni ko'zdan kechirish; 12 V li manbada sinash; faza–nol; faza–himoya simi; nol–himoya simi; ko'rsatkichni qayta sinash. Kirish avtomati nolni uzmaydi, shuning uchun nol ham tekshiriladi. 5-darsdagi majburiy gap takrorlanadi. Ko'rsatkichni sinashning ikki qoidasi jadval ostida. Har o'quvchi olti qadamni kuzatuv varag'i bo'yicha topshiradi |
+| 7 | sakkiz qadam: atrofga qarash; manbani uzish; uzib bo'lmasa, quruq narsa bilan ajratish; chaqiruv, telefon karnayda; hushi va nafasi, ko'pi bilan 10 soniya; ikki yo'ldan biri; kuygan joyni sovutish; shifokorgacha kuzatish. Ikki yo'l jadval ostida, ikkalasi ham mashq qilinadi va kuzatuv varag'i bo'yicha topshiriladi |
+| 8 | I–V guruh jadvali, o'nta vaziyat, 47-qator. Nilufarning yo'li: ishga kirish, I guruhga tenglashtirilish, kamida 1 oy ish, korxona komissiyasidagi sinov, II guruh va guvohnoma. Stendda ish joyini tayyorlash; 6–7-darslardagi ko'nikmani qayta topshirish |
+
+4-dars uchun himoya vositalari jurnalidan sahifa (o'quv namunasi, tekshiruv kuni — 2027-yil 5-aprel):
+
+| Raqami | Buyum | Sinalgan | Keyingi sinov | Javobi (o'quvchiga berilmaydi) |
+|---|---|---|---|---|
+| 01 | dielektrik qo'lqop | 2027-yil 12-yanvar | 2027-yil 12-iyul | muddati joyida, lekin yirtiq — yaroqsiz |
+| 02 | dielektrik kalish | 2026-yil 15-oktabr | 2027-yil 15-oktabr | yaroqli |
+| 03 | kuchlanish ko'rsatkichi | 2026-yil 10-mart | 2027-yil 10-mart | muddati o'tgan — yaroqsiz |
+| 04 | izolyatsiyalangan otvyortka | 2026-yil 15-oktabr | 2027-yil 15-oktabr | dastagi yorilgan — yaroqsiz |
+| 05 | izolyatsiyalangan ombur | 2026-yil 15-oktabr | 2027-yil 15-oktabr | yaroqli |
+| — | dielektrik gilamcha, faqat ko'rik | 2027-yil 12-yanvar | 2027-yil 12-iyul | yaroqli |
+
+Ko'zoynak, qulf va plakat bu sahifada yo'q: ular faqat ko'zdan kechiriladi.
+
+6-dars uchun ko'rsatkichni sinashning ikki qoidasi (5: XTQ 9-ilova, 20-band):
+
+- Ish joyida ko'rsatkich maxsus asbobda yoki kuchlanishi borligi ma'lum qismda sinaladi. Buni kamida III guruhli xodim qiladi, uyda sinalmaydi.
+- Tushib ketgan yoki zarba yegan ko'rsatkich qayta sinalmaguncha ishlatilmaydi.
+
+7-dars uchun ikki yo'l (me'yoriy jadval, 15- va 46-qatorlar; matnni tibbiyot xodimi ko'radi):
+
+- **Nafasi yo'q yoki normal emas** — xirillaydi, uzuq-uzuq oladi: darhol 30:2. Defibrillyator (AED) bo'lsa, kelishi bilan ulanadi va uning ovozli ko'rsatmasi bajariladi. AED darsda faqat rasmda ko'rsatiladi.
+- **Hushsiz, lekin normal nafas olyapti** — yonbosh holat va shifokor kelguncha nafasini kuzatish. Nafasi o'zgarsa, darhol 30:2. Yiqilib jarohatlangan odam ag'darilmaydi. Mashq rozi bo'lgan sherikda bajariladi.
 
 ### 2-modul. Elektrotexnika asoslari va o'lchash (9–16-mashg'ulotlar)
 
@@ -477,7 +547,7 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 | 12 | 5 Vt li ikki lampa: ketma-ket 6 V dan, parallel 12 V dan; 100 va 220 Ohm hisobi |
 | 13 | yorliq o'qish, choynak 8,18 A, sarf jadvali va 114,3 kVt·soat |
 | 14 | uch tolali kabel namunasi; 220 va 380 V; faza, nol va himoya simi vazifasi; PEN faqat nomi bilan |
-| 15 | besh tola: 1 va 5 butun, 2 uzilgan, 3 va 4 tutashgan; avval har tola, keyin 10 ta juftlik; megaommetrni o'qituvchi ko'rsatadi |
+| 15 | besh tola: 1 va 5 butun, 2 uzilgan, 3 va 4 tutashgan; avval har tola, keyin 10 ta juftlik; megaommetrni o'qituvchi stendga ulanmagan kabel namunasida ko'rsatadi |
 | 16 | H1, I = P / 211,2; oraliq nazorat |
 
 ### 3-modul. Simlar, kabellar va sxemalar (17–26-mashg'ulotlar)
@@ -489,13 +559,13 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 
 | Dars | Albatta kiradi |
 |---|---|
-| 17 | olti namuna: 3×1,5; 3×2,5; 2×1,5; 3×4; egiluvchan bir tolali 2,5; eski alyumin 2×2,5 (yangi ishda ishlatilmaydi) |
+| 17 | olti namuna: 3×1,5; 3×2,5; 2×1,5; 3×4; egiluvchan bir tolali 2,5; eski alyumin 2×2,5 (yangi ishda ishlatilmaydi). Namunalar oldindan kesilgan, darsda kabel kesilmaydi |
 | 18 | kesgich, kabel pichog'i, tola tozalagich; mashqda tola uchi 10 mm (kurs kelishuvi), ishda — qisqich korpusida yozilgan uzunlik |
 | 19 | uch ulanish: richagli qisqich, gilza, vintli qisqich; har biridan bittadan. Gilzali ulanish izolyatsion lenta yoki qisqaruvchi naycha bilan yopiladi |
 | 20 | Qt2: shchitdan, XS1 va XS2 dan kelgan uch kabel; L, N va PE guruhlari |
 | 21 | 12 belgi, kartochkali mashq; S1 va EL1 sxemasida tok yo'li |
 | 22 | H2: xonadon rejasi (8 yoritgich, 6 o'chirgich, 12 rozetka) va bir chiziqli sxema |
-| 23 | uch savol: o'chirgich balandligi (8: 12.26); kuchlanish yo'qligini nima bilan tekshirib bo'lmaydi (5: XTQ 9-ilova, 24); himoya simini ketma-ket ulash mumkinmi (5: TEQQ 13-ilova). Uyga: 18 yoshgacha mustaqil ishlash (5: TEQQ 24); hammomga o'chirgich (8: 8.15) |
+| 23 | uch savol: o'chirgich balandligi (8: 12.26); kuchlanish yo'qligini nima bilan tekshirib bo'lmaydi (5: XTQ 9-ilova, 24); himoya simini ketma-ket ulash mumkinmi (5: TEQQ 13-ilova). Uyga: 18 yoshgacha mustaqil ishlash (5: TEQQ 24; ishga olish taqiqi — 17: 290-son); hammomga o'chirgich (8: 8.15) |
 | 24 | H3 ning kesim ustunlari; uyga to'rt liniya — me'yoriy jadval ostida |
 | 25 | uch joy: suvoq osti — yashirin, tayyor ta'mirli yo'lak — kabel-kanal, yerto'la — quvur; stendda bir metr kabel-kanal, oraliq 0,5 m |
 | 26 | H4; stendda rozetka liniyasining kabeli, shchitdan Qt2 gacha |
@@ -509,13 +579,13 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 
 | Dars | Albatta kiradi |
 |---|---|
-| 27 | xonadon rejasidagi ikki xato: hammom ichidagi o'chirgich, yuvgich ustidagi rozetka; 28–31-qator me'yorlari |
+| 27 | xonadon rejasidagi ikki xato: hammom ichidagi o'chirgich, yuvgich ustidagi rozetka; 28–31- va 45-qator me'yorlari |
 | 28 | bitta rozetka, 3×2,5 kabel, sakkiz qadam, o'lchov jadvali |
 | 29 | XS1 va XS2, har biri qutidan alohida tarmoqda; ketma-ket usul nega noto'g'ri — rasmda |
 | 30 | S1 va EL1; faza o'chirgich orqali, nol to'g'ridan-to'g'ri; o'chirgich kabeli sariq-yashil tolasiz |
 | 31 | S2, EL2, EL3; o'chirgich kabelida sariq-yashil tola yo'q |
 | 32 | S3 va S4, yotoqxona yoritgichi; avval chizma, keyin zanjir |
-| 33 | metall korpus, patron qisqichlari, yoritgich massasi, zinada 1 m dan past ishlash |
+| 33 | metall korpus, patron qisqichlari, yoritgich massasi, zinada 1 m dan past ishlash: juftlikda, biri pastda turadi |
 | 34 | Qt1, S1 va EL1 dan iborat liniya, o'qituvchi yordamisiz |
 
 ### 5-modul. Taqsimlash shchiti, himoya va yerga ulash (35–44-mashg'ulotlar)
@@ -529,14 +599,14 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 |---|---|
 | 35 | ochiq shchit, H5 ning modul jadvali; hisoblagich qayerda va nega tegilmaydi |
 | 36 | hisobiy tok ≤ avtomat ≤ kabel; B va C tavsifi; nega 25 A li avtomat 1,5 mm² ga mumkin emas |
-| 37 | HO'Q nimani sezadi; undan keyingi nol alohida shinada; «Sinov» tugmasini o'qituvchi o'z shchitida ko'rsatadi |
+| 37 | HO'Q nimani sezadi; undan keyingi nol alohida shinada; «Sinov» tugmasini o'qituvchi faqat xonaning doimiy, yopiq boshqaruv shchitida bosadi; ochiq o'quv shchitiga kuchlanish hech qachon berilmaydi |
 | 38 | TN-C, TN-S, TN-C-S; korpusga faza tegishi; 1,3 kVt dan katta asbob talabi |
 | 39 | o'qituvchi tayyorlagan stend: PE shinasi, XS1, XS2, EL1, EL2; bittasida himoya simi uzilgan |
 | 40 | quti shovun bo'yicha, reyka, H5 dagi modul tartibi, bo'sh joylarga qopqoqcha |
-| 41 | ulanish jadvalining 1–6-qatorlari |
+| 41 | ulanish jadvalining 1–6-qatorlari. Majburiy gap: ish joyida QF1 o'chiq bo'lsa ham, uning kirish qisqichi va kirish kabeli kuchlanish ostida |
 | 42 | 7–9-qatorlar; liniyalar o'rniga 30 sm li kabel uchlari |
 | 43 | H6: avtomat, liniya, xona, kabel, sana; Malika opaga besh gaplik eslatma |
-| 44 | H7 ning 10 bandi; oraliq nazorat |
+| 44 | H7 ning 10 bandi; o'qituvchi ikkinchi xodim bilan bitta shchitda izolyatsiya qarshiligini o'lchab ko'rsatadi; oraliq nazorat |
 
 ### 6-modul. Elektr dvigatellar va nosozliklar (45–51-mashg'ulotlar)
 
@@ -547,7 +617,7 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 
 | Dars | Albatta kiradi |
 |---|---|
-| 45 | dvigatelning o'quv pasporti; darhol o'chirish belgilari (44-qator) |
+| 45 | dvigatelning o'quv pasporti; ishdan oldin kuchlanishni olish (43-qator); darhol o'chirish belgilari (44-qator) |
 | 46 | olti uch; 380 V da yulduz; ulagichlar holati va butunlikni o'lchash |
 | 47 | o'zini ushlab turish kontakti; kontaktorni qo'lda bosib, multimetr bilan tekshirish |
 | 48 | yetti qadam: so'rash, ko'rik, kuchlanishni olish, bo'laklash, o'lchash, tuzatish, qayta tekshirish va yozish; Malika opaning birinchi shikoyati |
@@ -566,13 +636,13 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 |---|---|
 | 52 | H1–H6 ni solishtirish: liniya raqami, kesim va uzunlik hamma hujjatda bir xil; H8 |
 | 53 | quti, apparatlar, kirish qismi; H7 ning 1–3- va 9-bandlari |
-| 54 | har a'zoga bittadan liniya; oxirida shchitga ulash |
-| 55 | H7 to'liq; topshirish suhbati: nima qilindi, nimaga e'tibor berish kerak |
-| 56 | sertifikat, daraja, razryad va guruh farqi; malaka imtihoni 100 ballik, o'tish bali 56 dan past emas (manba: 1, 369-son, 3-ilova, 29-band); guruh olish yo'li; yakuniy test |
+| 54 | har a'zoga bittadan liniya; oxirida shchitga ulash; zinada ikki kishi, biri pastda |
+| 55 | H7 to'liq; o'qituvchi ikkinchi xodim bilan har stendda izolyatsiya qarshiligini o'lchaydi; topshirish suhbati: nima qilindi, nimaga e'tibor berish kerak. 220 V — faqat «Stendga 220 V berish tartibi» bo'yicha, shart emas |
+| 56 | sertifikat, daraja, razryad va guruh farqi; malaka imtihoni 100 ballik, o'tish bali 56 dan past emas (manba: 1, 369-son, 3-ilova, 29-band). Unga ikki yo'l bilan boriladi: boshlang'ich professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim bilan birga norasmiy ta'lim yoxud amaliy tajriba (manba: 23). Guruh olish yo'li; yakuniy test |
 | 57 | rezyumeda «elektr xavfsizligi guruhini ishga kirgach olaman» deb halol yozish; vakansiyani kasbegasi.uz bazasidan o'zbekcha va ruscha nomi bilan qidirish; besh suhbat savoli |
 | 58 | H9 va ikkinchi mijoz; kelishuvda xavfsizlik sharti: ish vaqtida shchit qulflanadi; mijoz topishning uch yo'li: tanishlar tavsiyasi, uy-joy boshqaruvchisi, mahalla guruhidagi e'lon. Ruxsati yo'q odam mustaqil buyurtma olmaydi |
 | 59 | quyidagi jadval; elektr montaj ishi uchun ruxsat sharti; ariza yuborilmaydi |
-| 60 | uch stansiya, 20 daqiqadan: xavfsizlik va birinchi yordam; stend ishi (to'rt chiptadan biri: rozetka, S2 qutisi, guruh avtomatiga liniya, bitta nosozlik); loyiha himoyasi |
+| 60 | uch stansiya, 20 daqiqadan: xavfsizlik va birinchi yordam; stend ishi (to'rt chiptadan biri: rozetka, S2 qutisi, guruh avtomatiga liniya, bitta nosozlik); loyiha himoyasi. Himoya brigada bo'lib o'tadi: navbatda ko'pi bilan ikki brigada, har biriga 10 daqiqagacha — 3 daqiqa nutq, har a'zoga bittadan savol. Besh brigada uch navbatga 2, 2 va 1 dan bo'linadi |
 
 59-dars jadvali (2026-yil holatiga; manba: 19, 20, 21):
 
@@ -581,7 +651,7 @@ Har modulda to'rt band va jadval bor. Jadvalda har darsning majburiy mazmuni tur
 | Qayerda ro'yxatdan o'tiladi | soliq ilovasi yoki shaxsiy kabineti, davlat xizmatlari portali, soliq organi, Davlat xizmatlari markazi | Davlat xizmatlari markazi yoki onlayn |
 | Narxi | bepul, muddatsiz | 1 BHM — 440 000 so'm, portal orqali 396 000 so'm; kamida 6 oy o'zini o'zi band qilgan odamga bepul |
 | Xodim yollash | mumkin emas | mumkin |
-| Aylanma soliq, yiliga 1 mlrd so'mgacha | 1 foiz | 1 foiz |
+| Aylanma soliq, yiliga BHM ning 12 000 baravarigacha — 5 280 000 000 so'm | 1 foiz | 1 foiz |
 | Ijtimoiy soliq | ixtiyoriy, yiliga kamida 1 BHM | majburiy, oyiga kamida 1 BHM |
 | Ish beruvchisi bor odam | aynan elektr ishida ishlayotgan bo'lsa — mumkin emas; boshqa kasbda ishlasa — mumkin, oldindan soliq organidan aniqlanadi | soliq organidan so'raladi |
 | Elektr montaj ishi | faqat jismoniy shaxslarga, xonadon ichida, elektr xavfsizligi bo'yicha ruxsati bo'lsa | shart va tartib soliq organi hamda O'zenergoinspeksiyadan so'raladi |

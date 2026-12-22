@@ -23,16 +23,16 @@ Qavsdagi manba raqami `04-manbalar.md` jadvalidagi qatorni bildiradi.
 | Vaucher dasturi | vaucher guruhida vazirlikning namunaviy dasturi majburiy (manba: 2, 3- va 18-bandlar). U hali olinmagan; namunaviy dastur olingach, mavzu va soatlar solishtiriladi |
 | Hajmi | 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa) |
 | Davomiyligi | 20 hafta, haftasiga 3 mashg'ulot |
-| O'qitish shakli va tili | kunduzgi, o'quv ustaxonasida; o'zbek tili. Video darslar sinf soatiga kirmaydi, ular uyda ko'riladigan qo'shimcha material |
+| O'qitish shakli va tili | kunduzgi, o'quv ustaxonasida; o'zbek tili. Video darslar uyda ko'riladi, sinf soatiga kirmaydi |
 | Guruh | 10–15 kishi; amaliyotda 3 kishilik brigadalar. Yo'l-yo'riq va xavfli amaliyotda 12 kishidan katta guruh ikkiga bo'linadi (manba: 16, 2-ilova, 8-band) |
 | Ish beruvchi ishtiroki | elektr montaj yoki boshqaruvchi tashkilot mutaxassisi (kamida IV guruh) dastur, stend va yakuniy amaliy topshiriqni ko'rib chiqadi. Tashkilot nomi — `[EGASI TO'LDIRADI]` |
 | Yakuniy hujjat | vaucher guruhida — sertifikat, vaucher nizomining 1-ilovasidagi namunada (manba: 2); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 26, 9-band). Bu davlat namunasidagi hujjat ham, elektr xavfsizligi guvohnomasi ham emas |
 
 ## Tinglovchilar va kirish talablari
 
-Kurs 17 yoshdan katta, ishlamaydigan va o'qimaydigan fuqarolarga mo'ljallangan. Elektr bo'yicha oldingi bilim talab qilinmaydi. To'rt arifmetik amalni bajarish, o'zbekcha matnni o'qish va telefonda brauzer ochish yetarli. Kursdan keyin 3-daraja imtihoniga bormoqchi bo'lgan odamda kamida umumiy o'rta ma'lumot bo'lishi kerak (manba: 1, PQ-345, 1-ilova).
+Kurs 17 yoshdan katta, ishlamaydigan va o'qimaydigan fuqarolarga mo'ljallangan. Oldingi bilim shart emas: to'rt arifmetik amal, o'zbekcha matnni o'qish va telefonda brauzer ochish yetarli. 3-daraja imtihoniga ikki yo'l bilan boriladi: boshlang'ich professional yoki o'rta maxsus ta'lim; yoki umumiy o'rta ta'lim bilan birga norasmiy ta'lim yoxud amaliy tajriba (manba: 23).
 
-18 yoshga to'lmagan bitiruvchi elektr qurilmalarida mustaqil ishlay olmaydi (manba: 5, TEQQ 24- va 25-bandlar). Shuning uchun 17 yoshli tinglovchiga bu cheklov ariza topshirayotgan kuni aytiladi. Elektr xodimining sog'lig'i ishga kirishda tibbiy ko'rikda tekshiriladi (manba: 5, TEQQ 26-band); kursning o'zi tibbiy xulosa bermaydi.
+18 yoshgacha bu kasbga ishga olish taqiqlangan (manba: 17, 290-son qaror ilovasi). 17 yoshli tinglovchi o'qishi mumkin: u kamida III guruhli o'qituvchining doimiy nazoratida bo'ladi (manba: 5, TEQQ 25-band), ishga 18 yoshdan keyin kiradi. Bu unga ariza topshirayotgan kuni aytiladi. Sog'liq ishga kirishda tibbiy ko'rikda tekshiriladi (manba: 5, TEQQ 26-band), kurs tibbiy xulosa bermaydi.
 
 ## Maqsad
 
@@ -72,34 +72,40 @@ Dasturni tugatgan tinglovchi:
 
 | Nazorat | Qachon | Shakli | Yakuniy balldagi ulushi |
 |---|---|---|---|
-| Joriy | har mashg'ulotda | amaliy ish, 10 savollik test | ulushi yo'q, o'rganish uchun |
+| Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
 | Oraliq | 8-, 16-, 26-, 34-, 44-, 51-mashg'ulotlarda | qisqa test va amaliy topshiriq, 35 daqiqa | 30 % |
-| Yakuniy test | 56-mashg'ulotda | 40 savol, 40 daqiqa | 20 % |
+| Yakuniy test | 56-mashg'ulotda | 40 savol, 40 daqiqa; vaucher guruhida ecosys.mehnat.uz da | 20 % |
 | Yakuniy amaliy imtihon | 60-mashg'ulotda | uch stansiya: xavfsizlik, stend ishi, loyiha himoyasi | 50 % |
 
-- Yakuniy testda o'tish chegarasi — 100 dan 71 ball (manba: 2, 25-band), ya'ni 40 savoldan kamida 29 tasi to'g'ri. Amaliy imtihonda ham chegara 71 ball (markaz talabi).
-- Soatlarning 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi (manba: 2, 29-band). Imtihonga kamida 60 soat, ya'ni 30 mashg'ulot qatnashgan tinglovchi qo'yiladi. Davomat 15- va 25-mashg'ulotlarda tekshiriladi.
-- 1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi, u xavfsizlik topshirig'ini qayta topshiradi (markaz talabi).
-- Kuchlanish yo'qligini tekshirmasdan ish boshlash — qo'pol xato: amaliy imtihon to'xtatiladi va qayta topshiriladi (markaz talabi).
+Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
+
+Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarning yarmidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi (o'sha nizom, 29-band). 15- va 25-mashg'ulotlarda ko'p dars qoldirganlar ogohlantiriladi; vaucher guruhida davomat CRM dasturida kuzatiladi.
+
+Ikki xavfsizlik sharti (markaz talabi):
+
+- 1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi, u xavfsizlik topshirig'ini qayta topshiradi.
+- Kuchlanish yo'qligini tekshirmasdan ish boshlash — qo'pol xato: amaliy imtihon to'xtatiladi va qayta topshiriladi.
 
 ## Xona, jihoz va sarf materiallari
 
-- **Xona:** quruq, isitiladigan ustaxona, kamida 30 m², yorug'ligi 400 lyuks (manba: 26, 9-band); poli tok o'tkazmaydi. Unda 15 o'rin, 5 ta stend, doska, proyektor, aptechka va o't o'chirgich bor. O'qituvchi shchitida qulflanadigan kirish avtomati, 30 mA li HO'Q va favqulodda o'chirish tugmasi bor.
+- **Xona:** quruq, isitiladigan ustaxona, yorug'ligi 400 lyuks, poli tok o'tkazmaydi. Rasmiy eng kichik talab — 30 m² (manba: 26, 9-band); besh stend va 15 o'rin uchun taxminan 45 m² yoki stendlarga alohida xona kerak (markaz hisobi). Boshqaruv shchitida qulflanadigan kirish avtomati, 30 mA li HO'Q va favqulodda o'chirish tugmasi bor.
 - **O'quv stendi:** 5 ta (brigadaga bitta), 2,4 × 2,2 m. Kirish kabeli oddiy holatda uzilgan, uni faqat o'qituvchi ulaydi.
 - **Mashq taxtasi:** 8 ta (ikki kishiga bitta), 220 V ga hech qachon ulanmaydi. 12 V li o'quv manbai — 8 ta.
 - **O'lchov:** raqamli multimetr — 8 ta, ikki qutbli kuchlanish ko'rsatkichi (12 V dan) — 5 ta, megaommetr — 1 ta, faqat o'qituvchi uchun.
-- **Asbob va himoya:** izolyatsiyalangan qo'l asboblari to'plami — 8 ta; himoya ko'zoynagi — 15 ta; dielektrik qo'lqop, gilamcha, qulf va plakatlar to'plami — 5 ta; jonlantirish mulyaji — 2 ta.
+- **Asbob va himoya:** izolyatsiyalangan qo'l asboblari to'plami — 8 ta; himoya ko'zoynagi — 15 ta; dielektrik qo'lqop, gilamcha, qulf va plakatlar to'plami — 5 ta; jonlantirish mulyaji — 2 ta. To'liq ro'yxat — o'quv dasturining 5-bo'limida.
 - **Dasturlar:** pullik dastur kerak emas; telefon brauzerida lex.uz va kalkulyator yetarli.
 - **Sarf materiallari (brigadaga):** kabel 3×1,5 mm² — 7 m (2 m sariq-yashil tolasiz), 3×2,5 mm² — 12 m, 3×4 mm² — 2 m; kabel-kanal — 10 m; qisqich — 12 ta. Mashqlar uchun yana shuncha kabel olinadi.
 
 ## O'qituvchiga talablar
 
 - Elektrotexnika bo'yicha professional yoki oliy ma'lumot va kamida 3 yil amaliy ish tajribasi (markaz talabi).
-- Amaldagi bilim sinovi guvohnomasi, kamida III guruh: 18 yoshgacha tinglovchini shunday guruhli xodim nazorat qiladi (manba: 5, TEQQ 25-band). IV guruh ma'qulroq (markaz talabi).
+- Amaldagi bilim sinovi guvohnomasi, kamida III guruh: 18 yoshgacha tinglovchini shunday guruhli xodim nazorat qiladi (manba: 5, TEQQ 25-band). IV guruh ma'qulroq (markaz talabi). 44- va 55-mashg'ulotlarda megaommetr bilan o'lchashda ikkinchi elektrotexnik xodim qatnashadi (manba: 5, XTQ 10-ilova, 113-band).
 - Birinchi yordam ko'rsatishni o'qigan; 7-mashg'ulot tibbiyot xodimi yoki birinchi yordam o'rgatuvchisi bilan birga o'tiladi (markaz talabi).
 - Kattalarni o'qitish tajribasi; 12 kishidan katta guruhda yordamchi o'qituvchi bo'ladi (markaz talabi).
 
 ## Bitiruvchi qayerda ishlay oladi
+
+18 yoshdan keyin (manba: 17):
 
 - Korxonaning ta'mirlash xizmati — elektrik yordamchisi, tajribali xodim nazoratida (manba: 23; manba: 5, TEQQ 28- va 29-bandlar).
 - Korxonaning elektr xo'jaligi — elektromontyor yordamchisi (manba: 23).
@@ -117,10 +123,8 @@ Kurs rasmiy ma'lumot, ruxsatnoma yoki litsenziya o'rnini bosmaydi: kurs hujjati 
 | Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
 |---|---|---|---|
 | ish joyida biriktirilgan tajribali xodim nazoratida o'rganadi va yordam beradi | bilim sinovi va guvohnomasiz elektr qurilmasida mustaqil ishlamaydi | korxonaning elektr xo'jaligiga javobgar shaxs | 5: TEQQ 24-, 27–30-, 37-bandlar |
-| kuchlanishni olish tartibini biladi va unga rioya qiladi | naryad yoki farmoyish bermaydi, ish joyini yakka tayyorlamaydi, kuchlanish yo'qligini mustaqil tekshirmaydi | kamida III guruhli ijozat beruvchi yoki ish bajaruvchi | 5: XTQ 58–63-bandlar, 9-ilova 26-band |
-| faqat kuchlanishsiz joyda montaj qiladi | kuchlanish ostida ishlamaydi, o'chirilmagan qismga yaqinlashmaydi | ish bajaruvchi | 5: XTQ 9-ilova |
+| faqat kuchlanishsiz joyda montaj qiladi | kuchlanish ostida ishlamaydi, naryad va farmoyish bermaydi, kuchlanish yo'qligini mustaqil tekshirmaydi | naryad va farmoyish — vakolatli, kamida IV guruhli shaxs; ijozat va tekshirish — kamida III guruhli xodim | 5: XTQ 58-, 59-, 62-bandlar; 9-ilova, 26-band |
 | xonadonda elektr ishini ruxsati bo'lgandan keyin, o'zini o'zi band qilgan shaxs sifatida bajaradi | elektr xavfsizligi bo'yicha ruxsatsiz mijozdan elektr montaj ishini olmaydi | O'zenergoinspeksiya hududiy bo'limi — `[TEKSHIRILSIN: ruxsat berish tartibi]` | 19: ilova, 9-band |
-| hisoblagich ko'rsatkichini o'qiydi | hisoblagich, plomba va kirish kabeliga tegmaydi | elektr ta'minoti korxonasi | 18: 319-son, 10-, 63–71-bandlar |
-| o'quv bayonnomasini to'ldiradi | rasmiy sinov va o'lchov xulosasini bermaydi | akkreditatsiyalangan elektr laboratoriyasi | 9: 439-band |
-| malaka imtihoniga tayyorlanadi | o'zini razryadli yoki «3-darajali» elektromontyor deb tanishtirmaydi | malakani baholash markazi | 1: 369-son, 3-ilova; 4: O'RQ-642, 80-modda |
-| megaommetr bilan o'lchash qanday o'tishini kuzatadi | izolyatsiya qarshiligini megaommetr bilan mustaqil o'lchamaydi | kamida III guruhli xodim | 5: 638-son, 410-band |
+| hisoblagich ko'rsatkichini o'qiydi | hisoblagich, plomba va qavat shchitiga tegmaydi | hisoblagich va plomba — elektr ta'minoti korxonasi; qavat shchiti — uyni boshqaradigan tashkilot | 18: 319-son, 65-, 71-, 116-bandlar |
+
+To'liq ro'yxat — `06-yozuvchi-yoriqnomasi.md` da.

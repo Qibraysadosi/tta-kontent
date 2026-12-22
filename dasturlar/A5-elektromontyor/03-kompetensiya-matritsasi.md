@@ -9,17 +9,17 @@ mutaxassis_tekshiruvi: shart
 
 ## Asos
 
-Asosiy hujjat — «Elektr jihozlarini ta'mirlash bo'yicha elektromontyor» kasbiy standarti, UZ-KS-2026-T1.0-0090 (manba: 23). Undan 74129022 «Elektr jihozlarni ta'mirlash bo'yicha elektrik» kasbining 3-daraja funksiyalari (E) to'liq olindi. 74121002 kasbining 4-daraja funksiyalari (F) keyingi bosqich sifatida asosi bilan berildi. Montaj funksiyalari (B) — 74110010 kasbi standartining loyihasidan, u tasdiqlangach qayta solishtiriladi.
+Asosiy hujjat — «Elektr jihozlarini ta'mirlash bo'yicha elektromontyor» kasbiy standarti, UZ-KS-2026-T1.0-0090 (manba: 23). Undan 74129022 «Elektr jihozlarni ta'mirlash bo'yicha elektrik» kasbining 3-daraja funksiyalari (E) olindi; tinglovchi mustaqil bajarmaydigan qismlari «Bog'lanmagan talablar» jadvalida. 74121002 kasbining 4-daraja funksiyalari (F) keyingi bosqich sifatida asosi bilan berildi. Montaj funksiyalari (B) — 74110010 kasbi standartining loyihasidan, u tasdiqlangach qayta solishtiriladi.
 
-Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari (G; manba: 5, XTQ 1-ilova) va dastur topshirig'idagi majburiy mazmun (M). Vazifalar mazmuni o'z so'zimiz bilan qisqartirilgan. Funksiya nomi qavsda, aynan standartdagidek; faqat B kodlarida qisqartirilgan. Manba raqamlari — `04-manbalar.md` jadvalidan.
+Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari (G; manba: 5, XTQ 1-ilova) va dastur topshirig'idagi majburiy mazmun (M). Vazifalar mazmuni o'z so'zimiz bilan qisqartirilgan. Funksiya nomi qavsda, standart yoki loyihadagidek. Manba raqamlari — `04-manbalar.md` jadvalidan.
 
 ## Talablar va mashg'ulotlar
 
 | Kod | Mehnat funksiyasi yoki ko'nikma | Modul | Mashg'ulotlar | Natija | Qanday baholanadi |
 |---|---|---|---|---|---|
-| E1.01.3 | kuchlanish, tok, qarshilik va izolyatsiyani o'lchash («Elektr jihozlarining texnik holatini tekshirish va diagnostika qilish») | 2, 5 | 11, 12, 15, 39 | N5 | amaliy ish, o'lchov bayonnomasi |
+| E1.01.3 | kuchlanish va qarshilikni o'lchash; tok va izolyatsiya qarshiligini o'qituvchi ko'rsatadi («Elektr jihozlarining texnik holatini tekshirish va diagnostika qilish») | 2, 5, 7 | 11, 12, 15, 39, 44, 55 | N5 | amaliy ish, o'lchov bayonnomasi |
 | E1.02.3 | uzilish, qisqa tutashuv va qizigan kontaktni topish (o'sha funksiya) | 6 | 48, 49, 50, 51 | N13 | nosozlik kartasi, 6-oraliq nazorat |
-| E1.03.3 | almashtiriladigan qismlar ro'yxatini tuzish (o'sha funksiya) | 6, 7 | 49, 52 | N13, N15 | nosozlik kartasi, materiallar ro'yxati |
+| E1.03.3 | diagnostika natijasini tahlil qilish; kerakli ishlar, material va ehtiyot qismlar ro'yxatini tuzish (o'sha funksiya) | 6, 7 | 48, 49, 51, 52 | N13, N15 | nosozlik kartasi, materiallar ro'yxati |
 | E2.01.3 | nosoz qismni almashtirish («Elektr jihozlarini ta'mirlash va almashtirish») | 6 | 49, 50 | N9, N10, N13 | amaliy ish |
 | E2.02.3 | ulanish va izolyatsiyani tiklash (o'sha funksiya) | 3, 6 | 18, 19, 20, 49, 51 | N8, N13 | amaliy ish, 3-oraliq nazorat |
 | E2.03.3 | xavfsizlik qoidasiga amal qilib qayta tekshirish (o'sha funksiya) | 1, 5, 6 | 5, 6, 44, 50 | N2, N5, N10 | kuzatuv varag'i, bayonnoma |
@@ -34,15 +34,18 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 | F2.03.4 | qizish va titrash belgilarini bilish (o'sha funksiya) | 6 | 45, 48 | N12, N13 | test, vaziyat tahlili |
 | F3.01.4 | bo'shagan kontakt, uzilgan sim, o'chirgich va rozetka nosozligini tuzatish («Elektr jihozlaridagi kichik nosozliklarni bartaraf etish va sozlash») | 6 | 49, 51 | N13, N9 | nosozlik kartasi |
 | F3.02.4 | ulanishni tiklash (o'sha funksiya) | 3, 6 | 20, 49, 50 | N8, N13 | amaliy ish |
-| F3.03.4 | tuzatilgandan keyin sinash (o'sha funksiya) | 6 | 49, 50, 51 | N13, N5 | nosozlik kartasi |
-| B1.3 | past kuchlanishli jihoz montaji: tayyorgarlik, kabel va sim, apparat o'rnatish, dastlabki nazorat (loyiha) | 2, 3, 4, 5, 7 | 16, 18, 22, 24, 25, 26, 28, 29, 33, 34, 36, 40, 41, 42, 53, 54 | N6, N7, N8, N9, N10, N11 | hisob jadvali, amaliy ish, loyiha |
-| B2.3 | sozlash va sinash: o'lchash, diagnostika (loyiha) | 2, 5, 7 | 15, 39, 44, 55 | N5, N11 | o'lchov bayonnomasi |
+| F3.03.4 | tuzatilgandan keyin sinash (o'sha funksiya) | 6 | 49, 50, 51 | N13 | nosozlik kartasi |
+| B1.3 | montajga tayyorgarlik, kabel va sim, apparat o'rnatish, dastlabki nazorat («Past kuchlanishli elektr jihozlarini montaj qilish», loyiha) | 2, 3, 4, 5, 7 | 16, 18, 22, 24, 25, 26, 28, 29, 33, 34, 36, 40, 41, 42, 53, 54 | N6, N7, N8, N9, N10, N11 | hisob jadvali, amaliy ish, loyiha |
+| B2.3 | sinovdan o'tkazish, o'lchash, diagnostika («Past kuchlanishli elektr jihozlarini sozlash va sinovdan o'tkazish», loyiha) | 2, 5, 7 | 15, 39, 44, 55 | N5, N11 | o'lchov bayonnomasi |
+| B3.3 | texnik holatni nazorat qilish, nosozlikni bartaraf etish, yaroqlilikni yakuniy tekshirish — kuchlanishsiz stendda («Past kuchlanishli elektr jihozlariga texnik xizmat ko'rsatish», loyiha) | 5, 6, 7 | 44, 49, 50, 51, 55 | N5, N10, N13 | bayonnoma, nosozlik kartasi |
 | G2-1 | elektr qurilmalari haqida dastlabki texnik ma'lumot | 2, 5 | 9, 14, 35 | N4, N6, N10 | test, sxema topshirig'i |
 | G2-2 | tok o'tkazuvchi qismga yaqinlashish va tok xavfi haqida aniq tasavvur | 1 | 2, 3, 5 | N1, N2 | vaziyat tahlili, 1-oraliq nazorat |
 | G2-3 | elektr qurilmalarida ishlashning asosiy ehtiyot choralari | 1, 5, 7 | 1, 4, 5, 6, 41, 53 | N1, N2 | kuzatuv varag'i |
 | G2-4 | tokdan jarohatlangan odamga birinchi yordam ko'rsatish amaliy ko'nikmasi | 1, 6, 7 | 7, 8, 51, 60 | N3 | mulyajdagi amaliy topshiriq |
 | G3-1 | elektr qurilmasi tuzilishi va unga xizmat ko'rsatish bilan tanishlik | 5, 6 | 35, 45, 48, 50 | N10, N12, N13 | amaliy ish |
+| G3-2 | elektr qurilmasida ishlashdagi xavflar haqida aniq tasavvur | 1, 5 | 2, 3, 5, 38 | N1, N2, N11 | vaziyat tahlili, 1-oraliq nazorat |
 | G3-3 | xavfsizlik texnikasining umumiy qoidalari | 1, 3 | 5, 6, 8, 23 | N2, N14 | 1-oraliq nazorat, yakuniy test |
+| G3-7 | birinchi yordam qoidalari va ularni amalda ko'rsatish, shu jumladan sun'iy nafas | 1, 6, 7 | 7, 8, 51, 60 | N3 | mulyajdagi amaliy topshiriq |
 | M-1 | elektr xavfsizligi: birinchi modul to'liq | 1 | 1, 2, 3, 4, 5, 6, 7, 8 | N1, N2, N3, N14 | 1-oraliq nazorat |
 | M-2 | elektrotexnika asoslari: kuchlanish, tok, qarshilik, quvvat, zanjirlar | 2 | 9, 10, 12, 13, 14 | N4, N6 | 2-oraliq nazorat |
 | M-3 | o'lchov asboblari | 2 | 11, 12, 15 | N5 | amaliy ish, bayonnoma |
@@ -66,19 +69,19 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 
 | Natija | Qaysi mashg'ulotlarda o'rgatiladi | Qayerda tekshiriladi |
 |---|---|---|
-| N1 | 1, 2, 3, 4, 27 | 8-mashg'ulot (1-oraliq nazorat), yakuniy test |
-| N2 | 4, 5, 6, 8, 41, 44, 48, 53, 60 | 8- va 44-mashg'ulotlar (oraliq nazorat), yakuniy amaliy imtihon |
-| N3 | 7, 8, 51, 60 | 8- va 51-mashg'ulotlar (oraliq nazorat), yakuniy amaliy imtihon |
+| N1 | 1, 2, 3, 4, 8, 27 | 8-mashg'ulot (1-oraliq nazorat), yakuniy test |
+| N2 | 4, 5, 6, 8, 41, 48, 53, 60 | 8-mashg'ulot (1-oraliq nazorat; ko'rsatkich bilan tekshirish 6-mashg'ulotda qabul qilinadi), yakuniy amaliy imtihon |
+| N3 | 7, 8, 51, 60 | 8- va 51-mashg'ulotlar (oraliq nazorat; birinchi marta 7-mashg'ulotda qabul qilinadi), yakuniy amaliy imtihon |
 | N4 | 9, 10, 12, 13, 16 | 16-mashg'ulot (2-oraliq nazorat), yakuniy test |
-| N5 | 11, 12, 15, 16, 19, 28, 34, 39, 44, 46, 51, 55 | 16-, 34-, 44- va 51-mashg'ulotlar (oraliq nazorat) |
+| N5 | 11, 12, 15, 16, 19, 28, 34, 39, 44, 46, 55 | 16-, 34- va 44-mashg'ulotlar (oraliq nazorat) |
 | N6 | 14, 21, 22, 26, 30, 31, 32, 35, 47, 52 | 26-mashg'ulot (3-oraliq nazorat), loyiha himoyasi |
 | N7 | 16, 17, 24, 36, 37, 52 | yakuniy test, loyiha himoyasi |
 | N8 | 17, 18, 19, 20, 25, 26, 54 | 26-mashg'ulot (3-oraliq nazorat), loyiha |
 | N9 | 27, 28, 29, 30, 31, 32, 33, 34, 49, 54 | 34-mashg'ulot (4-oraliq nazorat), loyiha |
 | N10 | 35, 37, 40, 41, 42, 43, 44, 50, 53, 60 | 44-mashg'ulot (5-oraliq nazorat), yakuniy amaliy imtihon |
-| N11 | 14, 20, 28, 29, 33, 38, 39, 42, 54, 55 | 44-mashg'ulot (5-oraliq nazorat), loyiha |
-| N12 | 45, 46, 47 | 51-mashg'ulot (6-oraliq nazorat), yakuniy test |
-| N13 | 48, 49, 50, 51, 55 | 51-mashg'ulot (6-oraliq nazorat), yakuniy amaliy imtihon |
+| N11 | 14, 20, 28, 29, 33, 38, 39, 42, 44, 54, 55 | 44-mashg'ulot (5-oraliq nazorat), loyiha |
+| N12 | 45, 46, 47, 51 | 51-mashg'ulot (6-oraliq nazorat), yakuniy test |
+| N13 | 48, 49, 50, 51, 55, 60 | 51-mashg'ulot (6-oraliq nazorat), yakuniy amaliy imtihon |
 | N14 | 1, 3, 8, 23, 24, 27, 43, 56, 59 | 8-mashg'ulot (1-oraliq nazorat), yakuniy test |
 | N15 | 52, 57, 58, 59 | loyiha himoyasi |
 
@@ -86,6 +89,7 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 
 | Talab | Nega dasturga kirmadi | Qayerda o'rganiladi |
 |---|---|---|
+| E1.01.3 va E1.02.3 ning tokni va izolyatsiya qarshiligini mustaqil o'lchash qismi | tok ishlab turgan zanjirda o'lchanadi; megaommetr bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi (manba: 5, XTQ 10-ilova, 113-band) | ish joyida, guvohnomali xodim bilan birga |
 | E3.02.3 ning yuklama ostida tekshirish qismi | tarmoq kuchlanishi kerak; stendga kuchlanishni faqat o'qituvchi beradi | ish joyida, guvohnomali xodim nazoratida |
 | F1.01.4 ning kundalik va oylik tekshiruvni haqiqiy qurilmada yuritish qismi | ishlab turgan elektr xo'jaligi kerak | ish joyida, ishlab chiqarishda o'rganish davrida |
 | F2.03.4 ning titrash va qizishni asbob bilan o'lchash qismi | maxsus asbob va ishlab turgan jihoz kerak | 4-daraja bo'yicha keyingi kursda |
