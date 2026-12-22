@@ -1,0 +1,225 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": false, "3": true, "4": true, "5": false, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "kamchiliklar": [
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Yakuniy loyiha bosqichlari», oxirgi xatboshi («Stendga 220 V berish…»); «Darslar o'rtasidagi bog'liqlik» ostidagi H7; «Dastur va jihozlar», Megaommetr qatori; 01 da 7.2",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: 220 V ni kim berishi aniq (faqat o'qituvchi), lekin tartibi yo'q: «xohlasa beradi», xolos. O'quvchi yig'gan shchitda izolyatsiya qarshiligi o'lchanmaydi: H7 da bunday band yo'q, megaommetr faqat 15- va 44-darslarga yozilgan, me'yor esa shu faylda turibdi (21-qator: kamida 0,5 MOm). Sinovdan keyin stendni qayta uzish, qulflash va tekshirish ham aytilmagan, o'quvchilar esa 60-darsda shu stendda ishlaydi. XTQ 94-band sinovdan keyin ish joyini qaytadan, umumiy tartibda tayyorlashni talab qiladi. 12 V li lampa haqidagi X5 53–55- va 60-darslarda yo'q: stendga shunday lampa burab qo'yilsa, u 220 V da portlashi mumkin.",
+      "tuzatish": "Eng sodda va xavfsiz yechim — ixtiyoriy 220 V ni olib tashlash: loyiha H7 bilan tugaydi. Qoldirilsa, alohida tartib yozilsin, uni mutaxassis tasdiqlaydi: 1) faqat kamida III guruhli o'qituvchi, yonida ikkinchi xodim; 2) H7 qayta tekshiriladi, lampalar olinadi, izolyatsiya qarshiligi o'lchanadi, qoldiq zaryad olinadi; 3) qopqoqlar yopiladi, asboblar olinadi, o'quvchilar 2 m nariga o'tadi, ovoz chiqarib ogohlantiriladi; 4) kuchlanish xonaning boshqaruv shchitidan, 30 mA li HO'Q orqali beriladi; 5) tugagach, kirish kabeli uziladi, qulf va plakat qo'yiladi, kuchlanish yo'qligi tekshiriladi, shundan keyingina o'quvchi yaqinlashadi. Megaommetr qatoriga 55, X5 ga 53–55 va 60 qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar»: Kuchlanish ko'rsatkichi, O'quv manbai va Himoya vositalari qatorlari; «Tayyor ogohlantirishlar», X1 va X7; «Darslar o'rtasidagi bog'liqlik», 6-dars qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: kuchlanish yo'qligini tekshirish qadami ko'p darsda asbobsiz qolgan. X1 uni 5, 6, 25, 26, 39–44, 50, 53–55 va 60-darslarda talab qiladi. Ko'rsatkich esa 4, 6, 8, 41, 44, 53 va 60 ga yozilgan: 5, 25, 26, 39, 40, 42, 43, 50, 54 va 55 da yo'q. Qulf va plakat 39 va 50 da, ko'rsatkichni sinaydigan 12 V li manba 8, 41, 44, 53 va 60 da yo'q. Shu bo'limning o'zi «Ro'yxatda yo'q asbob darsda talab qilinmaydi» deydi, demak yozuvchi qadamni tushirib qoldiradi. X7 da ham tekshirish yo'q: to'xtatish, o'chirish, plakat — va tamom. TZ 5.4-band esa faqat kuchlanish yo'qligi tekshirilgan holatda ishlashni o'rgatishni aytadi.",
+      "tuzatish": "Ko'rsatkich, 12 V li manba, qulf va plakat qatorlariga bir xil ro'yxat qo'yilsin: 5, 6, 8, 25, 26, 39–44, 50, 53–55, 60 (ko'rsatkich va himoya vositalari 4-darsda ham qoladi). 8-darsdagi nazorat ham stendda o'tadi (01, 1.6): O'quv stendi qatoriga va X1 ga 8 qo'shilsin. «Tekshirish kartochkalari» ham shu darslarda ishlatilsin. X7 oxiriga «va kuchlanish yo'qligi tekshiriladi» qo'shilsin (XTQ 10-ilova, 2-band; 9-ilova, 7- va 8-bandlar)."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Materiallar va shartli narxlar» (kabel 3×4 mm² — 8 m; «Kabel yotqizish: 60 + 95 + 8 m»); «Xavfsizlik chegaralari», hisoblagich qatori; «Vakolat chegarasi», 6-band; 5–6- va 41-darslar; 00 da «Vakolat chegarasi», hisoblagich qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5- va 6-band: kirish kabeli haqida bir-biriga zid gaplar bor. Smetada brigada qavat shchitidan 8 m kirish kabelini o'zi yotqizadi. Vakolat ro'yxatida esa bu kabelga tegilmaydi, u va qavat shchiti ta'minotchiga qoldirilgan (manba: 18). 319-son qarorda boshqacha: ta'minotchiga hisoblagich va plomba tegishli (65-, 71-bandlar), hisoblagichgacha bo'lgan umumiy tarmoq va shchitlar esa uyni boshqaradigan tashkilotga (116-band). Natijada shchit almashtirilayotganda kirish kabelidan kuchlanishni kim olishi noma'lum. 5–6-darslar misolida Karim aka «kirishni o'chiradi», lekin QF1 o'chiq bo'lsa ham uning kirish qisqichi va kirish kabeli kuchlanish ostida qoladi. Bu hech qayerda aytilmagan.",
+      "tuzatish": "Bitta qoida yozilsin, uni mutaxassis tasdiqlaydi: kirish kabelidan kuchlanishni qavat shchitida uyni boshqaradigan tashkilotning elektrigi oladi, qulflaydi va plakat osadi; Karim aka kuchlanish yo'qligini kirish kabelining o'zida tekshiradi; hisoblagich va plombaga faqat ta'minotchi tegadi. 00 va 06 ga «qavat shchiti — uyni boshqaradigan tashkilot (18: 319-son, 116-band)» qo'shilsin. 5–6- va 41-darslar qatoriga majburiy gap: «QF1 o'chiq bo'lsa ham, uning kirish qisqichi va kirish kabeli kuchlanish ostida»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "5-modul jadvali, 37-dars; «Dastur va jihozlar», Ochiq o'quv shchiti va Megaommetr qatorlari",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: 37-darsda «Sinov» tugmasini o'qituvchi «o'z shchitida» ko'rsatadi. Bu tugma faqat kuchlanish berilgan HO'Q da ishlaydi. Faylda o'qituvchining bitta shchiti bor: ochiq o'quv shchiti, u aynan 37-darsga yozilgan va tok o'tadigan qismlari ochiq. Yozuvchi shunga 220 V berishni yozib qo'yishi mumkin. Xonadagi yopiq boshqaruv shchiti (00 va 01 da bor) 06 da umuman tilga olinmagan. Megaommetr namoyishida ham 1000 V chiqadi, lekin ogohlantirish yo'q: X4 faqat multimetr haqida.",
+      "tuzatish": "37-dars qatoriga yozilsin: tugma faqat xonaning doimiy, yopiq boshqaruv shchitida bosiladi, ochiq o'quv shchitiga kuchlanish hech qachon berilmaydi. Boshqaruv shchiti jihozlar jadvaliga qo'shilsin. Megaommetr ishlatiladigan darslarga ogohlantirish berilsin: o'lchov paytida kabel uchlariga hech kim tegmaydi, keyin qoldiq zaryad olinadi (XTQ 10-ilova, 117-band)."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Vakolat chegarasi», 4-band («Naryad va farmoyish bermaydi…»); 00 da «Vakolat chegarasi» jadvali, 2-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "5- va 6-band: naryad va farmoyish berish uchun «kamida III guruh kerak» deyilgan. XTQ 58-band boshqacha: 1000 V gacha qurilmada kamida IV guruh, undan yuqorida — V. III guruh ishga ijozat berish (59-band), ishni boshqarish (62-band) va kuchlanish yo'qligini tekshirish (9-ilova, 26-band) uchun yetadi. 00 da ham bu vazifalarning hammasi «kamida III guruhli» xodimga yuklangan. 8-dars va yakuniy test savollari shu gapdan chiqadi.",
+      "tuzatish": "Ajratib yozilsin: «naryad va farmoyishni vakolatli, kamida IV guruhli shaxs beradi (XTQ 58); ishga ijozat berish, ishni boshqarish va kuchlanish yo'qligini tekshirish uchun kamida III guruh kerak (XTQ 59, 62; 9-ilova, 26)». 00 jadvalidagi qator ham shunday to'g'rilansin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Doimiy o'quv misoli», qahramonlar jadvali va uning ostidagi xatboshi; «Vakolat chegarasi», 8-dars jadvali, 6-vaziyat",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: namunaviy brigada qoidaga zid. Karim aka (IV guruh) yonida faqat I guruhli ikki yordamchi bor. XTQ 79-band naryad bo'yicha ishda I guruhli har bir xodimga III guruhli bitta brigada a'zosi bo'lishini talab qiladi, I guruhlilar ikki kishidan oshmaydi. Farmoyish bo'yicha ishda ikkinchi odam kamida II guruhli bo'ladi (118-band). Bu brigada kurs davomida to'g'ri ish namunasi bo'lib turadi.",
+      "tuzatish": "Brigadaga III guruhli ikki xodim qo'shilsin (ismsiz, «katta montajchi» deb): Nilufar va Jasur bittadan xodimga biriktiriladi. 8-darsning 6-vaziyatiga shart yozilsin: «brigadada unga III guruhli xodim biriktirilgan bo'lsa» (5: XTQ 79-band)."
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Tinglovchilar va kirish talablari», 2-xatboshi; «Bitiruvchi qayerda ishlay oladi»; 01 da 1.1; 06 da «Vakolat chegarasi», 3-band; 04 da 4-bo'lim, «Kim ishlaydi» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5- va 6-band: 18 yoshga to'lmagan bitiruvchi faqat «mustaqil ishlay olmaydi» deyilgan. 290-son qaror qattiqroq: ilovaning I va III ro'yxatlarida, 34-bobda (hamma tarmoqlarning umumiy kasblari) «Elektr uskunalariga xizmat ko'rsatish va ta'mirlash bo'yicha elektromontyor» (7412) bor, ya'ni bu kasbda 18 yoshgacha mehnatidan foydalanish taqiqlangan. Qaror 04 da 17-manba bo'lib turibdi, talabi esa hech bir hujjatga o'tmagan. 17 yoshli odam yordamchi bo'lib ishga kiraman deb kursga yozilib qoladi.",
+      "tuzatish": "00, 01, 04 va 06 ga bir xil gap yozilsin: «18 yoshgacha bu kasbga ishga olish taqiqlangan (17: 290-son qaror ilovasi). 17 yoshli tinglovchi o'qishi mumkin, u kamida III guruhli o'qituvchining doimiy nazoratida bo'ladi (5: TEQQ 25-band), ishga 18 yoshdan keyin kiradi». Ariza kuni aynan shu aytiladi. «Bitiruvchi qayerda ishlay oladi» boshiga «18 yoshdan» qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "1-modul jadvali, 7-dars («sakkiz qadam»); «Me'yoriy raqamlar jadvali», 15-qator; 01 da 1.5-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: birinchi yordamda hal qiluvchi ayrilish joyi yo'q. «Hushi va nafasi» dan keyin darrov «30:2» turibdi. Bosishni qachon boshlash (javob bermaydi va nafasi yo'q yoki normal emas) ham, hushsiz, lekin normal nafas olayotgan odamni nima qilish (yonbosh yotqizib, nafasini kuzatish) ham yozilmagan. Defibrillyator (AED) tilga olinmagan. O'quvchi nafas olayotgan odamning ko'kragini bosishi yoki hushsiz odamni chalqancha qoldirishi mumkin. Chaqiruvning nafasni tekshirishdan oldin turishi xato emas: Buyuk Britaniya jonlantirish kengashining 2025-yilgi qo'llanmasida ham shunday.",
+      "tuzatish": "5-qadam ikki yo'lga ajratilsin: normal nafas olyapti — yonbosh holat va shifokorgacha nafasini kuzatish; nafasi yo'q yoki normal emas — 30:2, AED bo'lsa, darhol ulash. Nafas 10 soniyadan ortiq tekshirilmaydi. Mulyaj mashqida ikkala yo'l ham o'tilsin. Manba: 12 (IFRC, 2020); yangirog'i — https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines. Matnni tibbiyot xodimi ko'radi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari», «Tayyor ogohlantirishlar» jadvali, X2 qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: X2 «hamma konspekt, uy vazifasi yonida» turadi deyilgan, konspektda esa uy vazifasi bo'limi yo'q: u dars ishlanmasida. Shunda uyda, o'qituvchisiz o'qiladigan «Qadam-baqadam» (masalan, 28-darsda rozetka ulash) taqiqsiz chiqadi. X1 ham yordam bermaydi: u mashq taxtasidagi 9-, 12-, 19–20-, 28–34-, 49- va 51-darslarga biriktirilmagan. Video oxiridagi chaqiriq haqida qoida yo'q. Yangilangan konspekt shabloni qadamlardan oldin «Xavfsizlik» blokini shart qilgan, 06 da uning tayyor matni yo'q.",
+      "tuzatish": "Har konspektda «Qadam-baqadam» boshida turadigan tayyor matn berilsin: bu ish faqat ustaxonadagi kuchlanishsiz stend yoki taxtada, o'qituvchi nazoratida bajariladi; uyda rozetka, shchit va simga tegilmaydi. X2 ning joyi «konspekt — qadamlardan oldin; dars ishlanmasi — uy vazifasi yonida; video — yakunda» deb to'g'rilansin. Video faqat kuzatish, sanash yoki chizishga chaqiradi."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md",
+      "joy": "5-bo'lim «Moddiy-texnik ta'minot», Himoya vositalari qatori; 1.3-mavzu; 04 da 5-bo'lim, «Dielektrik qo'lqop, gilamcha» qatori; glossariyda «izolyatsiyalangan asbob»; 06 da 1-modul jadvali, 4-dars",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: sinov tamg'asi unga ega bo'lmaydigan buyumlardan so'ralgan. 374-son qoidalar bo'yicha gilamcha elektr sinovidan o'tkazilmaydi, u kamida 6 oyda bir ko'zdan kechiriladi (3.1.48). Izolyatsiyalangan asbob va 1000 V gacha ko'rsatkichga tamg'a qo'yilmaydi (1.2.17). 01 va 04 tamg'ani gilamchadan, glossariy asbobdan talab qiladi, 06 ning 9-qatori esa to'g'ri. O'quvchi yaroqli asbobni «tamg'asi yo'q» deb rad etadi. 4-darsdagi «sinov muddati o'tgan ko'rsatkich» ni ham tamg'adan bilib bo'lmaydi.",
+      "tuzatish": "01 va 04: «dielektrik qo'lqop — sinov tamg'asi bilan; gilamcha — ko'rik sanasi jurnalda». Glossariy: «dastagi tok o'tkazmaydigan qoplamali asbob, sinov sanasi jurnalda». 06, 4-dars: himoya vositalari jurnalidan bitta sahifa namunasi qo'shilsin, ko'rsatkich va asbob muddati o'sha yerdan o'qiladi (374-son, 1.2.14)."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Me'yoriy raqamlar jadvali», 30-qator; 4-modul jadvali, 27-dars; «Misol qaysi darsda qanday holatda», 27-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: 27-darsda «yuvgich ustidagi rozetka» xato deb topiladi, me'yoriy jadvalning 30-qatori esa rakovinagacha masofa «oshxonada me'yorlanmaydi» deydi. 28–31-qatorlarda bu xatoni asoslaydigan talab yo'q. Yozuvchi o'z jadvaliga zid dars yozadi yoki asosni o'zidan to'qiydi.",
+      "tuzatish": "Jadvalga qator qo'shilsin: «yuvgich osti va usti — rozetka o'rnatilmaydi (8: ShNQ 2.04.17-2019, 12.27-band), 27-dars». 30-qator oxiriga «lekin yuvgich osti va ustiga qo'yilmaydi» deb yozilsin."
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Baholash tizimi», jadval ostidagi 1-band; 01 da 1.5, 2-xatboshi",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band (umumiy shablondan o'tgan xato): amaliy imtihonda ham 71 ball talab qilinadi, sertifikat esa kursni «muvaffaqiyatli tugatgan» odamga beriladi. 527-son nizomning 25-bandida shart bitta: yakuniy testdan kamida 71 ball. Testdan 75, amaliy imtihondan 60 olgan odam hujjatimiz bo'yicha o'tmaydi, nizom bo'yicha esa sertifikat oladi.",
+      "tuzatish": "Yangilangan pasport shablonidagi tayyor ikki xatboshi qo'yilsin: sertifikat sharti — faqat yakuniy testdan kamida 71 ball; oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi. «Yakuniy test» qatoriga «vaucher guruhida ecosys.mehnat.uz da» qo'shilsin. 01 ning 1.5-bandi ham shunday yozilsin."
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Baholash tizimi», «Joriy» qatori; 01 da 1.5, 1-gap",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band (umumiy shablondan o'tgan xato): «har mashg'ulotda … 10 savollik test» deyilgan. 80 daqiqalik dars jadvalida bunga vaqt yo'q, umumiy qoida bo'yicha test uyda yechiladi. Rahbar imzolaydigan hujjat darsda bajarilmaydigan narsani va'da qiladi.",
+      "tuzatish": "«amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun» deb yozilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "1-modul, «Oraliq nazorat» bandi; 02 da 8-qator; 01 da 1.6-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: 1-oraliq nazorat bajarib bo'lmaydigan qilib rejalangan. 25 daqiqada 15 kishi uch stansiyadan o'tishi kerak: bir kishiga hammasi uchun 1 daqiqa 40 soniya. Baholovchi esa bitta, 12 dan ortiq guruhda ikkita. Uch ko'nikmani shu vaqtda ko'rib, baholab bo'lmaydi. Bu nazorat — stendga ruxsat beradigan yagona to'siq, shoshilsa, u qog'ozda qoladi.",
+      "tuzatish": "Ko'rsatkich bilan olti qadam 6-darsda, birinchi yordam 7-darsda, amaliy ish paytida kuzatuv varag'i bo'yicha qabul qilinsin. 8-mashg'ulotda 10 daqiqa test va 25 daqiqa brigadada ish joyini tayyorlash qoladi, oldingi ikki ko'nikmadan o'tmagan o'quvchi shu yerda qayta topshiradi. Tartib 06 ning 6-, 7- va 8-dars qatorlariga ham yozilsin."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "«Natijalar» ustuni, 8-, 44-, 51- va 60-qatorlar; 01 da 4-bo'lim; 03 da «O'qitish natijalari qamrovi»",
+      "ogirlik": "jiddiy",
+      "muammo": "2-band: natija kodlari hujjatlar orasida farq qiladi. 01 va 03 bo'yicha N1 1-oraliq nazoratda (8-mashg'ulot), N11 5-oraliqda (44), N12 6-oraliqda (51), N13 yakuniy amaliy imtihonda (60) tekshiriladi. Kalendarda esa 8 — N14, N2, N3; 44 — N10, N5, N2; 51 — N13, N5, N3; 60 — N2, N3, N10. Nazorat varag'ini kalendarga qarab yozadigan ishchi bu to'rt kodni tashlab ketadi.",
+      "tuzatish": "Kalendarda: 8 — N1 ham; 44 — N2 o'rniga N11 (H7 da himoya simi tekshiriladi); 51 — N5 o'rniga N12 (testga dvigatel kiradi); 60 — N13 ham. Keyin 01 va 03 moslansin: N2 dan 5-oraliq, N5 dan 6-oraliq nazorat olib tashlanadi, 03 dagi mashg'ulot raqamlari yangilanadi. 8-qatorda to'rtta kod chiqadi va skript ogohlantiradi: nazorat darsi uchun istisnoni boshqaruvchi hal qiladi."
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Xona, jihoz va sarf materiallari»; «Vakolat chegarasi» jadvali",
+      "ogirlik": "mayda",
+      "muammo": "12-band: pasport yangilangan shablonga to'liq mos emas. Jihozlar orasida ochiq o'quv shchiti, trassa asboblari, dvigatel va magnit ishga tushirgich yo'q (01 ning 5-bo'limida bor). Vakolat jadvali 8 qator, shablon eng muhim 3–4 tasini so'raydi. Megaommetr haqidagi qator esa 06 dagi ro'yxatda yo'q.",
+      "tuzatish": "Jihozlar oxiriga «to'liq ro'yxat — o'quv dasturining 5-bo'limida» deb yozilsin. Vakolat jadvalida 3–4 qator qolsin, qolgani, shu jumladan megaommetr, 06 ga o'tsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar», Himoya vositalari qatori; 1-modul jadvali, 4-dars; 01 da 5-bo'lim",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 4-darsdagi namunalardan dielektrik kalish va uchta yaroqsiz buyum (yirtiq qo'lqop, muddati o'tgan ko'rsatkich, dastagi yorilgan otvyortka) hech bir jihoz ro'yxatida yo'q.",
+      "tuzatish": "01 va 06 ga «ko'rik namunalari to'plami — 1 ta: kalish va uchta yaroqsiz buyum» qo'shilsin; yaroqsizlari «ishlatilmaydi» yorlig'i bilan alohida saqlanadi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar», Multimetr va Himoya vositalari qatorlari; «Tayyor ogohlantirishlar», X4 va X6",
+      "ogirlik": "mayda",
+      "muammo": "12-band: dars raqamlari ro'yxatlari bir-biriga mos emas. Multimetr 16 (nazoratda o'lchash topshirig'i), 31 va 32 da (kontaktni avval multimetr bilan topish) yo'q. X4 multimetr ishlatiladigan 29, 47, 49, 50, 53 va 55 da yo'q. X6 17- va 28-darslarda ko'zoynak so'raydi, himoya vositalari qatorida bu darslar yo'q. Kabel kesiladigan 29–34, 42, 49, 51, 53 va 54-darslarga X6 berilmagan.",
+      "tuzatish": "Ro'yxatlar birga qayta tuzilsin: multimetrga 16, 31 va 32; X4 ga multimetrli hamma dars; X6 va ko'zoynakka kabel kesiladigan hamma dars."
+    },
+    {
+      "fayl": "03-kompetensiya-matritsasi.md",
+      "joy": "«Talablar va mashg'ulotlar», E1.01.3 qatori; «Bog'lanmagan talablar» jadvali",
+      "ogirlik": "mayda",
+      "muammo": "5-band: E1.01.3 to'liq qamralgandek ko'rinadi, aslida tokni ham, izolyatsiya qarshiligini ham faqat o'qituvchi o'lchab ko'rsatadi. III guruh talablaridan G3-2 va G3-7 ikkala jadvalda ham yo'q. 74110010 loyihasidagi uchinchi funksiya — B3.3 (texnik xizmat ko'rsatish, nosozlikni bartaraf etish) ham aytilmagan.",
+      "tuzatish": "«Bog'lanmagan talablar» ga E1.01.3 ning tok va izolyatsiyani o'lchash qismi (ish joyida o'rganiladi), G3-2 va G3-7 qo'shilsin. B3.3 44-, 49–51- va 55-mashg'ulotlarga bog'lansin yoki bog'lanmagani yozilsin."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "«Modullar» jadvali ostidagi «Davomat…» bandi; 00 da «Baholash tizimi», 2-band",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 15- yoki 25-mashg'ulotda 30 tadan ko'p mashg'ulot qoldirgan odam bo'lishi mumkin emas, shuning uchun bu ikki tekshiruv hech kimni aniqlamaydi. Nizomning 29-bandida vaucher guruhining davomati CRM dasturida avtomatik kuzatilishi ham aytilgan.",
+      "tuzatish": "15- va 25-mashg'ulotlarda ogohlantirish beriladi deb yozilsin (chegarasini markaz belgilaydi); 30 tadan ko'p qoldirgan odam shu kuniyoq chetlashtiriladi; vaucher guruhida davomat CRM da kuzatiladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Me'yoriy raqamlar jadvali», 18-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: staj muddatlari o'rta ma'lumotli va maxsus tayyorgarlikdan o'tgan xodim uchun, qatorda esa faqat «o'rta ma'lumotli» deyilgan (04 da to'g'ri). 120 soatlik kurs shunday tayyorgarlik hisoblanishi ham aniqlanmagan.",
+      "tuzatish": "«o'rta ma'lumotli, maxsus tayyorgarlikdan o'tgan xodim» deb yozilsin, yoniga [TEKSHIRILSIN: kurs maxsus tayyorgarlik hisoblanadimi] belgisi qo'yilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "Mis kabelning ruxsat etilgan davomiy toki jadvali, 2-ustun sarlavhasi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 18, 25, 32, 40 va 55 A manbada quvurdagi bitta ikki tolali sim uchun berilgan (1.3.4-jadval). Kabel-kanaldagi kabel uchun EQTQ 1.3.10-band 1.3.6-jadvalga yuboradi, u yerda qiymatlar kattaroq.",
+      "tuzatish": "Jadval ostiga bitta gap qo'shilsin: «kabel-kanal uchun manbada boshqa jadval ko'rsatilgan, kurs ataylab kichik qiymatni oladi». Hisoblar o'zgarmaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Me'yoriy raqamlar jadvali» ostidagi band: 24-dars uy vazifasi, konditsioner",
+      "ogirlik": "mayda",
+      "muammo": "5-band: konditsionerli liniya ham 0,96 koeffitsiyent bilan hisoblangan (7,10 A). ShNQ 4.12-bandda gaz plitali, konditsionerli xonadon uchun 0,92 berilgan, bunda 1500 / (220 × 0,92) = 7,41 A. Tanlangan kesim o'zgarmaydi.",
+      "tuzatish": "7,41 A deb yozilsin yoki «kurs hamma liniyaga 0,96 ni oladi» degan izoh qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Me'yoriy raqamlar jadvali», 34-qator; 4-modul jadvali, 33-dars",
+      "ogirlik": "mayda",
+      "muammo": "6-band: narvon haqidagi muhim talab tushib qolgan: ishni ikki kishi bajaradi, biri pastda turadi (XTQ 42-band). 54-darsda ham yoritgichlar 2,10 m balandda o'rnatiladi, qatorda esa faqat 33 turibdi.",
+      "tuzatish": "34-qatorga «narvonda ikki kishi ishlaydi, biri pastda turadi», mashg'ulot ustuniga 54 qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar», O'quv manbai qatori",
+      "ogirlik": "mayda",
+      "muammo": "6-band: 12 V li manbaning turi va uni 220 V ga kim ulashi aytilmagan. O'quvchi sim yig'ayotgan stolda tarmoqqa ulanadigan vilka ham bo'ladi.",
+      "tuzatish": "«Zavodda yasalgan, yopiq korpusli, ajratuvchi transformatorli; tarmoqqa faqat o'qituvchi ulaydi, o'quvchi faqat 12 V tomoni bilan ishlaydi» deb yozilsin. Turini mutaxassis tasdiqlaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "1-modul jadvali, 6-dars; 01 da 1.4-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "5-band: ko'rsatkich darsda 12 V li manbada sinaladi, ish joyida qanday sinalishi esa aytilmagan: kuchlanishi ma'lum qismda yoki maxsus asbobda. Tushib ketgan yoki zarba yegan ko'rsatkich qayta sinalmaguncha ishlatilmasligi ham yo'q (XTQ 9-ilova, 20-band). O'quvchi asbobni uydagi rozetkada sinab ko'rishi mumkin.",
+      "tuzatish": "6-dars qatoriga shu ikki qoida va «ish joyida buni kamida III guruhli xodim qiladi, uyda sinalmaydi» degan gap qo'shilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Me'yoriy raqamlar jadvali», 31-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: hammomda rozetka istisnosiz taqiqlangandek yozilgan. Xonadon vannaxonasida ajratuvchi transformator orqali ulangan rozetkaga ruxsat bor (EQTQ 7.1.37-band; ShNQ 12.39-band).",
+      "tuzatish": "Qatorga shu istisno va «kursda bunday rozetka o'rnatilmaydi» degan izoh qo'shilsin."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md",
+      "joy": "«TASDIQLAYMAN» bloki, «Toshkent, 2026-yil» qatori; 1.3, oxirgi ikki xatboshi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: rahbar imzolaydigan hujjatda ichki izohlar qolgan: standart 22-dekabr holatiga «hali tasdiqlanmagan», namunaviy dastur «hali olinmagan». Sana ham 2026-yil deb qotirilgan, hujjat esa 2027-yilda imzolanadi.",
+      "tuzatish": "Yangilangan shablondagi rasmiy gap qo'yilsin: «Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar)». Loyiha va olinmagan dastur haqidagi izoh 00 va 04 da qoladi. Sana — «20____-yil», sarlavha ostida — «Toshkent, 2027-yil»."
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Xona, jihoz va sarf materiallari», «Xona» bandi; 01 da 5-bo'lim, O'quv ustaxonasi qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 30 m² — 88-son qarordagi eng kichik maydon, bu jihozga yetmaydi. Besh stend oldida 2 m lik ish joyi 5 × 2,4 × 2 = 24 m² oladi; 15 o'rin, mashq taxtalari va o'qituvchi joyiga 6 m² qoladi.",
+      "tuzatish": "«Rasmiy eng kichik talab — 30 m²; besh stend va 15 o'rin uchun taxminan 45 m² yoki stendlarga alohida xona kerak» deb yozilsin."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "7-modul jadvali, 60-dars; «Yakuniy loyiha bosqichlari», 60-qator",
+      "ogirlik": "mayda",
+      "muammo": "12-band: himoya stansiyasining vaqti chiqmaydi. 15 kishi uch navbatga beshtadan bo'linsa, 5 × (3 daqiqa nutq + 2 daqiqa savol-javob) = 25 daqiqa, stansiyaga esa 20 berilgan. Uch kishilik brigada ham beshtalik navbatga bo'linmaydi.",
+      "tuzatish": "Himoya brigada bo'lib o'tsin: navbatda ko'pi bilan ikki brigada, har biriga 10 daqiqagacha (nutq 3 daqiqa, har a'zoga bittadan savol)."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "8-qator, «Uy vazifasi» ustuni",
+      "ogirlik": "mayda",
+      "muammo": "6-band: «Ishlayotgan elektrikdan … so'rash» degan gapni ish ustidagi elektrikning yoniga borish deb tushunish mumkin.",
+      "tuzatish": "«Tanish elektrikdan telefonda yoki u ishdan bo'sh paytda so'rash» deb yozilsin."
+    }
+  ],
+  "tekshiruvchi_izohi": "Soatlar, H1–H9 hisoblari, kabel va avtomat tanlovi, MMK kodlari va standart rekvizitlari qayta tekshirildi va to'g'ri; uy vazifalarida elektrga tegadigan ish yo'q, nazorat vaqti (35 daqiqa) yangilangan umumiy jadvalga mos. Kamchiliklar guruh va vakolat qoidalari, 220 V va kirish kabeli tartibi, birinchi yordam hamda umumiy shablondan o'tgan joylarda; tuzatilgach ham elektr xavfsizligi mutaxassisi va 7-dars uchun tibbiyot xodimi ko'rigi shart.",
+  "tekshirildi": "2026-12-22"
+}

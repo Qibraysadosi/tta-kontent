@@ -50,7 +50,7 @@ Subagent uchun qo'shimcha:
   `python3 tools/lexmatn.py <hujjat raqami> --qidir "<regex>" --kontekst 3` yoki `--qatorlar 120-180`. Hujjat raqami havoladan olinadi: `https://lex.uz/uz/docs/-7577924` → `7577924`. Raqam noma'lum bo'lsa, WebSearch bilan toping.
 - Kelgusi yoki eski tahrir: `python3 tools/lexmatn.py <raqam> --sana 01.01.2027`. Lotin nashri bo'sh chiqsa: `--kirill`.
 - **Boshqa saytlar** — WebSearch, kerak bo'lsa bulut brauzeri.
-- **lex.uz dan boshqa saytlarni skript (curl, urllib va boshqalar) bilan yuklamang** — faqat WebSearch, WebFetch yoki bulut brauzeri.
+- **lex.uz dan boshqa saytlarni skript (curl, urllib va boshqalar) bilan yuklamang** — faqat WebSearch yoki bulut brauzeri.
 - **WebFetch ishlatilmaydi.** U tez-tez ruxsat oynasi chiqaradi, egasi uxlayotgani uchun ish soatlab to'xtab qoladi. Sahifa kerak bo'lsa: WebSearch natijasidagi matn yetsa — shu; yetmasa — bulut brauzeri.
 - **Bulut brauzeri:** `mcp__remote-browser__browser_navigate` va `mcp__remote-browser__browser_snapshot` (ToolSearch bilan yuklanadi). Faqat o'qiladi: hech narsa yuborilmaydi, kirilmaydi, fayl yuklab olinmaydi, CAPTCHA ga tegilmaydi. Ochilmasa — boshqa rasmiy manba yoki `[TEKSHIRILSIN]`.
 - Sayt ochilmasa, uni chetlab o'tishga urinmang: boshqa rasmiy manba qidiring yoki `[TEKSHIRILSIN]` qo'ying.
