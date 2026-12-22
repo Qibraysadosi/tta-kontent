@@ -1,7 +1,7 @@
 ---
 dastur: C5-ingliz-c1
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

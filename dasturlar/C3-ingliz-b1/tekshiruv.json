@@ -1,5 +1,5 @@
 {
-  "hukm": "otmadi",
+  "hukm": "otdi",
   "bandlar": {
     "1": true,
     "2": true,
@@ -12,129 +12,38 @@
     "9": true,
     "10": true,
     "11": true,
-    "12": false
+    "12": true
   },
   "kamchiliklar": [
     {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "02: «Dars oxirida o'quvchi nima qila oladi» ustuni, yozish asosiy bo'lgan darslar: 5, 9, 11, 18, 22, 24, 27, 32, 36, 39, 46, 50, 55, 60, 67, 71, 76, 79, 81, 84, 92, 95, 99, 103, 106, 108, 110; 06: «Tildan foydalanish», «Yozish» bandi; 01: 3-bo'limdagi shu mavzular",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: dars yozuvchi bir-biriga zid ikki ko'rsatma oladi. 02 bo'yicha 80–120 so'zlik matn dars oxirida tayyor bo'ladi («80–90 so'zlik xabar yozadi»). 06 va til darsi shabloni bo'yicha esa darsda faqat reja va 40–60 so'z yoziladi. 02 ning o'zi ham uyga «xabarni tugatish»ni beradi. Portfolio darslarida (24, 36, 60, 84, 108) uyga toza nusxa berilgan, 24, 60 va 108 da — sherik izohi bo'yicha tuzatilgani: darsda to'liq qoralama bo'lmasa, buni bajarib bo'lmaydi. 108-darsda 80 daqiqada bir betlik rezyume ham, 100–120 so'zlik xat ham yoziladi. Bunday natijani darsda tekshirib bo'lmaydi, rahbar imzolaydigan 01 ham shuni va'da qiladi.",
-      "tuzatish": "1) 02 da 5, 9, 11, 18, 22, 27, 32, 46, 50, 55, 67, 71, 76, 79, 81, 92, 95, 99, 103, 106-qatorlarda so'z sonini natijadan oling (u uy vazifasida bor), «yozadi» o'rniga «rejasini va birinchi 40–60 so'zini yozadi» deng. Namuna, 5-qator: «Do'stiga birinchi hafta haqidagi xabarning rejasini va birinchi 40–60 so'zini yozadi: ikki voqea va ulardan olgan taassuroti». C4 ning 02 faylida shunday qilingan. 2) 06 ning «Yozish» bandiga qo'shing: «24-, 36-, 60- va 84-darslar mustasno: boshqariladigan mashq va erkin nutq vaqtida (18 + 19 daqiqa) to'liq qoralama yoziladi, sherik ikki izoh beradi; o'qish va tinglash namuna tahlili ichida o'tadi». 84-qatorda «guruhga» o'rniga «sherigiga». 3) 108-qator: «E'longa mos murojaat xatining to'liq qoralamasini yozadi va 48-, 53-, 107-darslardagi ma'lumotni rezyume qolipiga joylaydi»; uy vazifasi: «Xatning toza nusxasini yozish va rezyume qolipini tugatish, o'quv telefoni va o'quv pochtasi bilan». 4) 39-qatorda «jami 80–90 so'z» o'rniga «jami 50–60 so'z». 110-qator: «Kasbiy profilining birinchi 40–60 so'zini yozadi va tarjimon yoki AI taklif qilgan uch o'zgarishni tekshirib, har biriga qaror qiladi»; uy vazifasining boshi: «Profil matnini 80–100 so'zga yetkazib, yakuniy variantini daftarga yozish». 5) 01 ning 1.4-bandiga: «80–120 so'zlik yozma ish mashg'ulotda boshlanadi va uy vazifasida tugatiladi»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: «Dars vaqti» jadvali va «Darslar o'rtasidagi bog'liqlik»; 02: 1-, 12-, 48- va 96-qatorlar",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: uchta og'zaki portfolio darsi guruhga sig'maydi. Har o'quvchi 1,5–2 daqiqa gapiradi va savollarga javob beradi, o'qituvchi har birini eshitib, 20 ballik baho qo'yadi: 12 × (2 + 1) = 36 daqiqa, 96-darsda uch savol bilan undan ham ko'p. «Dars vaqti»da bu darslarga alohida qator yo'q, oddiy darsdagi erkin nutq esa 19 daqiqa. Portfolio chiqishini qoldirgan o'quvchi uni qachon topshirishi (12, 96) va toq sonli guruhda juftlik qanday bo'lishi ham aytilmagan. 1-darsda kurs tartibi, xona va internet yo'l-yo'rig'i, 12 kishining imzosi va «How I like to work» kartasiga 6 daqiqa berilgan («Takrorlash» o'rni): yo'l-yo'riq shoshilinch o'tadi. C2 da bunga 18 daqiqa, C5 da og'zaki portfolioga alohida taqsimot berilgan.",
-      "tuzatish": "«Dars vaqti» jadvaliga ikki qator: «12, 48, 96 | chigilyozdi 5, takrorlash 5, yangi mavzu 15 (namuna chiqish va mezon: tinglash va o'qish shu yerda), birinchi olti chiqish 18, tanaffus 5, keyingi olti chiqish 18, xatolar 8, yakun 6 = 80; har kishiga 3 daqiqa: chiqish 2, savollar 1; qolganlar tinglovchi varag'ini to'ldiradi»; «1 | chigilyozdi 5, kurs tartibi, yo'l-yo'riq, imzo va karta 18, yangi mavzu 10, boshqariladigan mashq 16, tanaffus 5, erkin nutq 19, xatolar 3, yakun 4 = 80». Jadval ostiga: «Boshqa darslardagi yakka chiqish (26, 51, 83) to'rt kishilik guruhlarda bir vaqtda o'tadi. O'quvchilar soni toq bo'lsa, sherik rolini o'qituvchi oladi. 12-, 48- yoki 96-darsni qoldirgan o'quvchi chiqishini keyingi haftada, darsdan oldin topshiradi». 02 ning 96-qatorida «uch savoliga» o'rniga «ikki savoliga»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 14-, 28-, 42-, 56-, 88-, 104-qatorlar, «Uy vazifasi»; 01: 1.7, 2.7, 3.7, 4.7, 6.7, 7.7-mavzularning oxirgi gapi; 06: «Dars vaqti», bo'lim testi qatori",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: bu uy vazifasini bajarib bo'lmaydi. Test kuni uyga xato qilingan besh gapni to'g'rilash berilgan, lekin o'quvchi xatosini hali bilmaydi: 01 bo'yicha xatolar keyingi mashg'ulotda tahlil qilinadi, 06 dagi 5 daqiqalik yakunda ham javoblarni tekshirish yo'q.",
-      "tuzatish": "06 ning «Dars vaqti» bo'limiga: «Bo'lim testining oxirgi 5 daqiqasida o'quvchi tinglash, o'qish va grammatika javoblarini kalit bilan solishtiradi, xatolarini belgilaydi va grammatika varag'ini uyga olib ketadi: uy vazifasidagi besh gap shundan olinadi. Yozish va gapirish bahosi keyingi darsda aytiladi». 01 dagi olti joyda: «Yozish va gapirishdagi xatolar keyingi mashg'ulotda tahlil qilinadi»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», leksik katak: 3, 10, 12, 18, 24, 26, 30, 34, 38, 39, 48, 62, 64, 65, 68, 69, 78, 83, 93, 95, 100, 107, 110, 111-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "2-band: xaritadagi kelishuv bo'yicha oldingi daraja so'zi yangi so'z qilib berilmaydi. Bu yerda A2 dasturida (C2) yangi bo'lgan 33 ta so'z yana «yangi» turibdi. Skript ularni ko'rmaydi, chunki artikli, olmoshi yoki shakli boshqa. Qavsda — C2 darsi: 3 be responsible for (107); 10 share your screen, join the call (8); 12 thanks for listening (117), feel nervous (43); 18 let somebody know (26), get stuck in traffic (22), apologise for (67), within half an hour (5), on my way (98); 24 hear from (110); 26 show somebody around (98); 30 sign up for (57), go back to (27); 34 take a screenshot (60); 38 word for word (55); 48 graduate from (107); 62 lost property office (50); 64 take a deep breath (83); 65 missed call (44); 68 air conditioner (25); 69 key word (109); 78 drop something off (98), by the end of the day (114); 83 the main reason is (87); 95 add up the cost (40); 100 step-free route (21), be suitable for (110); 107 duties, apply by e-mail (105); 110 sample of work (115), visible to (109); 111 do your best (112). 18-darsda 10 so'zdan 5 tasi shunday: haqiqatan yangisi 5 ta, kelishuvda esa kamida 8. 39-darsdagi how can I help, anything else va 93-darsdagi wear old clothes ham A2 iborasi.",
-      "tuzatish": "Eskilari matnda qolaveradi, «yangi» ro'yxatda esa almashtiring (taklif so'zlar C2–C5 xaritalari bilan solishtirildi, takror emas): 3 divide the work; 10 time zone, speak one at a time; 12 forget your words, a few words about; 18 turn up late, flat tyre, take longer than usual, in a rush, miss your stop; 24 how are things; 26 be new to; 30 security question, skip a step; 34 unusual activity; 38 lose the meaning; 39 what seems to be the problem, refresh the page; 48 leave school; 62 identify; 64 count to ten; 65 get in contact; 68 water pipe; 69 loud and clear; 78 expect a delivery, water the plants; 83 I'm not so sure about; 93 rubber boots; 95 proposal (96-darsdan, pastdagi kamchilikka qarang); 100 level path, slippery; 107 shift work, immediate start; 110 area of interest, get noticed; 111 learn your lesson."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», leksik katak: 24, 25, 32, 50, 54, 60, 63, 64, 74, 77, 79, 82, 96, 97, 106, 109, 114, 117-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "2-band: B1 dan yuqori iboralar aralashgan. `til_tekshir.py --hammasi` ko'rsatadi: action point (25), at short notice (50), make up for (60), jump to conclusions (77), picture this (96), with reference to (106), spell out (109), notice period (114) C1 dasturida (C5) ham «yangi». Skript ko'rmagani: drop me a line (24), talk something over (64), get hold of somebody (74), draw attention to (79), get your message across (117) B2 dasturida (C4) «yangi». At the touch of a button (32), take it personally (54), be at fault (63), misleading (79), around the clock (82) ham shu darajadan yuqori. 97-darsdagi drought, crop, run dry va take measures ham qiyin; ular global warming bilan birga modul eslatmasiga ham mos emas: u yerda matn odatlar haqida (erta ish, soya, suv, yengil kiyim), iqlim sabablari yozilmaydi.",
-      "tuzatish": "Qoladi: action point va notice period (mavzuga kerak, C5 dan olinadi), spell out (109 da «harflab aytish» ma'nosida). Almashtiring: 24 write back soon; 32 in a few clicks; 50 change of plan; 54 hurt somebody's feelings; 60 say sorry for; 63 be somebody's fault; 64 share your feelings; 74 reach somebody by phone; 77 believe everything you read; 79 there seems to be (draw attention to o'rniga), not quite right (misleading o'rniga); 82 24 hours a day; 96 just think of; 97 light clothing (crop), cool down (run dry), start work earlier (take measures), be used to the heat (global warming); 106 in reply to; 117 make yourself clear."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; qoshimcha/glossariy.md",
-      "joy": "«Darslar xaritasi»: 110 (portfolio), 96 (proposal), 36 (avoid); glossariy: proposal qatori",
-      "ogirlik": "mayda",
-      "muammo": "8-band: so'z «yangi» deb berilgan darsdan oldin kerak bo'ladi. portfolio 110-darsda yangi, lekin 24-, 36-, 48-, 60-, 84-, 96- va 108-darslarning nomida bor, glossariy ham uni 12-darsga yozgan. proposal 96-darsda yangi, taklifning namunasi esa 95-darsda o'qiladi va o'zi ham o'sha yerda yoziladi. avoid 36-darsda yangi, 4-darsning matni esa «Safe topics and topics to avoid».",
-      "tuzatish": "portfolio ni 110-darsdan oling, o'rniga link to your work; 12-darsda uni izoh bilan bering. proposal ni 95-darsga o'tkazing (add up the cost o'rniga), 96 ga the next stage; glossariyda proposal — 95. avoid ni 4-darsga o'tkazing (tell me more o'rniga), 36 ga trusted website."
-    },
-    {
-      "fayl": "00-pasport.md; 01-oquv-dasturi.md; 02-kalendar-reja.md",
-      "joy": "00: «O'qitish natijalari», N5; 01: 4-bo'lim, N5; 02: N5 qo'yilgan 1-, 4-, 7-, 14-, 80-, 102-qatorlar; 6- va 7-modul (73–104)",
-      "ogirlik": "mayda",
-      "muammo": "2-band: N5 ning matni kelishuvdagi ma'nodan torroq. Xaritada u «kundalik va xizmat vaziyati», pasportda esa faqat «mijoz yoki xizmat xodimi bilan». Shu kod qo'yilgan olti mashg'ulotda (1, 4, 7, 14, 80, 102) suhbat hamkasb, sherik yoki yig'ilish qatnashchilari bilan, ya'ni natija darsga to'g'ri kelmaydi. O'quvchi suhbatni o'zi boshlaydigan vaziyat 1–5- va 8-modulda yetarli (4, 17, 34, 40, 54, 68, 109). 69–108-darslar oralig'ida esa notanish odam yoki xizmat xodimi bilan suhbatni o'quvchi boshlaydigan birorta natija yo'q.",
-      "tuzatish": "00 va 01 da N5: «kundalik va xizmat vaziyatida (yangi tanish, mijoz, xizmat xodimi) suhbatni o'zi boshlaydi, kutilmagan savolga javob beradi va yechimgacha olib boradi». 02 ning 80-qatori: «Do'kon xodimi bilan reklamadagi taklif haqida suhbatni o'zi boshlaydi va kamida olti question tag bilan shartini aniqlashtiradi». 91-qator: «Mehmon rolida yordam xizmatidan yo'l so'raydi, keyin xodim rolida uch yo'lni vaqt, narx va qulaylik bo'yicha as … as bilan solishtirib, bittasini tavsiya qiladi»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«2-modul» eslatmasi, 15-dars; «May oyidagi mijoz ishlari», YL-2063 va 66-dars; «Doimiy o'quv misoli», «Epizodik odamlar» qatori",
-      "ogirlik": "mayda",
-      "muammo": "12-band: yozuvchiga kerak ma'lumot to'liq emas. 15-dars uchun «o'n qoida» deyilgan, uchtasi yozilgan; yo'riqnoma 26- va 27-darslarda ham ishlatiladi, ularning yozuvchisi 15-dars matnini ko'rmaydi. 66-darsdagi uch shikoyat xati kimdan va nima haqida ekani yo'q, beshta mijoz jadvalida 66-dars ko'rsatilmagan. 60-dars ikki yechim so'raydi, YL-2063 da bittasi bor. Epizodik odamlar ro'yxati yopiq, xarita esa bog'bon (97), do'kon egasi (99), mehmon (91, 100) va nomzodni (111, 112, 114) ham talab qiladi.",
-      "tuzatish": "15 ga qo'shing: «chatga 5 daqiqada javob beriladi; parol hech kimga aytilmaydi; ovqat faqat umumiy xonada; kechiksangiz, smenadan oldin Boburga xabar berasiz; ketishdan oldin kompyuter o'chiriladi; ofisda ism yorlig'i taqiladi; mehmon ro'yxatga yoziladi». 66: «uch xat imzosiz, summasiz: 1) chatda 40 daqiqa javob kutgan; 2) unga boshqa vokzal aytilgan; 3) qo'pol javob olgan». 60: «ikkinchi yechim — pul o'rniga 260 000 so'mlik vaucher, 31-avgustgacha». Epizodik odamlar qatoriga: «va xaritadagi vazifasi bilan aytilganlar: bog'bon, do'kon egasi, mehmon, nomzod»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«1-modul ma'lumotlari», 9-dars; «Darslar xaritasi», 9-qator; «1-modul» eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "2-band: fakt bilan so'z mos emas. Mijoz «jingalak sochli» (curly), yangi so'z esa wavy hair (to'lqinsimon). slim so'zi shu modul eslatmasidagi «vazn va kamchilik aytilmaydi» qoidasiga zid.",
-      "tuzatish": "9-qatorda wavy hair o'rniga curly hair, slim o'rniga moustache."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Vaqt chizig'i», 3-, 9- va 25-sentabr qatorlari; «7-modul» eslatmasi; «Darslar xaritasi», 101-qator",
-      "ogirlik": "mayda",
-      "muammo": "2-band: 7-modulda voqealar orqaga ketadi. 25-sentabr tadbirining e'loni (93) va kun jadvali (94) tayyor, loyiha taklifi esa keyingi darslarda topshiriladi (95, 3-sentabr) va himoya qilinadi (96, 9-sentabr). 101-darsdagi paint a fence ham jadvalga to'g'ri kelmaydi: tadbirda skameyka bo'yaladi.",
-      "tuzatish": "7-modul eslatmasiga: «93- va 94-darslardagi e'lon va jadval — qoralama, matnda «if the meeting on 9 September says yes» sharti turadi; e'lon himoyadan keyin tarqatiladi». 101-qatorda paint a fence o'rniga paint a bench."
-    },
-    {
       "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 42-qator, natija; 06: «3-modul», «Oraliq nazorat» bandi",
+      "joy": "02: 47-qator, «Uy vazifasi»; 06: «Dars vaqti», «12, 48, 96» qatori va «Og'zaki portfolio» bandi; 06: «Darslar o'rtasidagi bog'liqlik», 48-qator",
       "ogirlik": "mayda",
-      "muammo": "2-band: 42-testdagi yozma ish ikki xil. 02 da o'quvchi mijoz bo'lib «xizmatga xabar yozadi», 06 da xodim bo'lib chatda javob yozadi.",
-      "tuzatish": "02 ning 42-qatori: «Besh qismli testni bajaradi: maqoladan dalil topadi, texnik muammoni gaplashib hal qiladi va mijozga chatda javob yozadi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "«Mavzu» ustuni: 6-, 10-, 107-, 119-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: to'rt nom tabiiy emas yoki boshqa narsani aytadi. 119 «application pack defence» — o'zbekcha «himoya»ning so'zma-so'z tarjimasi, inglizchada to'plam taqdim etiladi. 107 «Job adverts and a matching CV» — rezyume bu darsda emas, 108 da yoziladi. 10 «Welcoming a remote colleague» — Liam yangi emas, 2025-yil iyundan ishlaydi, yangi odam Zarina. 6 «clear talk» — tabiiy birikma emas.",
-      "tuzatish": "119: «Final exam: presenting your application pack». 107: «Job adverts: finding the right match». 10: «A video call with a remote colleague». 6: «Good teamwork: trust and clear communication»."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "1.4-band, birinchi gap (1.6-band bilan birga)",
-      "ogirlik": "mayda",
-      "muammo": "12-band: imzolanadigan hujjatda ikki gap bir-biriga zid: mashg'ulot «uzluksiz 80 daqiqa» va «har mashg'ulotda 5 daqiqalik tanaffus bor».",
-      "tuzatish": "«Dastur 120 mashg'ulotdan iborat, har biri 2 akademik soat (80 daqiqa), shundan 5 daqiqasi tanaffus.»"
+      "muammo": "12-band: og'zaki portfolio vaqti yarim tuzatilgan. Chiqishlar endi sig'adi (12 × 3 = 36 daqiqa), lekin 48-darsda chiqishga tayyorlanish vaqti qolmagan. 06 bo'yicha tajriba chizig'i shu darsning o'zida yaratiladi («olti sana va kalit so'zlar»), birinchi chiqish esa 25-daqiqada boshlanadi va chiziq tuzishga daqiqa berilmagan. 47-darsning uy vazifasi ham unga tayyorlamaydi: u yaqin odamining ish yo'li haqida. Yozuvchi buni birinchi 10 daqiqaga siqib joylay oladi, shuning uchun kamchilik mayda. 12- va 96-darslarda reja uyda tayyorlanadi, faqat 12-darsda o'quvchi kichik guruhini tanishtiradi, 11-darsda esa bitta sherigi haqida ma'lumot oladi. Muddat ham zid: 48-darsni qoldirgan o'quvchi chiqishini keyingi haftada topshiradi, chizig'ini esa «107-darsgacha» chizadi.",
+      "tuzatish": "02, 47-qator, uy vazifasi: «O'z hayotidagi olti voqeani (o'qish, kurs, ish, uydagi yoki ko'ngilli ish) sanasi va ikkitadan kalit so'zi bilan chiziqqa joylash: 48-darsdagi chiqish uchun; yaqin odamining ish yo'lini 5 gapda yozish: ismsiz, faqat kasbi bilan». 06, «Og'zaki portfolio» bandiga: «Chiqish rejasi uyda tayyorlanadi (11-, 47- va 95-darslar vazifasi), takrorlash bosqichining 5 daqiqasida sherik bilan bir marta aytib ko'riladi. 11-darsning erkin nutqida ikki juftlik birlashib, sheriklarini bir-biriga tanishtiradi: 12-darsdagi kichik guruh — shu to'rt kishi». Bog'liqlik jadvalining 48-qatori, oxirgi katak: «Zarinaning chizig'i; o'zinikini keyingi haftadagi chiqishigacha chizadi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», 7-, 30- va 91-qatorlar; «2-modul» eslatmasi, «Ko'p qiynaladigan joy»; «6-modul raqamlari», Boburning besh gapi",
+      "joy": "«Darslar xaritasi», «Matn turi va uzunligi» ustuni: 60-, 95- va 96-qatorlar; namunasi nima haqida ekani aytilmagan 36, 71, 76, 84, 103-qatorlar",
       "ogirlik": "mayda",
-      "muammo": "7-band: beshta til xatosi. 1) «used to dan keyin d tushib qolishi» — aslida d harfi did dan keyin tushadi. 2) «SO do I, NEI-ther do I da urg'u» — I ham urg'uli, do kuchsiz. 3) fill out (30) va 4) bike lane (91) — amerikancha, hujjat esa britan yozuvini talab qiladi. 5) Boburning oxirgi iqtibosida ikki mustaqil gap vergul bilan ulangan.",
-      "tuzatish": "1) «did dan keyin used emas, use yoziladi: Did you use to …?» 2) «SO do I, NEI-ther do I: urg'u birinchi so'zda va I da, do kuchsiz». 3) fill out o'rniga drop-down menu (fill in A2 da o'tilgan). 4) cycle lane. 5) «People don't want a perfect service. They want a quick and honest answer.»"
+      "muammo": "12-band: ikki portfolio ishida namuna bilan topshiriq bir xil. 60-darsda o'quvchi Clara Duval shikoyatiga javob yozadi, o'qish matnida esa aynan shu shikoyat bilan birga «namuna javob» turibdi. 96-darsda namuna chiqish «Green Path» haqida, o'quvchining taklifi ham o'sha: 95-darsda boshqa loyiha ham, boshqa budjet ham yo'q. O'quvchi tayyor javobni qaytaradi, 20 ballik bahoning ma'nosi qolmaydi. Varaq shabloni (`til-darsi/oquvchi-varagi.md`, 7-bo'lim) namunaviy javobni varaqqa qo'ymaslikni aytadi, xarita esa so'raydi: yozuvchi qaysi biriga amal qilishini bilmaydi.",
+      "tuzatish": "60-qatorda «va namuna javob» o'rniga «va Owen Price uchun namuna javob (YL-2051)». «Tildan foydalanish» bo'limining «Yozish» bandiga: «Varaqdagi namuna o'quvchining o'z topshirig'iga javob bo'lmaydi, boshqa vaziyat haqida yoziladi: 36 — xodimlar uchun parol qoidalari, 71 — 5-martdagi fayllar voqeasi, 76 — boshqa odam bilan intervyu, 84 — uchinchi xabar, 103 — boshqa tadbir». «7-modul» eslatmasiga: «95, 96: namuna matn va chiqish butun loyiha haqida, o'quvchi esa uning bitta qismini (daraxt, skameyka, pandus yoki belgi) taklif qiladi: muammo, reja, vazifalar, budjetdagi o'z qatori va umumiy yig'indi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Dars vaqti», «Test yakuni» bandining oxirgi ikki gapi; 06: «Tildan foydalanish», «Yozish» bandi; 01: 5.7-mavzuning oxirgi gapi",
+      "ogirlik": "mayda",
+      "muammo": "2-band: tuzatishda qo'shilgan qoidalarda ikki uzilish bor. 1) 72-darsdan keyin ketadigan o'quvchi haqidagi qoida ketma-ket ikki marta, ikki xil yozilgan. 01 natija va xatolar tahlilini har tinglovchiga yozma berishni va'da qiladi, 06 da esa bu faqat ketadiganlarga atalgan. 2) «Yozish» bandidagi istisnolar ichida 115 yo'q: uning asosiy ko'nikmasi ham yozish, lekin u yerda yangi matnning birinchi qismi yozilmaydi, tayyor rezyume va xat tuzatiladi.",
+      "tuzatish": "«Test yakuni» bandining oxirgi ikki gapi o'rniga: «Yozish va gapirish bahosi keyingi darsning takrorlash bosqichida aytiladi. 72-nazorat natijasi va xatolar tahlili hamma o'quvchiga yozma beriladi; shu yerda ketadigan o'quvchi uni beshta portfolio ishi va, nazorat kamida 71 ball bo'lsa, guvohnoma bilan birga bir hafta ichida alohida uchrashuvda oladi (markaz qoidasi)». «Yozish» bandiga: «115-darsda yangi matn yozilmaydi, rezyume va xat tuzatiladi»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», «Grammatika» ustuni: 2, 5, 30, 85 va ulardan keyingi qatorlar",
+      "joy": "«Darslar xaritasi», 54-qator, leksik katak",
       "ogirlik": "mayda",
-      "muammo": "8-band: kelishuv bo'yicha yangi shakl keyingi 2–3 darsda qaytadi. State verbs 2-darsdan keyin faqat 8 da, -ed va -ing sifatlari 5 dan keyin 11 da, phrasal verbs 30 dan keyin 40 da qaytadi. Bashoratdagi will va going to farqi (85) boshqa birorta darsda qaytmaydi, faqat 88-testda so'raladi.",
-      "tuzatish": "«Grammatika» katagiga qo'shing: 4 — «state verbs: I think, I know, I like»; 7 — «-ed va -ing sifatlari: I'm interested in …»; 32 — «phrasal verbs: set up, back up»; 87 — «will va going to farqi (bashorat)»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», 106-qator; «8-modul» eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "8-band: 106-darsdagi rasmiy xatda uch savol bor, rasmiy uslubda ular «I would like to know if …» shaklida beriladi. Bilvosita savol esa 109-darsda «yangi», 2- va 3-modul eslatmasi ham uni 109 ga qoldirgan. Yozuvchi savolni qaysi shaklda berishini bilmaydi. Qatorda «yangi» ham, «takror» ham yozilmagan.",
-      "tuzatish": "106 ning «Grammatika» katagi: «takror: rasmiy uslub belgilari; tayyor qolip: I am writing to …, I would like to know if / when / how much … (so'z tartibi 76-darsdagi reported questions bilan bir xil; indirect questions to'liq 109 da)»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Moslashtirish» jadvali, «rolli qo'ng'iroq» qatori va jadval oxiri",
-      "ogirlik": "mayda",
-      "muammo": "12-band: bo'lim aniq, ikki joyi to'ldirilsin. Rolli qo'ng'iroq qatorida 16 turibdi, u darsda qo'ng'iroq faqat tinglanadi; rolli qo'ng'iroq bor 10 va 57 esa yo'q. TZ 3.3 so'ragan jihozni joylashtirish haqida qator yo'q.",
-      "tuzatish": "Qator boshi: «rolli qo'ng'iroq (10, 34, 40, 57, 61, 68, 109, 113)». Yangi qator: «noutbuk, garnitura va varaq bilan ishlash | jihozga yetish, varaqni ushlab turish | noutbuk va garnitura ishlaydigan qo'l tomonida, varaq taglikda yoki yopishqoq tasma bilan mahkam; aravacha uchun stol tagi bo'sh, o'rin eshikka yaqin»."
+      "muammo": "2-band: almashtirilgan ibora B2 dasturi bilan takror bo'lib qolgan. hurt somebody's feelings C4 ning 13-darsida ham «yangi» (hurt someone's feelings). Skript buni ko'rmaydi, chunki olmoshi boshqa.",
+      "tuzatish": "hurt somebody's feelings o'rniga kind words (C2–C5 va D2 xaritalarining birortasida yo'q)."
     }
   ],
-  "tekshiruvchi_izohi": "Ikkala skript xatosiz o'tdi, 12-banddan boshqa hamma bandda jiddiy kamchilik yo'q. O'zim qayta tekshirdim: soat, modul, hafta va kodlar 00, 01, 02, 03 da bir xil; 06 dagi hamma sana va hafta kuni, narx, foiz va byudjet to'g'ri; qonun havolalari (O'RQ-637, O'RQ-547, 88-, 73-, 341-, 526-, 819-, 806-son, PQ-4742, Mehnat va Soliq kodekslari) rasmiy matnga mos. So'zlar: xaritaning hamma qatori o'qildi, ko'pi B1 ga xos, birikmalar tabiiy; 33 tasi A2 dan takror, yigirmadan ortig'i B2–C1. Mustaqil gap boshlash 1–5- va 8-modulda yetarli, 6–7-modulda yo'q. «Moslashtirish» uchala hujjatda aniq. Tekshirilmadi: veb-sahifadagi manbalar (8–14, 19).",
+  "tekshiruvchi_izohi": "Qayta tekshiruv: birinchi hukmdagi 17 kamchilikdan (3 jiddiy, 14 mayda) 16 tasi to'liq tuzatilgan, bittasi — og'zaki portfolio vaqti — qisman: chiqishlar sig'adi, 48-darsda tayyorgarlik vaqti yo'q. 27 ta yozish darsining natijasi 02, 01 va 06 da skript bilan solishtirildi, uy vazifasidagi so'z soni ham mos, farq yo'q. Yana o'zim tekshirdim: dars vaqti taqsimotlarining hammasi 80 daqiqa; soat, modul, hafta va kodlar 00, 01, 02, 03 da bir xil; 06 dagi sana, hafta kuni va summalar to'g'ri; almashtirilgan 67 so'z o'z darsining vaziyatiga mos; yangi shakl ko'pi bilan uch darsdan keyin qaytadi; 88-, 73-, 341-, 526-, 819-, 806-son qarorlar, O'RQ-901, PQ-4742 va Soliq kodeksi havolalari rasmiy matnga mos. Dars topshirig'i 12-, 42-, 48-, 60-, 80-, 96- va 108-mashg'ulotlarda sinab ko'rildi. Tekshirilmadi: veb-sahifadagi manbalar (8–14, 19).",
   "tekshirildi": "2026-12-22"
 }

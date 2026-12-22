@@ -3,7 +3,7 @@ dastur: C5-ingliz-c1
 tur: oquv-dasturi
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

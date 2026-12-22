@@ -3,7 +3,7 @@ dastur: D1-it-togarak
 tur: oquv-dasturi
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -44,14 +44,15 @@ To'garak kasb malakasi bermaydi. U tinglovchini raqamli muhitda xavfsiz ishlashg
 
 1. O'zbekiston Respublikasining 2020-yil 23-sentabrdagi O'RQ-637-son «Ta'lim to'g'risida»gi Qonuni, 14-modda (qo'shimcha ta'lim) va 35-modda (o'quv rejasining tarkibi) — https://lex.uz/uz/docs/-5013007
 2. Vazirlar Mahkamasining 2025-yil 14-iyundagi 365-son qarori, 1-ilova: o'quvchilarni to'garaklarga jalb qilish tartibi, yosh, muddat va yakuniy hujjat — https://lex.uz/uz/docs/-7574489
-3. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: qo'shimcha ta'lim sharoitlari — https://lex.uz/uz/docs/-5877863
-4. Ta'lim tashkilotlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalariga qo'yiladigan sanitariya-gigiyena talablari, 0063-24-son SanQvaN, 2024-yil 19-yanvar — https://lex.uz/uz/docs/-6787542
-5. Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2446, 2013-yil 1-aprel — https://lex.uz/uz/docs/-2151165
-6. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 21-modda: voyaga yetmagan bola uchun ota-ona roziligi — https://lex.uz/uz/docs/-4396419
-7. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 11-, 27- va 44-moddalar — https://lex.uz/uz/docs/-7219502
-8. O'zbekiston Respublikasining 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-3333797
-9. O'zbekiston Respublikasi Prezidentining 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band: bolalar uchun 1246 ishonch telefoni — https://lex.uz/uz/docs/-8537977
-10. O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni, 3-modda: o'qituvchi ma'lumotiga talab — https://lex.uz/uz/docs/-6786401
+3. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: qo'shimcha ta'lim sharoitlari, dasturning davlat talabiga mosligi («a») — https://lex.uz/uz/docs/-5877863
+4. Vazirlar Mahkamasining 2024-yil 27-martdagi 157-son qarori, 1-ilova, 21-band: qo'shimcha ta'limning davlat talabi nimaga qaratilishi — https://lex.uz/uz/docs/-6854214
+5. Ta'lim tashkilotlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalariga qo'yiladigan sanitariya-gigiyena talablari, 0063-24-son SanQvaN, 2024-yil 19-yanvar — https://lex.uz/uz/docs/-6787542
+6. Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2446, 2013-yil 1-aprel — https://lex.uz/uz/docs/-2151165
+7. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni, 21-modda: voyaga yetmagan bola uchun ota-ona roziligi — https://lex.uz/uz/docs/-4396419
+8. O'zbekiston Respublikasining 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonuni, 11-, 27- va 44-moddalar — https://lex.uz/uz/docs/-7219502
+9. O'zbekiston Respublikasining 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-3333797
+10. O'zbekiston Respublikasi Prezidentining 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band: bolalar uchun 1246 ishonch telefoni — https://lex.uz/uz/docs/-8537977
+11. O'zbekiston Respublikasining 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonuni, 3-modda: o'qituvchi ma'lumotiga talab — https://lex.uz/uz/docs/-6786401
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
@@ -236,13 +237,13 @@ Oraliq nazorat 60-mashg'ulotda: 10 savol va amaliy topshiriq, jami 55 daqiqa.
 
 ### 6-modul. Jamoaviy loyiha, kasb tanlash va taqdimot (24 soat)
 
-**6.1. Jamoa, muammo va talablar** (4 soat, 61–62-mashg'ulotlar). Uch kishilik jamoa: dasturchi, dizayner, sinovchi; rollar almashib turadi. Muammoni «kimga, nima, nega» shaklida yozish. Foydalanuvchi bilan suhbat, talablarni muhimligi bo'yicha tartiblash. Jamoa maktab yoki mahalladagi bitta foydali ishni tanlaydi.
+**6.1. Jamoa, muammo va talablar** (4 soat, 61–62-mashg'ulotlar). Uch kishilik jamoa: dasturchi, dizayner, sinovchi; rollar almashib turadi. Guruh uchga bo'linmasa, bir yoki ikki jamoa ikki kishilik bo'ladi va sinovchi ishini bo'lishib bajaradi. Muammoni «kimga, nima, nega» shaklida yozish. Foydalanuvchi bilan suhbat, talablarni muhimligi bo'yicha tartiblash. Jamoa maktab yoki mahalladagi bitta foydali ishni tanlaydi.
 
 **6.2. Reja, maket va birinchi nusxa** (4 soat, 63–64-mashg'ulotlar). Ishni kichik vazifalarga bo'lish, egasi va tartibini belgilash. Qog'oz maket va uni sinash. Sakkizinchi oyning yakuniy ishi: bitta asosiy ishni bajaradigan birinchi nusxa. Ish rollar bo'yicha bo'linadi: dasturchi asosiy ishni yig'adi, sinovchi kamida 10 qatorli ma'lumot jadvalini to'ldiradi, dizayner diagramma va plakat qoralamasini tayyorlaydi. Jamoa oldingi modullardagi fayllardan foydalanadi.
 
 **6.3. IT kasblari va shaxsiy yo'l xaritasi** (4 soat, 65–66-mashg'ulotlar). Oltita IT kasbi: ishi, ko'nikmasi, malaka darajasi va o'qish yo'li. To'garak kasb malakasi bermasligi ochiq aytiladi. Portfolio: uch ish va har biriga izoh. Tinglovchi olti oylik yo'l xaritasini tuzadi, unda tanlagan kasbi va sababini yozadi, ota-onasi bilan ko'rib chiqadi va himoyadan oldin topshiradi.
 
-**6.4. Sinash va ikkinchi nusxa** (4 soat, 67–68-mashg'ulotlar). Mahsulotni boshqa jamoada sinash: uch vazifa, jim kuzatuv, yozib borish. Kamchiliklarni muhimligi va vaqti bo'yicha tanlash. Eng muhim uchtasini tuzatish va qayta tekshirish. Jamoa ikkinchi nusxani, o'zgarishlar ro'yxatini va chop etishga tayyor diagrammali plakatni topshiradi.
+**6.4. Sinash va ikkinchi nusxa** (4 soat, 67–68-mashg'ulotlar). Mahsulotni boshqa jamoada sinash: uch vazifa, jim kuzatuv, yozib borish. Kamchiliklarni muhimligi va vaqti bo'yicha tanlash. Eng muhim uchtasini tuzatish va qayta tekshirish. Jamoa ikkinchi nusxani, o'zgarishlar ro'yxatini, sun'iy intellekt ishtiroki varag'ini va chop etishga tayyor diagrammali plakatni topshiradi.
 
 **6.5. Taqdimot va sinov himoyasi** (4 soat, 69–70-mashg'ulotlar). Olti daqiqalik taqdimot: muammo, yechim, jonli ko'rsatish, sinov natijasi, keyingi qadam. Internet yoki kompyuter ishlamay qolgan holat uchun zaxira reja. Sinov himoyasi, mezon varag'i bo'yicha o'zaro baholash. Har a'zoning o'z qismi bo'ladi.
 

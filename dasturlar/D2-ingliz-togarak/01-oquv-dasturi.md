@@ -3,7 +3,7 @@ dastur: D2-ingliz-togarak
 tur: oquv-dasturi
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -58,7 +58,7 @@ Dastur maktab darsini takrorlamaydi. O'quvchi maktabda o'tilgan so'z va shakllar
 
 Dastur 72 mashg'ulotdan iborat, har biri 2 akademik soat, ya'ni 80 daqiqa: 40 daqiqa dars, 15 daqiqa tanaffus, yana 40 daqiqa dars. Tanaffus 80 daqiqaga ham, 144 soatga ham kirmaydi; bu vaqtda xona shamollatiladi, 3–4 daqiqa harakatli mashq o'tkaziladi (0063-24-son SanQvaN, 11- va 73-bandlar). Mashg'ulotlar haftasiga ikki marta, 36 o'quv haftasi davomida o'tadi. Nazariy qism 42 soat (29 foiz), amaliy qism 102 soat (71 foiz). Guruhda 10–15 o'quvchi bo'ladi.
 
-Har mashg'ulotda to'rt ko'nikma bor: tinglash, gapirish, o'qish va yozish. Grammatika va so'z vaziyat ichida beriladi. Juftlikda suhbat, rolli o'yin, so'rovnoma, bahs va kichik loyiha qo'llanadi. 1–36-mashg'ulotlar A2, 37–72-mashg'ulotlar B1 hajmidagi matnlar bilan o'tadi. Uy vazifasi 20–30 daqiqalik, internetsiz ham bajariladi.
+Har mashg'ulotda to'rt ko'nikma bor: tinglash, gapirish, o'qish va yozish. Grammatika va so'z vaziyat ichida beriladi. Juftlikda suhbat, rolli suhbat, so'rovnoma, bahs va kichik loyiha qo'llanadi. 1–36-mashg'ulotlar A2, 37–72-mashg'ulotlar B1 hajmidagi matnlar bilan o'tadi. Uy vazifasi 20–30 daqiqalik, internetsiz ham bajariladi.
 
 Ekranda slayd bir mashg'ulotda jami 30 daqiqagacha ko'rsatiladi: 0063-24-son SanQvaN 62-bandidagi interfaol doska me'yori proyektorga ham olindi. Guruhga 15 yoshli o'quvchi ham qabul qilinadi, shuning uchun video, o'yin va ilova 12+ belgisidan oshmaydi (O'RQ-444-son Qonun, 17-modda).
 
@@ -74,9 +74,9 @@ Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qo
 
 ### 1.6. O'quvchi xavfsizligi va ota-ona bilan hamkorlik
 
-O'qish boshlanishidan oldin ota-ona yoki boshqa qonuniy vakil (keyingi o'rinlarda — ota-ona) shartnoma tuzadi va yozma rozilik beradi. Rozilikda shaxsga doir ma'lumotga ishlov berish, davomatni qayd etish, darsning ovozli videoyozuvi, ovoz yozuvi va surat alohida belgilanadi. Rozilik 1-mashg'ulotgacha olinadi, usiz o'quvchi mashg'ulotga qo'yilmaydi. 18 ga to'lgan o'quvchi rozilikni o'zi beradi. Rozilik yozma yoki elektron hujjat bilan qaytarib olinsa, ma'lumot yo'q qilinadi (O'RQ-547-son Qonun, 17- va 21-moddalar).
+O'qish boshlanishidan oldin ota-ona yoki boshqa qonuniy vakil (keyingi o'rinlarda — ota-ona) shartnoma tuzadi va yozma rozilik beradi. Rozilikda besh band alohida belgilanadi: shaxsga doir ma'lumotga ishlov berish, davomatni qayd etish, darsning ovozli videoyozuvi, podkast uchun ovoz yozuvi, surat. Birinchi uchtasi qonun talab qiladigan amallarga tegishli. Ulardan biri belgilanmasa, o'quvchi darrov rad etilmaydi: markaz sababini tushuntiradi va muqobilini taklif qiladi (davomat — elektron platformaning mobil ilovasida; videoyozuvda o'quvchi yuzi ko'rinmaydigan joyda o'tiradi). Kelishilmagan holatni direktor hal qiladi. Oxirgi ikkitasi ixtiyoriy: belgilanmasa, podkast jonli o'qiladi, surat olinmaydi, baho o'zgarmaydi. Darsni ovozli videoga yozish markaz uchun majburiy (88-son qaror, 6-ilova, 9-band, «i1»). Rozilik 1-mashg'ulotgacha olinadi, usiz o'quvchi mashg'ulotga qo'yilmaydi. 18 ga to'lgan o'quvchi rozilikni o'zi beradi. Rozilik yozma yoki elektron hujjat bilan qaytarib olinsa, ma'lumot yo'q qilinadi (O'RQ-547-son Qonun, 17- va 21-moddalar).
 
-O'quvchining ismi, surati, ovozi va telefoni e'lon qilinmaydi; guruh jurnali va podkasti guruh ichida qoladi. O'qituvchi o'quvchi bilan faqat guruh chatida yoki ota-ona ishtirokida yozishadi. O'quvchi shaxsiy gapini yoki xavfsizlikka oid xabarni yakka yozsa, u guruhga chiqarilmaydi.
+O'quvchining ismi, surati, ovozi va telefoni e'lon qilinmaydi; guruh jurnali va podkasti guruh ichida qoladi. O'qituvchi o'quvchi bilan faqat guruh chatida yoki ota-ona ishtirokida yozishadi. O'quvchi shaxsiy gapini yoki xavfsizlikka oid xabarni yakka yozsa, u guruhga chiqarilmaydi, suhbatga ota-ona qo'shiladi. Ta'qib yoki zo'ravonlik haqida bo'lsa, o'qituvchi darhol mas'ul shaxsga va rahbariyatga aytadi. Xabar uydagi odam haqida bo'lsa, ota-ona suhbatga qo'shilmaydi: buni mas'ul shaxs hal qiladi.
 
 Haqoratli laqab, kamsitish va ta'qibga yo'l qo'yilmaydi, qadr-qimmatni kamsituvchi jazo qo'llanmaydi. Markaz bolalarga nisbatan zo'ravonlikning oldini olishga mas'ul shaxsni tayinlaydi va ichki tartibni tasdiqlaydi (O'RQ-996-son Qonun, 27- va 44-moddalar). Zo'ravonlik fakti aniqlansa, markaz vakolatli organga — Ijtimoiy himoya milliy agentligiga — va ichki ishlar organiga darhol xabar beradi (O'RQ-996-son Qonun, 11- va 27-moddalar). Bolalar uchun tunu kun ishlaydigan ishonch telefoni — 1246 (PQ-375-son qaror, 7-band); bu raqam o'quvchilarga 4-mashg'ulotda aytiladi.
 

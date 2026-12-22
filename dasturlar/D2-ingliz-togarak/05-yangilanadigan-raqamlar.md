@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -25,7 +25,8 @@ Darslarda qonundan olingan raqam deyarli ishlatilmaydi. Hikoyadagi narx, so'rovn
 | 10 | Davlat sertifikati | o'tish — eng yuqori ballning kamida 60 foizi; ikki yil amal qiladi | 2026-yil holatiga | o'sha ilova, 5- va 2-bandlar | 2026-12-22 | `04-manbalar.md` |
 | 11 | Akademik soatdan keyingi tanaffus | kamida 15 daqiqa | 2024-yil 30-aprel | 0063-24-son SanQvaN, 73-band: https://lex.uz/uz/docs/-6787542 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `02-kalendar-reja.md`, `06-yozuvchi-yoriqnomasi.md` |
 | 12 | Interfaol doska vaqti, bir mashg'ulotda | 10 yoshdan kattalarga jami 30, 7–10 yoshga 20 daqiqagacha | 2024-yil 30-aprel | o'sha SanQvaN, 62-band | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
-| 13 | Bolalar uchun ishonch telefoni | 1246, tunu kun | 2026-yil 14-oktabrdagi qarorda ishlayotgani qayd etilgan | PQ-375-son qaror, 7-band: https://lex.uz/uz/docs/-8537977 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` (4-dars) |
+| 13 | Bolalar uchun ishonch telefoni | 1246, tunu kun | 2026-yil 14-oktabrdagi qarorda ishlayotgani qayd etilgan | PQ-375-son qaror, 7-band: https://lex.uz/uz/docs/-8537977 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `04-manbalar.md`, `06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`; 4-, 22- va 46-darslar |
+| 14 | To'garakda ekrandan foydalanish, haftasiga | jami 2 soatgacha; bizda 2 × 30 = 60 daqiqa | 2024-yil 30-aprel | 0063-24-son SanQvaN, 68-band: https://lex.uz/uz/docs/-6787542 | 2026-12-22 | `04-manbalar.md` |
 
 ## 2027-yil 1-yanvardan o'zgaradigan raqamlar
 

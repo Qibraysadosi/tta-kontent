@@ -1,7 +1,7 @@
 ---
 dastur: C4-ingliz-b2
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -280,6 +280,7 @@ Fayl nomida `Ism` o'rnida o'quvchining ismi turadi. Qog'ozda yozgan o'quvchida s
 | 51 | tanlangan B varianti: +10 soat, 18-iyun | 52 | ikki variant hisobi |
 | 59 | esse rejasi | 60 | reja andozasi |
 | 60 | `Ism_5_essay` | portfolio | namuna esse; ishni 72-darsgacha topshiradi |
+| 74 | uch kunlik kundalik (uyda bajariladi) | 76: «Takrorlash» da ko'riladi | Hannah tavsiya qilgan uch o'zgarishdan birini tanlaydi |
 | 78 | bir haftalik tajriba rejasi (uyda bajariladi) | 87 | reja andozasi, 87-darsgacha bajaradi |
 | 83 | chiqish rejasi | 84 | besh qatorli andoza |
 | 84 | `Ism_6_talk` | portfolio, 117 | baholash varag'i; keyingi dars oldidan chiqadi |
@@ -312,7 +313,7 @@ Tayyor g'oyalar: keksa odamlar telefonini sozlash xizmati; mahalla ustalari uchu
 | 10 | yangi: inkorli savol bilan muloyim e'tiroz (Don't you think …? Wouldn't it be better to …?) | muloyim e'tiroz: viewpoint, fair point, I take your point, from my perspective, talk things through, reconsider, give in, object to, oppose, common ground | tinglash | tinglash: kamera doim yoqiq bo'lishi shartmi — jamoa bahsi, 260 so'z; o'qish: muloyim e'tirozli yozishma, 220 so'z; gapirish: uch kishilik yig'ilish |
 | 11 | takror: must, have to, be allowed to kelishuv matnida | jamoa kelishuvi: team charter, draw up, mutual respect, response time, unless otherwise agreed, be accountable for, escalate, core hours, etiquette, abide by, by mutual agreement | yozish | o'qish: boshqa jamoaning kelishuvi, 230 so'z; tinglash: Shirin va Hannah javob vaqtini kelishadi, 210 so'z; yozish: jamoa kelishuvi xati, 150 so'z |
 | 12 | takror: 1-modul shakllari maslahat matnida | madaniyatlararo maslahat: cultural norm, stereotype, generalise, cultural background, when in doubt, keep in mind, sensitive to, widely accepted, go down well, broaden your horizons | yozish | o'qish: namuna maslahatlar varag'i, 240 so'z; tinglash: Hannahning uch kutilmagan holati, 210 so'z; yozish: maslahatlar varag'i, 170 so'z; gapirish: guruhda ko'rsatish |
-| 13 | takror: past perfect continuous va should have uzr so'rashda | uzr va yarashish: feel guilty about, take back your words, hurt someone's feelings, owe someone an apology, sincere apology, disturbance, slip your mind, let someone down, on good terms, thoughtless | gapirish | tinglash: Farhod va qo'shnisi — burg'ulash shovqini, 230 so'z; o'qish: eshikka qoldirilgan ikki xat, 220 so'z; gapirish: rolli suhbat — ikki qo'shni |
+| 13 | takror: past perfect continuous va should have uzr so'rashda | uzr va yarashish: feel guilty about, take back your words, make up with, owe someone an apology, sincere apology, disturbance, slip your mind, let someone down, on good terms, thoughtless | gapirish | tinglash: Farhod va qo'shnisi — burg'ulash shovqini, 230 so'z; o'qish: eshikka qoldirilgan ikki xat, 220 so'z; gapirish: rolli suhbat — ikki qo'shni |
 | 14 | nazorat: hikoya zamonlari, would va used to, davom ettiruvchi savollar | takror: 1-modul so'zlari | nazorat | nazorat: tinglash 220 so'z, o'qish 250 so'z, yozish 90–120 so'z, juftlik suhbati 5 daqiqa |
 | 15 | yangi: qiyoslash (slightly fewer, far more, twice as many … as) | ulush va taqsimot: account for, proportion, breakdown, vast majority, roughly, fraction, outnumber, marginally, by comparison, key finding | o'qish | o'qish: Irodaning yarim yillik qisqa hisoboti, 260 so'z; tinglash: Iroda raqamlarni telefonda aytadi, 210 so'z; gapirish: to'rt kursni solishtirish |
 | 16 | takror: twice as, far more ma'lumot almashishda | qiyoslash va ustunlik: narrow margin, considerably, nowhere near as, almost identical, lag behind, overtake, top the list, evenly split, widen the gap, a close second | gapirish | tinglash: Doniyor va Iroda qurilmalar ulushi haqida, 220 so'z; o'qish: qurilmalar bo'yicha qisqa izoh, 220 so'z; gapirish: ma'lumot bo'shlig'i — ikki yarim jadval |

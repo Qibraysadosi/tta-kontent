@@ -3,7 +3,7 @@ dastur: D1-it-togarak
 tur: pasport
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

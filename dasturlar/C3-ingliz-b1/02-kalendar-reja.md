@@ -3,7 +3,7 @@ dastur: C3-ingliz-b1
 tur: kalendar-reja
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -37,7 +37,7 @@ Yozish asosiy bo'lgan darsda matnning rejasi va birinchi 40–60 so'zi yoziladi,
 | 20 | 2 | Safety signs and fire instructions | aralash | 2 | Binodan chiqish yo'riqnomasini o'qib, olti qadamni tartiblaydi va beshta belgi nimani talab qilishini tushuntiradi | Uy uchun inglizcha xavfsizlik eslatmasi yozish: sakkiz gap va uch belgi, har belgining uydagi joyi ko'rsatiladi | N4, N11 |
 | 21 | 2 | How long have you worked here | aralash | 2 | Hamkasbidan ish, o'qish va yashash joyi haqida olti savol so'raydi va javoblarini for, since bilan aytib beradi | O'z hayotidagi sakkiz narsa haqida for va since bilan gap yozish va har biriga bitta savol tuzish | N6, N10 |
 | 22 | 2 | Deadlines: what is done, what isn't | aralash | 2 | Rahbariga ish holati haqidagi xabarning rejasini va birinchi 40–60 so'zini yozadi: nima bajarildi, qachon tugadi, nima qoldi | Rahbarga xabarni tugatish: 90 so'z; keyin shu haftadagi oltita ishini «bajarildi» va «qoldi» deb inglizcha ro'yxat qilish | N8, N10 |
-| 23 | 2 | Work-life balance: small daily habits | aralash | 2 | Maqoladan besh odat va ularning foydasini topadi, o'zi o'zgartirgan yoki o'zgartirmoqchi bo'lgan bitta odatni aytib beradi | Uch kunlik kundalik yozish: har kuni 4 gap — nima qildim, nimaga vaqt yetmadi, ertaga nimani o'zgartiraman | N3, N11 |
+| 23 | 2 | Work-life balance: small daily habits | aralash | 2 | Maqoladan besh odat va ularning foydasini topadi, o'zi o'zgartirgan yoki o'zgartirmoqchi bo'lgan bitta odatni aytib beradi | Uch kunlik kundalik yozish, 25-mashg'ulotgacha: har kuni 4 gap — nima qildim, nimaga vaqt yetmadi, ertaga nimani o'zgartiraman | N3, N11 |
 | 24 | 2 | A day at work: portfolio letter | amaliy | 2 | Do'stiga 100–120 so'zlik xatning to'liq qoralamasini yozadi: ish kuni, qoidalar, odatlar va nimasi yoqishi | Xatning toza nusxasini yozish: 100–120 so'z, sherikning ikki izohi bo'yicha tuzatilgan | N8, N9 |
 | 25 | 2 | Planning the week in a team meeting | aralash | 2 | Yig'ilishdan qaror, mas'ul va muddatni jadvalga yozib oladi, keyin kichik guruhda bitta ish bo'yicha kelishadi | Yig'ilish bayonini yozish: besh qaror, mas'ul va muddat; oxirida keyingi hafta uchun to'rt bandli kun tartibi | N2, N6 |
 | 26 | 2 | Showing a newcomer around | aralash | 2 | Yangi hamkasbiga ish joyi, qoidalar va odatlarni 1,5 daqiqada tushuntiradi va ikki savoliga javob beradi | Mahallasi, kursi yoki ish joyi bo'yicha «First day guide» yozish: 10 gap, qadamlar va ikki maslahat | N6, N7 |
@@ -61,7 +61,7 @@ Yozish asosiy bo'lgan darsda matnning rejasi va birinchi 40–60 so'zi yoziladi,
 | 44 | 4 | An online course: making progress | aralash | 2 | Uch xodimning kurs haqidagi hikoyasidan kim nimada qiynalganini va nima yordam berganini aytadi | O'zi o'rganayotgan narsa haqida 10 gaplik yutuqlar kundaligi yozish: qachondan beri, nima chiqyapti, nima hali qiyin | N1, N11 |
 | 45 | 4 | Night Desk: what had gone wrong | aralash | 2 | Loyiha hisobotidan voqealar tartibini tiklaydi va nima oldin, nima keyin bo'lganini past perfect bilan besh gapda aytadi | Rejadagidek chiqmagan bir kun haqida 10 gap yozish: to'rttasi past perfect bilan | N3, N10 |
 | 46 | 4 | A success story with a difficult start | aralash | 2 | Qiyin boshlanib, yaxshi tugagan voqea haqidagi hikoyaning rejasini va birinchi 40–60 so'zini yozadi, qarama-qarshi fikrlarni although va however bilan bog'laydi | Hikoyani tugatish: 100 so'z, ikkita although, bitta however; oxirgi gap — olingan saboq | N9, N10 |
-| 47 | 4 | Career stories: how Rustam got here | aralash | 2 | Rustamning ish yo'lini tinglab, olti voqeani tartiblaydi va bitta qarorining sababini aytadi | Yaqin odamidan ish yo'li haqida besh savol so'rash va 10 gaplik qisqa tarix yozish: ismsiz, faqat kasbi bilan | N1, N11 |
+| 47 | 4 | Career stories: how Rustam got here | aralash | 2 | Rustamning ish yo'lini tinglab, olti voqeani tartiblaydi va bitta qarorining sababini aytadi | O'z hayotidagi olti voqeani (o'qish, kurs, ish, uydagi yoki ko'ngilli ish) sanasi va ikkitadan kalit so'zi bilan chiziqqa joylash: 48-darsdagi chiqish uchun; yaqin odamining ish yo'lini 5 gapda yozish: ismsiz, faqat kasbi bilan | N1, N11 |
 | 48 | 4 | My experience timeline: portfolio talk | amaliy | 2 | O'z tajriba chizig'ini ko'rsatib, 1,5–2 daqiqa gapiradi (olti voqea, ularning bog'lanishi, bitta saboq) va ikki savolga javob beradi | Tajriba chizig'ining toza nusxasini chizish va har voqeaga bir gapdan izoh yozish: u 107- va 108-darslarda kerak bo'ladi | N7, N10 |
 | 49 | 4 | Learning from mistakes at work | aralash | 2 | Blog yozuvidan xato, sabab va tuzatish yo'lini topadi va shunga o'xshash vaziyatga ikki maslahat beradi | Kichik xato va undan olingan saboq haqida 10 gap yozish: nima bo'ldi, nega, qanday tuzatildi, endi nima qilaman | N3, N11 |
 | 50 | 4 | Giving reasons: delays and changes | aralash | 2 | Hamkorga reja o'zgargani haqidagi xabarning rejasini va birinchi 40–60 so'zini yozadi: sabab, yangi vaqt va maqsad because of va so that bilan aytiladi | Hamkorga xabarni tugatish: 90 so'z; keyin uch gapni because of, uch gapni so that bilan davom ettirib yozish | N8, N10 |

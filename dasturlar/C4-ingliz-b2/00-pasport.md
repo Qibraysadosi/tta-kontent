@@ -3,7 +3,7 @@ dastur: C4-ingliz-b2
 tur: pasport
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

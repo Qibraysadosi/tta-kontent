@@ -1,7 +1,7 @@
 ---
 dastur: D1-it-togarak
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -83,12 +83,12 @@ Nomlar o'ylab topilgan. Ustun nomi kichik harfda, birinchi qator — sarlavha, a
 | Operatsion tizim | Windows 11, menyusi rus tilida; mahalliy foydalanuvchi `Oquvchi`, parolsiz | — | 1–72 |
 | Python muhiti | Thonny 5.0.1, ichida Python 3.14; menyusi inglizcha | o'zi bepul | 1–24, 31, 50, 51, 53, 56, 58, 60, 64–71 |
 | Kod muharriri | Visual Studio Code, menyusi inglizcha; kengaytma o'rnatilmaydi, akkauntga kirilmaydi | o'zi bepul | 25–36, 41, 43, 59, 64–71 |
-| Brauzer | sinfda o'rnatilgani; sahifa kompyuterdagi fayldan ochiladi | Firefox | 9, 25–36, 43, 71 |
+| Brauzer | sinfda o'rnatilgani; sahifa kompyuterdagi fayldan ochiladi | Firefox | 9, 25–36, 41, 43, 59, 64–71 |
 | Rasm muharriri | GIMP 3.2.8, menyusi ruscha | o'zi bepul | 38–43, 47, 48, 64, 68 |
 | Ofis dasturlari | LibreOffice 26.8, menyusi ruscha: Calc (11, 44, 45, 48, 64, 67, 68), Impress (46, 69, 70), Writer (41, 61, 66) | o'zi bepul | qavsda |
 | Model o'rgatish | Teachable Machine, faqat o'qituvchi kompyuterida, veb-kamera chizmaga qaratiladi | `qoshni.py` yoki qog'oz namuna | 52 |
 | Sun'iy intellekt yordamchisi | markaz akkaunti, faqat o'qituvchi ekranida | chop etilgan so'rov va javob | 54 |
-| Fleshka | 8 GB, raqamlangan, o'qituvchida saqlanadi | — | 2, 39, 64 va har modul oxirida |
+| Fleshka | 8 GB, raqamlangan, o'qituvchida saqlanadi | — | 2, 39, 64, 68, 69 va har modul oxirida |
 | USB-kabel | telefonni ulash uchun, 3 dona | qog'ozdagi chizma: o'qituvchi suratga olib, fleshkada beradi | 39 |
 | Printer | A4; natija varag'i, plakat, infografika | — | 8, 16, 24, 32, 40, 47, 48, 56, 64, 68, 72 |
 
@@ -98,6 +98,7 @@ Bu ro'yxatda yo'q dastur darsda talab qilinmaydi. Hamma darsni internetsiz o'tsa
 
 - Menyu nomi: o'zbekchasi qalin, birinchi marta ekrandagi yozuvi qavsda: **Ishga tushirish** (Run current script), **Saqlash** (Сохранить). Dars yozuvchi menyu nomini dasturning o'zidan yoki rasmiy qo'llanmasidan tekshiradi, topilmasa, «tekshirilsin» belgisini qo'yadi.
 - Kodda o'zgaruvchi va funksiya nomi o'zbekcha, kichik harfda, apostrofsiz: `kunlik`, `bosh_nusxa`. Matn faqat qo'sh tirnoqda: `"Oydagi bog'bon"`. Bitta tirnoqda apostrof xato beradi.
+- O'quvchi teradigan kodda faqat klaviaturada bor belgi ishlatiladi. Uzun chiziq (–, —) o'rniga `-` yoziladi. «…» o'rniga oddiy tirnoq turadi: Python'da qo'sh tirnoq ichida `'{nom}'` (bu xato bermaydi), sahifa matnida `"Chinor"`. Konspekt va slaydning oddiy matnida tire va «…» qoladi.
 - Bir darsda ko'pi bilan ikki yangi tushuncha; bitta tushunchaning buyruqlari (`if` va `else`, `import math` va `math.ceil`, jadval teglari) birga sanaladi. `#` izohi va Python'dan tanish narsaning JavaScript'dagi yozilishi alohida sanalmaydi. Avval taxmin, keyin ishga tushirish, keyin o'zgartirish, oxirida o'zi yozish.
 - Konspektda bitta kod bloki 25 qatordan oshmaydi, uzun dastur bo'lib beriladi.
 - `=` — «qiymat ber», `==` — «tengmi?». Birinchi uchragan joyda (13-dars) farqi ovoz chiqarib aytiladi.
@@ -128,7 +129,7 @@ Dars jadvalidagi yig'indi: aralash 5 + 10 + 25 + 30 + 5 + 5; amaliy 5 + 5 + 15 +
 
 **Nazoratdagi qog'oz reja, 10 daqiqa:** 12 — amallar va kutilgan javob; 24 — blok-sxema; 36 — chop etilgan koddan ikki xatoni topish, kartochka matni; 48 — foizlar, sarlavha va xulosa; 60 — besh gapni tekshirish, koddagi xatolarni belgilash. Kompyuterda faqat shu reja bajariladi. Fayl 20 daqiqa ichida saqlanadi, topshirishdagi 5 daqiqada o'quvchi ekranga qaramay sinov varag'ini to'ldiradi.
 
-Nazorat 15 kishiga sig'adi: hamma bir vaqtda ishlaydi, o'qituvchi reja va kompyuter vaqtida (10 + 30 = 40 daqiqa) har o'quvchi yonida 2 daqiqadan turadi (15 × 2 = 30), qolganini topshirilgan fayldan baholaydi. Himoya: 5 jamoa × 12 daqiqa = 60; bittasi 6 daqiqa taqdimot, 4 daqiqa savol-javob, 2 daqiqa baholash. 10–12 kishilik guruhda 4 jamoa bo'ladi, ortgan 12 daqiqa savollarga beriladi.
+Nazorat 15 kishiga sig'adi: hamma bir vaqtda ishlaydi, o'qituvchi reja va kompyuter vaqtida (10 + 30 = 40 daqiqa) har o'quvchi yonida 2 daqiqadan turadi (15 × 2 = 30), qolganini topshirilgan fayldan baholaydi. Himoya: 5 jamoa × 12 daqiqa = 60; bittasi 6 daqiqa taqdimot, 4 daqiqa savol-javob, 2 daqiqa baholash. 10–12 kishilik guruhda 4 jamoa bo'ladi, ortgan 12 daqiqa savollarga beriladi. Guruh uchga bo'linmasa, bir yoki ikki jamoa ikki kishilik bo'ladi: ish taqsimoti «Yakuniy loyiha bosqichlari» bo'limida.
 
 70-darsdagi amaliy ish, 30 daqiqa: jamoalar juft bo'lib, bir vaqtda, ikki aylanada ko'rsatadi: 2 × 8 = 16 daqiqa (6 taqdimot, 2 maslahat). Beshinchi jamoa birinchi aylanada o'qituvchiga ko'rsatadi, ikkinchisida boshqa jamoani baholaydi. Qolgan 14 daqiqada slayd tuzatiladi.
 
@@ -162,11 +163,11 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 | 1 | imzo varag'i; `salom.py` ish stolida | 2 — papkaga ko'chiriladi | yo'l-yo'riq dars oldidan, imzosiz kompyuter yoqilmaydi |
 | 2 | `Ism_loyiha` va to'rt ichki papka | hamma darsda | papkalarni dars boshida 3 daqiqada ochadi |
 | 6, 8 | `hisob.py`, `reja.py`: bo'lish va yaxlitlash | 12, 20 (funksiyaga aylanadi) | `reja_namuna.py` |
-| 11 | `kitoblar.ods` va `kitoblar.csv`, `kod` papkasida | 22, 23, 24, 31, 56, 58, 60 | tayyor `kitoblar.csv` |
+| 11 | `kitoblar.ods` va `kitoblar.csv`, `kod` papkasida | 22, 23, 56, 58 — shu papkada; 24, 31, 60 — nusxasi o'sha dars papkasiga ko'chiriladi | tayyor `kitoblar.csv` |
 | 16 | `sonni_top.py` | 35 — algoritmi saytga ko'chadi | `sonni_top_namuna.py` |
 | 19, 20, 21 | qidirish, funksiya va lug'at bo'laklari | 23 — yordamchiga yig'iladi | `yordamchi_qolip.py`: menyu tayyor, funksiyalar bo'sh |
 | 23 | `yordamchi.py`, 1-nusxa | 24, 50, 56, 60 | `yordamchi_namuna.py` |
-| 24 | 4-buyruq qo'shilgan nusxa, `nazorat_2` da; dars oxirida `kod` papkasiga ham ko'chiriladi | 56 | 23-darsdagi nusxa, 5-buyruq baribir qo'shiladi |
+| 24 | `nazorat_2` ga `yordamchi.py` va `kitoblar.csv` birga ko'chiriladi, 4-buyruq shu nusxaga qo'shiladi; dars oxirida `yordamchi.py` `kod` papkasiga ham ko'chiriladi | 56 | 23-darsdagi nusxa, 5-buyruq baribir qo'shiladi |
 | 25, 26 | `index.html`, `qoidalar.html`, `sayt` papkasida; 26-dars rasmi — 17-darsdagi javon chizmasining ekran tasviri, `javon.png` | 28–36, 43, 59 | `sayt_namuna` papkasi, shu dars holatida |
 | 27 | `katalog.html`, uch qatorli jadval; uning nusxasi `qolip.html`, qatorlari o'rnida `QATORLAR` so'zi | 31 | `qolip.html` |
 | 28, 29 | `uslub.css` | 30–36, 41 | `sayt_namuna` |
@@ -180,9 +181,10 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 | 51 | `qoshni.py` | 53 | `qoshni_namuna.py` |
 | 55 | tekshiruv jadvali (qog'ozda) | 60 | varaq nusxasi |
 | 56 | `yordamchi.py`, 2-nusxa: 5-buyruq — tavsiya | 60, 6-modul | `yordamchi2_namuna.py` |
-| 59 | `ai_ishtiroki.txt` | 60, 64–72: har loyihada shu varaq | guruh qoidasi nusxasi |
+| 59 | `ai_ishtiroki.txt` | 60; 64–72: har loyihada shu varaq, 68-darsda to'ldiriladi | guruh qoidasi nusxasi |
+| 60 | `nazorat_5`: o'qituvchi bergan kod fayli (`kitoblar.csv` ni o'qib, funksiyani chaqiradi), `kitoblar.csv` nusxasi va `ai_ishtiroki.txt` | faqat baholanadi | qayta topshirish varianti |
 | 61–63 | `loyiha_varagi.odt`, talablar jadvali, vazifalar taxtasi | 64–72 | jamoasi 5 daqiqada tushuntiradi |
-| 64, 67, 68 | `1-nusxa` (ichida `malumot.ods` va `loyiha_plakati.xcf`), `sinov_varagi.ods`, `2-nusxa` (ichida `loyiha_plakati.pdf`) | 69–72 | jamoa papkasidan oladi |
+| 64, 67, 68 | `1-nusxa` (ichida `malumot.ods` va `loyiha_plakati.xcf`), `sinov_varagi.ods`, `2-nusxa` (ichida `loyiha_plakati.pdf` va `ai_ishtiroki.txt`) | 69–72 | jamoa papkasidan oladi |
 | 66 | `portfolio.odt`; yo'l xaritasi varag'i, 67-darsda topshiriladi | 72 — shaxsiy ballga qo'shiladi | varaq uyda to'ldiriladi |
 
 `…_namuna` va `…_qolip` fayllar o'qituvchining `Kutubxona_mashq` papkasida turadi, matni shu darsning `dars-ishlanma.md` faylida, «Kerakli jihoz va tayyorgarlik» bo'limida to'liq beriladi. Uyga beriladigan varaqlar «Uy vazifasi» bo'limida: 4 — xatoli olti qator, 18 — olti savol, 22 — CSV qatorlari, 35 — ikki kod, 39 — oltita vaziyat, 55 va 58 — javob va kod, 70 — 20 savol.
@@ -237,7 +239,7 @@ turtle.done()
 
 ```python
 print("KITOB HAFTALIGI")
-print("Qachon: 12–16-aprel, soat 14:00")
+print("Qachon: 12-16-aprel, soat 14:00")
 print("Qayerda: maktab kutubxonasi")
 print("Kelsangiz, bitta kitob tavsiya qiling!")
 ```
@@ -277,7 +279,7 @@ kun = math.ceil(bet / kunlik)
 daqiqa = kunlik * 2
 
 print()
-print(f"{ism}, siz «{nom}» kitobini {kun} kunda tugatasiz.")
+print(f"{ism}, siz '{nom}' kitobini {kun} kunda tugatasiz.")
 print(f"Har kuni {kunlik} bet, taxminan {daqiqa} daqiqa.")
 ```
 
@@ -294,7 +296,7 @@ else:
 14-dars, `janr.py`:
 
 ```python
-print("1 — sarguzasht, 2 — fantastika, 3 — ilmiy, 4 — tarix")
+print("1 - sarguzasht, 2 - fantastika, 3 - ilmiy, 4 - tarix")
 tanlov = input("Raqamni tanlang: ")
 vaqt = int(input("Kuniga necha daqiqa o'qiysiz? "))
 
@@ -416,7 +418,7 @@ chiziq()
 kitob = {"nomi": "Oydagi bog'bon", "janr": "fantastika", "bet": 208, "nusxa": 4, "band": 4}
 
 bosh = kitob["nusxa"] - kitob["band"]
-print(kitob["nomi"], "—", kitob["janr"])
+print(kitob["nomi"], "-", kitob["janr"])
 if bosh > 0:
     print("Javonda bor:", bosh)
 else:
@@ -433,7 +435,7 @@ with open("kitoblar.csv", encoding="utf-8") as fayl:
 
 jami = 0
 for kitob in kitoblar:
-    print(kitob["nomi"], "—", kitob["bet"], "bet")
+    print(kitob["nomi"], "-", kitob["bet"], "bet")
     jami = jami + int(kitob["bet"])
 print("O'rtacha:", jami / len(kitoblar), "bet")
 ```
@@ -479,7 +481,7 @@ kitoblar = kitoblarni_oqi()
 tanlov = ""
 while tanlov != "0":
     print()
-    print("1 — hamma kitoblar, 2 — nomidan, 3 — janrdan, 0 — chiqish")
+    print("1 - hamma kitoblar, 2 - nomidan, 3 - janrdan, 0 - chiqish")
     tanlov = input("Tanlang: ")
     if tanlov == "1":
         royxatni_korsat(kitoblar)
@@ -537,7 +539,7 @@ while tanlov != "0":
     <button id="maslahat-tugma">Maslahat bering</button>
     <p id="maslahat">Tugmani bosing.</p>
   </main>
-  <footer>«Chinor» maktabi kutubxonasi</footer>
+  <footer>"Chinor" maktabi kutubxonasi</footer>
   <script src="skript.js"></script>
 </body>
 </html>
@@ -652,7 +654,7 @@ document.querySelector("#tekshir").addEventListener("click", function () {
 
 ```python
 javoblar = {
-    "soat": "Kutubxona dushanba–juma, 09:00–16:00 ochiq.",
+    "soat": "Kutubxona dushanba-juma, 09:00-16:00 ochiq.",
     "muddat": "Kitob 14 kunga beriladi.",
     "necha": "Bir vaqtda 2 ta kitob olish mumkin.",
     "yo'qol": "Kitob yo'qolsa, kutubxonachiga ayting.",
@@ -694,7 +696,7 @@ for namuna in namunalar:
 print("Taxmin:", eng_yaqin[2], "| masofa:", masofa(eng_yaqin, yangi))
 ```
 
-56-dars, `yordamchi.py` ga qo'shiladigan uch funksiya va 5-buyruq. Menyu satriga 4- va 5-buyruq nomi ham yoziladi: «1 — hamma kitoblar, 2 — nomidan, 3 — janrdan, 4 — (24-darsdagi buyruq), 5 — tavsiya, 0 — chiqish».
+56-dars, `yordamchi.py` ga qo'shiladigan uch funksiya va 5-buyruq. Menyu satriga 4- va 5-buyruq nomi ham yoziladi: `"1 - hamma kitoblar, 2 - nomidan, 3 - janrdan, 4 - (24-darsdagi buyruq), 5 - tavsiya, 0 - chiqish"`.
 
 ```python
 def ball(kitob, janr, eng_kop_bet):
@@ -769,7 +771,7 @@ Uch kishilik jamoa maktab yoki mahalladagi bitta foydali ish uchun kichik mahsul
 | 63 | reja va qog'oz maket; jadval va plakat ham alohida vazifa | 8–12 vazifa, egasi bilan; sinovchi uyda jadval uchun 10 qator yig'adi |
 | 64 | dasturchi — asosiy ish; sinovchi — ma'lumot jadvali (Calc); dizayner — diagramma va plakat qoralamasi | bitta asosiy ish boshidan oxirigacha ishlaydi; `malumot.ods`, 10 qator; `loyiha_plakati.xcf` |
 | 67 | foydalanuvchi sinovi | `sinov_varagi.ods`, beshta kamchilik |
-| 68 | ikkinchi nusxa; dizayner diagrammali plakatni tugatadi | uchta kamchilik tuzatilgan; `loyiha_plakati.pdf` |
+| 68 | ikkinchi nusxa; dizayner diagrammali plakatni tugatadi, sinovchi sun'iy intellekt ishtiroki varag'ini to'ldiradi | uchta kamchilik tuzatilgan; `loyiha_plakati.pdf`, `ai_ishtiroki.txt` |
 | 69, 70 | taqdimot va sinov himoyasi | besh slayd, 6 daqiqa, zaxira reja |
 | 72 | himoya | 12 daqiqa, har a'zo gapiradi |
 
@@ -783,7 +785,13 @@ Rollar: dasturchi, dizayner, sinovchi. Kompyuterdagi 10 + 20 daqiqa shunday bo'l
 | 64 | sinovchi | uyda yig'ilgan 10 qatorni `malumot.ods` ga kiritadi, fleshkada dizaynerga beradi | asosiy ishni uch qiymatda sinaydi, xatoni dasturchi bilan tuzatadi |
 | 64 | dizayner | plakat foni va sarlavhasini qo'yadi | jadvaldan diagramma chizadi va qoralamaga joylaydi |
 | 67 | uchalasi | 1-aylana: biri keyingi jamoa mahsulotini sinaydi, biri o'z mahsuloti yonida jim kuzatib yozadi, biri yozuvlarni `sinov_varagi.ods` ga kiritadi | 2- va 3-aylana, 10 daqiqadan, vazifalar almashadi: har mahsulotni boshqa jamoaning uch a'zosi sinaydi |
-| 68 | uchalasi | har kim bitta kamchilikni o'zi tuzatadi | dasturchi `2-nusxa` ni yig'adi, sinovchi qayta sinaydi va o'zgarishlarni yozadi, dizayner plakatni tugatib, PDF qiladi |
+| 68 | uchalasi | har kim bitta kamchilikni o'zi tuzatadi | dasturchi fleshka orqali `2-nusxa` ni yig'adi; sinovchi qayta sinaydi, o'zgarishlar ro'yxati bilan birga `ai_ishtiroki.txt` ni to'ldiradi (yordam olinmagan bo'lsa, shunday yoziladi), fayl `2-nusxa` ichida turadi; dizayner plakatni tugatib, PDF qiladi |
+
+**Ikki kishilik jamoa.** Guruh uchga bo'linmasa, bir yoki ikki jamoa ikki kishilik bo'ladi: 10 = 3 + 3 + 2 + 2; 11 = 3 + 3 + 3 + 2; 13 = 3 + 3 + 3 + 2 + 2; 14 = 3 + 3 + 3 + 3 + 2. Unda dasturchi va dizayner bor, sinovchi ishi bo'linadi. Loyiha tarkibi va ballar hamma jamoada bir xil.
+
+- **63- va 64-darslar:** 10 qatorni uyda dizayner yig'adi va 64-darsning birinchi 10 daqiqasida `malumot.ods` ga o'zi kiritadi. Plakat fonini tayyor `plakat_qolip.xcf` dan oladi. Asosiy ishni uch qiymatda dasturchi sinaydi.
+- **67-dars:** kuzatuvchi yozuvni `sinov_varagi.ods` ga o'zi kiritadi. Uchinchi sinovchi o'rnida o'qituvchi bo'ladi, 3-aylanada. Guruhda ikki kishilik jamoa ikkita bo'lsa, o'qituvchi biri uchun 2-, ikkinchisi uchun 3-aylanada sinaydi: bir vaqtda ikki joyda turolmaydi.
+- **68-dars:** tanaffusgacha har kim bittadan kamchilikni tuzatadi. Tanaffusdan keyin dasturchi uchinchisini tuzatadi, `2-nusxa` ni yig'adi va qayta sinaydi. Dizayner plakatni tugatadi, o'zgarishlar ro'yxati va `ai_ishtiroki.txt` ni to'ldiradi.
 
 Himoya bahosi: jamoa — 60 ball (ishlashi 20, ma'lumot va plakat 15, sinov va tuzatish 15, taqdimot 10), shaxsiy — 40 ball (o'z qismini tushuntirish 15, savolga javob 10, jamoadagi hissasi 5, yo'l xaritasi va kasbni asoslash 10). Yo'l xaritasi 67-darsda yozma topshiriladi va himoyagacha baholanadi: kasb tanlovi o'z ishi bilan asoslangan — 5, olti oyning har biriga aniq ish yozilgan — 5. Himoyadagi 4 daqiqada har a'zoga o'z qismi bo'yicha bittadan savol beriladi.
 
@@ -868,7 +876,7 @@ Bolalar uchun ishonch telefoni — 1246, tunu kun (manba: 35). Raqam 10-darsda a
 | 21 | Saodat opa «javonda bormi?» degan savolga javob kutyapti | qog'oz kartochkani kodga aylantirish | `kartochka.py` |
 | 22 | 11-darsdagi jadval endi dasturga kerak | juftlikda: fayldagi qatorni lug'atga «tarjima» qilish | `fayldan.py` |
 | 23 | to'rt bo'lak kod bitta yordamchiga birlashadi | sinov varag'i bilan o'zaro tekshiruv | `yordamchi.py`, 1-nusxa |
-| 24 | Saodat opa to'rtinchi buyruqni so'radi | yakka nazorat | `nazorat_2/yordamchi.py` |
+| 24 | Saodat opa to'rtinchi buyruqni so'radi | yakka nazorat | `nazorat_2` papkasi: `yordamchi.py`, `kitoblar.csv` |
 
 - **Albatta kiradi:** `if`, `else`, `>`, `==`, ichkariga surish; blok-sxema: romb — savol, to'rtburchak — ish (13); `elif`, `and`, `or` (14); `while`, `random.randint`, cheksiz siklni to'xtatish (15); `for … in range()` (17); `append`, `len`, 0 dan sanash (18); `in`, `lower()` (19); `def`, `return` (20); lug'at (21); `import csv`, `with open`, `DictReader` — tayyor uch qator sifatida, har so'zi tushuntiriladi (22); sinov varag'i: oddiy, bo'sh va noto'g'ri javob (23).
 - **Boshqa modulga qoldiriladi:** klass, `try`, grafik oyna kursga kirmaydi; faylga yozish — 31-darsga; ball berish — 56-darsga; Telegram bot yasalmaydi: akkaunt kerak.
@@ -937,7 +945,7 @@ Bolalar uchun ishonch telefoni — 1246, tunu kun (manba: 35). Raqam 10-darsda a
 | 57 | Sanjarga «direktor ovozi»da topshiriq keldi | rolli mashq: shoshiltirgan qo'ng'iroqqa javob | namuna kartochkalari |
 | 58 | Abror o'rtacha bet hisoblaydigan tayyor kodni tekshirmasdan qo'shib qo'ydi | juftlikda: biri qatorni o'qiydi, biri qiymatni yozadi | `ortacha.py` |
 | 59 | jamoa saytga «Nimada yordam oldik» degan bo'lim qo'shadi | qarama-qarshi burchaklar: rozi yoki rozi emas | `ai_ishtiroki.txt` |
-| 60 | Saodat opa tekshirilmagan narsani saytga qo'ymaydi | yakka nazorat | `nazorat_5` papkasi |
+| 60 | Saodat opa tekshirilmagan narsani saytga qo'ymaydi | yakka nazorat | `nazorat_5` papkasi: kod fayli, `kitoblar.csv`, `ai_ishtiroki.txt` |
 
 - **Albatta kiradi:** uch guruh: «qoidani odam yozgan» — kalkulyator; «namunadan o'rgangan» — suratdagi yozuvni tanish; «ikkalasi ham bor» — xarita, yo'l hisobi qoida bilan, tirbandlik taxmini namunadan (49); masofa — ikki farq yig'indisi, avval qog'ozda (51); o'rgatish va sinash namunasi alohida bo'lishi, 10 tadan nechtasi to'g'ri (52); namunada yo'q guruh (53); so'rovning to'rt qismi (54); har gapga dalil (55); tavsiya sababi (56); uch belgi: manbasi yo'q, shoshiltiradi, boshqa yo'l bilan tasdiqlanmaydi (57); kod natijasini oldindan aytish (58); halollik varag'i: nimada, qanday, nimani o'zim tekshirdim (59).
 - **Boshqa modulga qoldiriladi:** neyron tarmoq hisobi kursga kirmaydi; loyihada yordamchidan foydalanish tartibi — 64-darsga.
@@ -960,13 +968,13 @@ Bolalar uchun ishonch telefoni — 1246, tunu kun (manba: 35). Raqam 10-darsda a
 | 65 | to'rt o'quvchiga to'rt xil ish yoqib qoldi | kasb bekatlari: har bekatda bitta vazifa | kasblar jadvali |
 | 66 | Ruxshona to'qqiz oylik ishidan uchtasini tanlaydi | juftlikda suhbat: «Bu ishda sen nima qilding?» | `portfolio.odt`, yo'l xaritasi varag'i |
 | 67 | sinovda yordam berilmaydi, faqat kuzatiladi | jim kuzatuv: sinovchi ovoz chiqarib o'ylaydi | `sinov_varagi.ods` |
-| 68 | hammasini emas, eng muhim uchtasini tuzatamiz | jamoada «tuzatildi — tekshirildi» taxtasi | `2-nusxa` papkasi, `loyiha_plakati.pdf` |
+| 68 | hammasini emas, eng muhim uchtasini tuzatamiz | jamoada «tuzatildi — tekshirildi» taxtasi | `2-nusxa` papkasi: `loyiha_plakati.pdf`, `ai_ishtiroki.txt` |
 | 69 | internet yo'q, printer band: zaxira rejasi kerak | juftlikda nutq, sherigi vaqtni o'lchaydi | jamoa `taqdimot.odp` fayli |
 | 70 | himoyadan oldin har jamoa bir marta «yiqilib» ko'radi | sinov himoyasi: jamoalar juft bo'lib, ikki aylanada | mezon varag'i |
 | 71 | to'qqiz oylik ish bo'yicha yakka tekshiruv | yakka test va sinov | `yakuniy_sinov` papkasi |
 | 72 | Saodat opa komissiyada mehmon bo'lib o'tiradi | jamoa himoyasi va savol-javob | `Loyiha` papkasi |
 
-- **Albatta kiradi:** muammo gapi «… uchun … qiyin, chunki …» (61); «Hozir qanday qilasiz?» savoli (62); vazifalar taxtasi: qilinadi, qilinyapti, tayyor (63); asosiy ish avval, bezak keyin; 10 qatorli jadval va plakat qoralamasi (64); kasblar jadvali — `04-manbalar.md`, 1-bo'lim, o'qish yo'llari — 6-bo'lim (65); yo'l xaritasida tanlangan kasb va sababi (66); uch vazifali sinov, yordam berilmaydi (67); o'zgarishlar ro'yxati, diagrammali plakat PDF (68); zaxira reja: fleshkadagi nusxa va ekran tasvirlari (69).
+- **Albatta kiradi:** muammo gapi «… uchun … qiyin, chunki …» (61); «Hozir qanday qilasiz?» savoli (62); vazifalar taxtasi: qilinadi, qilinyapti, tayyor (63); asosiy ish avval, bezak keyin; 10 qatorli jadval va plakat qoralamasi (64); kasblar jadvali — `04-manbalar.md`, 1-bo'lim, o'qish yo'llari — 6-bo'lim (65); yo'l xaritasida tanlangan kasb va sababi (66); uch vazifali sinov, yordam berilmaydi (67); o'zgarishlar ro'yxati, `ai_ishtiroki.txt`, diagrammali plakat PDF (68); zaxira reja: fleshkadagi nusxa va ekran tasvirlari (69).
 - **Boshqa modulga qoldiriladi:** yangi til yoki dastur o'rgatilmaydi, jamoa avvalgi fayllaridan foydalanadi. Daromad va ish va'dasi yozilmaydi.
 - **Ko'p qiynaladigan joy:** juda katta g'oya — «uch darsda bitta tugma ishlasin» qoidasi. Bitta odam hamma ishni qilishi — taxtada har kimning ismi bo'lgan kamida uch vazifa turadi. Sinovda yordam berib yuborish — kuzatuvchi faqat yozadi.
 - **Oraliq nazorat:** alohida oraliq nazorat yo'q. 71-mashg'ulot — test (40 savol, 60 ball) va tezkor sinov (40 ball); 72-mashg'ulot — himoya. Haqiqiy topshiriqlar `baholash/` papkasida, darsda sinov varianti beriladi.

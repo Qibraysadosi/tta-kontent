@@ -3,7 +3,7 @@ dastur: D2-ingliz-togarak
 tur: kalendar-reja
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -110,7 +110,7 @@ Bir oy — sakkiz mashg'ulot. Qavsda ish tugaydigan mashg'ulot raqami.
 | 1 | 1–8 | Club poster — to'garak plakati (8) | yangi a'zolarni chaqirish |
 | 2 | 9–16 | Survey results — so'rovnoma natijasi (16) | jonli reportaj, sinf so'rovnomasi |
 | 3 | 17–24 | Healthy week challenge — sog'lom hafta kartasi (23); 2-bo'lim testi natijasi (24, varag'i 25-mashg'ulotda beriladi) | rekordlar o'yini, yetti kunlik sinov |
-| 4 | 25–32 | Guide for a visitor — mehmon uchun yo'l ko'rsatkich (32) | kafedagi rolli o'yin, zaxira reja |
+| 4 | 25–32 | Guide for a visitor — mehmon uchun yo'l ko'rsatkich (32) | kafedagi rolli suhbat, zaxira reja |
 | 5 | 33–40 | App or game review — halol sharh (40) | sarguzasht hikoyasi, stol o'yini |
 | 6 | 41–48 | Mini-podcast script — podkast ssenariysi (47); 4-bo'lim testi natijasi (48, varag'i 49-mashg'ulotda beriladi) | soxta xabarni topish, mini-podkast |
 | 7 | 49–56 | Eco-project plan — ekologik loyiha rejasi (56) | jonivorni topish o'yini, bir kunlik shahar rahbari |

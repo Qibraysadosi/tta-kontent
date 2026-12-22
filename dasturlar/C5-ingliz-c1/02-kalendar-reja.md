@@ -3,7 +3,7 @@ dastur: C5-ingliz-c1
 tur: kalendar-reja
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -33,7 +33,7 @@ mutaxassis_tekshiruvi: tavsiya
 | 20 | 2 | Author guidelines: reading the small print | aralash | 2 | Jurnal qoidalaridan majburiy shart, tavsiya va istisnoni ajratadi va o'z matni mos kelmaydigan uch joyni topadi | Uydagi bitta qoida matnidan (kafolat varag'i, yo'riqnoma, foydalanish sharti) inglizcha qisqa bayon yozish: 130–150 so'z — nima shart, nima ixtiyoriy, qaysi istisno bor | N4, N11 |
 | 21 | 2 | Radio critic: praise with reservations | aralash | 2 | Radio sharhini tinglab, tan olingan kuchli joyni, e'tirozni va yakuniy bahoni alohida yozadi | Yaqinda ko'rgan yoki o'qigan narsasi haqida muvozanatli sharh yozish: 140–160 so'z; albeit, much as va however + sifat kamida bir martadan | N2, N10 |
 | 22 | 2 | Editorial meeting: defend your reading | amaliy | 2 | Maqola haqidagi fikrini dalil bilan himoya qiladi, kuchli e'tirozga qisman yon beradi va suhbatni qarorga olib boradi | Yig'ilishdagi eng kuchli e'tirozga yozma javob yozish: 130–150 so'z; avval e'tirozni halol takrorlash, keyin yon berish, keyin o'z dalili | N3, N6 |
-| 23 | 2 | Samuel's comments: editing a draft | amaliy | 2 | Muharrir izohlariga qarab xatboshini qisqartiradi va noaniq so'zni almashtiradi, fikr esa yo'qolmaydi | O'z sharhining asosiy qismini 130–150 so'zga qisqartirib yozish va to'rtta o'zgarish sababini qo'shish: jami 200–230 so'z | N9, N11 |
+| 23 | 2 | Samuel's comments: editing a draft | amaliy | 2 | Muharrir izohlariga qarab xatboshini qisqartiradi va noaniq so'zni almashtiradi, fikr esa yo'qolmaydi | 19-darsdagi tahlil va 22-darsdagi javobdan sharhning asosiy qismini (mazmun, kuchli joy, ikki kamchilik) 130–150 so'zga qisqartirib yozish va to'rtta o'zgarish sababini qo'shish: jami 200–230 so'z | N9, N11 |
 | 24 | 2 | Critical review of a viral article | amaliy | 2 | Maqolaga tanqidiy sharh yozadi: mazmun, kuchli joy, ikki asosiy kamchilik, xulosa | Sharhning yakuniy nusxasini yozish: 220–260 so'z; tekshiruv varag'idagi olti band bo'yicha o'zini tekshirish | N3, N9 |
 | 25 | 2 | Panel discussion: what was left unsaid | aralash | 2 | Muhokamani tinglab, ishtirokchi ochiq aytmagan fikrni topadi va qaysi so'z yoki to'xtalish buni bildirganini ko'rsatadi | Kichik sahna yozish: ikki kishi bir mavzudan qochib gaplashadi, 14–16 replika; ostida 60–80 so'zda ular nimani aytmagani izohlanadi | N2, N11 |
 | 26 | 2 | Word families in a grant call | aralash | 2 | Tadqiqot tanlovi e'lonidan talab va shartni topadi, bir o'zakdan to'rtta so'z yasab, gapga mosini tanlaydi | Oltita o'zak uchun so'z oilasi jadvalini yozish (ot, fe'l, sifat, ravish) va ulardan foydalanib «Nega bu tanlov bizga mos» degan 120–140 so'zlik xatboshi tuzish | N4, N11 |

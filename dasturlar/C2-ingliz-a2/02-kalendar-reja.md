@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: kalendar-reja
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

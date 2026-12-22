@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: oquv-dasturi
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -328,7 +328,7 @@ Oraliq nazorat 104-mashg'ulotda: bo'lim testi, 80 daqiqa.
 
 **8.7. Yakuniy imtihon: yozma qism** (2 soat, 118-mashg'ulot). Tinglash uchun ikki qisqa matn, o'qish uchun e'lon va maqola beriladi, grammatika va leksika savollari hamma modulni qamraydi. Yozma ish — 50–60 so'zlik xabar yoki voqea. Tinglash savollari 15 ball, o'qish, grammatika va leksika, yozma ish 20 balldan. Jami 80 daqiqa. Yozishi qiyin bo'lgan tinglovchi klaviaturadan yoki ovoz bilan kiritishdan foydalanadi, unga 20 daqiqagacha qo'shimcha vaqt beriladi.
 
-**8.8. Yakuniy imtihon: loyiha himoyasi va gapirish** (4 soat, 119- va 120-mashg'ulotlar). Har kuni uch juftlik: har tinglovchi sahifasini ikki daqiqada taqdim etadi va uch daqiqa savollarga javob beradi, keyin juftlikda sakkiz daqiqalik suhbat quradi. Qolganlar tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi. Chiqish va suhbat bitta mezon bilan 20 ball, tinglovchi varag'i 5 ball beradi. Loyihaga qo'shilgan xat ham 20 ballik mezon bilan baholanadi: yozish bali — shu xat va 118-mashg'ulotdagi matnning o'rtachasi. 120-mashg'ulotda natijalar e'lon qilinadi.
+**8.8. Yakuniy imtihon: loyiha himoyasi va gapirish** (4 soat, 119- va 120-mashg'ulotlar). Har kuni uch juftlik: har tinglovchi sahifasini ikki daqiqada taqdim etadi va uch daqiqa savollarga javob beradi, keyin juftlikda sakkiz daqiqalik suhbat quradi. Qolganlar tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi. Chiqish va suhbat bitta mezon bilan 20 ball, tinglovchi varag'i 5 ball beradi. Loyihaga qo'shilgan xat ham 20 ballik mezon bilan baholanadi: yozish bali — shu xat va 118-mashg'ulotdagi matnning o'rtachasi. Yakuniy ball 120-mashg'ulotdan keyin bir hafta ichida e'lon qilinadi, guvohnoma shunda beriladi (markaz qoidasi).
 
 Oraliq nazorat o'rnida 118–120-mashg'ulotlarda yakuniy imtihon o'tkaziladi, har biri 80 daqiqa.
 

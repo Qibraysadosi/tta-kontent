@@ -1,7 +1,7 @@
 ---
 dastur: C4-ingliz-b2
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

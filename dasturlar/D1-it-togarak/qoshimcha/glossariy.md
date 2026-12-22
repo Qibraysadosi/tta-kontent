@@ -1,7 +1,7 @@
 ---
 dastur: D1-it-togarak
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

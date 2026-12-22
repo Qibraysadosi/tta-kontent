@@ -3,7 +3,7 @@ dastur: C2-ingliz-a2
 tur: pasport
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -103,7 +103,7 @@ Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan t
 - Pedagogik oliy ma'lumot, u bo'lmasa — qayta tayyorlash kursidan o'tganlik (manba: 17, 3-modda).
 - B2 yoki undan yuqori darajadagi amaldagi milliy yoki tan olingan xalqaro sertifikat; har uch yilda malaka oshirish (manba: 10, 9-band, «m», «n»).
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50, o'rta maxsus yoki kasbiy — 40, o'rta — 10 foiz (manba: 10, 9-band, «yo»).
-- Kattalarga til o'rgatish tajribasi, har o'quvchining ish usuliga moslasha olish (markaz talabi).
+- Kattalarga til o'rgatish tajribasi, har tinglovchining ish usuliga moslasha olish (markaz talabi).
 - Birinchi mashg'ulotda yo'l-yo'riq o'tkazish va imzo varag'ini yuritish (markaz talabi).
 
 ## Bitiruvchi qayerda ishlay oladi

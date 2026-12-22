@@ -1,7 +1,7 @@
 ---
 dastur: C2-ingliz-a2
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

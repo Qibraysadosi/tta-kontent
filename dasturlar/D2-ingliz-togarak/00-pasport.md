@@ -3,7 +3,7 @@ dastur: D2-ingliz-togarak
 tur: pasport
 jami_soat: 144
 mashgulotlar_soni: 72
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -32,7 +32,7 @@ Hujjat to'garakni tugatganini bildiradi. Til darajasini rasman davlat imtihoni y
 
 To'garakka 15–18 yoshli maktab o'quvchilari o'z xohishi bilan qatnashadi. Haqning 80 foizi faqat davlat maktabida o'qiydigan va oilasi Ijtimoiy reyestrga kiritilgan o'quvchi uchun budjetdan qoplanadi (manba: 1, nizom, 1-, 2- va 29-bandlar), boshqalar pullik guruhda o'qiydi. Nizomda qatnashchi «o'quvchi» deyiladi, bu hujjatlarda ham shunday. O'quvchi lotin yozuvida o'qib-yozadi, o'zi haqida bir necha inglizcha gap ayta oladi. Daraja qabul kuni 5 daqiqalik suhbat bilan aniqlanadi (markaz qoidasi). Tilni umuman boshlamagan o'quvchiga avval boshlang'ich guruh tavsiya qilinadi.
 
-O'qish boshlanishidan oldin, 1-mashg'ulotgacha, ota-ona yoki boshqa qonuniy vakil bilan shartnoma tuziladi va yozma rozilik olinadi. Unda besh band alohida belgilanadi: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, ovoz yozuvi, surat (manba: 4, 21- va 26-moddalar; manba: 2, 9-band, «i1»). 18 ga to'lgan o'quvchi rozilikni o'zi beradi. O'quvchining ismi, surati, ovozi va telefoni hech qayerda e'lon qilinmaydi. Guruh jurnali va podkasti guruhdan tashqariga chiqmaydi.
+O'qish boshlanishidan oldin, 1-mashg'ulotgacha, ota-ona yoki boshqa qonuniy vakil bilan shartnoma tuziladi va yozma rozilik olinadi. Unda besh band alohida belgilanadi: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, podkast uchun ovoz yozuvi, surat (manba: 4, 21- va 26-moddalar; manba: 2, 9-band, «i1»). Birinchi uchtasi qonun talabi bilan bog'liq: biri belgilanmasa, muqobili taklif qilinadi (o'quv dasturi, 1.6-band). Oxirgi ikkitasi ixtiyoriy: belgilanmasa, podkast jonli o'qiladi, surat olinmaydi, baho o'zgarmaydi. 18 ga to'lgan o'quvchi rozilikni o'zi beradi. O'quvchining ismi, surati, ovozi va telefoni hech qayerda e'lon qilinmaydi. Guruh jurnali va podkasti guruhdan tashqariga chiqmaydi.
 
 Markaz bolalarga nisbatan zo'ravonlik va ta'qibning oldini olishga mas'ul shaxs tayinlaydi (manba: 6, 44-modda). Bunday holat aniqlansa, Ijtimoiy himoya milliy agentligi va ichki ishlar organiga darhol xabar beriladi (manba: 6, 27-modda). Bolalar uchun tunu kun ishlaydigan ishonch telefoni — 1246 (manba: 20, 7-band). Darsdagi video, o'yin va ilova 12+ belgisidan oshmaydi (manba: 5, 17-modda).
 
@@ -96,7 +96,7 @@ Test va imtihon 100 ballik: tinglash, o'qish, grammatika va leksika, yozish, gap
 - Har uch yilda malaka oshiradi (manba: 2, 9-band, «n»).
 - O'RQ-996-son Qonunning 41-moddasida sanalgan jinoyatlar uchun ilgari hukm qilingan odam bolalar bilan ishlashga qo'yilmaydi (manba: 6).
 - O'smirlar bilan ishlagan, darsning yarmidan ko'pida o'quvchini gapirtira oladi (markaz talabi).
-- O'quvchi bilan yakka yozishmaydi: faqat guruh chatida yoki ota-ona ishtirokida. O'quvchining shaxsiy xabarini guruhga chiqarmaydi; ta'qib yoki zo'ravonlik haqida bo'lsa, darhol rahbariyat va mas'ul shaxsga aytadi (markaz talabi).
+- O'quvchi bilan yakka yozishmaydi: faqat guruh chatida yoki ota-ona ishtirokida. O'quvchining shaxsiy xabarini guruhga chiqarmaydi, suhbatga ota-onani qo'shadi. Ta'qib yoki zo'ravonlik haqida bo'lsa, darhol mas'ul shaxsga va rahbariyatga aytadi. Xabar uydagi odam haqida bo'lsa, ota-ona suhbatga qo'shilmaydi: buni mas'ul shaxs hal qiladi (markaz talabi).
 
 ## Bitiruvchi qayerda ishlay oladi
 

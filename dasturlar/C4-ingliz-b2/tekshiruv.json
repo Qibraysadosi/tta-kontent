@@ -1,5 +1,5 @@
 {
-  "hukm": "otmadi",
+  "hukm": "otdi",
   "bandlar": {
     "1": true,
     "2": true,
@@ -8,140 +8,28 @@
     "5": true,
     "6": true,
     "7": true,
-    "8": false,
+    "8": true,
     "9": true,
     "10": true,
     "11": true,
-    "12": false
+    "12": true
   },
   "kamchiliklar": [
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», «Leksik mavzu» ustuni: 91 ta dars qatori (raqamlari tuzatishda)",
-      "ogirlik": "jiddiy",
-      "muammo": "8-band: lug'atning bir qismi B2 dan yuqori va C5 bilan takror. 1 226 birikmaning 226 tasi (18 foiz) C5 da ham aynan shu yozuvda «yangi», yana kamida 11 tasi shakli sal boshqacha turadi (it dawned on me — dawn on, set in your ways — set in one's ways). Ma'nosi so'zlaridan chiqmaydigan iboralar ayrim darsni egallab olgan: 1-darsda 11 tadan 8 tasi shunday (break the ice, wear many hats, get up to speed, hit it off, keep someone in the loop, touch base, a fresh pair of eyes, join forces). 10-darsda 11 tadan 7 tasi, 30- va 71-darslarda 6 tadan C5 da qayta «yangi». CEFR leksika ko'lami shkalasida (manba: 1) iboralarni yaxshi egallash — C1 tavsifi, B2 da o'z sohasining so'zlari va tabiiy birikmalar kutiladi; kelishuv xaritasida ham «idiom va turg'un birikma» C5 ning 6-modulida. B1 bilan kelgan o'quvchining birinchi darsidagi 230 so'zlik xabarga shu iboralarning yarmidan ko'pi kiritilsa (06 ning o'z qoidasi), matn sun'iy chiqadi.",
-      "tuzatish": "157 birikma chiqadi: belgisiz 117 tasi C5 da qoladi; * belgili 40 tasi C5 da ham yo'q, lekin C2 ga yaqin kam uchraydigan ibora. ° belgili 28 tasi B1 da o'tilgan (keyingi kamchiliklarda alohida). → dan keyin o'rniga kiradigan so'z; → bo'lmasa, faqat olib tashlanadi. 1: wear many hats, touch base, a fresh pair of eyes, hit it off* → have a background in, be familiar with, play a key role in; 2: pick up on, keep the ball rolling* → run out of things to say; 3: snowed under, the line is breaking up° → be tied up; 4: get your wires crossed*, turn out° → cause confusion; 5: clear the air, bottle up*, let off steam* → irritated, keep quiet about; 6: in hindsight, it dawned on me, to top it all*, the last straw* → it occurred to me, unexpectedly, unaware of; 7: paper trail*; 8: set in your ways, old habits die hard* → be reluctant to; 9: beat around the bush, well-meaning, sugar-coat → harsh; 10: see eye to eye, be at odds with, meet halfway, have reservations about, agree to differ, back down → viewpoint, from my perspective, reconsider, give in, oppose; 12: rule of thumb, err on the side of caution, be taken aback, dos and don'ts° → cultural background, keep in mind, widely accepted; 13: own up to, no hard feelings, make amends, hold a grudge*, patch things up*, put things right° → feel guilty about, sort things out, owe someone an apology, disturbance; 15: a mere; 16: every bit as*, on a par with* → almost identical; 17: plummet, soar; 18: make headway, teething problems, flat out* → make steady progress, run into difficulties; 19: the bottom line, skim through° → lengthy; 20: stem from; 21: at face value; 23: draw your attention to°; 24: coincide with; 25: margin of error; 26: surge, downturn → replacement; 27: no strings attached, charge extra° → unlimited; 29: first-hand, meet a need° → convenience; 30: put someone at ease, jot down → respond honestly; 31: refine; 32: iron out, pinpoint → identify the cause; 34: on the back burner*, make-or-break* → be worth the effort; 35: fall short of; 36: on the downside°, well worth the money° → on the negative side; 38: reimburse; 39: one-size-fits-all; 40: cut corners, leave nothing to chance* → run a final test; 41: stand your ground, swap something for° → in perfect condition; 43: up for grabs*; 44: buffer, set in stone* → completion date; 45: bottleneck; 49: sense of belonging, cabin fever* → social contact; 50: stepping stone; 51: knock-on effect; 52: further to, subject to approval → with regard to; 53: oversight, by return*, be in touch shortly° → due date; 54: keep records°; 57: round the clock°; 59: well-founded, concede, hold water, beside the point*, put forward° → on the contrary, take the opposite view, logical, strengthen your case; 60: double-edged sword; 61: tick the box°; 62: revoke, draw the line at* → withdraw your permission; 63: come to light; 64: piece together, plausible, put two and two together* → reasonable explanation, clue; 65: wake-up call, lapse, far-reaching consequences → serious consequences, safety measure; 66: rest assured, take full responsibility°, keep you informed° → without your knowledge, make every effort to; 67: be at stake; 69: stance, blow out of proportion → opinion is divided; 70: scan for°, keep an eye on the clock° → make an educated guess; 71: boil down to, condense, common thread → one-sided, cover the main points; 74: tweak; 75: jog your memory*; 76: drown out; 77: grumble, turn a blind eye, fed up with° → drive someone mad, bad manners; 78: benchmark; 79: lend itself to*, drop someone a line°, get hold of° → real-time, instant reply; 80: gracious, spread yourself too thin* → unable to attend; 82: tie up loose ends, run through°; 83: compelling; 84: field questions; 85: gloss over, get the message across° → put simply; 86: make allowances for, fall by the wayside*, stay the course* → manageable, leave room for changes; 87: inconclusive, the jury is still out* → it is too early to say; 89: in the red; 90: trim, no-frills*, tighten your belt* → cancel a subscription, cost a fortune; 94: adjourn, matters arising → reach a decision; 95: hype, get wind of, word has it* → supposedly, spread a rumour; 96: in light of, shortfall → on the basis of; 97: win over; 99: lip service, practise what you preach* → keep your word; 100: make a contribution°; 101: sticking point, hold out for, sweeten the deal* → final offer; 103: set the record straight, go the extra mile, smooth things over* → take something seriously, feel ignored; 106: streamline, oversee → improve efficiency; 107: room for manoeuvre; 108: be drawn to, strike the right note, enthusiastic about° → be available for interview, apply for the position of; 109: endorse; 110: thrive on, bring to the table, go above and beyond → be self-motivated; 111: put on the spot, dodge the question, stall for time* → give yourself time to think, turn a weakness into a strength; 112: overtime°; 113: sound out; 114: deal-breaker; 116: cut to the chase, food for thought, spot on* → well-structured, easy to follow; 117: punchy, stay on message, hold your nerve*, take questions from the floor* → stay focused, keep to the point, confident delivery. Hammasi qo'llansa, har darsda 10–12 so'z qoladi, C2, C3, C5 va D2 bilan yangi aynan takror chiqmaydi, `tekshir.py` va `til_tekshir.py` xatosiz o'tadi (nusxada sinaldi). Skript ro'yxatidagi 226 tadan qolgan 120 tasi B2 ga o'rinli yoki dars vazifasiga shart (trade-off, milestone, scope creep, gist, stakeholder, outweigh …): ular C4 da qoladi, C5 dan olinadi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: «Raqamlar: 3–4-modullar» va «Darslar xaritasi», 32-qator (33- va 34-qatorlar bilan birga); 02: 32-qator",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: darsning yagona natijasi — besh muammodan qaysilari tuzatilgani va qaysilari qolganini belgilash, lekin beshta muammoning nomi ham, holati ham hech bir faylda yo'q (`boshqaruv.py topshiriq C4 32` ham bermaydi). Yozuvchi ularni sinov jadvalidan oladi va qo'shni darslarga zid yozadi: 33-darsda oflayn saqlash hali xato beradi, 34-darsda esa 23-mart holatiga beshala ish (mentor tugmasi, oflayn saqlash, qidiruv, surat yuklash, tungi rejim) hali qilinmagan, ular orasidan endi tanlanadi.",
-      "tuzatish": "06, sinov jadvalidan keyin yangi qator: «**32-dars, 18-mart, payshanba:** Farhodning hisobotida besh muammo. Uchtasi tuzatilgan: ro'yxatdan o'tish xatidagi noto'g'ri sana, Office Skills kursining 3-darsidagi ishlamaydigan havola, video ovozi tugmasi. Ikkitasi ochiq: darsni oflayn saqlash (33-darsdagi xabar shu haqda) va mentorga yozish tugmasi. Qidiruv, surat yuklash va tungi rejim bu hisobotda tilga olinmaydi: ular 23-martdagi ro'yxatga qo'shiladi (34)»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "06: «Dars vaqti» jadvali va uning ostidagi 1–3-bandlar; «Darslar xaritasi», 1-, 71-, 108- va 117-qatorlar; 02: 71-, 108-, 112- va 117-qatorlar",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: to'rt dars rejasi 80 daqiqaga yoki 30–40 daqiqalik uy vazifasiga sig'maydi. 1-dars: 6 daqiqalik «Takrorlash» ichida 12 kishi bilan tanishuv, kurs tartibi, xavfsizlik, imzo varag'i, «Qulay ishlash» varag'i va beshta og'zaki savol. 71-dars: 02 ga ko'ra 140–150 so'zli xulosa darsning o'zida tugaydi, uy vazifasi boshqa ish; erkin nutqqa 19 daqiqa bor, yakuniy imtihonda esa 120–140 so'zga 30 daqiqa beriladi. 06 ham «darsda 40–60 so'z, qolgani uyda» deydi. 108-dars: 170 + 150 = 320 so'z, boshqa darslardagidan ikki baravar ko'p; bundan tashqari 10-dekabrgacha yoziladigan «kelishuvni tasdiqlash xati» 20-dekabrdagi kelishuvdan oldin chiqadi va 112-darsning uy vazifasini takrorlaydi. 117-dars: 4 × 6 = 24 daqiqa besh daqiqalik chiqish va bir daqiqa savolga yetadi, 02 dagi ikkinchi savol va juftlik suhbatiga vaqt yo'q; qolgan 28 daqiqaga imtihon shakli (15), 220 so'zlik matn, 200 so'zlik tinglash va 11 yangi ibora qo'yilgan.",
-      "tuzatish": "1) 06, «Dars vaqti» ostida: «1-dars: 7, 14, 9, 16, 5, 19, 5, 5 = 80». 2) 02, 71: natija — «Bahsning ikki tomonini o'z fikrini qo'shmasdan jamlaydigan xulosa rejasini va birinchi qismini yozadi»; uy vazifasi — «Xulosani 140–150 so'zga yetkazib yozish; 1–5-modullarning har biridan uchta birikma va bitta shakl yozilgan takrorlash ro'yxatini tuzish». 3) 06, 108-qator: «yozish: qo'shimcha xat, 170 so'z; 107-darsdagi so'rov xatini tuzatish; suhbat vaqti bo'yicha kelishuvni tasdiqlash xati, 5–6 gap»; 01 ning 8.2-mavzusi va 06 ning 8-modul eslatmasida ham ikkinchi muzokara xati — suhbat vaqti va shaklini tasdiqlash. Ish sharti bo'yicha tasdiq xati faqat 112 da qoladi. 4) 02, 117: «ikki kutilmagan savolga» → «bitta kutilmagan savolga»; 06, «Dars vaqti»: «117-darsda xizmat vaziyatidagi juftlik suhbati davlat imtihonining gapirish shakli (15 daqiqa) ichida o'tadi, o'qish varag'i 116-darsdan keyin uyda o'qib kelinadi»."
+      "joy": "«Darslar xaritasi», 13-qator, «Leksik mavzu» ustuni",
+      "ogirlik": "mayda",
+      "muammo": "8-band: tuzatishda kirgan hurt someone's feelings C3 ning 54-darsida yangi so'z bo'lgan (hurt somebody's feelings). Yozilishi sal boshqa bo'lgani uchun til_tekshir.py ko'rmaydi. Kelishuv xaritasi (9-bo'lim) oldingi daraja so'zini yangi qilib berishni taqiqlaydi.",
+      "tuzatish": "hurt someone's feelings → make up with (xafagarchilikdan keyin yarashmoq). U beshala dasturda ham yo'q, darsda 10 so'z saqlanadi; nusxada tekshir.py va til_tekshir.py xatosiz o'tdi."
     },
     {
       "fayl": "02-kalendar-reja.md",
-      "joy": "14- va 28-qatorlar, «Uy vazifasi»",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: uy vazifasini bajarib bo'lmaydi. Ikkalasida ham o'quvchi «testdagi xatolari» bilan ishlashi kerak. 80 daqiqaning hammasi testga ketadi, oxirgi 30 daqiqada o'qituvchi juftliklarni eshitadi, ishlar darsdan keyin tekshiriladi: o'quvchi uyga xatosini bilmasdan qaytadi. 42-, 56-, 72-, 88- va 104-mashg'ulotlarda bunday muammo yo'q.",
-      "tuzatish": "14: «1-modul natijalari bo'yicha o'zini baholash varag'ini to'ldirish; testda qiyin bo'lgan uch joyni (grammatika, so'z, tinglash) yozib, har biriga bitta mashq rejasini tuzish». 28: «15–27-darslar bo'yicha “raqam”, “sabab”, “qiyos” nomli uch kartochka yozish, har birida ikkita qolip va ikkitadan o'z misoli». 06, «Dars vaqti» ostida: «Test xatolari keyingi darsning “Takrorlash” qismida tahlil qilinadi»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar xaritasi», «Leksik mavzu» ustuni: 3-, 4-, 12-, 13-, 19-, 23-, 27-, 29-, 36-, 41-, 53-, 54-, 57-, 59-, 61-, 66-, 70-, 77-, 79-, 82-, 85-, 100-, 108-, 112-qatorlar",
+      "joy": "74-qator, «Uy vazifasi»",
       "ogirlik": "mayda",
-      "muammo": "8-band: 28 birikma oldingi dasturlarda «yangi» bo'lgan, shakli sal boshqa bo'lgani uchun `til_tekshir.py` ko'rmagan. Kelishuv xaritasi (9-bo'lim) oldingi daraja so'zini yangi qilib berishni taqiqlaydi. 3 the line is breaking up (C3 10), 4 turn out (C3 46), 12 dos and don'ts (C3 36), 13 put things right (C3 49), 19 skim through (C3 70), 23 draw your attention to (C3 79), 27 charge extra (C3 113), 29 meet a need (C3 81), 36 on the downside (C3 81) va well worth the money (C3 98), 41 swap something for (C2 116), 53 be in touch shortly (C3 74), 54 keep records (C3 19), 57 round the clock (C3 82), 59 put forward (C3 102), 61 tick the box (C3 116), 66 take full responsibility (C3 60) va keep you informed (C3 65), 70 scan for (C3 70) va keep an eye on the clock (C3 58), 77 fed up with (C3 61), 79 drop someone a line (C3 24) va get hold of (C3 74), 82 run through (C3 116), 85 get the message across (C3 117), 100 make a contribution (C3 99), 108 enthusiastic about (C3 8), 112 overtime (C3 16).",
-      "tuzatish": "Yangi so'zlar qatoridan olinsin, matnda izohsiz uchrayversin (13-dars mavzusidagi put things right — takror). O'rniga kiradigan so'zlar birinchi kamchilikdagi ro'yxatda."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "8-modul eslatmasi, «Boshqa modulga qoldiriladi»; «Darslar xaritasi», 116- va 117-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: fayl o'ziga zid. Eslatma «115-darsdan keyin yangi material yo'q» deydi, xaritada esa 116- va 117-darslarga 11 tadan, jami 22 ta yangi ibora qo'yilgan. Ikki yozuvchi ikki xil yo'l tutadi.",
-      "tuzatish": "«115-darsdan keyin yangi grammatika yo'q; 116- va 117-darslarning so'zlari — tayyor iboralar varag'i, alohida tushuntirilmaydi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 33- va 107-qatorlar, «Uy vazifasi»; 06: «Yozish qoidalari», «Uch matn har darsda»",
-      "ogirlik": "mayda",
-      "muammo": "2-band: 06 ga ko'ra yozma ish darsda 40–60 so'z yoziladi, qolgani uyda tugaydi. Bu ikki darsda uy vazifasi boshqa ish, shuning uchun darsda boshlangan matn hech qayerda tugamaydi: 33 da oflayn saqlash xatosi haqidagi xabar (150 so'z), 107 da shart so'ralgan xat (140 so'z), u esa 108- va 112-darslarda tayyor holda kerak.",
-      "tuzatish": "33: «Oflayn saqlash xatosi haqidagi xabarni 140–150 so'zga yetkazib yozish; o'zi uchratgan boshqa bitta xatoning faqat sarlavhasi va qadamlarini yozish». 107: «Shart so'ralgan xatni 130–140 so'zga yetkazib yozish; uchta kundalik iltimosni ikki xil yumshoqlikda aytish»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Vaqt chizig'i» jadvali; «Raqamlar: 3–4-modullar», «Shartnoma (47)» va «Kechikkan to'lov (53)»; «Raqamlar: 7–8-modullar», byudjet jadvali, 90-, 92- va 100-darslar; 2-modulda 21-dars",
-      "ogirlik": "mayda",
-      "muammo": "12-band: hisoblar to'g'ri, lekin voqeaning to'rt joyi ochiq, yozuvchilar har xil to'ldiradi. a) 21-darsda fevral yakuni (42 foiz) aytiladi, sanasi yo'q, undan keyingi 23- va 24-darslar esa 9- va 26-fevralda. b) 44: 5-maydagi reja qo'ng'irog'ida kim gaplashishi yozilmagan; Farhod taklifini 10-mayda yuboradi va boshqalar bilan raqobatda, demak u hali ijrochi emas. 46-darsdagi narx suhbatining sanasi ham yo'q. c) Shartnomadagi «kechikish — har kunga 1 foiz» ish kechikkaniga tegishlimi yoki to'lovga — noma'lum; 53-darsda to'lov 8 kun kechikkan va late fee iborasi bor. d) Byudjet jadvalida butun 2027-yilning «haqiqati» 412 mln, tejash yig'ilishi esa 12-oktabrda: yil hali tugamagan. 20 mln so'mlik telefon puli ham jadvalda yo'q, ortgani esa atigi 8 mln.",
-      "tuzatish": "a) «21-dars: maqola mart boshida yozilgan; 23- va 24-darslarda fevral natijasi aytilmaydi». b) «44-dars, 5-may: Shirin, Iroda va Hannah gaplashadi, ijrochi hali tanlanmagan (the tester will have …); to'rt sana — 17- va 21-may, 4- va 11-iyun. 45- va 46-darslar: 12-may, chorshanba, Farhodning taklifi bo'yicha suhbat». c) «Kechikish bandi faqat ish topshirishga tegishli, uni Farhod to'laydi; to'lov kechiksa, jarima yozilmagan: 53-darsda faqat sana so'raladi». d) «Haqiqat» → «Yil oxirigacha kutilgani»; «90-dars: tejash 2028-yil byudjeti uchun»; «92-dars: 20 mln — alohida jihoz granti, jadvaldagi 412 mln ga kirmaydi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md",
-      "joy": "02: 16- va 68-qatorlar, «Dars oxirida o'quvchi nima qila oladi»; 01: 3-bo'lim, 2.1-mavzu",
-      "ogirlik": "mayda",
-      "muammo": "7-band: ikki gapning ma'nosi teskari yoki noaniq. «Sherigida yo'q raqamlarni so'rab olib» — sherigida yo'q narsani undan so'rab bo'lmaydi, gap o'quvchining o'zida yo'q raqamlar haqida; shu xato 01 da ham bor. «Qo'shnisining eshigiga qaragan kamerasi» — kamera kimning eshigiga qaragani tushunilmaydi.",
-      "tuzatish": "02, 16: «O'zida yo'q raqamlarni sherigidan so'rab olib, …»; 01, 2.1: «o'zida yo'q raqamlarni sherigidan so'rab oladi». 02, 68: «O'z eshigiga qaratilgan qo'shni kamerasi haqida qo'shnisini xafa qilmasdan gaplashadi va ikkalasiga ham ma'qul shartga keladi»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "«Mavzu» ustuni: 61-, 68-, 80- va 111-qatorlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: to'rt inglizcha nom dars mazmuniga yoki tabiiy ingliz tiliga mos emas. 61: darsda maxfiylik shartlari (policy) o'qiladi, nomda sozlamalar (settings), ular o'qilmaydi. 68: above my door — kamera mening eshigim tepasida degani, kamera esa eshikka qaratilgan. 80: anjumanga taklif rad etiladi, nomda request. 111: calm under questions deyilmaydi (under pressure bo'ladi).",
-      "tuzatish": "61: «The privacy policy nobody ever reads»; 68: «A neighbour's camera facing my door»; 80: «Turning down an invitation gracefully»; 111: «Staying calm when interview questions get tricky»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Raqamlar: 7–8-modullar», Farhodning rezyumesi (106); «Darslar xaritasi», 41-qator",
-      "ogirlik": "mayda",
-      "muammo": "7-band: ikki inglizcha namuna faylning o'z qoidasiga to'g'ri kelmaydi. «Tested 14 apps for six clients since 2023»: since bilan oddiy o'tgan zamon ishlatilmaydi, bu dars esa aynan past simple va present perfect farqini takrorlaydi — namuna xatoni o'rgatadi. Store credit — amerikancha shakl, faylda esa britancha yozish talab qilingan.",
-      "tuzatish": "«Tested 14 apps for six clients between 2023 and 2027». 41: store credit → credit note."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 1.6-band; 06: «Moslashtirish», «Yozma nazorat» bandi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 06 va 00 dagi «Moslashtirish» aniq (tugmalar birikmasi, dars raqamlari, tayyor misollar), 01 da esa umumiy: TZ 3.3 dagi ro'yxatda birinchi turgan bir qo'l bilan ishlash va kompyuterning maxsus imkoniyatlari tilga olinmagan, ovoz bilan kiritishga internet kerakligi va u uzilsa nima qilinishi ham yo'q. Nazoratda yana bir amaliy savol ochiq: hamma jim yozayotgan, juftliklar esa gapirish topshirayotgan xonada ovoz bilan yozadigan o'quvchi qayerda o'tiradi.",
-      "tuzatish": "01, 1.6 ga: «Bir qo'l bilan ishlaydigan tinglovchi uchun kompyuterda yopishqoq tugmalar va ekran klaviaturasi oldindan yoqib qo'yiladi. Ovoz bilan kiritishga internet kerak: aloqa uzilsa, ish qog'ozda yoki og'zaki bajariladi. Yozma ishni ikki bo'lakda bajarish mumkin». 06 ga: «Nazoratda ovoz bilan yozadigan o'quvchi qo'shni xonada yoki xonaning chetidagi stolda mikrofonli quloqchin bilan ishlaydi, gapirish topshiradigan juftlik xonaning qarama-qarshi tomonida o'tiradi»."
-    },
-    {
-      "fayl": "00-pasport.md; 04-manbalar.md",
-      "joy": "00: «Umumiy ma'lumot», «Subsidiya» qatori; 04: 3-bo'lim, «Kim o'qiydi va kim to'laydi»",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «oylik subsidiya beriladi» — har tinglovchiga kafolatdek o'qiladi. 341-son qaror reglamentining 5-bandiga ko'ra subsidiya yiliga 500 nafarga, ariza kelgan tartibda ajratiladi, son to'lgach, ariza qabul qilinmaydi. Bu cheklov ikki hujjatda ham yo'q (umumiy me'yoriy bazada bor).",
-      "tuzatish": "00: «nogironligi bo'lgan, 14–30 yoshli tinglovchi til kursi uchun oylik subsidiya so'rashi mumkin: 12 oygacha, yiliga 500 nafarga, ariza navbati bilan (manba: 10, 2-, 3- va 5-bandlar)». 04 ga ham shu cheklov bir gap bilan qo'shilsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "4-modul eslatmasi, «Albatta kiradi», 54-dars faktlari",
-      "ogirlik": "mayda",
-      "muammo": "5-band: yozuvchiga «faqat shu faktlar» deyilgan, lekin 806-son qaror nizomi 5-bandining yarmi tushib qolgan. Unda ikki taqiq bor: o'zini o'zi band qilgan odam xodim yollamaydi va tadbirkorlik subyektida yollanib ishlay olmaydi. Ikkinchisi ish qidirayotgan o'quvchi uchun muhimroq. «Soliq — 1 foiz» yonida mehnat staji uchun ixtiyoriy ijtimoiy soliq ham aytilmagan (Soliq kodeksi, 408-modda).",
-      "tuzatish": "«xodim yollab bo'lmaydi» → «xodim yollab bo'lmaydi, tadbirkorlik subyektida yollanib ishlab ham bo'lmaydi»; soliqdan keyin: «mehnat staji uchun ijtimoiy soliq ixtiyoriy: yiliga kamida 1 BHM, I va II guruhda kamida uning yarmi (manba: 16, 408-modda)». 1 BHM miqdori uchun `05` ga qator qo'shilsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Doimiy o'quv misoli», «Hamkori» va «Hannah» qatorlari",
-      "ogirlik": "mayda",
-      "muammo": "12-band: o'ylab topilgan hamkor nomi haqiqiy ta'lim tashkilotiga to'g'ri keladi: Harbour Learning Trust — Buyuk Britaniyadagi maktablar tarmog'i (https://get-information-schools.service.gov.uk/Groups/Group/Details/3365). Hikoyada shu hamkor 240 odamning ismi va pochtasini so'raydi (62-dars). Uslub qo'llanmasi (7-bo'lim) korxona nomi o'ylab topilgan bo'lishini talab qiladi.",
-      "tuzatish": "«Harbour Learning» → «Larkbridge Learning» (2026-yil 22-dekabrdagi qidiruvda bunday tashkilot chiqmadi)."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; qoshimcha/glossariy.md",
-      "joy": "01: 4.1- va 4.5-mavzular; 02: 43-qator; 06: «Darslar xaritasi», 43-qator; glossariy: «brief» qatori",
-      "ogirlik": "mayda",
-      "muammo": "7-band: client uchun ikki atama yuradi: ko'p joyda «mijoz», shu joylarda «buyurtmachi». Bir modul ichida ikkalasi ham bor (43 — buyurtmachi, 48 — mijoz).",
-      "tuzatish": "Hamma joyda «mijoz»: 01, 4.1 — «mijozga savollar tayyorlanadi»; 4.5 — «Mijoz rejani o'zgartirgan vaziyat»; 02 va 06, 43 — «mijozga»; glossariy, brief — «mijoz nima xohlashini yozgan qisqa hujjat»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Raqamlar: 1–2-modullar», yanvar jadvalining «Jami» ustuni",
-      "ogirlik": "mayda",
-      "muammo": "5-band: bitta ustunda ikki xil hisob turibdi. 75 foiz (telefon) o'quvchilar soniga tortib hisoblangan, 18 daqiqa va 26 soat esa to'rt kursning oddiy o'rtachasi. O'quvchilar soni hisobga olinsa, 16,6 daqiqa va 24,7 soat chiqadi. 15–17-darslar aynan raqamni aniq aytishni o'rgatadi, «an average learner waits 26 hours» degan gap noto'g'ri bo'ladi.",
-      "tuzatish": "Kataklarga: «kurslar o'rtachasi 18», «kurslar o'rtachasi 26». Jadval ostiga: «Darslarda average across the four courses deyiladi»."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Tinglovchilar va kirish talablari», 1-gap",
-      "ogirlik": "mayda",
-      "muammo": "7-band: «(asosan qo'l yoki oyog'ida)» tugallanmagan gap: nimasi qo'l yoki oyog'ida ekani aytilmagan. Rahbar imzolaydigan hujjatlar to'plamida turadi.",
-      "tuzatish": "«Dastur 18–30 yoshli, nogironligi bo'lgan yoshlar uchun tuzilgan; ko'pchiligining ehtiyoji qo'l yoki oyoq harakati bilan bog'liq»."
+      "muammo": "12-band: uch kunlik kundalik keyingi darsgacha tugamaydi. Haftasiga uch darsda 75-dars odatda ikki kundan keyin keladi, uy vazifasi esa uning «Takrorlash» qismida tekshiriladi. 78-qatordagi uzun vazifaning muddati yozilgan, bu yerda yo'q.",
+      "tuzatish": "«Uch kun bitta kichik o'zgarishni sinab, har kuni to'rt gapli kundalik yozish (76-darsgacha bajariladi): nima qildim, nima o'zgardi, nima xalaqit berdi»."
     }
   ],
-  "tekshiruvchi_izohi": "Asos mustahkam: 120 mashg'ulot, modul va mavzu soatlari (240 = 72 + 168), nomlar, natija kodlari, matritsa va nazorat raqamlari hujjatlarda bir xil; hamma sana, hafta kuni, foiz, narx va muddat python bilan qayta hisoblandi, xato chiqmadi; 341-, 88-, 73-, 819-, 806-, 157-son qarorlar, PQ-4742, PF-100, PF-115, O'RQ-637, O'RQ-547 va Soliq kodeksining havola qilingan bandlari asl matnda o'qildi, 88-son qarorning 2027-yilgi tahriri ham solishtirildi. To'xtatgan sabab — xaritadagi C1 iboralari va C5 bilan takror, 32-dars ma'lumoti yo'qligi, 1-, 71-, 108-, 117-darslar vaqti hamda 14- va 28-mashg'ulotlar uy vazifasi. Eslatma: so'zlarning darajasi CEFR leksika ko'lami tavsifi va metodist bahosi bo'yicha qo'yildi, daraja lug'atida (English Vocabulary Profile) birma-bir tekshirilmadi; Core Inventory va Microsoft sahifalari ham ochilmadi.",
+  "tekshiruvchi_izohi": "Qayta tekshiruv. Birinchi hukmdagi 18 kamchilikning (4 jiddiy, 14 mayda) hammasi tuzatilgan. So'zlar eski nusxa bilan solishtirildi: 188 birikma chiqqan, 90 tasi kirgan (1 226 dan 1 128 ga); chiqqanlari papkaning boshqa joyida qolmagan, kirganlari darsning vaziyatiga, matniga va B2 ga mos, bittasi C3 bilan takror. Sana, dars vaqti, budjet va narxlar qayta hisoblandi, soat va kodlar hujjatlarda bir xil; tuzatishda qo'shilgan qonun bandlari (341-, 806-son qarorlar, Soliq kodeksi 408-modda, O'RQ-901 3-modda) asl matnda o'qildi. 1-, 32-, 71-, 84-, 108-, 113- va 117-darslar yozuvchi ko'zi bilan sinaldi, ishni to'xtatadigan savol chiqmadi. Cheklov: so'z darajasi metodist bahosi bilan qo'yildi, daraja lug'atida (English Vocabulary Profile) birma-bir qaralmadi. C5 uchun eslatma, C4 kamchiligi emas: sign-off (12), commit oneself to (35), pace oneself (86) va enclosed (102) — C4 dagi yangi so'zlarning boshqa shakli.",
   "tekshirildi": "2026-12-22"
 }

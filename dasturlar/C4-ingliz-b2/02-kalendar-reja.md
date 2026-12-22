@@ -3,7 +3,7 @@ dastur: C4-ingliz-b2
 tur: kalendar-reja
 jami_soat: 240
 mashgulotlar_soni: 120
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -84,7 +84,7 @@ mutaxassis_tekshiruvi: tavsiya
 | 71 | 5 | Summing up both sides fairly | aralash | 2 | Bahsning ikki tomonini o'z fikrini qo'shmasdan jamlaydigan xulosa rejasini va birinchi qismini yozadi | Xulosani 140–150 so'zga yetkazib yozish; 1–5-modullarning har biridan uchta birikma va bitta shakl yozilgan takrorlash ro'yxatini tuzish | N9, N12 |
 | 72 | 5 | Stage one final test: 24 weeks | amaliy | 2 | Besh modul bo'yicha bosqich nazoratini bajaradi: ish muhokamasida fikrini himoya qiladi, raqam va sababni aniqlaydi, dalilli matn yozadi | Besh portfolio ishini qayta o'qib, ikki kuchli tomoni va keyingi bosqich uchun uch maqsadini yozish | N2, N3, N6, N9, N10, N11 |
 | 73 | 6 | Too many tabs, too little done | aralash | 2 | Blogdan ko'p boshlangan, kam tugatilgan kunning sabablarini topadi va stop, remember, try dan keyingi shaklni ma'nosiga qarab tanlaydi | Bir kunlik chalg'ishlarini kuzatib, jadvalga yozish: nima chalg'itdi, necha daqiqa, qaysi ish qoldi; oxirida stop va remember bilan olti gap yozish | N3, N10 |
-| 74 | 6 | Small changes worth trying this week | amaliy | 2 | Ishi yig'ilib qolgan tanishidan sababini so'raydi, try doing shaklida uch maslahat beradi va bittasini birga tanlaydi | Uch kun bitta kichik o'zgarishni sinab, har kuni to'rt gapli kundalik yozish: nima qildim, nima o'zgardi, nima xalaqit berdi | N5, N10 |
+| 74 | 6 | Small changes worth trying this week | amaliy | 2 | Ishi yig'ilib qolgan tanishidan sababini so'raydi, try doing shaklida uch maslahat beradi va bittasini birga tanlaydi | Uch kun bitta kichik o'zgarishni sinab, har kuni to'rt gapli kundalik yozish (76-darsgacha bajariladi): nima qildim, nima o'zgardi, nima xalaqit berdi | N5, N10 |
 | 75 | 6 | How memory holds on to words | aralash | 2 | Xotira haqidagi qisqa ma'ruzadan uch usulni tushunib, o'ziga mosini tanlaydi va sherigiga uning mohiyatini sodda aytib beradi | 20 ta birikmadan takrorlash kartochkasi tayyorlash va ularni uch kunga bo'lib qaytarish jadvalini yozish | N1, N12 |
 | 76 | 6 | Wishing for a quieter workday | aralash | 2 | Shovqinli ish kuni haqida shaxsiy yozuv boshlaydi va hozir boshqacha bo'lishini istagan to'rt narsani wish bilan ifodalaydi | Shaxsiy yozuvni 140–160 so'zga yetkazib yozish: hozirgi holat, istak, qo'lidan keladigan bitta qadam | N9, N10 |
 | 77 | 6 | Colleagues' habits that drive us mad | aralash | 2 | Hamkasbining asabga tegadigan odati haqida hurmat va yengil hazil bilan gaplashib, I wish you would shaklida iltimos qiladi | Olti kundalik vaziyatga I wish … would gapi va yoniga shu fikrning yumshoqroq aytilishini yozish; bittasidan qisqa dialog tuzish | N6, N10 |

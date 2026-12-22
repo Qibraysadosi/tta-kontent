@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -30,7 +30,7 @@ Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval,
 | Leo, 16 yosh | almashinuv dasturi bilan Bristoldan kelgan o'quvchi | qiziquvchan, Bekzodlar oilasida yashaydi, o'zbekcha so'zlarni yig'adi | hamma modulda |
 | Ms Salimova | to'garak o'qituvchisi | tayyor javob bermaydi, savol beradi; faqat guruh chatida yozadi | hamma modulda |
 
-Mehmonlar faqat o'z darslarida chiqadi: Helen va Mark, Leoning ota-onasi (27–35); Zilola, 16, sakrovchi (19); Kamron, 17, animator (19, 41, 42, 67, 69); Oydin opa, 68, Asalning buvisi (43); Mr Aminov, maktab direktori (58); Nargiza, 34, veterinar (62, 65); Davron, 29, audio muharrir, ekran o'qigich bilan ishlaydi (64, 65). Davronning ish usuli bir marta tilga olinadi, izohlanmaydi.
+Mehmonlar faqat o'z darslarida chiqadi: Helen va Mark, Leoning ota-onasi (27–35); Zilola, 16, sakrovchi (19); Kamron, 17, animator (19, 41, 42, 67, 69); Oydin opa, 68, Asalning buvisi (43); Mr Aminov, maktab direktori (58); Nargiza, 34, veterinar (62, 63, 65); Davron, 29, audio muharrir, ekran o'qigich bilan ishlaydi (64, 65). Davronning ish usuli bir marta tilga olinadi, izohlanmaydi.
 
 ### Vaqt chizig'i
 
@@ -67,7 +67,7 @@ Narxlar — o'quv narxi, sport va so'rovnoma sonlari o'ylab topilgan.
 
 | Dars | Aynan shunday |
 |---|---|
-| 1 | Besh qoida, tayyor ibora: Keep your password secret. Keep your personal details private: phone number, address, way to school. Don't reply to strangers: save the message, then block them. Ask for permission before you send somebody's photo or voice. If something feels wrong, tell a trusted adult the same day. 4-darsda shu besh qoida We always …, We never … bilan aytiladi |
+| 1 | Besh qoida, tayyor ibora: Keep your password secret. Keep your personal details private: phone number, address, way to school. Don't reply to strangers: save the message, then block them. Ask for permission before you send somebody's photo or voice recording. If something feels wrong, tell a trusted adult the same day. 4-darsda shu besh qoida We always …, We never … bilan aytiladi |
 | 2 | Asalning seshanbasi: 08:30 chemistry, 09:20 maths, 10:10 literature, 10:55–11:15 katta tanaffus, 11:15 physics, 12:05 English, 12:55 PE, 13:40 da tugaydi |
 | 3 | Leo: Bristoldan, fevraldan may oxirigacha shu maktabda, Bekzodlar oilasida yashaydi, itini sog'inadi, tarix darsini yaxshi ko'radi |
 | 4 | Sakkiz xabar. Xavfli — 3: manzil so'ragan, surat so'ragan, havola yuborgan notanish odam. Qo'pol — 2: haqoratli laqab, «uni guruhga qo'shmaymiz». Yaxshi — 3: uy vazifasi haqida savol, yig'ilish vaqti, rahmat. Yordam yo'li: ishongan katta (ota-ona, sinf rahbari, Ms Salimova) yoki tunu kun ishlaydigan 1246 ishonch telefoni (manba: 20, 7-band) |
@@ -193,7 +193,7 @@ Hamma darsda 40-daqiqadan keyin 15 daqiqa tanaffus bor: xona shamollatiladi, 3�
 - **71:** kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus, yozish 35, yakun 5.
 - **72:** kirish 5, taqdimotlar 68 (15 × 4,5 = 67,5: chiqish 3, savol 1, almashish 0,5), yakun va hujjat topshirish 7. Tanaffus sakkizinchi chiqishdan keyin: 5 + 8 × 4,5 = 41-daqiqa.
 
-Nazorat darslarida `oquvchi-varagi.md` — takrorlash mashqi, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy varaq faqat `baholash/` papkasida.
+Nazorat darslarida `oquvchi-varagi.md` — takrorlash mashqi, tinglash matni va kartochkalar — sinov namunasi. 69- va 70-darslardagi juftlik suhbatining kartochkalari ham namuna. Haqiqiy varaq va suhbat vaziyatlari faqat `baholash/` papkasida, dars ishlanmasida unga havola beriladi.
 
 ## Atamalar
 
@@ -246,7 +246,7 @@ Hamma ish `Portfolio` papkasida turadi. O'quvchi unga ismini emas, taxallusini y
 | 69 | maslahatchiga xat | 72 | xat rejasi; 71-darsgacha topshiradi |
 | 70 | takrorlash rejasi: 1–6-modul shakllari va so'z mavzulari, bir bet | 71 | rejaning nusxasi |
 
-Testni qoldirgan o'quvchi uni keyingi haftada, dars oldidan topshiradi. Uy vazifasi varaqlarining to'liq matni `dars-ishlanma.md` dagi «Uy vazifasi» bo'limida beriladi.
+Testni qoldirgan o'quvchi keyingi haftada, dars oldidan sonlari va savollar tartibi almashtirilgan ikkinchi variantni topshiradi (u ham `baholash/` papkasida). Uy vazifasi varaqlarining to'liq matni `dars-ishlanma.md` dagi «Uy vazifasi» bo'limida beriladi.
 
 ## Darslar xaritasi
 
@@ -372,7 +372,7 @@ Imtihondagi 100 ball: tinglash 20 (savollar 15, tinglovchi varag'i 5), o'qish 20
 | xavfli xabarni belgisidan tanish, ekran suratini saqlash, bloklash, kattaga aytish | begona odamga javob yozish, havolani «sinab ko'rish» | o'quvchi kattani chaqiradi, chatdagi xabarni Ms Salimova va ota-ona ko'radi |
 | guruh ichidagi jurnal va podkast | surat, ovoz, ism yoki ishni internetga, kanalga, maktab sahifasiga qo'yish | yozuv o'chiriladi, ota-onaga xabar beriladi |
 | belgisi 0+, 7+ yoki 12+ bo'lgan video, o'yin va ilova | 16+ va 18+ materialni ko'rsatish, tavsiya qilish, sharhga olish | o'quvchi boshqa ilova yoki o'yin tanlaydi: guruhda 15 yoshli ham bo'ladi (manba: 5, 17-modda) |
-| guruh chatida yoki ota-ona bilan yozishish | o'qituvchi va o'quvchining yakka yozishmasi | Dars haqidagi savolga javob guruh chatida beriladi. Shaxsiy gap yoki xavfsizlikka oid xabar guruhga chiqarilmaydi: o'qituvchi ota-onani suhbatga qo'shadi. Ta'qib yoki zo'ravonlik haqida bo'lsa, xabarni saqlaydi va darhol rahbariyatga aytadi, keyin «his-tuyg'u» qatoridagi tartib ishlaydi. Xabar uydagi odam haqida bo'lsa, ota-ona suhbatga qo'shilmaydi: buni mas'ul shaxs hal qiladi |
+| guruh chatida yoki ota-ona bilan yozishish | o'qituvchi va o'quvchining yakka yozishmasi | Dars haqidagi savolga javob guruh chatida beriladi. Shaxsiy gap yoki xavfsizlikka oid xabar guruhga chiqarilmaydi: o'qituvchi ota-onani suhbatga qo'shadi. Ta'qib yoki zo'ravonlik haqida bo'lsa, xabarni saqlaydi, darhol mas'ul shaxsga va rahbariyatga aytadi, keyin «his-tuyg'u» qatoridagi tartib ishlaydi. Xabar uydagi odam haqida bo'lsa, ota-ona suhbatga qo'shilmaydi: buni mas'ul shaxs hal qiladi |
 | uyqu, suv, harakat haqidagi shaxsiy maqsad | vazn, kaloriya, parhez, tashqi ko'rinishni solishtirish; tibbiy maslahat | mavzu to'xtatiladi; sog'liq masalasi — ota-ona va shifokorga |
 | his-tuyg'uni qahramon misolida aytish | o'z muammosini aytishga majburlash | o'quvchi «pass» deb o'tkazib yuboradi. Zo'ravonlik belgisi sezilsa, o'qituvchi bolani so'roq qilmaydi, darhol mas'ul shaxsga va rahbariyatga aytadi; markaz Ijtimoiy himoya milliy agentligi va ichki ishlar organiga darhol xabar beradi (manba: 6, 27- va 44-moddalar). O'quvchiga 1246 ishonch telefoni aytiladi |
 | loyihani qog'ozda rejalash, jonivorni sinfda so'z bilan ta'riflash | dars vaqtida tashqariga chiqish, chiqindi yig'ish, yovvoyi jonivorga tegish | faqat maktab va ota-ona tadbiri sifatida, darsdan tashqari |
@@ -391,7 +391,7 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn:
 | Yovvoyi yoki jarohatlangan jonivorga tegmang, uni boqmang. Uzoqdan kuzating va kattani chaqiring. | 51, 57 |
 | Intervyuni faqat ota-onangiz biladigan odamdan oling. Maosh, manzil va telefonni so'ramang. | 62–64 |
 
-Rozilik varag'i shartnoma bilan birga, 1-darsgacha imzolanadi. Varag'i yo'q o'quvchi darsga qo'yilmaydi. Uni ota-ona yoki boshqa qonuniy vakil imzolaydi, 18 ga to'lgan o'quvchi esa o'zi. Varaqda besh alohida band bor: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, 47-darsdagi ovoz yozuvi, surat. Ovoz yozuviga rozi bo'lmasa, juftlik podkastni jonli o'qiydi, ball o'zgarmaydi. Suratga rozi bo'lmagan o'quvchi suratga olinmaydi. 47-darsdagi ovoz yozuvi oy oxirida o'chiriladi, dars videosi kamida bir oy saqlanadi (manba: 2, 9-band, «i1»).
+Rozilik varag'i shartnoma bilan birga, 1-darsgacha imzolanadi. Varag'i yo'q o'quvchi darsga qo'yilmaydi. Uni ota-ona yoki boshqa qonuniy vakil imzolaydi, 18 ga to'lgan o'quvchi esa o'zi. Varaqda besh alohida band bor: shaxsga doir ma'lumot, davomatni qayd etish, darsning ovozli videoyozuvi, podkast uchun ovoz yozuvi (47-dars), surat. Birinchi uchtasi qonun talab qiladigan amallarga tegishli. Ulardan biri belgilanmasa, o'quvchi darrov rad etilmaydi: markaz sababini tushuntiradi va muqobilini taklif qiladi (davomat — elektron platformaning mobil ilovasida; videoyozuvda o'quvchi yuzi ko'rinmaydigan joyda o'tiradi). Kelishilmagan holatni direktor hal qiladi. Oxirgi ikkitasi ixtiyoriy: belgilanmasa, podkast jonli o'qiladi, surat olinmaydi, baho o'zgarmaydi. Juftlikdan biri ovoz yozuviga rozi bo'lmasa, ikkalasi ham jonli o'qiydi. 47-darsdagi ovoz yozuvi oy oxirida o'chiriladi, dars videosi kamida bir oy saqlanadi (manba: 2, 9-band, «i1»).
 
 ## Yosh guruhlari: 10–14 yosh uchun moslashtirish
 
@@ -403,7 +403,7 @@ Bu variant faqat pullik guruhga: 365-son nizom til to'garagini 15–18 yoshga be
 | Uy vazifasi | 20–30 daqiqa | 15–20 daqiqa, yozish o'rniga chizib, tagiga yozish mumkin |
 | Yakka chiqish | 45 soniyadan 3 daqiqagacha | 30–60 soniya, 72-darsda plakat bilan 1,5 daqiqa |
 | Misol | jamoa ishi, kasb, kelajak rejasi | sinf, oila, o'yin, sevimli jonivor, sayohat |
-| Bo'lim testi | 80 daqiqa | 60 daqiqa: kirish 5, tinglash 10, o'qish 10, grammatika va leksika 10, yozish (30–40 so'z) va gapirish 25; qolgan 20 daqiqada o'yin va javoblarni kalit bilan solishtirish |
+| Bo'lim testi | 80 daqiqa | 60 daqiqa: kirish 5, tinglash 10, o'qish 10, grammatika va leksika 10, yozish (30–40 so'z) va gapirish 25 (juftlikka 3 daqiqadan, 8 × 3 = 24); qolgan 20 daqiqada o'yin va javoblarni kalit bilan solishtirish |
 | Material belgisi va ekran | 12+ gacha, ekran 30 daqiqagacha | 12 ga to'lmagan o'quvchi bor guruhda 7+ gacha («Caravan Quest» belgisi ham 7+ deb beriladi); 10 yoshli bor guruhda ekran 20 daqiqagacha (manba: 5, 17-modda; 19, 62-band) |
 | Yakuniy taqdimot, 72 | 15 × 4,5 daqiqa | 15 × 3 daqiqa, keyin ota-onalar uchun plakatlar ko'rgazmasi |
 
@@ -433,7 +433,7 @@ Chatda faqat ota-onalar turadi. O'quvchidan telefon so'ralmaydi.
 - **Boshqa modulga qoldiriladi:** too, enough — 49; o'tgan zamon — 30. 17-darsdagi blog va 22-darsdagi hikoyalar hozirgi zamonda, 20-darsda o'tmish faqat could bilan. 23-darsda natija kartaga qarab hozirgi zamonda aytiladi: Saturday is my best day: nine hours of sleep. My next goal is …
 - **Ko'p qiynaladigan joy:** a va the tanlovi, chunki o'zbek tilida artikl yo'q; «more better»; advice va food bilan a. Yordam: birinchi marta — a, ikkinchi marta — the.
 - **Oraliq nazorat:** 24, 80 daqiqa; e'londan son va joy, musobaqa qoidasi, so'zlar bo'limi kengroq.
-- **Yosh guruhlari:** 15–18 — natijadan xulosa chiqaradi; 10–14 — diagrammani stiker bilan yig'adi, kartada ikkita odat.
+- **Yosh guruhlari:** 15–18 — natijadan xulosa chiqaradi; 10–14 — diagramma ustunlarini marker bilan bo'yab chiqadi, kartada ikkita odat.
 
 ### 3-modul. Shahrim, safar va ovqat (25–36-mashg'ulotlar)
 

@@ -1,7 +1,7 @@
 ---
 dastur: C2-ingliz-a2
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -84,8 +84,8 @@ Hamma narx — o'quv raqami, birinchi narx yonida shunday deyiladi.
 
 A — eng yaqin, B — eng katta va qimmat, C — eng arzon va uzoq. Kamola A ni tanlaydi: C dan 500 000 so'm qimmat, lekin yo'lga kuniga (45 − 10) × 2 = 70 daqiqa kam ketadi.
 
-- **Yo'l (20, 21, 24), matni aynan shunday:** Get off at Namuna station. Come out of exit 2. Go straight on for 200 metres. At the traffic lights, turn left. Go past the pharmacy. The studio is on the right, opposite the bank. It's a five-minute walk. There are no stairs. Jami 400 metr, bekat o'ylab topilgan. Xarita hamma darsda bitta (19–21, 24, 27, 28): metrodan kelganda svetoforning chap tomonida pharmacy, studiya va bank, o'ng tomonida car park, square, bridge, bus stop. 19-darsda Laylo o'ng tomondan piyoda keladi.
-- **Kamolaning yangi uyi (26, 27):** studiyadan to'g'ri, maydonni kesib o'tib, haykaldan keyin o'ngga; favvora yonidagi baland kulrang uy. Aziz yoqilg'i shoxobchasi tomonga ketib qolgan.
+- **Yo'l (20, 21, 24), matni aynan shunday:** Get off at Namuna station. Come out of exit 2. Go straight on for 200 metres. At the traffic lights, turn left. Go past the pharmacy. The studio is on the right, opposite the bank. It's a five-minute walk. There are no stairs. Jami 400 metr, bekat o'ylab topilgan. Xarita hamma darsda bitta (19–21, 24, 27, 28): metrodan kelganda svetoforning chap tomonida pharmacy, studiya va bank, o'ng tomonida car park, square, bridge, bus stop. 19-darsda Laylo o'ng tomondan piyoda keladi. 27-dars uchun xaritada yana to'rt belgi bor: studiyadan kelganda maydonning narigi chetida haykal (statue); undan o'ngga burilgan ko'chada favvora (fountain) va Kamolaning uyi; chapga burilgan ko'chada yoqilg'i shoxobchasi (petrol station).
+- **Kamolaning yangi uyi (26, 27):** studiyadan svetofor tomonga to'g'ri, maydonni kesib o'tib, haykaldan keyin o'ngga; favvora yonidagi baland kulrang uy. Aziz yoqilg'i shoxobchasi tomonga ketib qolgan.
 - **Transport (22):** metro 35 daqiqa, 3 000 so'm; avtobus 50 daqiqa, 3 000 so'm; taksi 25 daqiqa, 28 000 so'm.
 - **«Sunny Corner» menyusi (31–36), funt:** tea 2.00, coffee 2.80, orange juice 2.50, vegetable soup 4.50, cheese sandwich 4.20, chicken salad 6.80, omelette 5.50, slice of carrot cake 3.00, slice of apple pie 3.40, whole carrot cake 18.00. Yetkazish 2.50, 30 funtdan oshsa — bepul.
 - **Hisoblar:** 33 — soup, sandwich, ikki tea: 4.50 + 4.20 + 4.00 = 12.70; uy vazifasi — salad, omelette, coffee, juice: 6.80 + 5.50 + 2.80 + 2.50 = 17.60. 35 — ikki whole cake va 10 sandwich: 36.00 + 42.00 = 78.00, telefonda 12 sandwich bo'ladi: 86.40. 36 — uch coffee, uch slice of cake, bitta juice: 8.40 + 9.00 + 2.50 = 19.90.
@@ -156,12 +156,12 @@ Ko'rsatma bitta fe'l bilan, 8 so'zgacha: avval inglizcha, keyin namuna, kerak bo
 | aralash | 7 | 6 | 15 | 18 | 5 | 19 | 5 | 5 | 80 |
 | amaliy | 7 | 6 | 10 | 18 | 5 | 24 | 5 | 5 | 80 |
 | 1 | 5 | 18: tanishuv, tartib, xavfsizlik, imzo, qulay ish usuli | 10 | 16 | 5 | 19 | 3 | 4 | 80 |
-| portfolio: 12, 24, 36, 48, 60, 84, 96, 108 | 5 | 5 | 8: namuna tahlili | 22: yozish | 5 | 27: ko'rsatish | 3 | 5 | 80 |
+| portfolio: 12, 24, 36, 48, 60, 84, 96, 108 | 5 | 5 | 8: namuna tahlili | 22: yozish; 36-darsda — varaq va suhbat mashqi | 5 | 27: ko'rsatish | 3 | 5 | 80 |
 | 69, 70 | 5 | 5 | 10 | 18 | 5 | 17 | 15: davlat imtihoni shakli | 5 | 80 |
 | 116 | 5 | 5 | 15: davlat imtihoni shakli | 15: tekshirish | 5 | 25: yozish | 5 | 5 | 80 |
 | 117 | 5 | — | 15: davlat imtihoni shakli | — | 5 | 45: repetitsiya | 5 | 5 | 80 |
 
-- Portfolio darsida 12 kishi × 1 daqiqa chiqish = 12 daqiqa, qolgan 15 daqiqa — izoh va tuzatish. 36-darsda olti juftlik × 3 daqiqa = 18, izoh 9.
+- Portfolio darsida 12 kishi × 1 daqiqa chiqish = 12 daqiqa, qolgan 15 daqiqa — izoh va tuzatish. 36-darsda 22 daqiqada juftlik varaqni tayyorlaydi va suhbatni rol almashib mashq qiladi. Ko'rsatishda har juftlik ikki qisqa suhbat o'ynaydi, 1,5 daqiqadan: har kim bir marta buyurtma oladi. Olti juftlik × 3 daqiqa = 18, izoh 9.
 - Bo'lim testi va 72-dars: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish va gapirish 30, yakun 5 = 80. Har qism 20 ball, jami 100. Hamma yozadi, olti juftlik navbat bilan 5 daqiqaga chaqiriladi. Nazorat darsining fayllarida faqat tayyorlov mashqi va o'tkazish tartibi turadi; haqiqiy topshiriq va kaliti `baholash/` papkasida: `oraliq-1.md` dan `oraliq-4.md` gacha, `oraliq-24-hafta.md`, `oraliq-6.md`, `oraliq-7.md`.
 - **Test kuni yakuni va uy vazifasi (14, 28, 42, 56, 72, 88, 104).** Oxirgi 5 daqiqada o'quvchi tinglash, o'qish va grammatika javoblarini kalit bilan solishtiradi. Kalitda har raqam yonida to'g'ri shakl yoki so'z va dars raqami turadi: `7 — the nearest, 23-dars`. O'quvchi xato raqami bilan shuni ham daftariga ko'chiradi, test varag'i o'qituvchida qoladi. Uyda shu shakl va so'zlar bilan yangi to'g'ri gap yozadi; xatosi kam bo'lsa, gaplar sonini `My words` daftaridagi qiyin so'zlar bilan to'ldiradi. Uy vazifasi testning boshqa natijasiga tayanmaydi: yozish va gapirish bahosi keyingi darsning «Takrorlash» bosqichida aytiladi. 72-mashg'ulotdan keyin ketadigan o'quvchiga yozish va gapirish bahosi, beshta portfolio ishi va nazorat kamida 71 ball bo'lsa guvohnoma bir hafta ichida alohida uchrashuvda beriladi (markaz qoidasi).
 - **Yozish asosiy bo'lgan dars.** Matn darsda tugaydi: «Erkin nutq» bosqichi yozish va sherikka o'qib berishga ketadi, uyga toza nusxa yoki ikkinchi matn qoladi. Boshqa darslarda yozuv 2–4 gap.
@@ -197,12 +197,15 @@ Portfolio ishlari: 1-ish — 12-, 2-ish — 24-, 3-ish — 36-, 4-ish — 48-, 5
 | 24 | `My area`, 2-ish | 72 | namuna yo'l ko'rsatkich |
 | 35 | to'ldirilgan buyurtma varag'i | 36 | namuna varaq, summasi 78.00 |
 | 36 | `Customer order`, 3-ish | 72 | bo'sh varaq va menyu |
+| 42 | oiladagi voqea, o'zbekcha uch gap, uy vazifasi | 45 | voqea kartochkasi |
 | 47 | hikoya rejasi, besh gap, uy vazifasi | 48 | reja shakli |
 | 48 | `A story from my life`, 4-ish | 115: tajriba bo'limi | namuna hikoya |
 | 55 | tekshirish varag'i: lug'at, misol gap, qaror | 109 | varaqning o'zi |
 | 60 | `How-to card`, 5-ish | 115: ish namunasi | olti qadamli shakl |
 | 71 | tayyorgarlik varag'i, uy vazifasi | 72 | varaqning o'zi |
 | 84, 96 | `A healthy week`, 6-ish; `Trip plan`, 7-ish | portfolio bahosi | namuna va shakl |
+| 88 | borishni xohlagan joy, o'zbekcha uch gap, uy vazifasi | 89 | joy kartochkasi |
+| 104 | uch kuchli tomon, o'zbekcha, uy vazifasi | 106 | 106-qatordagi sifatlar ro'yxati |
 | 105 | talablar jadvali (uch talab, uch vazifa), uy vazifasi | 106, 108, 110, 112 | e'lon matni va bo'sh jadval |
 | 107 | vaqt chizig'i, uy vazifasi | 108 | bo'sh chizma |
 | 108 | `Short CV`, 8-ish | 110, 112, 115 | namuna rezyume va shakl |
@@ -320,7 +323,7 @@ Portfolio ishlari: 1-ish — 12-, 2-ish — 24-, 3-ish — 36-, 4-ish — 48-, 5
 | 102 | have to, don't have to va imperatives e'londa | e'lonlar: rule, fire exit, smoke-free, quiet hours, valuables, in-room safe, push, pull, out of order, guests only | o'qish | tinglash: administrator tushuntirishi, 100 so'z; o'qish: e'lonlar to'plami, 110 so'z — sakkizta e'lon. Faol usul — belgi va ma'no: e'lonni joyiga moslab, qoidasini aytish. Hikoya kuni — 23-sentabr, payshanba |
 | 103 | past simple va will xatda birga | minnatdorchilik: grateful, wonderful, helpful, warm welcome, keep in touch, Best wishes, say goodbye, in person, next time, treat | yozish | tinglash: ovozli xabar, 100 so'z — Emma uyiga yetib bordi; o'qish: xat, 110 so'z — Emmaning minnatdorchilik xati. Faol usul — xatni ovoz chiqarib o'qish: sherik eng iliq gapni topadi. Hikoya kuni — 27-sentabr, dushanba |
 | 104 | 7-modul shakllari | takror: 7-modul so'zlari | nazorat | tinglash: suhbat, 120 so'z; o'qish: jadval va e'lon, 130 so'z; yozish: band qilish xati, 40–60 so'z |
-| 105 | present simple va have to e'lon matnida | ish e'loni: vacancy, advert, salary, requirement, duty, remote, assistant, apply for, working hours, training | o'qish | tinglash: suhbat, 110 so'z — Laylo va Timur yangi yordamchi qidiradi; o'qish: ish e'loni, 140 so'z — «Website assistant». Faol usul — ikki e'lon: qaysinisi shubhali, to'rt belgisini topish. Hikoya kuni — 4-oktabr, dushanba |
+| 105 | present simple va have to e'lon matnida | ish e'loni: vacancy, advert, salary, requirement, duty, remote, assistant, apply for, working hours, training | o'qish | tinglash: suhbat, 110 so'z — Laylo va Timur yangi yordamchi qidiradi; o'qish: ish e'loni, 106 so'z — «Website assistant» (matni yuqorida, o'zgartirilmaydi), va shubhali e'lon, 40 so'z. Faol usul — ikki e'lon: qaysinisi shubhali, to'rt belgisini topish. Hikoya kuni — 4-oktabr, dushanba |
 | 106 | present simple, past simple va present perfect misolda. Talaffuz: -s — skills, uses, works | kuchli tomonlar: strength, skill, reliable, organised, patient, quick learner, teamwork, confident, communicate, flexible | gapirish | tinglash: chiqish, 110 so'z — Aziz o'zining uch kuchli tomoni haqida; o'qish: fikrlar, 110 so'z — hamkasblari Aziz haqida. Faol usul — dalil so'rang: sherik har sifatga «For example?» deb savol beradi. Hikoya kuni — 6-oktabr, chorshanba |
 | 107 | past simple va present perfect: ish tajribasi | tajriba va o'qish: experience, education, secondary school, college, graduate, volunteer, internship, diploma, responsible for, employer | tinglash | tinglash: suhbat, 130 so'z — Aziz ish yo'lini aytadi; o'qish: vaqt chizig'i, 110 so'z — Aziz, 2018–2027. Faol usul — yillar bo'yicha savol-javob: bo'sh kataklarni to'ldirish. Hikoya kuni — 8-oktabr, juma |
 | 108 | present simple va past simple rezyume gaplarida | rezyume: CV, personal statement, contact details, key skills, reference, bullet point, up to date, work history, typing error | yozish | tinglash: maslahat, 100 so'z — Laylo rezyumeda nimaga qaraydi; o'qish: namuna rezyume, 100 so'z — Aziz. Faol usul — 30 soniyalik ko'rik: sherik varaqni yopib, eslab qolgan uch narsani aytadi. Hikoya kuni — 11-oktabr, dushanba |
@@ -366,6 +369,7 @@ Birinchi darsda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tashxis so
 |---|---|---|
 | 40–60 so'z yozish | qo'lda uzoq yozish | klaviatura yoki `Win+H` (internet kerak, tili — ingliz); sherik aytilganini aynan yozadi, tuzatmaydi |
 | moslash, chizish (7, 8, 17, 44) | aniq chiziq tortish | raqam va harf aytiladi: 1 — c |
+| uyda chizish (17, 19, 24, 60) | qo'lda chizish | chizma o'rniga ro'yxat: joy yoki buyum nomi va yonida nima bor (bus stop — next to the bridge) |
 | kartochka bilan suhbat | ushlab turish, joydan turish | kartochka taglikda, sherik yoniga keladi |
 | guruhdan so'rash (61, 71) | xonada yurish | stol atrofida navbat bilan so'raladi |
 | xarita (19–21, 24, 27, 28) | qog'ozni ushlash, yo'l chizish | A3 xarita stolga yopishtiriladi, yo'l og'zaki aytiladi |
@@ -374,6 +378,7 @@ Birinchi darsda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tashxis so
 | 45–120 soniyalik chiqish | tik turish, charchash | joyida o'tirib gapiradi, pauza vaqtga kirmaydi |
 | test va uzun yozma ish | tez charchash | ikki bo'lak, orada 5 daqiqa tanaffus; yozishga 20 daqiqagacha qo'shimcha |
 | nazoratda ovoz bilan yozish (14, 28, 42, 56, 72, 88, 104, 118) | aytilgan matn boshqalarga eshitiladi | o'quvchi shu vaqtda reja tuzadi, matnni darsdan keyingi qo'shimcha 20 daqiqada aytib yozadi; internet bo'lmasa, o'qituvchi aynan yozib beradi |
+| kalitdan ko'chirish (14, 28, 42, 56, 72, 88, 104) | besh daqiqada qo'lda yozish | o'quvchi xato raqamini aytadi, sherigi yoki o'qituvchi yozib beradi |
 
 - Ovoz bilan kiritish hammaga foydali: kompyuter inglizcha so'zni to'g'ri yozsa, talaffuz tushunarli. O'zbek tili ro'yxatda ko'rinmagan (manba: 7), shuning uchun o'zbekcha izoh klaviaturada yoki og'zaki beriladi.
 - Internet uzilsa, hamma mashq qog'ozda bajariladi.
@@ -445,7 +450,7 @@ Boshqa darslarda shu darsning o'z mashqidan kelib chiqiladi: simlar va o'tish jo
 ### 6-modul. Salomatlik, sport va bo'sh vaqt (73–88-mashg'ulotlar)
 
 - **Albatta kiradi:** should — maslahat, buyruq emas (73); qabulda sana, soat, xona (74); «Harakat» jadvali (76, 77); careful — carefully, good — well, fast — fast (78); o'yin hisobi 3:2 va 11:9 (79); yordam chaqirish: Can you help? Someone is hurt (80); film nomi umumiy yoki o'ylab topilgan (85).
-- **Boshqa modulga qoldiriladi:** kelasi reja — 89-darsga: 82-darsda faqat Let's va Why don't we; mehmonxona — 92-darsga; had better, if I were you — C3 ga.
+- **Boshqa modulga qoldiriladi:** kelasi reja — 89-darsga: 82-darsda faqat Would you like to, Let's va Why don't we; mehmonxona — 92-darsga; had better, if I were you — C3 ga.
 - **Ko'p qiynaladigan joy:** «should to go». «I very like swimming». Hard va hardly boshqa ma'noda. O'z sog'lig'i haqida gapirish shart emas: vaziyat kartochkadan. Sport mavzusida tomoshabin, hakam yoki shaxmatchi haqidagi javob ham to'liq hisoblanadi.
 - **Oraliq nazorat:** 88-mashg'ulot, 80 daqiqa. Tinglash — podkast; o'qish — jadval va afisha, afisha o'zbekcha yetkaziladi; yozish — maslahat; gapirish — 45 soniya va ikki savol. Asosiy kodlar N1, N7, N12.
 
@@ -461,5 +466,5 @@ Boshqa darslarda shu darsning o'z mashqidan kelib chiqiladi: simlar va o'tish jo
 - **Albatta kiradi:** vakansiya matni yuqoridan (105–112); dalilli gap: I'm organised: I planned … (106); uydagi va ko'ngilli ish, shu kurs ham tajriba (107, 108); rezyumeda yosh, oilaviy holat, sog'liq va hujjat raqami yozilmaydi (108); xohlasa, kerakli sharoitni so'rash: Is there a lift? Can I type my notes? (112); narx va muddat yozma tasdiqlanadi (114). 116- va 117-darslarda davlat imtihonining yozish va gapirish bo'limi, 15 daqiqadan.
 - **Boshqa modulga qoldiriladi:** yangi grammatika yo'q; indirect questions va uzun rasmiy murojaat xati — C3 ga. «Could you tell me about …?» va «I'd like to know about …» tayyor ibora sifatida beriladi, keyin faqat ot keladi: the training, the working hours, the trial period. Taqdimot dasturi va sayt yaratish o'rgatilmaydi.
 - **Ko'p qiynaladigan joy:** o'zini maqtashdan tortinish — dalilni sherik topib beradi. Ikki daqiqaga sig'maslik — har bo'limga soniya belgilanadi. Yodlangan matn — kartochkada faqat oltita kalit so'z qoladi.
-- **Oraliq nazorat:** o'rniga yakuniy imtihon. 118 — yozma qism: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 30 (50–60 so'z), yakun 5 = 80. 119 va 120 — himoya: kirish 5, uch juftlik × 20 = 60, tanaffus 5, yakun 10 = 80; bir juftlikda chiqish va savollar 2 × (2 + 3) = 10, suhbat 8, almashish 2. Tinglayotganlar varag'iga har chiqishning asosiy fikrini o'zbekcha bir gapda va bitta inglizcha savolni yozadi; varaq dars oxirida yig'iladi. 120 da yakunning 2 daqiqasida juftliklar kurs natijasi va keyingi qadamini aytadi, keyin natijalar e'lon qilinadi. Haqiqiy topshiriqlar faqat `baholash/` papkasida.
+- **Oraliq nazorat:** o'rniga yakuniy imtihon. 118 — yozma qism: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 30 (50–60 so'z), yakun 5 = 80. 119 va 120 — himoya: kirish 5, uch juftlik × 20 = 60, tanaffus 5, yakun 10 = 80; bir juftlikda chiqish va savollar 2 × (2 + 3) = 10, suhbat 8, almashish 2. Tinglayotganlar varag'iga har chiqishning asosiy fikrini o'zbekcha bir gapda va bitta inglizcha savolni yozadi; varaq dars oxirida yig'iladi. 120 da yakunning 2 daqiqasida juftliklar kurs natijasi va keyingi qadamini aytadi, keyin o'qituvchi umumiy izoh beradi. Xat va tinglovchi varag'i baholangach, yakuniy ball va guvohnoma bir hafta ichida beriladi (markaz qoidasi). Haqiqiy topshiriqlar faqat `baholash/` papkasida.
 - **Yakuniy imtihon bali:** tinglash 20 (yozma qismdagi savollar 15, tinglovchi varag'i 5), o'qish 20, grammatika va leksika 20, yozish 20 (118-mashg'ulotdagi matn va loyihaga qo'shilgan xatning o'rtachasi), gapirish 20 (chiqish va juftlik suhbati bitta mezon bilan). Jami 100.

@@ -1,7 +1,7 @@
 ---
 dastur: D1-it-togarak
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -41,6 +41,8 @@ To'garak uchun kasbiy standart qo'llanmaydi. O'rniga uchta xalqaro ramka olindi:
 Qarorda soat, guruh soni va o'quv mavzulari belgilanmagan. 144 soat va mavzular — markazning taklifi. Vazirlikning IT to'garagi uchun namunaviy dasturi topilmadi.
 
 **Qo'shimcha ta'lim shartlari** (manba: 3, 6-ilova, 9-band): to'garakda 40 kishigacha («e»), xona kamida 15 m² («z»), doska, proyektor va 400 lyuks yorug'lik («i»), dars ovozli videoga olinib, kamida bir oy saqlanadi («i1»). Qaror doirasiga kirmaydigan pullik guruhda (masalan, 10–14 yosh) guvohnoma beriladi («l»).
+
+**Davlat talabi.** O'quv rejasi va dasturi qo'shimcha ta'limga qo'yiladigan davlat talabiga mos ishlab chiqiladi (manba: 3, 6-ilova, 9-band, «a»). Bu talab maktab o'quvchilarining iste'dodi va qobiliyatini rivojlantirishga, ma'naviy ehtiyojiga va kasb-hunar haqidagi boshlang'ich ko'nikmasiga qaratiladi (manba: 37, 21-band). Bizda kasb tanlash 65- va 66-mashg'ulotlarda, ijodiy ish har oyda bor (`02-kalendar-reja.md`, «Oylik natijalar»). IT to'garagi uchun tasdiqlangan talab matni topilmadi, u «Topilmagan ma'lumotlar» jadvaliga yozildi.
 
 **Soat o'lchovi.** Ikki akademik soat — 80 daqiqa (manba: 12, 84-band). Bu band kasbiy ta'lim tashkilotlari haqida, biz undan faqat vaqt o'lchovini oldik. U yerda «uzluksiz» deyilgan, bolalar uchun esa oraliq tanaffus shart: 4-bo'lim.
 
@@ -118,7 +120,7 @@ O'qish yo'li Milliy malakalar ramkasidan (manba: 14, 1-ilova): 3-darajaga umumiy
 |---|---|---|---|---|
 | 1 | Vazirlar Mahkamasining 2025-yil 14-iyundagi 365-son qarori, 1-ilova (nizom) | https://lex.uz/uz/docs/-7574489 | 2026-12-22 | yosh, muddat, shartnoma, davomat, sertifikat |
 | 2 | O'RQ-637-son «Ta'lim to'g'risida»gi Qonun, 2020-yil 23-sentabr | https://lex.uz/uz/docs/-5013007 | 2026-12-22 | qo'shimcha ta'lim (14-modda), o'quv rejasi tarkibi (35-modda) |
-| 3 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | xona, dars videosi, o'qituvchilar tarkibi, guvohnoma |
+| 3 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | davlat talabiga moslik, xona, dars videosi, o'qituvchilar tarkibi, guvohnoma |
 | 4 | 0063-24-son SanQvaN: ta'lim tashkilotlaridagi kompyuter xonalari va ulardan foydalanish (Sanitariya qo'mitasining 2024-yil 19-yanvardagi 34-8/64-son qarori) | https://lex.uz/uz/docs/-6787542 | 2026-12-22 | ekran vaqti, tanaffus, ish joyi, Wi-Fi: hamma dars |
 | 5 | Ta'lim muassasalarining o'quv xonalarida mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2446, 2013-yil 1-aprel | https://lex.uz/uz/docs/-2151165 | 2026-12-22 | kompyuter xonasidagi taqiqlar: 1-mashg'ulot |
 | 6 | O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 2019-yil 2-iyul | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | ota-ona roziligi (21-modda), maxfiylik (28-modda): 10-, 44-, 54-mashg'ulotlar |
@@ -139,11 +141,11 @@ O'qish yo'li Milliy malakalar ramkasidan (manba: 14, 1-ilova): 3-darajaga umumiy
 | 21 | Yevropa Komissiyasi, JRC: DigComp 3.0 | https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en | 2026-12-22 | raqamli savodxonlik qamrovi, matritsa |
 | 22 | ITU: Child Online Protection Guidelines, 2020 | https://www.itu-cop-guidelines.com/ | 2026-12-22 | internet xavfsizligi, ota-ona ishtiroki |
 | 23 | W3C: Introduction to Web Accessibility | https://www.w3.org/WAI/fundamentals/accessibility-intro/ | 2026-12-22 | hammaga qulay sahifa: 26-, 30-mashg'ulotlar |
-| 24 | Thonny: boshlovchilar uchun Python muhiti | https://thonny.org/ | 2026-12-22 | 1–24-, 31-, 50–60-, 64–71-mashg'ulotlar |
+| 24 | Thonny: boshlovchilar uchun Python muhiti | https://thonny.org/ | 2026-12-22 | 1–24-, 31-, 50-, 51-, 53-, 56-, 58-, 60-, 64–71-mashg'ulotlar |
 | 25 | Python Tutorial, 3.15.3 | https://docs.python.org/3/tutorial/index.html | 2026-12-22 | o'qituvchi uchun: til qoidalarini tekshirish |
 | 26 | Visual Studio Code | https://code.visualstudio.com/ | 2026-12-22 | 25–36-, 41-, 43-, 59-, 64–71-mashg'ulotlar |
 | 27 | GIMP: yuklab olish sahifasi | https://www.gimp.org/downloads/ | 2026-12-22 | 38–43-, 47-, 48-, 64-, 68-mashg'ulotlar |
-| 28 | The Document Foundation: LibreOffice 26.8.3, 2026-yil 12-noyabr | https://blog.documentfoundation.org/blog/2026/11/12/announcement-of-libreoffice-26-8-3/ | 2026-12-22 | jadval, slayd, matn: 11-, 41-, 44–48-, 61-, 64-, 66–70-mashg'ulotlar |
+| 28 | The Document Foundation: LibreOffice 26.8.3, 2026-yil 12-noyabr | https://blog.documentfoundation.org/blog/2026/11/12/announcement-of-libreoffice-26-8-3/ | 2026-12-22 | jadval, slayd, matn: 11-, 41-, 44–46-, 48-, 61-, 64-, 66–70-mashg'ulotlar |
 | 29 | MDN: Learn web development | https://developer.mozilla.org/en-US/docs/Learn_web_development | 2026-12-22 | HTML, CSS va JavaScript qoidalarini tekshirish: 3-modul |
 | 30 | Google: Teachable Machine haqida e'lon, 2019 | https://blog.google/technology/ai/teachable-machine | 2026-12-22 | model o'rgatish: 52-mashg'ulot |
 | 31 | Scratch: savol-javoblar | https://scratch.mit.edu/faq | 2026-12-22 | 10–14 yosh guruhi |
@@ -152,6 +154,7 @@ O'qish yo'li Milliy malakalar ramkasidan (manba: 14, 1-ilova): 3-darajaga umumiy
 | 34 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori | https://lex.uz/uz/docs/-6945899 | 2026-12-22 | 112 — favqulodda holatda yagona raqam: 1- va 10-mashg'ulotlar |
 | 35 | Prezidentning 2026-yil 14-oktabrdagi PQ-375-son qarori, 7-band (bolalarni ijtimoiy himoya qilish) | https://lex.uz/uz/docs/-8537977 | 2026-12-22 | bolalar uchun 1246 ishonch telefoni: 10- va 57-mashg'ulotlar |
 | 36 | O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun, 2024-yil 1-fevral, 3-modda | https://lex.uz/uz/docs/-6786401 | 2026-12-22 | o'qituvchiga talab: pedagogik oliy ma'lumot yoki qayta tayyorlash kursi |
+| 37 | Vazirlar Mahkamasining 2024-yil 27-martdagi 157-son qarori, 1-ilova, 21-band | https://lex.uz/uz/docs/-6854214 | 2026-12-22 | qo'shimcha ta'limning davlat talabi nimaga qaratilishi: dastur mazmuni, 65- va 66-mashg'ulotlar |
 
 lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — havola oxiridagi son. 14–18-manbalar `umumiy/kasblar-klassifikatori.md` orqali, 28-manba A3 dasturi manbalaridan olindi: ular o'sha kuni ochib ko'rilgan.
 
@@ -160,6 +163,7 @@ lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — h
 | Nima qidirildi | Qayerdan | Sana | Hozirgi yechim |
 |---|---|---|---|
 | IT to'garagi uchun rasmiy namunaviy dastur, soat va guruh soni | 365-son qaror matni va ilovalari | 2026-12-22 | 144 soat, 10–15 kishi — markaz taklifi |
+| IT to'garagi uchun tasdiqlangan davlat talabi matni | 88-, 157- va 365-son qarorlar matni, WebSearch | 2026-12-22 | topilmadi; dastur 157-son qarorning 21-bandidagi yo'nalishlarga tayanadi. [TEKSHIRILSIN: davlat talabi matni bor-yo'qligini vazirlikdan aniqlash] |
 | 0341-16-son SanQvaN matni (0063-24-son qoidaning 57-bandi unga havola qiladi) | lex.uz, WebSearch | 2026-12-22 | topilmadi; ekran vaqti 0063-24-son qoidaning o'zidan olindi |
 | To'garakdagi haftalik «2 soat» faqat kompyuterdan foydalanishga tegishlimi yoki butun mashg'ulotgami | 0063-24-son SanQvaN, 68-band: matndan aniq emas | 2026-12-22 | kompyuterdan foydalanish deb olindi. Butun mashg'ulotga tegishli bo'lsa, haftasiga 2 × 80 = 160 daqiqa sig'maydi. [TEKSHIRILSIN: hududiy sanitariya organining yozma javobi] |
 | Teachable Machine'ning yosh sharti | 2019-yilgi e'londa yo'q | 2026-12-22 | faqat o'qituvchi kompyuterida; muqobili — `qoshni.py` |

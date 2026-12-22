@@ -1,7 +1,7 @@
 ---
 dastur: D2-ingliz-togarak
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -29,7 +29,7 @@ Chet tili to'garagi uchun kasbiy standart yo'q, chunki u kasb bermaydi. Matritsa
 | C1 | A2: 45–60 soniya rejaga qarab gapirish | 1, 2, 3 | 11, 16, 23, 32, 34 | N7 | portfolio ishi, 3-bo'lim testi |
 | C2 | B1: 1–3 daqiqa tuzilgan chiqish qilish va savolga javob berish | 4, 5, 6 | 47, 59, 64, 68, 70 | N7 | portfolio ishi, loyiha taqdimoti |
 | Y1 | A2: 40–60 so'zlik e'lon, taklif, maslahat va minnatdorlik yozish | 1, 2, 3 | 8, 15, 21, 27, 35 | N8 | yozish mezoni, 3-bo'lim testi |
-| Y2 | B1: 80–110 so'zlik rasmiy va yarim rasmiy xat yozish | 5, 6 | 58, 63, 69 | N8 | yozish mezoni, loyihaga qo'shilgan xat |
+| Y2 | B1: 80–110 so'zlik rasmiy va yarim rasmiy xat hamda 40–45 so'zlik so'rov xabari yozish | 5, 6 | 58, 63, 69 | N8 | yozish mezoni, loyihaga qo'shilgan xat |
 | Y3 | A2: do'st, joy va voqea tavsifi | 1, 3 | 5, 31, 32 | N9 | yozish mezoni, portfolio ishi |
 | Y4 | B1: sharh, ssenariy va loyiha rejasi — bog'langan matn | 4, 5, 6 | 40, 47, 56, 67 | N9 | yozish mezoni, 4-bo'lim testi, yakuniy imtihonning yozish qismi |
 | G1 | A2 shakllari: hozirgi va o'tgan zamon, kelasi reja, miqdor, qiyos, maslahat, yo'l ko'rsatish | 1, 2, 3 | 2–4, 6, 7, 9, 10, 13–21, 25–31, 33 | N10 | grammatika mashqi, 1-bo'lim testi |

@@ -1,7 +1,7 @@
 ---
 dastur: C3-ingliz-b1
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

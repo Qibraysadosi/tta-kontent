@@ -1,7 +1,7 @@
 ---
 dastur: C2-ingliz-a2
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
