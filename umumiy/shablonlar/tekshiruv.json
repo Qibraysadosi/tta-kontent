@@ -1,0 +1,22 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": false, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
+  "kamchiliklar": [
+    {
+      "fayl": "konspekt.md",
+      "joy": "«Hayotdan misol» bo'limi, 3-gap",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: yig'indi noto'g'ri. 12 000 000 + 9 000 000 + 4 500 000 = 25 500 000, matnda 25 000 000 so'm yozilgan.",
+      "tuzatish": "Yig'indini 25 500 000 so'm qiling; shu raqam ishlatilgan A3-M31-Q05 savolining javobini ham moslang."
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "Slayd 7, 2-band",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «jild» yozilgan, glossariyda bu tushuncha — «papka».",
+      "tuzatish": "«Papka» deb yozing."
+    }
+  ],
+  "tekshiruvchi_izohi": "Dars to'liq, tartibi va vaqti joyida. Bitta hisob xatosi tuzatilgach, qayta tekshiruvga beriladi.",
+  "tekshirildi": "2026-12-22"
+}

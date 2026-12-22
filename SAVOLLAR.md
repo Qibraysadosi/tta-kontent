@@ -41,3 +41,34 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: hammasi hozirgi imloda yoziladi; oxirida yangi imlodagi nusxani skript bilan chiqarish imkoni tayyorlanadi.
 - Javob:
 
+### 10. Vaucher kurslari uchun vazirlikning namunaviy dasturlarini bera olasizmi?
+- Nega kerak: Vazirlar Mahkamasining 527-son qarori (2025-yil 20-avgust) bo'yicha vaucher guruhida Respublika kasbiy ko'nikmalar markazi tuzgan va vazirlik kelishgan dastur majburiy; undan chetga chiqilsa, markaz reyestrdan chiqariladi va pul qaytariladi (nizom, 3-, 9-, 18-, 33-bandlar). Dasturlar `ecosys.mehnat.uz` kabinetingizda bo'lishi kerak; ochiq internetda topilmadi.
+- Nima qilish kerak: 9 kurs bo'yicha namunaviy dastur (mavzular, soatlar) va narxlarni `kirish/` papkasiga tashlasangiz, dasturlar shunga moslanadi.
+- Hozirgi taxmin: 120 soat = 60 × 2; mavzular TZ va kasbiy standart bo'yicha. Hujjatlarda «namunaviy dastur olingach solishtiriladi» deb yozib qo'yiladi.
+- Javob:
+
+### 11. Kompyuter savodxonligi (A3) va hamshiralik (A9) vaucherga qaysi nom bilan kiradi?
+- Nega kerak: vazirlikning 2025-yil 27-yanvarda e'lon qilgan 35 ta kasb ro'yxatida (spot.uz, 2025-yil 27-yanvar) bu ikki nom yo'q. Boshqalari bor: Buxgalteriya (o'rta malakali), Videomontaj, Marketing bo'yicha mutaxassis, Elektromontyor, Massajchi, Vizajist (stilist-kosmetolog), Ayollar sartaroshi.
+- Hozirgi taxmin: ro'yxat keyin yangilangan bo'lishi mumkin; nomlar TZ dagidek qoldiriladi.
+- Javob:
+
+### 12. TTA va XBBA tasdiqnomalari qaysi faoliyatga berilgan (bolalar, kattalar, qayta tayyorlash)?
+- Nega kerak: xabarnoma turiga qarab guruh hajmi, dars videosi va o'quv rejasi talablari farq qiladi («Ta'lim to'g'risida»gi Qonun, 57¹-modda; 88-son qaror, 6- va 7-ilovalar).
+- Hozirgi taxmin: kattalar uchun qo'shimcha ta'lim (88-son, 6-ilova).
+- Javob:
+
+### 13. Nogironligi bor yoshlar kurslari (C): ikkinchi kurs qaysi manbadan to'lanadi?
+- Nega kerak: 341-son qaror bo'yicha subsidiya bir odamga bir marta, bir turdagi kurs uchun, 12 oygacha beriladi (1-ilova, 3-band). «Har bir yosh ikkala kursni o'qiydi» sharti bitta subsidiyaga sig'maydi.
+- Hozirgi taxmin: AI kursi va ingliz tili alohida, mustaqil dasturlar sifatida tuziladi; ikkinchisi markaz hisobidan bo'lishi mumkin.
+- Javob:
+
+### 14. Maktab o'quvchilari to'garaklari (D): 15–18 yoshga yozaveraylikmi?
+- Nega kerak: 365-son qaror bo'yicha xorijiy til va IT to'garaklari 15–18 yosh uchun, 9 oygacha (nizom, 3-, 28-bandlar). TZ dagi 10–13 va 14–17 guruhlari qarorga to'g'ri kelmaydi.
+- Hozirgi taxmin: asosiy variant 15–18 yosh; kichiklar uchun moslashtirish yo'riqnomasi pullik guruhlarga mo'ljallanadi.
+- Javob:
+
+### 15. Malakani baholash markazi alohida yuridik shaxs bo'ladimi va har kasbga uch nafardan ekspert bormi?
+- Nega kerak: akkreditatsiya arizasiga tayyor baholash vositalari, tarmoq kengashi tavsiyasi va har kasbga kamida uch ekspert nomzodi ilova qilinadi (369-son qaror, 4-ilova, 17-band).
+- Hozirgi taxmin: hujjatlarda markaz nomi `[EGASI TO'LDIRADI]`.
+- Javob:
+

@@ -1,0 +1,54 @@
+{
+  "course": {
+    "title": "Kompyuter savodxonligi: noldan ofis ishigacha",
+    "short_description": "Kompyuterni birinchi marta ko'rayotganlar uchun 120 soatlik amaliy kurs: Windows, matn, jadval, taqdimot, internet va ish hujjatlari.",
+    "description": "## Kurs kimga mos\n\nKompyuter bilan ishlashni boshidan o'rganmoqchi bo'lganlarga. Oldindan bilim shart emas.\n\n## Kurs qanday tuzilgan\n\nHar dars bitta aniq ishga o'rgatadi: avval ko'rasiz, keyin o'zingiz bajarasiz. Kurs oxirida ish hujjatlari to'plamini tayyorlaysiz: rezyume, xat, jadval va taqdimot.",
+    "what_you_learn": [
+      "Kompyuterni to'g'ri yoqish va o'chirish, dasturlarni ochish",
+      "Fayl va papkalarni tartib bilan saqlash va topish",
+      "Jadvalda yig'indi, farq va foizni formula bilan hisoblash"
+    ],
+    "requirements": [
+      "Oldindan bilim shart emas",
+      "Mashq qilish uchun kompyuter yoki markazdagi ish joyi"
+    ],
+    "level": "beginner",
+    "language": "uz",
+    "price": 0
+  },
+  "sections": [
+    {
+      "title": "1-modul. Kirish va xavfsizlik",
+      "position": 1,
+      "lessons": [
+        {
+          "title": "Kompyuterni yoqish, o'chirish va ish stoli",
+          "description": "Kompyuter bir marta bosish bilan yoqiladi, lekin o'chirishning o'z tartibi bor. Bu darsda ikkalasini ham o'rganasiz.\n\n**Nima qila olasiz:** kompyuterni to'g'ri yoqasiz va o'chirasiz, ish stolidagi dasturni ochasiz va yopasiz.\n\n**Esda tuting.** Kompyuter menyudan o'chiriladi: shunda u avval dasturlarni yopadi, keyin o'chadi.",
+          "duration_minutes": 80,
+          "position": 1,
+          "is_free_preview": true
+        },
+        {
+          "title": "Fayl va papka yaratish, nomlash",
+          "description": "Hujjat topilmay qolsa, sababi ko'pincha bitta: u tushunarsiz nom bilan saqlangan.\n\n**Nima qila olasiz:** o'z papkangizni yaratasiz, ichiga uchta fayl saqlaysiz va ularni qayta topasiz.\n\n**Esda tuting.** Fayl nomi ichida nima borligini aytib turishi kerak.",
+          "duration_minutes": 80,
+          "position": 2,
+          "is_free_preview": true
+        }
+      ]
+    },
+    {
+      "title": "2-modul. Matn hujjatlari",
+      "position": 2,
+      "lessons": [
+        {
+          "title": "Ariza yozish va saqlash",
+          "description": "Ish joyida birinchi so'raladigan hujjat — ariza. Uni bir marta to'g'ri yozib saqlab qo'ysangiz, keyingisi besh daqiqa oladi.\n\n**Nima qila olasiz:** bir betli ariza yozasiz, matnni tekislaysiz va hujjatni o'z papkangizga saqlaysiz.\n\n**Esda tuting.** Hujjatni yozishni boshlashdan oldin saqlang: shunda tok o'chsa ham ish yo'qolmaydi.",
+          "duration_minutes": 80,
+          "position": 1,
+          "is_free_preview": false
+        }
+      ]
+    }
+  ]
+}

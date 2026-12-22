@@ -1,0 +1,145 @@
+---
+dastur: C2-ingliz-a2
+tur: dars-ishlanma
+mashgulot: 1
+modul: 1
+mavzu: "Tanishuv va kasblar: Present Simple"
+soat: 2
+mashgulot_turi: aralash   # nazariy | amaliy | aralash — kalendar-rejadagidek
+holat: qoralama
+mutaxassis_tekshiruvi: tavsiya
+manbalar:
+  - "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4 (tekshirilgan: 2026-12-22)"
+---
+
+# 1-mashg'ulot. Tanishuv va kasblar: Present Simple
+
+## Maqsad va kutilgan natijalar
+
+<Hajmi 1–2 gap: o'quvchi bugungi tilni ishda yoki hayotda qayerda ishlatadi. «Grammatika o'rganiladi» deb yozilmaydi.>
+
+Dars oxirida o'quvchi:
+
+1. o'zi, kasbi va ish joyi haqida 5–6 gap aytadi (N1);
+2. hamkasbiga ishi haqida to'rtta savol beradi va javobini tushunadi (N2).
+
+<Jami 1–3 natija, kalendar-rejadagi `N` kodi bilan. Har biri til bilan qilinadigan ish: aytadi, so'raydi, yozadi, topadi. «Present Simple ni biladi» — natija emas. Yangi so'z va ibora 8–12 ta, C1 da 15 gacha.>
+
+## Kerakli jihoz va tayyorgarlik
+
+- **Material:** `oquvchi-varagi.md` — har o'quvchiga bittadan; `gapirish-kartochkalari.md` — juftlikka bir to'plam, qirqilgan
+- **Jihoz:** <Doska, marker, ekran; faqat pasportdagi ro'yxatdan. Audio yo'q: tinglash matnini o'qituvchi o'qiydi>
+- **Darsdan oldin:** <Tayyorgarlik, 10–15 daqiqa: 3–4 ta aniq ish, masalan «dialogni bir marta ovoz chiqarib o'qing»>
+- **Biror narsa yetmasa:** <Muqobil yo'l: ekran yo'q, varaq kam yoki o'quvchilar soni toq bo'lganda nima qilinadi>
+
+## Darsning borishi
+
+| Vaqt | Daqiqa | Bosqich | O'qituvchi nima qiladi | O'quvchilar nima qiladi |
+|---|---|---|---|---|
+| 00:00–00:08 | 8 | Chigilyozdi mashqi | <Mavzuga olib kiradigan qisqa o'yin yoki savol; hamma gapiradigan bo'lsin> | <Juftlikda yoki doirada 1–2 gap aytadi> |
+| 00:08–00:15 | 7 | Takrorlash | <Uy vazifasi va oldingi darsdagi 5–6 so'z yoki shakl> | <Sherigi bilan solishtiradi, xatosini tuzatadi> |
+| 00:15–00:30 | 15 | Yangi mavzu | <Yangi so'z va grammatikani vaziyat ichida ochadi, qoidani savol bilan chiqartiradi> | <Misollardan qoidani topadi, birga takrorlaydi> |
+| 00:30–00:50 | 20 | Boshqariladigan mashq: o'qish, tinglash | <Matn va dialog bilan ishlash tartibi, 3-, 4-, 5-topshiriqlar> | <O'qiydi, tinglaydi, belgilaydi, juftlikda tekshiradi> |
+| 00:50–01:10 | 20 | Erkin nutq: gapirish, yozish | <Kartochkalarni tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin 40–60 so'z yozadi> |
+| 01:10–01:15 | 5 | Xatolar ustida ishlash | <Eshitilgan 3–4 gapni ismsiz doskaga yozadi> | <Xatoni o'zi topib tuzatadi> |
+| 01:15–01:20 | 5 | Yakun va uy vazifasi | <Natijani so'raydi, uy vazifasini tushuntiradi> | <«I can …» ro'yxatini belgilaydi, vazifani yozib oladi> |
+| Jami | 80 | | | |
+
+<Mantiq: chigilyozdi (warm-up), yangi til (presentation), boshqariladigan mashq (practice), erkin nutq (production), xatolar ustida ishlash (feedback). Bosqich nomlari o'zgarmaydi, daqiqalar 2–5 taga siljishi mumkin; yig'indi 80, mashq va erkin nutq birga kamida 35. To'rt ko'nikmaning har biri jadvalda ko'rinsin.>
+
+## Tayanch matn
+
+<O'qituvchi aytadigan tayyor gaplar, jami 450–900 so'z. Inglizcha gap «…» ichida, A2 da yonida o'zbekchasi: «Work in pairs» (juftlikda ishlang). Ingliz tilining ulushi: A2 — yarmi, B1 — ko'p qismi, B2–C1 — deyarli hammasi. Kutilgan javoblar ham yoziladi.>
+
+### Chigilyozdi mashqi
+
+<Topshiriqni berish gapi, o'qituvchining o'z namunasi va 2–3 kutilgan javob. Namuna: «Say your name and one thing you do every day. I'm your teacher. I drink tea every morning».>
+
+### Takrorlash
+
+<Savollar va javoblari; uy vazifasidagi ko'p uchragan xatoni qanday aytish.>
+
+### Yangi mavzu
+
+<Hajmi 250–400 so'z: vaziyat, 3–4 misol gap, qoidani chiqartiradigan savollar va javoblari, 2–3 gaplik o'zbekcha izoh, talaffuz uchun birga takrorlash. Yangi so'zlar ro'yxat qilib emas, misol gapda beriladi.>
+
+### Boshqariladigan mashq
+
+<Har topshiriqdan oldin aytiladigan ko'rsatma va vaqt; o'qishdan va tinglashdan oldingi savol; tekshirish tartibi: avval juftlikda, keyin birga.>
+
+### Erkin nutq
+
+<Rollarni tushuntirish, bitta juftlik bilan namuna ko'rsatish, jim qolgan juftlikka beriladigan 2–3 yordamchi savol, yozma ishga o'tish gapi.>
+
+### Xatolar ustida ishlash
+
+<Doskaga chiqadigan 3–4 ehtimoliy xato gap va to'g'risi; ismsiz va hurmat bilan qanday aytiladi.>
+
+### Yakun va uy vazifasi
+
+<Hajmi 3–4 gap: bugun nima qila olgani, uy vazifasi, keyingi dars mavzusi.>
+
+## Ko'rsatib berish qadamlari
+
+1. Doskaga ikki gap yozaman: `I work in a bank. She works in a bank.` — `s` harfi boshqa rangda. Aytiladi: «Look. What is different?» Kutilgan javob: «works».
+
+<Jami 5–8 qadam: misol, savol, qoida, savol va inkor shakli, birga takrorlash, tushunganini tekshirish savoli («Do I work every day or only now?»). Har qadamda doskada nima turishi aniq ko'rsatiladi.>
+
+## Ko'p uchraydigan xatolar
+
+| Xato | Nega bo'ladi | Qanday tuzatiladi |
+|---|---|---|
+| She work in a bank. | ingliz tilida qo'shimcha faqat uchinchi shaxsda paydo bo'ladi, tez gapirganda unutiladi | «She …?» deb to'xtash va barmoq bilan oxirgi tovushni eslatish; gapni o'quvchi o'zi tuzatadi |
+
+<Jami 3–5 qator: shu darsdagi grammatika, so'z tanlash va talaffuz xatolari. Tuzatish gapni bo'lmasdan, hurmat bilan bo'lsin.>
+
+## Orqada qolayotgan va ilg'or o'quvchilar
+
+- **Qiynalayotgan o'quvchiga:** <Gap boshlari yozilgan varaq, qisqaroq matn, savolni oldindan ko'rish>
+- **Tez bajargan o'quvchiga:** <Qo'shimcha kartochka yoki savol, sherigiga yordam, 2–3 gap ko'proq yozish>
+- **Yosh guruhlari:** <Faqat D2 da qoladi: pasportdagi yosh guruhlari uchun farqi; kichiklarga o'yin va qisqaroq matn, kattalarga loyiha va muhokama>
+
+## Xavfsizlik
+
+> **Xavfsizlik.** <Shu darsning haqiqiy xavfi, 1–2 gap: masalan, suhbat mashqida o'z telefoni va manzilini aytmaslik, o'rniga o'quv ma'lumotini ishlatish.>
+
+<Keyin 1–3 qoida: harakatli mashqda o'tish joyi va simlar, ekran oldida ko'z dami, internetda notanish suhbatdosh. Darsga aloqasi yo'q qoida yozilmaydi.>
+
+## Moslashtirish
+
+<C2–C5 da majburiy; D2 da sarlavhasi bilan o'chiriladi.>
+
+| Shu darsdagi mashq | Nimasi qiyin bo'lishi mumkin | Moslashtirish |
+|---|---|---|
+| kartochka bilan juftlikda suhbat | kartochkani ushlab turish, joydan turib sherik topish | kartochka taglikda tik turadi, sherik o'quvchining yoniga keladi |
+| 40–60 so'z yozish | qo'lda uzoq yozish | klaviaturada yoki ovoz bilan kiritish; talab o'sha, vaqt 5 daqiqa ko'proq |
+
+<Shu darsning har mashqiga bitta qator: bir qo'l bilan ishlash, ovoz bilan kiritish, klaviatura yorliqlari, sichqoncha o'rnini bosuvchi usul, jihoz joylashuvi. Keyin tanaffus: qachon va qancha. Ohang ishchan va hurmatli; tashxis so'ralmaydi.>
+
+## Baholash
+
+| Natija | «Bajardi» deyiladi, agar | Qachon va qanday tekshiriladi |
+|---|---|---|
+| N1 | o'zi va ishi haqida kamida 5 ta tushunarli gap aytadi | erkin nutq paytida, kuzatuv |
+
+<Har natijaga bitta qator; mezon — ma'no yetib borgani va shu darsdagi shakl to'g'riligi. Keyin 1–2 gap: `test.json` qachon yechiladi, 10 savoldan nechtasi yetarli, yetmaganda nima qilinadi.>
+
+### Javoblar
+
+- **Exercise 2.1:** <Hamma bandning javobi, tartib bilan>
+- **Exercise 3.1:** <Javoblar va matndagi dalil, masalan: 1 T, 2 F — she starts at ten>
+- **Exercise 4.1:** <To'ldirilgan shakllar; ikki javob mumkin bo'lsa, ikkalasi>
+
+<Hamma mashqning to'liq javobi (`oquvchi-varagi.md` dagi raqami bilan). Ochiq savolga 1–2 namunaviy javob. Tinglash javoblari `tinglash-matni.md` da — bu yerda faqat ishora.>
+
+### Yozma ish: namunaviy javob va mezon
+
+<Topshiriq hajmidagi bitta namunaviy javob (ingliz tilida) va 3–4 bandli mezon: vazifa bajarilgani, tushunarliligi, shu darsdagi grammatika, so'z boyligi.>
+
+## Uy vazifasi
+
+<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa), keyingi darsda qanday tekshiriladi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
+
+## Keyingi darsga ko'prik
+
+<Hajmi 2–3 gap: keyingi mavzu, bugungi so'z va shakl unda qayerda ishlatiladi, o'quvchi nima olib keladi.>

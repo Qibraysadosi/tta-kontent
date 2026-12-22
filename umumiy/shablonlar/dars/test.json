@@ -1,0 +1,97 @@
+{
+  "dastur": "A3-kompyuter-savodxonligi",
+  "mashgulot": 1,
+  "mavzu": "Kompyuterni yoqish, o'chirish va ish stoli",
+  "savollar": [
+    {
+      "id": "A3-M01-Q01",
+      "savol": "Kompyuter yongach ochiladigan, dastur va papka yorliqlari turadigan ekran nima deb ataladi?",
+      "variantlar": ["Vazifalar paneli", "Ish stoli", "Boshlash menyusi", "Tizim bloki"],
+      "togri": 1,
+      "izoh": "Ish stoli — kompyuter yongach birinchi ochiladigan ekran, yorliqlar shu yerda turadi. Vazifalar paneli — uning faqat pastki qatori.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q02",
+      "savol": "Ish kuni tugadi. Kompyuterni o'chirishning to'g'ri yo'li qaysi?",
+      "variantlar": ["Vilkani rozetkadan sug'urish", "Monitorni tugmasidan o'chirish", "Boshlash menyusidan o'chirish", "Quvvat tugmasini bosib turish"],
+      "togri": 2,
+      "izoh": "Menyudan o'chirilganda kompyuter avval dasturlarni yopadi, keyin o'chadi. Qolgan yo'llarda ish yo'qolishi mumkin yoki kompyuter yoniq qolaveradi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q03",
+      "savol": "Ish stolidagi dasturni sichqoncha bilan ochish uchun nima qilinadi?",
+      "variantlar": ["Yorliq ikki marta tez bosiladi", "Yorliq bir marta sekin bosiladi", "Yorliq boshqa joyga suriladi", "Yorliq nomi qayta yoziladi"],
+      "togri": 0,
+      "izoh": "Chap tugmani ikki marta tez bosish dasturni ochadi. Bir marta bosish yorliqni faqat belgilaydi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q04",
+      "savol": "Yoningizdagi o'quvchi choyini klaviatura yoniga qo'ydi. Unga nima deysiz?",
+      "variantlar": ["Stakanni qog'oz bilan yopib qo'ying", "Stakanni monitor orqasiga qo'ying", "Klaviaturani sal chetroqqa suring", "Stakanni boshqa stolga olib qo'ying"],
+      "togri": 3,
+      "izoh": "Suyuqlik to'kilsa, klaviatura buziladi va tok urish xavfi bo'ladi. Shuning uchun ichimlik kompyuter stolida umuman turmaydi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M01-Q05",
+      "savol": "Dilnoza kompyuterni o'chirayotganda ekranda «Hujjat saqlanmagan» degan ogohlantirish chiqdi. Nima qilgani ma'qul?",
+      "variantlar": ["Ogohlantirishni yopib, vilkani sug'urgani", "Shunga qaramay, o'chirishni tasdiqlagani", "Bekor qilib, avval hujjatni saqlagani", "Monitorni o'chirib, uyiga ketavergani"],
+      "togri": 2,
+      "izoh": "Avval hujjat saqlanadi, keyin kompyuter o'chiriladi. O'chirish tasdiqlansa, saqlanmagan ish yo'qoladi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q06",
+      "savol": "Rustam 15 daqiqalik tanaffusga chiqyapti, qaytib kelib ishini davom ettiradi. Unga qaysi yo'l mos?",
+      "variantlar": ["Kompyuterni butunlay o'chirish", "Kompyuterni uyqu rejimiga o'tkazish", "Quvvat tugmasini bosib turish", "Tizim blokini tokdan uzib qo'yish"],
+      "togri": 1,
+      "izoh": "Uyqu rejimida kompyuter kam quvvat oladi va ish to'xtagan joyidan davom etadi. Ehtiyot uchun hujjat oldin saqlab qo'yiladi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q07",
+      "savol": "Tizim blokidagi chiroq yonib turibdi, monitor esa qorong'i. Birinchi bo'lib nimani tekshirasiz?",
+      "variantlar": ["Monitor tugmasi va simini", "Klaviatura tilini va tugmalarini", "Internet ulanishini", "Ish stolidagi yorliqlarni"],
+      "togri": 0,
+      "izoh": "Blok ishlayapti, demak gap tasvirda: monitor o'chiq yoki uning simi bo'shab qolgan bo'lishi mumkin.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q08",
+      "savol": "Ekranda uchta oyna ochiq. Boshqa oynaga tez o'tish uchun qayerga qaraysiz?",
+      "variantlar": ["Tizim blokining old tomoniga", "Monitorning quvvat tugmasiga", "Ish stolidagi bo'sh joyga", "Pastdagi vazifalar paneliga"],
+      "togri": 3,
+      "izoh": "Vazifalar paneli ochiq oynalarni ko'rsatadi: kerakli belgini bir marta bosish kifoya.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q09",
+      "savol": "Dastur qotib qoldi, sichqoncha esa qimirlayapti. Qaysi tartib to'g'ri?",
+      "variantlar": ["Darhol vilkani sug'urish, keyin qayta yoqish", "Biroz kutish, bo'lmasa faqat shu dasturni yopish", "Quvvat tugmasini bosib turish, keyin biroz kutish", "Monitorni o'chirib yoqish, keyin ishni davom ettirish"],
+      "togri": 1,
+      "izoh": "Sichqoncha qimirlayotgan bo'lsa, kompyuterning o'zi ishlayapti, muammo bitta dasturda. Tokni uzish — kompyuter butunlay qotgandagi oxirgi chora.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M01-Q10",
+      "savol": "Tizim blokidan kuygan hid kelyapti. Birinchi ishingiz qanday bo'ladi?",
+      "variantlar": ["Menyudan o'chirib, darsni davom ettiraman", "Blok qopqog'ini ochib, simlarini ko'raman", "Hech narsaga tegmay, o'qituvchini chaqiraman", "Vilkani sug'urib, bir daqiqadan keyin ulayman"],
+      "togri": 2,
+      "izoh": "Kuygan hid — tok urishi yoki yong'in belgisi. Tokni o'qituvchi umumiy o'chirgichdan uzadi, o'quvchi blokka va simlarga tegmaydi.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    }
+  ]
+}

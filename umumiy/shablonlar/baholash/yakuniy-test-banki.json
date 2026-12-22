@@ -1,0 +1,45 @@
+{
+  "dastur": "A3-kompyuter-savodxonligi",
+  "savollar": [
+    {
+      "id": "A3-YB-001",
+      "modul": 1,
+      "savol": "Kompyuterda ish tugadi. Uni o'chirishdan oldin nima qilinadi?",
+      "variantlar": ["Ochiq hujjatlar saqlanadi", "Monitor tokdan uziladi", "Yorliqlar o'chirib tashlanadi", "Klaviatura simi sug'uriladi"],
+      "togri": 0,
+      "izoh": "Saqlanmagan ish kompyuter o'chganda yo'qoladi, shuning uchun avval hujjatlar saqlanadi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-YB-002",
+      "modul": 1,
+      "savol": "Dilnoza «Hisobot» faylini saqladi, lekin qayerga saqlaganini eslolmayapti. Uni eng tez qanday topadi?",
+      "variantlar": ["Hisobotni boshidan qayta yozadi", "Har papkani birma-bir ochib chiqadi", "Qidiruv maydoniga fayl nomini yozadi", "Kompyuterni o'chirib, qayta yoqadi"],
+      "togri": 2,
+      "izoh": "Qidiruv faylni nomi bo'yicha hamma papkalardan topadi va qayerda turganini ko'rsatadi.",
+      "daraja": "orta",
+      "natija": "N3"
+    },
+    {
+      "id": "A3-YB-003",
+      "modul": 4,
+      "savol": "B2 katagida 250 000, B3 katagida 150 000 turibdi. B4 katagiga =B2+B3 yozilsa, nima chiqadi?",
+      "variantlar": ["100 000", "400 000", "375 000", "500 000"],
+      "togri": 1,
+      "izoh": "Formula ikki katakni qo'shadi: 250 000 + 150 000 = 400 000.",
+      "daraja": "oson",
+      "natija": "N4"
+    },
+    {
+      "id": "A3-YB-004",
+      "modul": 4,
+      "savol": "Ko'ylak narxi 120 000 so'm va B2 katagida turibdi. Xaridorga 15 foiz chegirma berildi. Yakuniy narxni qaysi formula chiqaradi?",
+      "variantlar": ["=B2*15%", "=B2-15", "=B2/15%", "=B2*85%"],
+      "togri": 3,
+      "izoh": "Chegirmadan keyin narxning 85 foizi qoladi: 120 000 × 0,85 = 102 000 so'm. =B2*15% faqat chegirma summasini beradi — 18 000 so'm.",
+      "daraja": "qiyin",
+      "natija": "N4"
+    }
+  ]
+}

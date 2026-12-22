@@ -1,0 +1,97 @@
+{
+  "dastur": "C2-ingliz-a2",
+  "mashgulot": 1,
+  "mavzu": "Tanishuv va kasblar: Present Simple",
+  "savollar": [
+    {
+      "id": "C2-M001-Q01",
+      "savol": "Complete the sentence: My sister ___ in a hospital.",
+      "variantlar": ["work", "works", "working", "is work"],
+      "togri": 1,
+      "izoh": "Uchinchi shaxs birlikda (he, she, it) fe'lga -s qo'shiladi: she works.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "C2-M001-Q02",
+      "savol": "Choose the correct question.",
+      "variantlar": ["Where you work?", "Where are you work?", "Where do you work?", "Where does you work?"],
+      "togri": 2,
+      "izoh": "Present Simple da «you» bilan savol «do» orqali tuziladi: Where do you work?",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "C2-M001-Q03",
+      "savol": "What does an accountant do?",
+      "variantlar": ["works with money and numbers", "cuts and colours people's hair", "drives people around the city", "repairs lights and electric wires"],
+      "togri": 0,
+      "izoh": "Accountant — buxgalter: u pul va raqamlar bilan ishlaydi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "C2-M001-Q04",
+      "savol": "Which word is NOT a job?",
+      "variantlar": ["driver", "nurse", "engineer", "office"],
+      "togri": 3,
+      "izoh": "Office — ish joyi. Qolgan uch so'z kasb nomi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "C2-M001-Q05",
+      "savol": "A new colleague says: “Hi, I'm Kamola. Nice to meet you.” What do you say?",
+      "variantlar": ["Nice to meet you too.", "Yes, I meet you nice.", "I'm fine, and she?", "You're welcome, goodbye."],
+      "togri": 0,
+      "izoh": "Tanishganda «Nice to meet you» ga «Nice to meet you too» deb javob beriladi.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "C2-M001-Q06",
+      "savol": "You want to know when your colleague starts work. What do you ask?",
+      "variantlar": ["Where do you have lunch?", "What time do you start work?", "How do you go to work?", "Why do you like your work?"],
+      "togri": 1,
+      "izoh": "Vaqt «What time …?» bilan so'raladi. Qolgan savollar joy, yo'l va sabab haqida.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "C2-M001-Q07",
+      "savol": "The office is closed on Sundays. Timur ___ work on Sundays.",
+      "variantlar": ["don't", "isn't", "doesn't", "not"],
+      "togri": 2,
+      "izoh": "Inkor gapda «he» bilan doesn't ishlatiladi va fe'l -s olmaydi: he doesn't work.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "C2-M001-Q08",
+      "savol": "Read: “Kamola is a designer. She works from home and starts at ten.” Which sentence is true?",
+      "variantlar": ["Kamola works in a big office.", "Kamola starts her work at ten.", "Kamola teaches design at school.", "Kamola finishes her work at ten."],
+      "togri": 1,
+      "izoh": "Matnda «starts at ten» deyilgan. U uydan ishlaydi, o'qituvchi emas; tugash vaqti aytilmagan.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "C2-M001-Q09",
+      "savol": "Your new colleague asks: “What do you do?” Which answer is best?",
+      "variantlar": ["I'm writing an email now.", "I do my best every day.", "I'm fine, thank you.", "I'm a nurse at a clinic."],
+      "togri": 3,
+      "izoh": "«What do you do?» — kasb haqidagi savol. Hozir nima qilayotgani «What are you doing?» deb so'raladi.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    },
+    {
+      "id": "C2-M001-Q10",
+      "savol": "You write a short message to your new team. Which sentence is correct?",
+      "variantlar": ["I live in Tashkent and I works in a shop.", "I'm live in Tashkent and I work in a shop.", "I live in Tashkent and I work in a shop.", "I living in Tashkent and I work in a shop."],
+      "togri": 2,
+      "izoh": "«I» bilan ikkala fe'l ham oddiy shaklda turadi: I live, I work. «I'm live» va «I works» — xato shakl.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    }
+  ]
+}

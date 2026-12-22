@@ -1,0 +1,68 @@
+---
+dastur: B1-buxgalter
+tur: baholash-varagi
+kasb: "Buxgalter (o'rta malakali)"
+malaka_darajasi: 5
+holat: qoralama
+mutaxassis_tekshiruvi: tavsiya
+manbalar:
+  - "https://lex.uz/uz/docs/-7577924 (tekshirilgan: 2026-12-22)"
+---
+
+**LOYIHA**
+
+<Har ekspert har talabgorga bitta varaq to'ldiradi, mustaqil va imtihon paytining o'zida. Rasmiy shakli yo'q, bu — markaz taklifi. Varaq bayonnomaga ilova qilinadi va apellyatsiyada asos bo'ladi.>
+
+# Ekspertning baholash varag'i
+
+| Ko'rsatkich | To'ldiriladi |
+|---|---|
+| Kasb va malaka darajasi | buxgalter (o'rta malakali), 5-daraja |
+| Sana va joy | |
+| Talabgor kodi | |
+| Test varianti | |
+| Amaliy topshiriqlar raqami | |
+| Ekspert (F.I.Sh.) | |
+
+<Talabgorning ismi emas, kodi yoziladi: kod va ism ro'yxati kotibda turadi.>
+
+## 1. Nazariy qism
+
+| To'g'ri javoblar soni | Bir savolga ball | Nazariy ball |
+|---|---|---|
+| | 1 | |
+
+<Son va ball `02-test-spetsifikatsiyasi.md` dagidek. Suhbat shaklida bu jadval o'rniga savollar va har biriga qo'yilgan ball turadi.>
+
+## 2. Amaliy qism
+
+| № | Mezon | Eng ko'p ball | Qo'yilgan ball | Nima ko'rindi (dalil) |
+|---|---|---|---|---|
+| 1 | kirim orderidagi summa raqam va so'z bilan to'g'ri yozilgan | 4 | | |
+| Jami | | 60 | | |
+
+<Mezonlar tanlangan topshiriqning kuzatuv varag'idan aynan ko'chiriladi. «Dalil» ustuni ball to'liq qo'yilmaganda albatta to'ldiriladi: nima bajarilmadi yoki qayerda xato.>
+
+## 3. Vaqt va qoidabuzarlik
+
+| Ko'rsatkich | To'ldiriladi |
+|---|---|
+| Boshlangan va tugagan vaqt | |
+| To'xtatilgan bo'lsa: vaqti va sababi | |
+| Xavfsizlik qoidasi buzildimi: qaysi biri | |
+
+<Bo'sh qoldirilmaydi: holat bo'lmagan bo'lsa, «yo'q» deb yoziladi.>
+
+## 4. Yakuniy ball
+
+| Nazariy | Amaliy | Yakuniy |
+|---|---|---|
+| | | |
+
+Yakuniy ball = nazariy + amaliy. Tuzatish kiritilsa, eski son ustidan bir chiziq tortiladi, yoniga yangisi va imzo qo'yiladi.
+
+Ekspert imzosi: ________________
+
+Sana va vaqt: ________________
+
+<Uchala eng ko'p ball mos kelsin: 40 + 60 = 100. Shu kasbda taqsimot boshqacha bo'lsa, sonlarni almashtiring.>
