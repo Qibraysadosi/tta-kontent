@@ -34,7 +34,7 @@ Standart boshlang'ich professional yoki o'rta maxsus ta'limni so'raydi. Faqat um
 | B3.3 | Soch bo'yash va rang berish |
 | B4.3 | Sochni parvarishlash va davolash muolajalari |
 
-A1.3 — 51410001 ning, B1.3–B4.3 — 51410004 ning funksiyalari. A1.3 ichida uch vazifa bor (A1.01.3, A1.02.3, A1.03.3), uchalasi ham darslarga bog'langan. Ikki joyi qisman: melirovka, ombre va balayaj ochartirishni talab qiladi, kursda faqat folga mashqi va sxema bor; slaysing faqat ko'rsatiladi. B funksiyalaridan kurs hajmiga sig'adigan qismi olindi, tashxis, davolash muolajalari va apparatlar kirmaydi. Bog'lanish `03-kompetensiya-matritsasi.md` da.
+A1.3 — 51410001 ning, B1.3–B4.3 — 51410004 ning funksiyalari. A1.3 ichida uch vazifa bor (A1.01.3, A1.02.3, A1.03.3), uchalasi ham darslarga bog'langan. Uch joyi qisman: melirovka, ombre va balayaj ochartirishni talab qiladi, kursda faqat folga mashqi va sxema bor; bo'yash faqat tonlovchi bo'yoqda mashq qilinadi; slaysing faqat ko'rsatiladi. B funksiyalaridan kurs hajmiga sig'adigan qismi olindi, tashxis, davolash muolajalari va apparatlar kirmaydi. Bog'lanish `03-kompetensiya-matritsasi.md` da.
 
 Standartdan darslarga olingan talablar:
 
@@ -57,7 +57,7 @@ Standartdan darslarga olingan talablar:
 - **Yakuniy test va davomat.** Sertifikat sharti — yakuniy testdan kamida 71 ball. Soatlarning yarmidan ko'pini uzrsiz qoldirgan odam chetlashtiriladi (manba: 2, 25- va 29-bandlar).
 - **Muddat.** 20 hafta, haftasiga uch mashg'ulot. Rasmiy tasnifda bu 5–25 haftalik kursga kiradi (manba: 2, 183-son nizom, 22-band).
 - **Yakuniy hujjat.** Vaucher guruhida sertifikat (manba: 2, 1-ilova), pullik guruhda qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 3, 88-son qaror, 9-band, «l»).
-- **Hajmni solishtirish.** Davlat kasbiy ta'limining sarf me'yorida «Sartaroshlik san'ati va dekorativ kosmetika ustasi» uchun 510 soat amaliyot ko'zda tutilgan (manba: 16). Bizda 84 soat. Me'yor bizga majburiy emas, lekin farq bitta xulosani beradi: bitiruvchi boshlovchi usta, uni salonda tajribali odam yonida o'sish kutadi.
+- **Hajmni solishtirish.** Davlat kasbiy ta'limining sarf me'yorida «Sartaroshlik san'ati va dekorativ kosmetika ustasi» uchun 660 soat amaliyot ko'zda tutilgan, kosmetolog-vizajist ishlarisiz 510 soat (120 + 210 + 180; manba: 16). Bizda 84 soat. Me'yor bizga majburiy emas, lekin farq bitta xulosani beradi: bitiruvchi boshlovchi usta, uni salonda tajribali odam yonida o'sish kutadi.
 
 ## 4. Xavfsizlik, sanitariya va litsenziyalash
 
@@ -76,7 +76,11 @@ Standartdan darslarga olingan talablar:
 | Bo'yash va homiladorlik | homilador xodimga (mijozga emas) sochni bo'yash va kimyoviy jingalak qilish ishi tavsiya etilmaydi | 5: 10.6.4-band |
 | O'quv xonasidagi vosita | ta'lim tashkilotida faqat IV xavf sinfi | 7: 2-band |
 | Eritma ko'zga tushsa | 15–20 daqiqa ko'p suv bilan yuviladi; kursda dori tomizilmaydi, 103 ga qo'ng'iroq qilinadi | 7: 7-ilova; 19 |
-| Kesilish va qon | ish qo'lqopda bajariladi, jarohat oqar suv va sovun bilan yuvilib, yopiladi; aptechka tayyor turadi | 5: 10.7-band; 6: 265-band |
+| Kesilish va aptechka | qon tegishi mumkin bo'lgan ish qo'lqopda bajariladi, jarohat oqar suv va sovun bilan yuvilib, yopiladi. Aptechkada 70 darajali spirt, 5 foizli yod eritmasi, leykoplastir va bog'lov materiali turadi, qonni to'xtatishga vodorod peroksid eritmasi ishlatiladi | 5: 10.7-band; 6: 265-band |
+| Nafas qisishi | dezinfeksiya vositasidan zaharlanganda ish to'xtaydi, odam toza havoga chiqadi, og'iz va burni suv bilan chayiladi; nafas buzilishi og'ir belgi sanaladi. Kursda har qanday nafas qisishida 103 chaqiriladi | 7: 7-ilova; 18 |
+| Og'ir allergik reaksiya | tartib: odamning o'ziga yozib berilgan adrenalin shprits-ruchkasi; tez yordam; yotqizish, nafasi qiynalsa, suyab o'tqazish; yaxshilansa ham turg'izmaslik; 5 daqiqada yengillashmasa, ikkinchi ruchka | 18, 19 |
+| Tok urishi | birinchi harakat — asbobni tokdan uzish, ungacha odamga tegilmaydi; keyin tez yordam, hushi va nafasini tekshirish | 19 |
+| Yong'in | o't o'chirish vositasi tayyor, unga boradigan yo'l ochiq turadi; yengil alangalanuvchi suyuqlik isitgich yoniga qo'yilmaydi, saqlanayotgan modda yoritqichdan kamida 0,5 m narida bo'ladi | 6: 107-, 109-, 263-, 271-bandlar |
 | Kimyoviy ishlov joyi | alohida xona yoki tortuvchi ventilyatsiyali xona | 6: 273-band |
 | Vositani saqlash | yorlig'i va muddati bilan yopiq idishda; aerozol oksidlovchi (vodorod peroksid) bilan birga turmaydi; yo'riqnoma ko'rinadigan joyda | 6: 269-, 270-, 272-bandlar |
 | Tarkibi noma'lum vosita | gigiyenik xulosasi yo'q, yakka retsept bilan tayyorlangan mahsulot ishlatilmaydi | 6: 267-band |
@@ -84,14 +88,16 @@ Standartdan darslarga olingan talablar:
 | Soch quritish | mijoz oyog'i ostida izolyatsiyalovchi taglik bo'ladi | 6: 279-band |
 | Tibbiy ko'rik | sartarosh yiliga 2 marta ko'rikdan o'tadi, shaxsiy tibbiy daftarcha yuritadi | 9: 3-ilova, 13-qator; 5: 10.1-, 10.2-bandlar |
 | Mijozga ma'lumot | narx, xizmat sharti va xavfsizlik qoidasi oldindan aytiladi | 10: 6-, 12-moddalar |
-| Karta va surat | sog'liq haqidagi yozuvga yozma rozilik; suratga olish va chiqarish faqat rozilik bilan; voyaga yetmaganga ota-onasi ruxsat beradi | 11 |
-| Yo'l-yo'riq | kirish yo'l-yo'rig'ida guruh 12 kishidan oshmaydi. Bu korxona xodimlari uchun, bizda markaz qoidasi sifatida olindi | 12: 2-ilova, 8-band |
+| Karta va surat | sog'liq haqidagi yozuvga yozma rozilik; suratga olish va chiqarish faqat rozilik bilan; voyaga yetmagan odam uchun rozilikni ota-onasi yoki vasiysi yozma beradi | 11: O'RQ-547, 21-, 25-moddalar |
+| Yo'l-yo'riq | kirish yo'l-yo'rig'idan yangi xodim ham, amaliyot o'tayotgan o'quvchi ham o'tadi, guruh 12 kishidan oshmaydi, jurnalga yoziladi; namunaviy dasturda yong'in xavfsizligi alohida band. Asbob va xavfsiz ish usuli ish joyidagi yo'l-yo'riqda ko'rsatiladi. Qaror korxonaga yozilgan, o'quv ustaxonasida shu tartib markaz qoidasi sifatida olindi | 12: 2-ilova, 8-, 9-bandlar; 2-ilovaga 1-ilova, 7-band |
 
-**Allergiya sinovi.** Standart bo'yoqqa allergiya sinovini zarur hollarda so'raydi (manba: 4, A1.02.3). Kursda u har bo'yashdan oldin majburiy: bu — markazning xavfsizlik qoidasi. 0306-12 va 2458-son qoidalarda bunday sinov haqida band yo'q. Muddatni ishlab chiqaruvchi yo'riqnomasidan olamiz, lekin 48 soatdan kam bo'lmaydi: belgilar 72 soatgacha chiqishi mumkin (manba: 18).
+**Allergiya sinovi.** Standart bo'yoqqa allergiya sinovini zarur hollarda so'raydi (manba: 4, A1.02.3). Kursda u har bo'yashdan oldin majburiy: bu — markazning xavfsizlik qoidasi. 0306-12 va 2458-son qoidalarda bunday sinov haqida band yo'q. FDA tirsak ichi yoki quloq orqasiga juda oz bo'yoq surtib, ikki kun qoldirishni, sinovni har bo'yashdan oldin o'tkazishni aytadi va buni salonga ham tavsiya qiladi (manba: 17). Shundan kamida 48 soat olindi. NHS sahifasidagi 48 soat soch tutamini sinashga tegishli, reaksiya belgilari esa 72 soatgacha chiqishi mumkin (manba: 18). Nima surtilishi (bo'yoqning o'zi yoki aralashma) va yuvilmay qancha turishi har vositaning yo'riqnomasidan olinadi.
 
 **Bo'yash qilinmaydigan holat.** Bosh terisi tirnalgan, kuygan yoki yallig'langan bo'lsa, bo'yalmaydi. Oqartirish, kimyoviy to'g'rilash yoki jingalakdan keyin kamida 14 kun kutiladi. Qosh va kiprik soch bo'yog'i bilan bo'yalmaydi: ko'rlikka olib kelishi mumkin (manba: 17). Qora xnadan reaksiya bergan odamda bo'yoq kuchli allergiya chaqirishi mumkin (manba: 18).
 
 **Xodimning sog'lig'i.** Ko'p yuvish va shampun qo'l terisini yallig'lantiradi. Oqartiruvchi kukundagi persulfat va xna changi astma chaqirishi mumkin (manba: 21). Shu sabab kursda lateksiz qo'lqop, shamollatish va qo'l kremi bor, oqartiruvchi kukun esa ochilmaydi.
+
+**18 yoshgacha taqiqlangan ishlar.** 290-son qaror ilovasida sartaroshlik nomma-nom uchramadi. Lekin II va III bo'limlarda, kiyimni kimyoviy tozalash va bo'yash paragrafida «Soch bo'yovchi» (7535) degan kasb bor (manba: 9). Joyiga qarab u sanoat kasbiga o'xshaydi: `[TEKSHIRILSIN: «Soch bo'yovchi» qatori sartaroshga tegishlimi — mehnat inspeksiyasidan so'raladi]`. Javobdan qat'i nazar, kursda 18 yoshga to'lmagan tinglovchi bo'yoqqa tegmaydi.
 
 **Ish o'rinlari oralig'i.** Ikki amaldagi hujjat farq qiladi: sanitariya qoidasida 1,8 m (manba: 5, 4.7-band), mehnatni muhofaza qilish qoidasida 3 m (manba: 6, 283-band). `[TEKSHIRILSIN: o'quv xonasida qaysi masofa qo'llanadi — Sanepidqo'm va mehnat inspeksiyasidan so'raladi]`. Hozircha xona hisobi 1,8 m bo'yicha, imkon bo'lsa, 3 m qoldiriladi.
 
@@ -101,12 +107,12 @@ Standartdan darslarga olingan talablar:
 
 | Nomi | Amaldagi versiyasi yoki turi | Bepul muqobili | Manba |
 |---|---|---|---|
-| O'quv manekeni | tabiiy sochli bosh, to'q malla yoki malla, ikki xil: qirqim uchun 35–40 sm, turmak va bo'yash uchun kamida 50 sm | — | markaz tanlovi |
+| O'quv manekeni | tabiiy sochli bosh, to'q malla yoki malla, har o'quvchiga ikkita: qirqim uchun, turmak va bo'yash uchun. Uzunligi ildizdan uchgacha o'lchanadi: tepa nuqtada kamida 50, ensada kamida 30 sm. Tepadan bo'yin chizig'igacha 22–24 sm, ensada 25 sm li bir tekis qirqimga tepada 47–49 sm soch kerak | — | markaz hisobi |
 | Qaychi va taroqlar | to'g'ri qaychi, siyraklashtiruvchi qaychi, qirqim tarog'i, dumli va yirik tishli taroq: yuvsa va dezinfeksiya qilsa bo'ladigan material | — | 5, 6 |
 | Elektr asbob | fen, ployka, dazmol: 220 V, plastmassa korpus, sog'lom sim | bigudi | 6 |
 | Dezinfeksiya vositasi | IV xavf sinfi, tayyor eritma, yo'riqnomasi bilan | — | 7 |
 | Shampun, konditsioner, niqob | yorlig'i to'liq; rangli shampun va balzam uchun rasmiy pH — 3,5–7,0 | — | 8 |
-| Krem-bo'yoq va oksidant | tonlovchi yoki ammiaksiz, ta'sir vaqti 20 daqiqagacha, bir ishlab chiqaruvchidan; krem-bo'yoqning rasmiy pH — 8,5–11,5 | mashq uchun o'quv kremi | 8, 17 |
+| Tonlovchi bo'yoq va oksidant | ta'sir vaqti 20 daqiqagacha, bir ishlab chiqaruvchidan; solishtirish uchun, krem-bo'yoqning rasmiy pH — 8,5–11,5 | mashq uchun o'quv kremi | 8, 17 |
 | Himoya vositalari | nitril qo'lqop, yopinchiq, fartuk, ko'zoynak | — | 6, 21 |
 | Surat, hisob, vakansiya | telefon kamerasi, kalkulyatori va brauzeri | bepul | markaz tanlovi |
 
@@ -129,7 +135,7 @@ Daromad raqami yozilmadi: kasb bo'yicha rasmiy statistika topilmadi.
 
 - **WorldSkills, «Hairdressing», 2024** (manba: 24). Undan olingan g'oya: mijoz bilan muloqot va ish tartibi qirqimdan alohida baholanadi.
 - **HSE, sartaroshlar uchun kimyoviy xavf sahifasi** (manba: 21). Undan qo'l terisi va nafas yo'lini saqlash tartibi olindi.
-- **FDA va NHS sahifalari** (manba: 17–20). Sinov, taqiq holatlari va birinchi yordam shularga tayanadi.
+- **FDA, NHS va Buyuk Britaniya jonlantirish kengashi sahifalari** (manba: 17–20). Sinov, taqiq holatlari va birinchi yordam shularga tayanadi.
 
 WorldSkills bilan solishtirish. U yerda muloqot va maslahatga ballning 21 foizi, turmaklashga 20, qirqimga 18, bo'yashga 15, ish tartibiga 14, maxsus turmaklarga 9, kimyoviy shakl o'zgartirishga 3 foizi ajratilgan. Bizda ham qirqim, bo'yash va turmak teng o'rin oladi, mijoz bilan suhbat esa hamma modulda qaytadi. Kimyoviy jingalak bizda faqat xavfsizlik darsida ko'riladi. Erkaklar qirqimi va soqol, sochni ochartirib bo'yash bizda yo'q.
 
@@ -145,17 +151,17 @@ WorldSkills bilan solishtirish. U yerda muloqot va maslahatga ballning 21 foizi,
 | 6 | Maishiy xizmat ko'rsatish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2458, 2013-yil 24-may, oxirgi tahriri 2026-yil 14-yanvar | https://lex.uz/uz/docs/-2173212 | 2026-12-22 | elektr asbob, kimyoviy vositani saqlash, shamollatish (128–129-, 260–284-bandlar): 1-, 3-, 5-, 27-, 35-, 43-mashg'ulotlar |
 | 7 | Dezinfeksiya vositalari bilan ishlash qoidalari, SanQvaN 0090-25, Sanepidqo'mning 2025-yil 5-maydagi 8-son qarori | https://lex.uz/uz/docs/-7556121 | 2026-12-22 | vosita sinfi, saqlash, ko'zga tushsa nima qilinadi: 4-mashg'ulot |
 | 8 | Parfyumeriya-kosmetika mahsulotlari xavfsizligi qoidalari, SanQvaM 0340-16, 2016-yil 21-dekabr | https://lex.uz/uz/docs/-8285809 | 2026-12-22 | bo'yoq va parvarish vositasining pH ko'rsatkichi (4-ilova, 2.5-qator): 13-, 35-mashg'ulotlar |
-| 9 | Xodimlarni tibbiy ko'rikdan o'tkazish nizomi, ro'yxat raqami 2387; Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori | https://lex.uz/uz/docs/-2046010; https://lex.uz/uz/docs/-6533020 | 2026-12-22 | sartaroshning tibbiy ko'rigi: 1-, 55-mashg'ulotlar; 18 yoshgacha taqiqlangan ishlar ro'yxati (sartaroshlik uchramadi) |
+| 9 | Xodimlarni tibbiy ko'rikdan o'tkazish nizomi, ro'yxat raqami 2387; Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori | https://lex.uz/uz/docs/-2046010; https://lex.uz/uz/docs/-6533020 | 2026-12-22 | sartaroshning tibbiy ko'rigi: 1-, 55-mashg'ulotlar; 18 yoshgacha taqiqlangan ishlar ro'yxati («Soch bo'yovchi», 7535 — 4-bo'limdagi izoh) |
 | 10 | «Iste'molchilarning huquqlarini himoya qilish to'g'risida»gi Qonun, 221-I, 1996-yil 26-aprel | https://lex.uz/uz/docs/-4704 | 2026-12-22 | yorliq, narxni oldindan aytish, xavfsiz xizmat: 6-, 53-, 54-mashg'ulotlar |
 | 11 | «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, O'RQ-547, 21-, 25-moddalar; Oliy sud Plenumining 2025-yil 24-noyabrdagi 21-son qarori, 12-band; Fuqarolik kodeksi, 99-modda; «Reklama to'g'risida»gi Qonun, O'RQ-776 | https://lex.uz/uz/docs/-4396419; https://lex.uz/uz/docs/-7901164; https://lex.uz/uz/docs/-111189; https://lex.uz/uz/docs/-6052631 | 2026-12-22 | mijoz kartasi, surat olish va chiqarish: 11-, 32-, 54-, 55-mashg'ulotlar |
-| 12 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova; 2024-yil 29-maydagi 304-son qarori, 3-ilova | https://lex.uz/uz/docs/-7942768; https://lex.uz/uz/docs/-6945899 | 2026-12-22 | yo'l-yo'riq va imzo varag'i: 1-mashg'ulot; tez yordam raqami 103: 5-, 7-mashg'ulotlar |
+| 12 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova; 2024-yil 29-maydagi 304-son qarori, 3-ilova | https://lex.uz/uz/docs/-7942768; https://lex.uz/uz/docs/-6945899 | 2026-12-22 | yo'l-yo'riq va imzo varag'i: 1-, 4-, 15-, 27-, 30-, 35-mashg'ulotlar; 101 va 103 raqamlari: 1-, 5-, 7-mashg'ulotlar |
 | 13 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori, ilova; Vazirlar Mahkamasining 2020-yil 23-dekabrdagi 806-son qarori | https://lex.uz/uz/docs/-4849607; https://lex.uz/uz/docs/-5182451 | 2026-12-22 | o'zini o'zi band qilish: 56-mashg'ulot |
 | 14 | Soliq kodeksi; Davlat boji qonuni, O'RQ-600; Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori; Prezidentning 2026-yil 26-maydagi PF-100-son va 23-iyundagi PF-115-son farmonlari | https://lex.uz/uz/docs/-4674902; https://lex.uz/uz/docs/-4680944; https://lex.uz/uz/docs/-3111347; https://lex.uz/uz/docs/-8236831; https://lex.uz/uz/docs/-8283656 | 2026-12-22 | soliq va uning chegarasi, boj, bazaviy hisoblash miqdori: 53-, 56-mashg'ulotlar |
 | 15 | Litsenziyalash qonuni, O'RQ-701; Sanepidqo'm nizomi, Vazirlar Mahkamasining 2025-yil 29-yanvardagi 48-son qarori | https://lex.uz/uz/docs/-5511879; https://lex.uz/uz/docs/-7350831 | 2026-12-22 | litsenziya kerakmi, salonni kim tekshiradi: 56-mashg'ulot |
 | 16 | Davlat kasbiy ta'limida sarf materiallari me'yori nizomi, ro'yxat raqami 2427, 2013-yil 14-fevral | https://lex.uz/uz/docs/-2132595 | 2026-12-22 | amaliyot hajmini solishtirish; bizga majburiy emas |
-| 17 | FDA: soch bo'yoqlari; formaldegid ajratadigan soch to'g'rilash vositalari | https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes; https://www.fda.gov/cosmetics/cosmetic-products/hair-smoothing-products-release-formaldehyde-when-heated | 2026-12-22 | bo'yashdan oldingi shartlar, xavfli modda nomlari: 6-, 35–37-, 43-mashg'ulotlar |
-| 18 | NHS: soch bo'yog'iga reaksiya; anafilaksiya | https://www.nhs.uk/conditions/hair-dye-reactions/; https://www.nhs.uk/conditions/anaphylaxis/ | 2026-12-22 | sinov muddati, reaksiya belgilari va yordam tartibi: 5–7-, 36-mashg'ulotlar |
-| 19 | NHS: kuyish; kislota va kimyoviy moddadan kuyish | https://www.nhs.uk/conditions/burns-and-scalds/; https://www.nhs.uk/conditions/acid-and-chemical-burns/ | 2026-12-22 | birinchi yordam: 5-, 30-, 35-mashg'ulotlar |
+| 17 | FDA: soch bo'yoqlari; soch bo'yog'i xavfsizligi, savol-javob; formaldegid ajratadigan soch to'g'rilash vositalari | https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes; https://www.fda.gov/cosmetics/resources-consumers-cosmetics/cosmetics-safety-qa-hair-dyes; https://www.fda.gov/cosmetics/cosmetic-products/hair-smoothing-products-release-formaldehyde-when-heated | 2026-12-22 | teridagi sinov joyi va muddati, bo'yashdan oldingi shartlar, xavfli modda nomlari: 6-, 35–37-, 42-, 43-mashg'ulotlar |
+| 18 | NHS: soch bo'yog'iga reaksiya; anafilaksiya | https://www.nhs.uk/conditions/hair-dye-reactions/; https://www.nhs.uk/conditions/anaphylaxis/ | 2026-12-22 | reaksiya belgilari, ular chiqadigan vaqt va yordam tartibi: 5–7-, 36-, 43-mashg'ulotlar |
+| 19 | Birinchi yordam. NHS: kuyish; kimyoviy moddadan kuyish. Buyuk Britaniya jonlantirish kengashi: birinchi yordam, 2025-yil 27-oktabr. Elektr uskunasida jabrlanganga shifokordan oldingi yordam yo'riqnomasi, 1193/5-son, 2005-yil 11-oktabr, 2-bo'lim | https://www.nhs.uk/conditions/burns-and-scalds/; https://www.nhs.uk/conditions/acid-and-chemical-burns/; https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines; https://lex.uz/uz/docs/-1776616 | 2026-12-22 | kuyish, tok urishi (tokdan uzish), hushi va nafasini tekshirish: 5-, 30-, 35-mashg'ulotlar |
 | 20 | NHS: bosh terisi zamburug'i; bosh biti | https://www.nhs.uk/conditions/ringworm/; https://www.nhs.uk/conditions/head-lice-and-nits/ | 2026-12-22 | xizmat boshlanmaydigan holat: 7-, 10-mashg'ulotlar |
 | 21 | HSE, Buyuk Britaniya: sartaroshlikdagi kimyoviy xavflar | https://www.hse.gov.uk/coshh/industry/hairdressing.htm | 2026-12-22 | qo'l terisi, nafas yo'li, qo'lqop va shamollatish: 2-, 12-, 35-, 46-mashg'ulotlar |
 | 22 | OpenStax, «Anatomy and Physiology 2e», 5.2-bo'lim | https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin | 2026-12-22 | soch tuzilishi va o'sish davrlari: 9-mashg'ulot |
@@ -170,6 +176,7 @@ WorldSkills bilan solishtirish. U yerda muloqot va maslahatga ballning 21 foizi,
 | «Ayollar sartaroshi» kursining namunaviy dasturi | lex.uz, veb-qidiruv; ecosys.mehnat.uz kabineti yopiq | 2026-12-22 | dastur kasbiy standart asosida tuzildi; belgi 3-bo'limda va pasportda |
 | Salonlar uchun 0306-12 dan yangiroq sanitariya qoidasi | lex.uz qidiruvi, «сартарошхона», «гўзаллик», «СанҚваН»; gov.uz dagi reyestr sahifasi ochilmadi (403) | 2026-12-22 | 0306-12 amalda deb olindi: lex.uz da bekor qilingan belgisi yo'q, mehmonxonalar uchun 2023-yilgi 0045-23-son SanQvaN ham unga yuboradi (34-band, https://lex.uz/uz/docs/-6423204). `[TEKSHIRILSIN: Sanepidqo'm reyestrida 0306-12 amaldami]` |
 | Ish o'rinlari oralig'i bo'yicha yagona talab | 0306-12 va 2458-son qoidalar | 2026-12-22 | 4-bo'limdagi izoh va belgi |
-| Bo'yoq sinovining rasmiy muddati | 0306-12, 2458-son qoidalar, 0143-standart | 2026-12-22 | yo'riqnomadagi muddat, kamida 48 soat (manba: 17, 18) |
+| Bo'yoq sinovining O'zbekistondagi rasmiy tartibi | 0306-12, 2458-son qoidalar, 0143-standart | 2026-12-22 | joyi va muddati FDA bo'yicha: kamida 48 soat (manba: 17); nima surtilishi va qancha turishi — vosita yo'riqnomasidan |
+| «Soch bo'yovchi» (7535) qatori sartaroshga tegishlimi | 290-son qaror ilovasi, II va III bo'limlar | 2026-12-22 | 4-bo'limdagi izoh va belgi; kursda 18 yoshgacha bo'yoq taqiqlangan |
 | Ayollar sartaroshi vakansiyasi | kasbegasi.uz, «sartarosh» | 2026-12-22 | bitiruvchi salonlarga o'zi boradi, 55-mashg'ulotda reja tuziladi |
 | Kasb bo'yicha daromad statistikasi | kasbegasi.uz da faqat alohida e'lonlar bor | 2026-12-22 | raqam yozilmadi |

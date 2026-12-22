@@ -13,8 +13,9 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
+| adrenalin shprits-ruchkasi | шприц-ручка с адреналином | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi | ukol | 5 |
 | ajratish chizig'i | пробор | taroq uchi bilan sochda ochiladigan to'g'ri chiziq | probor | 16 |
-| allergik shok | анафилаксия | bir necha daqiqada boshlanib, nafasni qiyinlashtiradigan og'ir reaksiya; darhol 103 | allergiya | 5 |
+| anafilaksiya | анафилаксия | hayotga xavfli og'ir allergik reaksiya, «allergik shok» ham deyiladi; darhol 103 | allergiya | 5 |
 | aralashma | красящая смесь | tarozida o'lchab qo'shilgan bo'yoq va oksidant | smes | 36 |
 | balayaj | балаяж | tutamni ustidan erkin surtib, asta och rangga o'tkazish; kursda faqat sxemada | — | 41 |
 | bigudi | бигуди | soch o'raladigan naycha, diametri jingalak kattaligini belgilaydi | — | 29 |
@@ -37,7 +38,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 | formula | формула окрашивания | tus, nisbat va grammlar yozuvi | retsept | 37 |
 | fransuzcha o'rim | французская коса | har qadamda yonidan tutam qo'shib, boshga yopishtirib to'qiladigan o'rim | kolosok | 32 |
 | gigiyena | гигиена | kasallik yuqishining oldini oladigan kundalik tozalik tartibi | — | 1 |
-| graduatsiyali qirqim | градуированная стрижка | pastdan yuqoriga uzayib, ensada hajm yig'adigan qirqim | graduirovka | 17 |
+| graduatsiyali qirqim | градуированная стрижка | pastdan yuqoriga uzayib, ensada hajm yig'adigan qirqim; standartda: gradient, graduirovka | — | 17 |
 | himoya kremi | защитный крем | bo'yoq teriga o'tmasligi uchun soch chizig'iga surtiladigan krem | vazelin | 39 |
 | himoya vositalari | средства защиты | qo'lqop, fartuk, ko'zoynak va himoya kremi | SIZ | 4 |
 | issiqlikdan himoya vositasi | термозащита | issiq asbobdan oldin sochga sepiladigan vosita | termozashita | 27 |
@@ -95,7 +96,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 | tus | оттенок | bir darajadagi rangning iliq yoki sovuq ko'rinishi | ottenka | 34 |
 | tutam | прядь | ajratib olingan bir bo'lak soch | pryad | 9 |
 | tutam sinovi | тест пряди | aralashmani bitta tutamda sinab, rang va vaqtni tekshirish | — | 36 |
-| uzayib boruvchi qatlamli qirqim | прогрессивная стрижка | tepasi kalta, pastga qarab uzayadigan qirqim | kaskad | 17 |
+| uzayib boruvchi qatlamli qirqim | прогрессивная стрижка | tepasi kalta, pastga qarab uzayadigan qirqim; standartda: kaskad | — | 17 |
 | yopinchiq | пеньюар | mijoz kiyimini suv, soch va bo'yoqdan saqlaydigan mato | pelerin, penyuar | 12 |
 | yorliq | этикетка | idishdagi nomi, tarkibi, muddati va ehtiyot chorasi yozuvi | etiketka | 4 |
 | yog' bezi | сальная железа | soch ildizi yonidagi, terini yog'laydigan bez | — | 9 |
@@ -116,7 +117,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 | YIDXP | Yagona interaktiv davlat xizmatlari portali | ro'yxatdan o'tish arizasi beriladigan sayt |
 | PPD | parafenilendiamin | ko'p to'q bo'yoqda uchraydigan, allergiya berishi mumkin bo'lgan modda; yorliqdan qidiriladi |
 | pH | muhitning kislotali yoki ishqoriyligi | 7 dan past — kislotali, 7 dan yuqori — ishqoriy |
-| 103 | tez tibbiy yordam raqami | og'ir reaksiya, ko'zga tushgan bo'yoq va katta kuyishda chaqiriladi |
+| 103 | tez tibbiy yordam raqami | og'ir reaksiya, nafas qisishi, tok urishi, ko'zga tushgan bo'yoq va katta kuyishda chaqiriladi |
 
 ## Adashtiradigan juftliklar
 
@@ -124,6 +125,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 |---|---|---|
 | dezinfeksiya | sterilizatsiya | taroq va qaychi yuvilib, dezinfeksiya qilinadi; sterilizatsiya terini shikastlaydigan asbobga kerak |
 | sezuvchanlik sinovi | tutam sinovi | birinchisi terida, allergiyani tekshiradi; ikkinchisi sochda, rang va vaqtni tekshiradi |
+| yengil reaksiya | anafilaksiya | birinchisi faqat bo'yoq tekkan terida; ikkinchisi lab, til, nafas yoki hushga ta'sir qiladi: darhol 103 |
 | rang darajasi | tus | daraja — to'q yoki och (1–10), tus — iliq yoki sovuq; 6-daraja kul tusli ham, misrang ham bo'ladi |
 | tonlash | krem-bo'yoq bilan bo'yash | tonlash asta yuviladi va ochartirmaydi, krem-bo'yoq doimiy qoladi |
 | oksidant | oqartiruvchi vosita | oksidant bo'yoqni ishga tushiradi; oqartiruvchi kukun tabiiy pigmentni parchalaydi |

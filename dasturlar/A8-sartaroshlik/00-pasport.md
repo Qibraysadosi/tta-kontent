@@ -33,7 +33,7 @@ Vaucher guruhida vazirlik kelishgan dastur majburiy (manba: 2, 3- va 18-bandlar)
 
 Kurs 17 yoshga to'lgan, ishlamaydigan va o'qimaydigan fuqarolarga mo'ljallangan (yosh chegarasi — markaz qoidasi). Oldingi bilim so'ralmaydi: o'qish, yozish va oddiy hisob yetarli. Ish tik turib bajariladi.
 
-Kasb bo'yicha ishlash 18 yoshdan boshlanadi (manba: 4). 18 yoshga to'lmagan, homilador va emizikli tinglovchi dezinfeksiya eritmasiga tegmaydi (manba: 5, 10.6.5-band). Bo'yoq bilan ham ishlamaydi: homiladorlik bo'yicha rasmiy tavsiya bor (manba: 5, 10.6.4-band), qolgani markaz qoidasi. Bu bosqichni u o'quv kremi bilan bajaradi, bahosi pasaymaydi, sababi so'ralmaydi.
+Kasb bo'yicha ishlash 18 yoshdan boshlanadi (manba: 4). 18 yoshga to'lmagan, homilador va emizikli tinglovchi dezinfeksiya eritmasiga tegmaydi (manba: 5, 10.6.5-band). Bo'yoq bilan ham ishlamaydi: homiladorlik bo'yicha rasmiy tavsiya bor (manba: 5, 10.6.4-band), qolgani markaz qoidasi. Bu bosqichni u o'quv kremi bilan bajaradi, bahosi pasaymaydi, sababi so'ralmaydi. 18 yoshga to'lmagan tinglovchining ota-onasi yoki vasiysi ariza kuni bitta rozilik varag'ini imzolaydi: ko'rik va mijoz kartasi, sochini yuvish, uchini tekislash, surat (manba: 11, 21- va 25-moddalar; yuvish va tekislash — markaz qoidasi).
 
 Bo'yoqdan reaksiya ko'rgan odam avval shifokor bilan maslahatlashadi, u ham o'quv kremi bilan o'qiy oladi. Sochini ochishni istamagan tinglovchi model bo'lmaydi, manekenda ishlaydi.
 
@@ -88,15 +88,16 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 ## Xona, jihoz va sarf materiallari
 
 - **Xona:** o'quv ustaxonasining rasmiy eng kichik maydoni 30 m², yorug'lik 400 lyuks, doska va proyektor bor (manba: 3, 9-band). 8 ish o'rni va yuvish-bo'yash zonasiga taxminan 60 m² kerak (markaz hisobi). Bo'yash zonasida tortuvchi ventilyatsiya bo'ladi (manba: 6, 273-band). 8 fen uchun elektr liniyasini elektrik tasdiqlaydi. Dars ovozli videosi kamida bir oy saqlanadi (manba: 3); mijoz kartasi va yuvish joyi kadrga tushmaydi.
-- **Jihoz:** kreslo va ko'zguli ish o'rni — 8, soch yuvish joyi — 3, shtativ — 16, fen — 8, ployka — 8, asbob to'plami — 24, qopqoqli dezinfeksiya idishi — 2, aptechka. To'liq ro'yxat — o'quv dasturining 5-bo'limida.
+- **Jihoz:** kreslo va ko'zguli ish o'rni — 8, soch yuvish joyi — 3, shtativ — 16, fen — 8, ployka — 8, asbob to'plami — 24, qopqoqli dezinfeksiya idishi — 2, aptechka, o't o'chirgich. To'liq ro'yxat — o'quv dasturining 5-bo'limida.
 - **Dasturlar:** pullik dastur kerak emas; telefon kamerasi, kalkulyatori va brauzeri yetarli.
-- **Sarf materiallari (bir tinglovchiga):** tabiiy sochli maneken bosh — 2 ta, bo'yoq — 85 g, oksidant — 130 g, nitril qo'lqop — 15 juft, shampun va konditsioner — 400 ml dan.
+- **Sarf materiallari (bir tinglovchiga):** tabiiy sochli maneken bosh (tepa nuqtada kamida 50 sm) — 2 ta, bo'yoq — 80 g, oksidant — 120 g, nitril qo'lqop — 15 juft, shampun va konditsioner — 400 ml dan.
 
 ## O'qituvchiga talablar
 
 - Ayollar sartaroshi sifatida kamida 5 yillik tajriba va portfolio (markaz qoidasi).
 - Amaldagi shaxsiy tibbiy daftarcha (manba: 5, 10.2-band; 9).
-- Bo'yoqli darslarda va 12 kishidan katta guruhning amaliyotida yordamchi o'qituvchi, 5- va 7-mashg'ulotlarda tibbiyot xodimi qatnashadi (markaz qoidasi).
+- Amaliy ishi bor har mashg'ulotda va imtihonda yordamchi o'qituvchi qatnashadi: 18 yoshdan katta, eritma bilan ishlash yo'rig'idan o'tgan. Ishi — asbob dezinfeksiyasi, manekenni yuvish va quritish, nazoratda ikkinchi baholovchi (markaz qoidasi).
+- 5- va 7-mashg'ulotlarda tibbiyot xodimi qatnashadi (markaz qoidasi).
 - Markaz bo'yicha o'qituvchilar tarkibi 88-son qarorga mos: 50 foizi oliy, 40 foizi o'rta maxsus yoki kasbiy, 10 foizi o'rta ma'lumotli (manba: 3, 9-band).
 
 ## Bitiruvchi qayerda ishlay oladi
@@ -115,5 +116,5 @@ Kurs rasmiy ma'lumot, ruxsatnoma yoki litsenziya o'rnini bosmaydi. Jadvalning to
 | Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
 |---|---|---|---|
 | soch va bosh terisini ko'radi, parvarish vositasini tanlaydi | kasallikni aniqlamaydi, davolamaydi, dori tavsiya qilmaydi | dermatolog | 4: B1.02.3; 20 |
-| sinovdan keyin ildizni bo'yaydi va tonlaydi | sinovsiz bo'yamaydi; oqartirish, kimyoviy jingalak va to'g'rilashni mustaqil qilmaydi | tajribali usta | 4: A1.02.3; 17; markaz qoidasi |
+| sinovdan keyin tonlovchi bo'yoq bilan ildizni bo'yaydi va tonlaydi | sinovsiz bo'yamaydi; doimiy krem-bo'yoqda bo'yash, oqartirish, kimyoviy jingalak va to'g'rilashni mustaqil qilmaydi | tajribali usta | 4: A1.02.3; 17; markaz qoidasi |
 | ayollar sochini qirqadi va turmaklaydi | qosh-kiprik bo'yamaydi, soch ulamaydi, soqol olmaydi | kosmetolog, erkaklar sartaroshi | 4; 17 |

@@ -16,7 +16,7 @@ Matritsa «Sartaroshlar» kasbiy standartiga tayanadi: UZ-KS-2026-T1.0-0143, tar
 | Kod | Mehnat funksiyasi yoki ko'nikma | Modul | Mashg'ulotlar | Natija | Qanday baholanadi |
 |---|---|---|---|---|---|
 | A1.01.3 | Sochni tayyorlash, ajratish va kesish — slaysing faqat ko'rsatiladi | 2–4, 7 | 12, 13, 15–26, 31, 59 | N5, N6, N7, N8 | qirqim chizmasi va o'lchash, 3-oraliq nazorat, yakuniy amaliy imtihon |
-| A1.02.3 | Rang diagnostikasi, bo'yash va yuvish — melirovka, ombre va balayajdan faqat folga mashqi va sxema | 5, 7 | 34–42, 44, 45, 57 | N3, N10, N11 | bo'yash kartasi, 5-oraliq nazorat, yakuniy amaliy imtihon |
+| A1.02.3 | Rang diagnostikasi, bo'yash va yuvish — faqat tonlovchi bo'yoq; melirovka, ombre va balayajdan folga mashqi va sxema | 5, 7 | 34–42, 44, 45, 57 | N3, N10, N11 | bo'yash kartasi, 5-oraliq nazorat, yakuniy amaliy imtihon |
 | A1.03.3 | Yuvish, tayyorlash, turmaklash | 2, 4, 6, 7 | 12–14, 27–30, 32, 33, 46–48, 51, 60 | N6, N9, N12 | vaqt bilan amaliy topshiriq, 2-, 4- va 6-oraliq nazorat, yakuniy amaliy imtihon |
 | B1.01.3 | Mijozni kutib olish va ehtiyojlarini aniqlash | 2–4, 6, 7 | 11, 14, 25, 31, 49, 54 | N5 | mijoz kartasi, 2-oraliq nazorat |
 | B1.02.3 | Soch va bosh terisi diagnostikasi — ko'rik va belgi, tashxissiz | 1, 2, 5 | 7–10, 14, 36 | N4 | ko'rik varag'i, vaziyat kartochkalari, 1- va 2-oraliq nazorat |
@@ -41,9 +41,9 @@ Matritsa «Sartaroshlar» kasbiy standartiga tayanadi: UZ-KS-2026-T1.0-0143, tar
 
 | Natija | Qaysi mashg'ulotlarda o'rgatiladi | Qayerda tekshiriladi |
 |---|---|---|
-| N1 | 1–4, 52 | 8-mashg'ulot (1-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
-| N2 | 1, 3, 5, 15, 23, 27, 30 | 26-mashg'ulot (3-oraliq nazorat); 33-mashg'ulot (4-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
-| N3 | 6, 35–37, 39, 42–44 | 8-mashg'ulot (1-oraliq nazorat); 45-mashg'ulot (5-oraliq nazorat); 57-mashg'ulot (yakuniy amaliy imtihon, bo'yash bosqichi); 58-mashg'ulot (yakuniy test) |
+| N1 | 1–4, 52 | asbob tozalash — 4-mashg'ulotda, kuzatuv varag'i bilan; 8-mashg'ulot (1-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
+| N2 | 1, 3, 5, 15, 23, 27, 30 | birinchi yordam — 5-mashg'ulotda, kuzatuv varag'i bilan; 26-mashg'ulot (3-oraliq nazorat); 33-mashg'ulot (4-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
+| N3 | 6, 35–37, 39, 42–44 | sezuvchanlik sinovi — 6-mashg'ulotda, kuzatuv varag'i bilan; 8-mashg'ulot (1-oraliq nazorat); 45-mashg'ulot (5-oraliq nazorat); 57-mashg'ulot (yakuniy amaliy imtihon, bo'yash bosqichi); 58-mashg'ulot (yakuniy test) |
 | N4 | 7, 9, 10, 36, 43 | 8-mashg'ulot (1-oraliq nazorat); 14-mashg'ulot (2-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
 | N5 | 11, 13, 25, 31, 36, 49, 54 | 14-mashg'ulot (2-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
 | N6 | 12, 13 | 14-mashg'ulot (2-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
@@ -56,6 +56,8 @@ Matritsa «Sartaroshlar» kasbiy standartiga tayanadi: UZ-KS-2026-T1.0-0143, tar
 | N13 | 52–54 | 58-mashg'ulot (yakuniy test); 60-mashg'ulot (yakuniy amaliy imtihon) |
 | N14 | 32, 50, 55, 56 | 33-mashg'ulot (4-oraliq nazorat); 51-mashg'ulot (6-oraliq nazorat); 60-mashg'ulot (yakuniy amaliy imtihon) |
 
+4-, 5- va 6-mashg'ulotlardagi kuzatuv natijasi 1-oraliq nazorat varag'iga ko'chiriladi.
+
 ## Bog'lanmagan talablar
 
 | Talab | Nega dasturga kirmadi | Qayerda o'rganiladi |
@@ -65,6 +67,7 @@ Matritsa «Sartaroshlar» kasbiy standartiga tayanadi: UZ-KS-2026-T1.0-0143, tar
 | B1.02.3 va B4.01.3 ning tashxislash qismi | kasallikni aniqlash shifokor vakolatida; kursda belgi ko'riladi, mijoz yo'llanadi | dermatolog; tibbiyot ta'limida |
 | B4.02.3 va B4.03.3 ning ampula, sarum, bosh terisi massaji va apparat (bug'latgich, darsonval, ozon) qismi | maxsus jihoz va alohida xavfsizlik tartibi kerak | ish joyida, apparat yo'riqnomasi bo'yicha |
 | A1.02.3 va B3.02.3 ning melirovka, ombre va balayaj qismi | ochartirishni talab qiladi: kukun changi nafas yo'li uchun xavfli (manba: 21), 84 soat amaliyot yetmaydi | tajribali usta nazoratida, keyingi kursda |
+| A1.02.3 va B3.02.3 ning doimiy krem-bo'yoq bilan bo'yash qismi | kursda faqat tonlovchi bo'yoq bilan mashq qilinadi, krem-bo'yoq yorlig'i bo'yicha o'rganiladi | salonda, usta nazoratida |
 | A1.01.3 va B2.02.3 ning slaysing, ustara va trimmer bilan ishlash qismi | boshlovchi qo'lida kesilish va sochni ortiqcha siyraklashtirish xavfi bor | salonda, usta nazoratida |
 | D1.3, D2.3 — Erkaklar sartaroshi funksiyalari | boshqa kasb | erkaklar sartaroshi kursi |
 | E1.4 — Imidjmeyker (stilist) funksiyasi | 4-darajali kasb | imidjmeyker kursi |
