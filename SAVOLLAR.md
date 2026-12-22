@@ -55,6 +55,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 
 ### 12. TTA va XBBA tasdiqnomalari qaysi faoliyatga berilgan (bolalar, kattalar, qayta tayyorlash)?
 - Nega kerak: xabarnoma turiga qarab guruh hajmi, dars videosi va o'quv rejasi talablari farq qiladi («Ta'lim to'g'risida»gi Qonun, 57¹-modda; 88-son qaror, 6- va 7-ilovalar).
+- Diqqat: 0 dan o'qitadigan kurslar qo'shimcha ta'lim turiga kiradi. Faqat «qayta tayyorlash va malaka oshirish» turidagi tasdiqnoma bilan ularni o'tish qo'pol buzilish sanaladi (88-son, 7-ilova, 9-band «a1»), shuning uchun tasdiqnoma turini tekshirib qo'ying. Xabarnoma endi Ta'lim va ilm-fan vazirligiga yuboriladi (PF-213, 2026-yil 5-oktabrdan).
 - Hozirgi taxmin: kattalar uchun qo'shimcha ta'lim (88-son, 6-ilova).
 - Javob:
 

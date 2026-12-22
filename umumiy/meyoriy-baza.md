@@ -9,7 +9,7 @@ yangilandi: 2026-12-22
 
 Bu fayl dastur yozuvchi ishchilar uchun: rasmiy hujjat nimani talab qiladi va shu sababli dasturda nima o'zgaradi. Talablar lex.uz dagi amaldagi tahrirdan o'qilgan. A yo'nalishi 5- va 6-bo'limni, B — 1- va 2-, C — 3-, D — 4-bo'limni o'qiydi. 7–10-bo'limlar hammaga kerak.
 
-Qisqartmalar: VM — Vazirlar Mahkamasi, BHM — bazaviy hisoblash miqdori, YIDXP — Yagona interaktiv davlat xizmatlari portali.
+Qisqartmalar: VM — Vazirlar Mahkamasi, BHM — bazaviy hisoblash miqdori, YIDXP — Yagona interaktiv davlat xizmatlari portali, YaTT — yakka tartibdagi tadbirkor.
 
 > **Esda tuting.** Talablar o'z so'zimiz bilan qisqartirilgan. Band raqamini dasturga ko'chirishdan oldin havolani ochib, o'sha bandni o'qing.
 
@@ -42,17 +42,18 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 21 | VM 2026-yil 22-sentabrdagi 505-son qarori «Mehnat faoliyati bilan bog'liq baxtsiz hodisalar to'g'risida xabar berish, ularni tekshirish va hisobga olish hamda ularning oqibatida yetkazilgan ziyonning o'rnini qoplash to'g'risida» | [8503049](https://lex.uz/uz/docs/-8503049) | 22.12.2026 | amalda | A, B, C, D |
 | 22 | VM 2026-yil 29-sentabrdagi 526-son qarori «Kasbiy ta'lim tizimini tartibga soluvchi normativ-huquqiy hujjatlarni tasdiqlash to'g'risida» | [8516575](https://lex.uz/uz/docs/-8516575) | 22.12.2026 | amalda | A, C, D |
 | 23 | VM 2024-yil 27-martdagi 157-son qarori «Davlat ta'lim standartlari va davlat ta'lim talablarini ishlab chiqish hamda joriy etish tartibini takomillashtirish chora-tadbirlari to'g'risida» | [6854214](https://lex.uz/uz/docs/-6854214) | 22.12.2026 | amalda, o'zgartirilgan (11.12.2025) | A, C, D |
+| 24 | Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan) | [8519178](https://lex.uz/ru/docs/8519178) | 22.12.2026 | amalda | A, B, C, D |
 
 ## Bir qarashda
 
 | Yo'nalish | Asosiy chegaralar | Yakuniy hujjat |
 |---|---|---|
-| A, vaucher | vazirlikning namunaviy dasturi; imtihonda kamida 71 ball; soatlarning yarmidan ko'pini uzrsiz qoldirgan chetlashtiriladi | sertifikat: 527-son nizom, 1-ilova |
+| A, vaucher | vazirlikning namunaviy dasturi; imtihonda kamida 71 ball; soatlarning yarmidan ko'pini uzrsiz qoldirgan chetlashtiriladi | vaucher guruhida sertifikat: 527-son nizom, 1-ilova; pullik guruhda guvohnoma: 88-son, 6-ilova |
 | B | besh qismli to'plam; 100 ball, o'tish kamida 56 | malaka sertifikati yoki pasporti: 369-son nizom, 1-, 2-ilovalar |
-| C | 14–30 yosh; bitta kurs turi; 12 oygacha; jami 50 BHM gacha | qarorda shakli yo'q; umumiy qoida — guvohnoma: 88-son, 6-ilova |
-| D | til va IT uchun 15–18 yosh; 9 oygacha | sertifikat yoki ma'lumotnoma: 365-son nizom, 21-band |
+| C | 14–30 yosh; bitta kurs turi; 12 oygacha; jami 50 BHM gacha | guvohnoma: 88-son, 6-ilova, 9-band «l»; 341-son qarorda alohida shakl yo'q |
+| D | til va IT uchun 15–18 yosh; 9 oygacha | sertifikat: 365-son nizom, 21-band va 4-ilova, 6-qator |
 
-BHM — 440 000 so'm, mehnatga haq to'lashning eng kam miqdori — oyiga 1 360 000 so'm (PF-115, 3-band; 2026-yil holatiga). 2027-yil uchun yangi miqdor e'lon qilinganini topmadik.
+BHM — 440 000 so'm, mehnatga haq to'lashning eng kam miqdori — oyiga 1 360 000 so'm (PF-115, 3-band «b»; 2026-yil 1-sentabrdan). Undan oldingi oylar uchun eski miqdor olinadi. 2027-yil uchun yangi miqdor e'lon qilinganini topmadik.
 
 ## 1. Malakani baholash markazi: 369-son qaror
 
@@ -74,7 +75,8 @@ Qaror markaz qanday ishlashini (3-ilova, namunaviy nizom) va qanday akkreditatsi
 - Apellyatsiya 3 ish kuni ichida beriladi, boshqa tarkibdagi komissiya uni 10 ish kunida ko'radi; keyingi yo'l — sud (35–38-bandlar).
 - Markaz manfaatlar to'qnashuvining oldini oladi (11-band), nogironligi bo'lgan talabgorga sharoit yaratadi (13-band).
 - Akkreditatsiya arizasiga tayyor baholash vositalari, kengash tavsiyasi va har kasbga uch ekspert nomzodi ilova qilinadi (reglament, 17-band). Keyin bino, jihoz, veb-sayt, kompyuterlar, jonli ko'rsatish imkoni va xavfsizlik tekshiriladi (reglament, 23-band). Guvohnoma besh yilga beriladi (reglament, 27-band).
-- Yig'imlar: hujjat ko'rish — 1 BHM, har kasb — 5 BHM, blanka — 2 BHM (reglament, 19-, 22-, 26-bandlar). Uch kasbga 1 + 3 × 5 + 2 = 18 BHM, ya'ni 7 920 000 so'm (2026-yil holatiga).
+- Yig'imlar: hujjat ko'rish — 1 BHM, har kasb — 5 BHM, blanka — 2 BHM (reglament, 19-, 22-, 26-bandlar). Uch kasbga 1 + 3 × 5 + 2 = 18 BHM, ya'ni 7 920 000 so'm (2026-yil holatiga); YIDXP orqali mustaqil topshirilsa, 90 foizi — 7 128 000 so'm (O'RQ-600, 22¹-modda).
+- Arizani rad etishga ikki asos bor: hujjat to'liq emas yoki ma'lumot noto'g'ri (24-band). Yutuq hujjatlari imtihonda inobatga olinadi (29-band). Har to'lovning 5 foizi Institutga o'tkaziladi (7-band). Markaz faqat guvohnoma ilovasidagi kasblarni baholaydi (reglament, 30-band). Ariza va hujjatlar o'n yil saqlanadi (O'RQ-642, 83-modda).
 
 ### Rasmiy tarkib va bizning fayllar
 
@@ -94,7 +96,7 @@ Bo'lim raqamlari `umumiy/shablonlar/baholash-markazi/` shablonlaridan. `07-talab
 - B: talabgorni uni o'qitgan o'qituvchi baholamasin. Bu — 11-band bo'yicha bizning taklif.
 - A va C1: o'qitish natijalarini kasbiy standartga bog'lang. Qaror buni nodavlat kasb kurslaridan ham talab qiladi (3-band).
 
-> **Diqqat.** «Aholi bandligi to'g'risida»gi Qonunning 82- va 84-moddalarida eski tartib qolgan: akkreditatsiya bandlik vazirligida, besh ballik tizim, uch ball yetarli. Biz 369-son qaror bo'yicha ishlaymiz. Qonun qarordan yuqori turadi, shuning uchun farqni yurist ko'rishi kerak.
+> **Diqqat.** «Aholi bandligi to'g'risida»gi Qonunning 82- va 84-moddalarida eski tartib qolgan: akkreditatsiya bandlik vazirligida, besh ballik tizim, uch ball yetarli. Biz 369-son qaror bo'yicha ishlaymiz. Qonun qarordan yuqori turadi, shuning uchun farqni yurist ko'rishi kerak; 81-moddada markaz yuridik shaxsning bo'linmasi bo'lishi ham mumkin.
 
 ## 2. Milliy malaka tizimi: PQ-345-son qaror
 
@@ -104,15 +106,16 @@ Qaror sakkiz darajali milliy malakalar ramkasini (1-ilova) va har soha uchun mas
 
 ### Biz uchun muhim talablar
 
-- 3-daraja (B3) — umumiy amaliy va kasbiy bilim, o'z ishi natijasi uchun javobgarlik. Maktabni bitirgan odam bunga kurs yoki amaliy tajriba bilan chiqa oladi (1-ilova, jadval).
-- 5-daraja (B1) — ixtisoslashgan nazariy va amaliy bilim, biriktirilgan xodimlar ishini boshqarish va tekshirish. Yo'llari professional ta'limdan boshlanadi; «maktab va kurs» yo'li ko'rsatilmagan (1-ilova, jadval).
+- 3-daraja (B3) — umumiy amaliy va kasbiy bilim; o'z ishi va boshqalarning harakatlari uchun javobgarlik; muammo chiqqanda, kerak bo'lsa, mustaqil qaror qabul qilish. Maktabni bitirgan odam bunga kurs yoki amaliy tajriba bilan chiqa oladi (1-ilova, jadval).
+- 5-daraja (B1, B2) — ixtisoslashgan nazariy va amaliy bilim, biriktirilgan xodimlar ishini boshqarish va tekshirish. Yo'llari professional ta'limdan boshlanadi; «maktab va kurs» yo'li ko'rsatilmagan (1-ilova, jadval).
 - Kengashlar (4-ilova; kasbga bog'lash — bizning xulosa): B1 — №14 (iqtisodiyot, moliya), B2 — №15 (ommaviy axborot vositalari, video), B3 — №17 (ijtimoiy himoya) yoki №2 (sog'liqni saqlash).
 - Kengash baholash vositalarini ekspertiza qiladi va o'quv dasturlarining standartga mosligini baholaydi (5-ilova, «g» va «e»).
-- Kasb nomi Mashg'ulotlarning milliy klassifikatoridan olinadi (10-band).
+- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi.
 
 ### Dasturlarga ta'siri
 
-- B1 talabgor qo'llanmasida ma'lumot talabini ochiq yozing: kursning o'zi 5-darajaga yetarli emas. Savollarda boshqa xodim ishini tekshirish vaziyatlari ham bo'lsin.
+- B1 va B2 (5-daraja) talabgor qo'llanmasida yozing: ramkadagi asosiy yo'llar — o'rta maxsus yoki boshqa professional ta'lim (kasb-hunar kolleji ham shunga kiradi) va undan keyin kurs yoki tajriba; 120 soatlik kursning o'zi 5-darajaga yetarli emas. Ariza faqat hujjat to'liq bo'lmasa yoki ma'lumot noto'g'ri bo'lsa rad etiladi (369-son nizom, 24-band). Savollarda boshqa xodim ishini tekshirish vaziyatlari ham bo'lsin.
+- B3 topshiriqlarida mustaqil qaror talab qiladigan vaziyatlar ham bo'lsin.
 - Uch kasb uch xil kengashga boradi, shuning uchun har to'plam mustaqil hujjat bo'lsin.
 
 ## 3. Nogironligi bo'lgan yoshlarga subsidiya: 341-son qaror
@@ -126,7 +129,7 @@ Bu tayyor bepul kurs emas. Yosh o'zi nodavlat o'quv markazini tanlaydi, Yoshlar 
 Bandlar — 1-ilovadagi reglamentdan.
 
 - Yosh: 14 dan 30 gacha, 31 ga to'lmagan (2-band).
-- Subsidiya bir turdagi kursga va 12 oygacha beriladi (3-band). Har odam uni bir marta oladi (qaror, 3-band).
+- Subsidiya bir turdagi kursga va 12 oygacha beriladi (3-band). Bir odamga subsidiyaning faqat bir turi bir marta beriladi: yo o'qish, yo asbob-uskuna uchun (qaror, 3-band). Ariza har yili 10-yanvardan qabul qilinadi, 500 o'rin to'lgach to'xtaydi; «Yoshlar daftari» hisobidan kursga subsidiya olgan odamga berilmaydi (qaror, 3-band; reglament, 5-band).
 - Eng ko'pi 50 BHM, ya'ni 22 000 000 so'm. Oyiga IT va kasb-hunarga 5 BHM (2 200 000 so'm), xorijiy tilga 3 BHM (1 320 000 so'm) gacha (3-band; 2026-yil holatiga). Yo'l va yashash puli ham shu 50 BHM ichida (7-band).
 - Shartnomada kurs muddati, oylik va umumiy to'lov ko'rsatiladi (2-band). Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band).
 - Tasdiq xabari kelgach, 90 kun ichida shartnoma topshiriladi va o'qish boshlanadi (18-band).
@@ -134,10 +137,10 @@ Bandlar — 1-ilovadagi reglamentdan.
 
 ### Dasturlarga ta'siri
 
-- `TZ.md` dagi «har yosh ikkala kursni o'qiydi» sharti bitta subsidiyaga sig'maydi. C1 va C2–C5 ni mustaqil dastur sifatida, alohida shartnoma va sertifikat bilan tuzing.
+- `TZ.md` dagi «har yosh ikkala kursni o'qiydi» sharti bitta subsidiyaga sig'maydi. C1 va C2–C5 ni mustaqil dastur sifatida, alohida shartnoma va alohida guvohnoma bilan tuzing.
 - `TZ.md` dagi 18–30 yosh — egasi tanlovi, qaror 14 yoshdan ruxsat beradi.
 - 10 oylik IT kursi 10 × 5 = 50 BHM chegarani to'ldirishi mumkin: yo'l puliga joy qolmaydi.
-- Ingliz tiliga ikkinchi manba — «2+6» dasturi: 14–30 yosh, kamida B1 sertifikati, birinchi ikki oy o'z hisobidan (632-son nizom, 2-, 16-bandlar). 341-son subsidiyasi bilan birga olishga taqiq ko'rinmadi (5-band). C2 va C3 ga mos emas, «mutlaqo bepul» shartiga ham zid.
+- Ikkinchi kurs uchun uch yo'lni tekshiring. Birinchisi — vaucher: u xorijiy tilga ham beriladi, ishsiz yoki ish qidirayotgan deb ro'yxatga olingan odamga bepul (527-son nizom, 1-, 14-bandlar), unda vazirlik dasturi va bir martalik qoida amal qiladi. Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»). Uchinchisi — «2+6» dasturi: 14–30 yosh, kamida B1 sertifikati, birinchi ikki oy o'z hisobidan (632-son nizom, 2-, 16-bandlar). 341-son subsidiyasi bilan birga olishga taqiq ko'rinmadi (5-band). C2 va C3 ga mos emas, «mutlaqo bepul» shartiga ham zid.
 - Haftalik soat, guruh soni va yakuniy hujjat shakli qarorda yo'q: 240 soat — bizning taxmin.
 
 ## 4. Maktab o'quvchilari to'garaklari: 365-son qaror
@@ -162,7 +165,7 @@ Bandlar — 1-ilovadagi nizomdan.
 - 9 oylik reja chegaraga sig'adi. Soat va guruh soni qarorda yo'q, 144 soat — bizning taxmin.
 - To'lov har oy hisoblanadi: rejani oyma-oy tuzing, har oy oxirida ko'rinadigan natija bo'lsin.
 
-## 5. Kasbga o'qitish vaucheri: 527-son qaror
+## 5. Kasb va xorijiy tilga o'qitish vaucheri: 527-son qaror
 
 ### Nima haqida
 
@@ -174,7 +177,8 @@ Nizom (qaror ilovasi) ishsiz yoki rasmiy daromadsiz ish qidirayotgan odamga davl
 - Dasturdan chetga chiqqan markaz reyestrdan chiqariladi (9-band) va pulni to'liq qaytaradi (33-band).
 - Yakuniy imtihon ecosys.mehnat.uz ga joylangan testlar bilan o'tadi. Testlarni ta'lim tashkiloti tuzadi, o'tish chegarasi — 71 ball (25-band).
 - Me'yoriy soatning 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi avtomatik chetlashtiriladi. Markaz avansni qaytaradi, odamga bir yil vaucher berilmaydi (29-band). Og'ir kasallik yoki baxtsiz hodisa bo'lsa, o'qish bir yil ichida davom ettiriladi (30-band).
-- Pulning yarmi boshida, yarmi imtihondan keyin keladi (23-band). Tinglovchi yiqilsa, ikkinchi yarmi to'lanmaydi (32-band).
+- Pulning yarmi boshida, yarmi imtihondan keyin keladi (23-band). Tinglovchi imtihondan o'ta olmasa, ikkinchi yarmi to'lanmaydi (32-band), birinchi yarmi markazda qoladi (28-band). Vaucher nizomida qayta imtihon tartibi yo'q.
+- Muddatlar: shartnoma va guruh ro'yxati — kursdan bir kun oldin (24-band), chetlashtirish xabari — 3 kun ichida (31-band), dars shakli haqida xabar — vaucher faollashtirilayotganda (16-band).
 - Nazariy darsda video ishlatilsa yoki kurs onlayn o'tsa, o'sha soatlar uchun haq 50 foizga kamayadi. Bu haqda tuman bo'limiga xabar berish shart (20-, 21-bandlar).
 - Sertifikat 1-ilovadagi namunada: logotip, tashkilot, raqam, F.I.O., yo'nalish, rahbar imzosi, muhr, sana, hudud.
 - Reyestrga ariza bilan bino, tasdiqnoma, yo'nalishlar, o'qituvchilar, xona va jihoz fotosurati, sig'im haqida ma'lumot beriladi (6-band, 2-ilova). Eng yuqori narx — vazirlikdan (7-band).
@@ -187,7 +191,7 @@ Nizom (qaror ilovasi) ishsiz yoki rasmiy daromadsiz ish qidirayotgan odamga davl
 - O'quv rejasida nazariy va amaliy soat alohida ustunda tursin.
 - Video darsni sinf soatiga kiritmang, uyda ko'riladigan qo'shimcha material deb belgilang.
 - Yakuniy testda o'tish chegarasi 71 ball, oraliq va amaliy ballar uni almashtirmaydi. Eng yuqori ball nizomda aytilmagan, biz 100 deb olamiz.
-- 60 mashg'ulotdan 30 tadan ko'pini qoldirgan odam chiqariladi: 15- va 25-mashg'ulotlarda davomatni tekshirib, ogohlantiring.
+- 60 mashg'ulotdan 30 tadan ko'pini uzrsiz qoldirgan odam chiqariladi: 15- va 25-mashg'ulotlarda davomatni tekshirib, ogohlantiring.
 
 ## 6. Ishsizlarni kasbga o'qitish: O'RQ-642, 183-son qaror, PF-126
 
@@ -198,18 +202,19 @@ Bu uch hujjat vaucherdan kengroq: kimni o'qitish mumkin, kurs qancha davom etadi
 ### Biz uchun muhim talablar
 
 - Ish qidirayotgan deb 16 yoshdan oshgan odam olinadi (Qonun, 28-modda). Ishsiz — 16 yoshdan pensiya yoshigacha (44-modda). «17+» — egasi amaliyoti.
-- Kunduzgi o'qiyotganlar, pensionerlar, 2 yoshgacha bolasiga qarayotgan ayollar, YaTT va o'zini o'zi band qilganlar ishsiz deb tan olinmaydi (45-modda).
+- Kunduzgi o'qiyotganlar, pensionerlar, 2 yoshgacha bolasiga qarayotgan ayollar, YaTT va o'zini o'zi band qilganlar ishsiz deb tan olinmaydi (45-modda). Pensioner va o'zini o'zi band qilgan odam ishsiz hisoblanmaydi, lekin kasbga o'qitilishi mumkin (183-son nizom, 5-, 46-bandlar).
 - Kurs turlari: qisqa — 4 haftagacha, o'rta — 5–25 hafta, uzoq — 30–40 hafta (67-modda; nizom, 22-band).
 - Ishsiz bilan o'rta muddatli kursga to'rt tomonlama shartnoma tuziladi. Odam o'zini o'zi band qilish majburiyatini olsa, ish beruvchi shart emas (69-modda; nizom, 23-band). Vaucherda markaz tuman bo'limiga elektron shartnoma yuboradi (527-son nizom, 24-band).
-- Guruh odatda 5–20 kishi (nizom, 16-band). Markaz davomatni yuritadi, xavfsizlik bilan tanishtiradi, imtihon bayonnomasini tuzadi (31-band). Yiqilganga qo'shimcha mashg'ulot va qayta imtihon beriladi (41-band).
+- Guruh odatda 5–20 kishi (nizom, 16-band). Markaz davomatni yuritadi, xavfsizlik bilan tanishtiradi, imtihon bayonnomasini tuzadi (31-band). Imtihondan o'ta olmaganga qo'shimcha mashg'ulot va qayta imtihon beriladi (41-band). Sababsiz qoldirilgan soat 50 foizdan oshsa, stipendiya ham to'xtatiladi (40-band, PQ-418 tahririda, 2026-yil 12-dekabrdan).
 - Imtihon komissiyasiga ish beruvchi ham kiradi; qisqa va o'rta kursdan keyin sertifikat beriladi (80-modda).
-- O'qitish uch bosqichga o'tkazilmoqda: video darslik, kasbga o'qitish, malaka oshirish. Amaliyotga nazariy testdan o'tgan odam qo'yiladi (PF-126, 6-band). «Kasb vaucheri» boshqa narsa: u qaytariladigan ssuda (8-band).
+- O'qitish uch bosqichga o'tkazilmoqda: video darslik, kasbga o'qitish, malaka oshirish. Amaliyotga nazariy testdan o'tgan odam qo'yiladi (PF-126, 6-band). Bunga o'tish muddati 2026-yil 1-mart edi; amalda boshlangani [TEKSHIRILSIN].
+- «Kasb vaucheri» boshqa narsa: u foizsiz ssuda, ishga joylashgan odam uni ikki yilda qaytaradi. Nogironligi bo'lganlar va Ijtimoiy reyestrdagi oila a'zolari qaytarmaydi (PF-126, 8-band «b»). Kasb kursida o'qiyotgan nogironligi bo'lgan odamga, uch oydan uzun kursda Ijtimoiy reyestr a'zosiga ham oyiga 1 360 000 so'm stipendiya belgilangan (8-band «v»; 2026-yil holatiga). Vaucher guruhiga tatbiqi [TEKSHIRILSIN].
 
 ### Dasturlarga ta'siri
 
 - 60 mashg'ulot haftasiga 3 tadan 20 hafta, 2 tadan esa 30 hafta: ikkinchisi o'rta muddatdan chiqib ketadi. A1 intensiv — 40 mashg'ulot, haftasiga 5 tadan 8 hafta.
 - Har modulda nazariy testni amaliy qismdan ajrating: uch bosqichli tartibga o'tish oson bo'ladi.
-- `baholash/` ga bayonnoma va qayta topshirish tartibini qo'shing.
+- `baholash/` ga bayonnoma va qayta topshirish tartibini qo'shing. Qayta topshirishni markazning ichki qoidasi deb yozing (namuna — 183-son nizom, 41-band): vaucher nizomida bunday tartib yo'q.
 
 ## 7. O'quv markazlarini qo'llab-quvvatlash: PQ-418-son qaror
 
@@ -222,7 +227,7 @@ Eng yangi hujjat, 2026-yil 12-dekabrda kuchga kirgan. U nodavlat o'quv markazlar
 - ecosys.mehnat.uz reyestridagi ma'lumot yangi reyestrga ko'chadi. Markaz sertifikatlari yagona mehnat tizimiga ulanadi (4-band).
 - Dasturlarning yarmi ish beruvchi ishtirokida yozilishi — davlat maqsadi (1-band).
 - 2027-yil 1-maydan markazlar reytingi tavsiya etilgan (10-band). Mezonlari: ishga joylashish, mustaqil baholash imkoni, xorijiy dasturlarga moslik, sertifikatning chet elda tan olinishi (2-ilova, 7-qator).
-- Reyestrdagi markazga baholash vositalari xaridining 30 foizi (yo'nalishga 200 BHM gacha), o'qituvchi sertifikat imtihonining 50 foizi (20 BHM gacha) qoplab beriladi (13-band).
+- Reyestrdagi markazga baholash vositalari xaridining 30 foizi (yo'nalishga 200 BHM gacha), o'qituvchi sertifikat imtihonining 50 foizi (20 BHM gacha), IT kurslari uchun litsenziyali dastur xarajatining 30 foizi (yiliga 200 BHM gacha) qoplab beriladi (13-band). Reyestrga kirishda o'quv dasturi ham baholanadi (4-band), shuning uchun pasport va o'quv dasturi to'liq bo'lsin.
 
 ### Dasturlarga ta'siri
 
@@ -233,13 +238,14 @@ Eng yangi hujjat, 2026-yil 12-dekabrda kuchga kirgan. U nodavlat o'quv markazlar
 
 ### Nima haqida
 
-Qonunda qisqa muddatli kasbga tayyorlash alohida tur emas. Bizning xulosa: kurslarimiz qo'shimcha ta'lim (14-modda) yoki qayta tayyorlash va malaka oshirish (13-modda) turiga kiradi. Ularga litsenziya emas, xabarnoma kerak (31-, 57¹-moddalar); shartlari 88-son qaror ilovalarida.
+Qonunda qisqa muddatli kasbga tayyorlash alohida tur emas. Bizning xulosa: 0 dan o'qitadigan kurslarimiz qo'shimcha ta'lim turiga kiradi (14-modda). Qayta tayyorlash va malaka oshirish (13-modda) — kasbi bor odam uchun. Faqat shu turdagi xabarnomasi bor markaz 0 dan kurs o'tsa, bu qo'pol buzilish (88-son, 7-ilova, 9-band «a1»), shuning uchun tasdiqnoma turini egasidan aniqlash shart. Kurslarga litsenziya emas, xabarnoma kerak (31-, 57¹-moddalar); shartlari 88-son qaror ilovalarida.
 
 ### Biz uchun muhim talablar
 
-- Bolalar kursi bo'yicha xabarnoma Maktabgacha va maktab ta'limi vazirligiga, kattalarniki Oliy ta'lim, fan va innovatsiyalar vazirligiga boradi (57¹-modda). U ish boshlashdan oldin yuboriladi (88-son nizom, 4-band). Yig'im — BHM ning 50 foizi, 220 000 so'm (6-ilova, 8-band; 2026-yil holatiga).
+- Bolalar va kattalar kursi bo'yicha xabarnoma bitta organga — Ta'lim va ilm-fan vazirligiga boradi (PF-213, 1- va 2-bandlar; 2026-yil 5-oktabrdan). Qonunning 57¹-moddasida va 88-son qaror ilovalarida hali eski nomlar turibdi. Xabarnoma ish boshlashdan oldin yuboriladi (88-son nizom, 4-band). Yig'im — BHM ning 50 foizi, 220 000 so'm, YIDXP orqali 198 000 so'm (6-ilova, 8-band; O'RQ-600, 22¹-modda; 2026-yil holatiga).
 - Xabarnomaga kurslar ro'yxati, o'quv rejasi va dastur nusxasi, o'qituvchilar, yong'in va sanitariya xulosalari kiritiladi (6-ilova, 6-band).
-- Qo'shimcha ta'lim shartlari (6-ilova, 9-band): har tinglovchi bilan shartnoma; to'garakda 40 kishigacha; xona kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, kamida bir oy saqlanadi.
+- Qo'shimcha ta'lim shartlari (6-ilova, 9-band): har tinglovchi bilan shartnoma; to'garakda 40 kishigacha; xona kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, kamida bir oy saqlanadi. Ustaxona — kamida 30 m², studiya — 20 m², laboratoriya — 25 m² («z»).
+- Dasturning o'ziga doir ikki shart: reja va dastur qo'shimcha ta'limga qo'yilgan davlat talabiga mos bo'ladi («a»; kattalar uchun bunday talab topilmadi); tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»).
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50 foiz, o'rta maxsus yoki kasbiy — 40 foiz, o'rta — 10 foiz. Chet tili o'qituvchisida kamida B2 sertifikati bo'ladi va u har uch yilda malaka oshiradi (6-ilova, 9-band).
 - Bino nogironligi bo'lgan odamlarga ham mos bo'ladi, bu C uchun muhim (6-ilova, 9-band «k»).
 - Qayta tayyorlash va malaka oshirishda guruh 30 kishigacha, amaliyot shart (7-ilova, 9-band; Qonun, 35-modda).
@@ -252,7 +258,8 @@ Qonunda qisqa muddatli kasbga tayyorlash alohida tur emas. Bizning xulosa: kursl
 
 - `01-oquv-dasturi.md` da 35-moddadagi hamma qism bo'lsin: shunda uni xabarnomaga ilova qilsa bo'ladi.
 - Sertifikatimizni «davlat namunasidagi» deb atamang.
-- C dasturlarida moslashtirish alohida bo'lim bo'lsin: 34-moddadagi maxsus dastur talabini shu bilan bajaramiz.
+- C dasturlarida moslashtirish alohida bo'lim bo'lsin. Bu 34-moddadagi maxsus dastur talabining bizdagi talqini; alohida maxsus dastur kerakmi — [TEKSHIRILSIN: vazirlikdan aniqlash].
+- A6 va A8 da erkak va ayol guruhini alohida rejalashtirmang.
 
 ## 9. Mehnatni muhofaza qilish: O'RQ-410 va 819-son qaror
 
@@ -273,7 +280,7 @@ Alohida aytilmagan bandlar — 819-son, 2-ilovadan.
 
 ### Dasturlarga ta'siri
 
-- Birinchi mashg'ulotda yo'l-yo'riq va imzo varag'i bo'lsin; 12 kishidan katta guruhni ikkiga bo'ling.
+- Birinchi mashg'ulotda yo'l-yo'riq va imzo varag'i bo'lsin. Amaliyot stendda yoki korxonada o'tsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi. Oddiy sinf darsida bu — bizning taklif, rasmiy talab emas.
 - A5, A6, A8, A9: yangi asbob yoki vosita chiqqan darsda ish joyidagi yo'l-yo'riq alohida qadam bo'lsin.
 - A5: «kurs elektr xavfsizligi guruhini beradi» deb yozmang.
 
@@ -288,17 +295,17 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 | Savol | O'zini o'zi band qilgan | YaTT |
 |---|---|---|
 | Qayerda | soliq ilovasi yoki shaxsiy kabineti, YIDXP, soliq organi, Davlat xizmatlari markazi (806-son, 8-band) | Davlat xizmatlari markazi yoki onlayn tizim (66-son, 2-, 6-bandlar) |
-| Narxi | bepul, muddatsiz (806-son, 14-, 15-bandlar) | 1 BHM; kamida olti oy o'zini o'zi band qilgan odamga bepul (O'RQ-600, ilova 7-band, 15-modda) |
+| Narxi | bepul, muddatsiz (806-son, 14-, 15-bandlar) | 1 BHM (440 000 so'm), YIDXP orqali 396 000 so'm; kamida olti oy o'zini o'zi band qilgan odamga bepul (O'RQ-600, ilova 7-band, 15-modda) |
 | Xodim yollash | mumkin emas (806-son, 5-band) | mumkin (408-modda) |
 | Aylanmadan olinadigan soliq | yillik daromad 1 mlrd so'mgacha — 1 % (Soliq kodeksi, 461-, 467-moddalar) | xuddi shunday |
 | Ijtimoiy soliq | ixtiyoriy, staj uchun yiliga kamida 1 BHM (408-modda) | majburiy, oyiga kamida 1 BHM (408-modda) |
 
 - Raqamlar 2026-yil holatiga. Bu daromaddan daromad solig'i olinmaydi (365-modda). 1 mlrd so'mdan oshgan odam qo'shilgan qiymat va foyda solig'iga o'tadi (462-modda).
 - O'zini o'zi band qilgan odamga yuridik shaxs pul to'lasa, 1 foizni o'sha tashkilot ushlab qoladi (465-modda). I va II guruh nogironligi bo'lgan odamga ijtimoiy soliqning eng kam miqdori ikki barobar kichik (408-modda).
-- Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi, davlat xizmatchisidan tashqari (PQ-4742, 3-band).
+- Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi, lekin boshqa faoliyat turi bo'yicha: aynan shu ishda ish beruvchisi bo'lsa, mumkin emas. Davlat fuqarolik xizmatchilariga ham ruxsat yo'q (PQ-4742, 3-band). 806-son nizomning 5-bandida eski, qattiqroq taqiq qolgan, shuning uchun soliq organidan aniqlashni tavsiya qiling.
 - YaTT bo'lish 16 yoshdan, voyaga yetmaganga ota-ona roziligi bilan (66-son, 6¹-band).
-- PQ-4742 ilovasidagi faoliyat raqamlari: A2 — 49, 62; A3 — 15; A4 — 61, 65; A5 — 9 (elektr xavfsizligi ruxsati bilan); A7 — 34; A8 — 33; A9 — 3; C1 — 62, 63; ingliz tili — 1, 64. Buxgalteriya va massaj alohida yozilmagan.
-- Kodeksning 2027-yil 1-yanvardagi tahririda shu moddalar o'zgarmagan (solishtirildi). Yangi imtiyoz faqat elektromobilda yo'lovchi tashuvchilarga (483-modda).
+- PQ-4742 ilovasidagi faoliyat raqamlari: A2 — 49, 62; A3 — 61 (matn yaratish va ishlov berish; 15-raqam mos emas: kurs kompyuter ta'mirlashni o'rgatmaydi); A4 — 61, 65; A5 — 9 (faqat uy ichida, jismoniy shaxslarga, elektr xavfsizligi ruxsati bilan); A7 — 34; A8 — 33; A9 — 3; C1 — 62, 63; ingliz tili — 1, 64. Buxgalteriya va massaj alohida yozilmagan. Raqamlarni dasturga bog'lash — bizning xulosa, rasmiy moslik jadvali yo'q.
+- Kodeksning 2027-yil 1-yanvardagi tahririda shu moddalar o'zgarmagan (solishtirildi). O'zini o'zi band qilganlar uchun yangi imtiyoz bitta: elektromobilda yo'lovchi tashuvchi ijtimoiy soliqning 90 foizini to'laydi. A1 uchun alohida: QQS va foyda solig'iga birinchi marta o'tgan korxona olti oy davomida chegiradigan buxgalteriya xarajati 2027-yildan oyiga 7 baravar eng kam ish haqigacha oshadi (483-modda).
 
 ### Dasturlarga ta'siri
 
