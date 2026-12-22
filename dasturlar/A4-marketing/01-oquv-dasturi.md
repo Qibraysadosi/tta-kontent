@@ -3,7 +3,7 @@ dastur: A4-marketing
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -42,7 +42,7 @@ Vazifalar:
 
 1. O'zbekiston Respublikasining 2020-yil 23-sentabrdagi O'RQ-637-son «Ta'lim to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-5013007
 2. Vazirlar Mahkamasining 2025-yil 17-iyundagi 369-son qarori, 3-band: nodavlat kasb-hunarga o'qitish tashkilotlari ta'lim dasturini kasbiy standartga muvofiq ishlab chiqadi — https://lex.uz/uz/docs/-7577924
-3. «Marketing va brend boshqaruvi» kasbiy standarti, reyestr raqami UZ-KS-2026-T1.0-0100; investitsiyalar, bank va savdo sohalari tarmoq kengashining 2026-yil 13-fevraldagi 2-son bayoni bilan tasdiqlangan; 24311005 — «Marketolog», 4-malaka darajasi (https://mmtri.uz/uz/pdf-opke/254/). Qo'shimcha asos — «Marketing bo'yicha mutaxassislar» kasbiy standarti, UZ-KS-2026-T1.0-0191; tarmoq kengashining 2026-yil 25-sentabrdagi 2-son bayoni bilan tasdiqlangan; 24311 — «Marketing bo'yicha mutaxassis», 4-malaka darajasi — https://mmtri.uz/en/pub-detail/370/
+3. «Marketing va brend boshqaruvi» kasbiy standarti, reyestr raqami UZ-KS-2026-T1.0-0100; investitsiyalar, bank va savdo sohalari tarmoq kengashining 2026-yil 13-fevraldagi 2-son bayoni bilan tasdiqlangan; 24311005 — «Marketolog», 4-malaka darajasi (https://mmtri.uz/uz/pdf-opke/254/). Qo'shimcha asos — «Marketing bo'yicha mutaxassislar» kasbiy standarti, UZ-KS-2026-T1.0-0191; mehnat va kasbiy faoliyatning yordamchi tarmoqlararo turlari sohasidagi tarmoq kengashining 2026-yil 25-sentabrdagi 2-son bayoni bilan tasdiqlangan; 24311 — «Marketing bo'yicha mutaxassis», 4-malaka darajasi — https://mmtri.uz/en/pub-detail/370/
 4. Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori: vaucher asosida kasbga o'qitish, yakuniy imtihon va davomat shartlari — https://lex.uz/uz/docs/-7694451
 5. O'zbekiston Respublikasining 2022-yil 7-iyundagi O'RQ-776-son «Reklama to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-6052631
 6. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-4396419
@@ -169,7 +169,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **1.6. Halol reklama va qonun talablari** (2 soat, 6-mashg'ulot). «Reklama to'g'risida»gi Qonunning asosiy talablari: reklamani boshqa axborotdan ajratish, davlat tili, narxni so'mda ko'rsatish, va'daning dalili, muhim shartni yashirmaslik, odam nomi va tasviridan rozilik bilan foydalanish. Aksiyaning sharti va muddati oldindan e'lon qilinadi, litsenziya yoki sertifikat kerak bo'lgan tovar hujjatsiz reklama qilinmaydi. Sun'iy obunachi, soxta sharh va spamning zarari. Amaliy ish: oltita namunani «Reklama tekshiruv varag'i» bilan ko'rib chiqish va xatosini to'g'rilab yozish. Varaq kurs oxirigacha har post va e'longa qo'llanadi.
 
-**1.7. Loyiha biznesi pasporti: 1-oraliq nazorat** (2 soat, 7-mashg'ulot). Yakuniy loyiha tarkibi va baholash mezonlari bilan tanishish. Loyiha uchun mahalliy biznes yoki tayyor o'quv keysi tanlanadi. Amaliy ish: biznes pasportini to'ldirish — mahsulot, narx, mijoz, hozirgi sahifa, asosiy muammo. Biznes egasining roziligi olinadi, shaxsga doir ma'lumot yozilmaydi.
+**1.7. Loyiha biznesi pasporti: 1-oraliq nazorat** (2 soat, 7-mashg'ulot). Yakuniy loyiha tarkibi va baholash mezonlari bilan tanishish. Loyiha uchun mahalliy biznes yoki tayyor o'quv keysi tanlanadi. Amaliy ish: biznes pasportini to'ldirish — mahsulot, narx, mijoz, hozirgi sahifa, asosiy muammo. Biznes egasining roziligi uy vazifasida olinadi, shaxsga doir ma'lumot yozilmaydi.
 
 **1-oraliq nazorat** — 7-mashg'ulotda, 50 daqiqa: 10 savol va to'ldirilgan biznes pasporti.
 

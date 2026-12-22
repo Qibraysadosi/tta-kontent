@@ -3,7 +3,7 @@ dastur: A4-marketing
 tur: kalendar-reja
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -19,7 +19,7 @@ Aralash mashg'ulot — 1 soat nazariy va 1 soat amaliy, amaliy mashg'ulot — 2 
 | 4 | 1 | Narx va foyda: jadvalda hisob | aralash | 2 | Elektron jadvalda beshta mahsulotning foydasi va foyda ulushini formula bilan hisoblaydi | Tanish sotuvchi yoki hunarmanddan bitta mahsulot xarajatlarini so'rab, foydasini va foyda ulushini daftarda hisoblash | N1 |
 | 5 | 1 | Raqobatchi tahlili va SWOT | amaliy | 2 | Ikki raqobatchini ochiq ma'lumot bo'yicha jadvalda solishtiradi va biznesning SWOT jadvalini tuzadi | Bitta sohadagi ikkita ochiq sahifani telefonda kuzatib, narxi, haftalik post soni va postlar rasm yoki video ekanini jadvalga yozish | N1 |
 | 6 | 1 | Halol reklama va qonun talablari | aralash | 2 | Oltita reklama namunasidagi qonunga zid joyni «Reklama tekshiruv varag'i» bilan topadi va to'g'rilab yozadi | Telefonda uchragan 5 ta reklamani tekshiruv varag'i bo'yicha ko'rib chiqib, qaysi bandda savol tug'ilganini yozish | N12 |
-| 7 | 1 | Loyiha biznesi pasporti: 1-oraliq nazorat | amaliy | 2 | Yakuniy loyiha uchun biznes tanlab, uning bir betlik pasportini to'ldiradi va 1-oraliq nazoratni topshiradi | Biznes egasi bilan suhbatlashib, pasportdagi bo'sh joylarni to'ldirish va ma'lumotdan o'quv ishida foydalanishga rozilik olish | N1, N8, N12 |
+| 7 | 1 | Loyiha biznesi pasporti: 1-oraliq nazorat | amaliy | 2 | Yakuniy loyiha uchun biznes tanlab, uning bir betlik pasportini to'ldiradi va 1-oraliq nazoratni topshiradi | Biznes egasi bilan suhbatlashib, pasportda «taxmin» deb belgilangan joylarni aniqlashtirish va ma'lumotdan o'quv ishida foydalanishga rozilik olish | N1, N8, N12 |
 | 8 | 2 | Maqsadli auditoriya va segmentlar | aralash | 2 | Biznes mijozlarini uchta segmentga ajratadi va har biriga sotib olish sababini yozadi | Loyiha biznesining mijozlarini uch segmentga ajratib, qaysi biri ko'proq buyurtma berishini egasidan so'rab yozish | N2 |
 | 9 | 2 | Mijozni o'rganish: suhbat va so'rovnoma | amaliy | 2 | Javobga yo'naltirmaydigan olti savollik suhbat varag'ini tuzadi va uni juftlikda sinab ko'radi | Uch kishidan rozilik so'rab, varaq bo'yicha 5–7 daqiqadan suhbat o'tkazish; ism va telefon yozilmaydi | N2, N12 |
 | 10 | 2 | Mijoz portreti va ehtiyojlar jadvali | aralash | 2 | Suhbat javoblariga tayanib, bitta segmentning portretini va «ehtiyoj — xavotir — javobimiz» jadvalini tuzadi | Ikkinchi segment portretini to'ldirib, bitta tanishga o'qib berish va nimasi haqiqatga o'xshamasligini yozib olish | N2 |

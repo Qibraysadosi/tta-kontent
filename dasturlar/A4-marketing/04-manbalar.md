@@ -1,7 +1,7 @@
 ---
 dastur: A4-marketing
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

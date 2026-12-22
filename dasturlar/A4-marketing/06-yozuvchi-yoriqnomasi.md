@@ -1,15 +1,15 @@
 ---
 dastur: A4-marketing
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
 # Yozuvchi yo'riqnomasi: «Marketing: SMM va target reklama»
 
-60 ta dars bitta uy qandolatxonasi atrofida qurilgan. Har darsda o'quvchi avval shu misol bilan birga ishlaydi, 7-darsdan keyin esa xuddi shu ishni o'zi tanlagan loyiha biznesi uchun takrorlaydi. Pastdagi ism, raqam, varaq va fayl nomlari hamma darsda aynan shunday yoziladi. Bu yerda bor narsaning boshqa varianti o'ylab topilmaydi. Sarlavha yonidagi dars raqami bo'lim qayerda kerakligini bildiradi.
+60 ta dars bitta uy qandolatxonasi atrofida qurilgan. Har darsda o'quvchi avval shu misol bilan birga ishlaydi, 7-darsdan keyin esa xuddi shu ishni o'zi tanlagan loyiha biznesi uchun takrorlaydi: sinfda yoki uyda. Pastdagi ism, raqam, varaq va fayl nomlari hamma darsda aynan shunday yoziladi. Bu yerda bor narsaning boshqa varianti o'ylab topilmaydi. Sarlavha yonidagi dars raqami bo'lim qayerda kerakligini bildiradi.
 
-Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi jadvallar, «Yozish qoidalari», «Xavfsizlik chegaralari» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval, «Voqealar tartibi», «Sardorning xatolari» ning kirish gapi, «Yozish qoidalari», «Xavfsizlik chegaralari» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
 
 ## Doimiy o'quv misoli
 
@@ -78,7 +78,7 @@ Bitta buyurtmaning o'rtacha foydasi: fevralda 1 200 000 / 20 = 60 000 so'm, mart
 | Aprel oxiri va may | Sardor o'zini o'zi band qiladi, Nilufar bilan may oyiga shartnoma tuzadi, yangi mijoz izlaydi | 52–56 |
 | Yakun | o'quvchi o'z loyihasi bilan ishlaydi, «Norqand» faqat namuna | 57–60 |
 
-Prognoz raqami 41–46-darslardan, natija raqami 47-darsdan oldin aytilmaydi. Aprel natijasini 32-, 35- yoki 38-darsda ishlatmang.
+Prognoz raqami 41–46-darslardan, natija raqami 47-darsdan oldin aytilmaydi. Aprel natijasini 32-, 35-, 38- yoki 40-darsda ishlatmang.
 
 ### Raqobatchilar, 7P va SWOT (3-, 5-, 11-darslar)
 
@@ -192,7 +192,7 @@ Formula butun kursda bitta: ER = (yoqtirish + izoh + saqlash + ulashish) / qamro
 | 4. Suhbatlashdi: javob oldi, shartni eshitdi | 80 % | 40 (50 %) | 50 (50 %) | 96 (80 %) |
 | 5. Buyurtma berdi | 50 % | 20 (50 %) | 25 (50 %) | 30 (31,25 %) |
 
-Qavsda — oldingi bosqichga nisbatan konversiya. 35-darsda faqat mo'ljal va fevral ustunlari beriladi. Eng zaif joy — 4-bosqich: mo'ljal 80 foiz, fevralda 50 foiz, qolgan bosqichlar mo'ljalda. Yozganlarning yarmi javobni kech olgan yoki olmagan. Yechim 36-darsdagi skript va «30 daqiqada javob» qoidasi, natijasi aprelda ko'rinadi: 50 foiz o'rniga 80 foiz. Eng zaif joy eng kichik foiz emas: mo'ljaldan eng ko'p orqada qolgan va o'zimiz tuzata oladigan bosqich. Aprel ustuni mo'ljal bilan emas, kampaniya prognozi bilan solishtiriladi (50-dars).
+Qavsda — oldingi bosqichga nisbatan konversiya. 35-darsda faqat mo'ljal va fevral ustunlari beriladi. 40-darsda mart ustuni ham qo'shiladi, aprel ustuni esa faqat 50-darsda ochiladi. Eng zaif joy — 4-bosqich: mo'ljal 80 foiz, fevralda 50 foiz, qolgan bosqichlar mo'ljalda. Yozganlarning yarmi javobni kech olgan yoki olmagan. Yechim 36-darsdagi skript va «30 daqiqada javob» qoidasi, natijasi aprelda ko'rinadi: 50 foiz o'rniga 80 foiz. Eng zaif joy eng kichik foiz emas: mo'ljaldan eng ko'p orqada qolgan va o'zimiz tuzata oladigan bosqich. Aprel ustuni mo'ljal bilan emas, kampaniya prognozi bilan solishtiriladi (50-dars).
 
 ### Lidlar jadvali (38-dars)
 
@@ -201,12 +201,12 @@ O'ylab topilgan 10 ta lid, 19-mart kechqurungi holati. Malika, Jamshid va Rayhon
 | № | Sana | Manba | Ism | Telefon | Nima so'radi | Rozilik | Holat | Keyingi qadam |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 15-mart | Instagram | Malika | +998 00 100-00-01 | bolalar torti, 27-martga | ha | kelishildi | 24-martda oldindan to'lovni tekshirish |
-| 2 | 15-mart | Telegram | Jamshid | +998 00 100-00-02 | pishiriqlar qutisi, 17-martga | ha | sotildi | 18-martda fikrini so'rash |
+| 2 | 15-mart | Telegram | Jamshid | +998 00 100-00-02 | pishiriqlar qutisi, 17-martga | ha | sotildi | 20-martda fikrini so'rash |
 | 3 | 16-mart | Telegram | Rayhon | +998 00 100-00-03 | asal tort, 19-martga | ha | sotildi | 20-martda minnatdorchilik yozish |
 | 4 | 16-mart | Instagram | Aziza | +998 00 100-00-04 | kapkeyk to'plami narxi | ha | suhbatda | narx va bo'sh kunlarni yuborish |
 | 5 | 17-mart | Instagram | Bekzod | +998 00 100-00-05 | shokoladli tort, aprel boshiga | ha | o'ylayapti | 24-martda bir marta eslatish |
 | 6 | 17-mart | tanish tavsiyasi | Kamola | +998 00 100-00-06 | yetkazib berish bormi | yo'q | suhbatda | rozilik so'rash, bermasa raqamni o'chirish |
-| 7 | 18-mart | Telegram | Farrux | +998 00 100-00-07 | Navro'z qutisi, 20-martga | ha | kelishildi | 19-martda yetkazish soatini tasdiqlash |
+| 7 | 18-mart | Telegram | Farrux | +998 00 100-00-07 | Navro'z qutisi, 20-martga | ha | kelishildi | 20-mart ertalab yetkazish soatini tasdiqlash |
 | 8 | 18-mart | Instagram | Shahnoza | +998 00 100-00-08 | narx so'radi, keyin yozmadi | ha | javobsiz | bir marta eslatish, keyin yopish |
 | 9 | 19-mart | Instagram | Otabek | +998 00 100-00-09 | tort ertaga kerak | ha | rad etildi | 2 kun oldin buyurtma olinishini tushuntirish |
 | 10 | 19-mart | Instagram | Dilorom | +998 00 100-00-10 | tarkibida yong'oq bormi | ha | suhbatda | tarkibni yozish va «Oshxonamizda yong'oq ham ishlatiladi: allergiya bo'lsa, oldindan yozing» deb qo'shish |
@@ -254,7 +254,7 @@ Prognoz (46-dars), zanjir bilan. Qisqartmalar 47- va 48-darslarda o'rgatiladi, s
 
 Lid forma (45-dars), to'rtta savol: qaysi mahsulot kerak; qaysi kunga; ismingiz; telefon raqamingiz. Rozilik matni: «Ism va telefon raqamimdan “Norqand” shu buyurtma bo'yicha bog'lanish uchun foydalanishiga roziman. Ularni Nilufar va sahifani yurituvchi mutaxassis ko'radi. Ma'lumot Meta va Google xizmatlarida saqlanadi, ularning serverlari chet elda bo'lishi mumkin. Buyurtma tugagach yoki so'rovim bilan o'chiriladi». Yakuniy xabar: «Rahmat! Dushanba–shanba, 09:00–19:00 oralig'ida 30 daqiqada javob beramiz. Yakshanba yozganlarga dushanba ertalab yozamiz».
 
-38- va 45-darslar qoidasi: rozilik matnida ma'lumotni kim ko'rishi va qayerda saqlanishi rostini yoziladi (manba: 10, 15-, 23- va 31-moddalar). 18 yoshga to'lmagan odam uchun ota-onasi yozma rozilik beradi (manba: 10, 21-modda).
+38- va 45-darslar qoidasi: rozilik matnida ma'lumotni kim ko'rishi va qayerda saqlanishi ochiq yoziladi (manba: 10, 15-, 23- va 31-moddalar). 18 yoshga to'lmagan odam uchun ota-onasi yozma rozilik beradi (manba: 10, 21-modda).
 
 ### Aprel kampaniyasi: natija (47–50-darslar)
 
@@ -280,7 +280,7 @@ Lid forma (45-dars), to'rtta savol: qaysi mahsulot kerak; qaysi kunga; ismingiz;
 - **Eng katta CPA:** 64 000 so'm — bitta buyurtmaning o'rtacha foydasi. A1 tuzog'i: soliqsiz 60 000 so'm foydaga o'xshaydi, QQS bilan 67 200 so'm — zarar.
 - **Guruhlar:** A — 70 lid, 20 sotuv, CPL 8 571, CPA 30 000 so'm; B — 50 lid, 10 sotuv, CPL 12 000, CPA 60 000 so'm.
 - **ROAS:** 4 800 000 / 1 200 000 = 4; QQS bilan 4 800 000 / 1 344 000 ≈ 3,57.
-- **Chegirma mashqi (48-dars):** asal tortga 10 foiz chegirma — 160 000 × 10 % = 16 000 so'm, foyda 64 000 dan 48 000 so'mga tushadi. O'rtacha chek ham 160 000 so'm: demak, bitta sotuvga to'lash mumkin bo'lgan reklama puli QQS bilan ko'pi 48 000 so'm bo'lib qoladi. B2 shu chegirma bilan 6 × 48 000 − 336 000 = −48 000 so'm berardi, ya'ni +48 000 so'm foyda o'rniga zarar. Avvalgi foydani olish uchun 3 ta o'rniga 4 ta tort sotiladi: 3 × 64 000 = 4 × 48 000 = 192 000 so'm. «Norqand» aprelda chegirma bermagan, bu — hisob mashqi.
+- **Chegirma mashqi (48-dars):** asal tortga 10 foiz chegirma — 160 000 × 10 % = 16 000 so'm, foyda 64 000 dan 48 000 so'mga tushadi. O'rtacha chek ham 160 000 so'm: demak, bitta sotuvga ketadigan reklama puli QQS ni qo'shganda 48 000 so'mdan oshmasligi kerak. B2 shu chegirma bilan 6 × 48 000 − 336 000 = −48 000 so'm berardi, ya'ni +48 000 so'm foyda o'rniga zarar. Avvalgi foydani olish uchun 3 ta o'rniga 4 ta tort sotiladi: 3 × 64 000 = 4 × 48 000 = 192 000 so'm. «Norqand» aprelda chegirma bermagan, bu — hisob mashqi.
 - Reklamadan kelgan 30 buyurtma e'lonlar bo'yicha mahsulotga ajratilmaydi: mijoz yozgach, boshqa mahsulotni ham tanlashi mumkin. Hisob o'rtacha chek va o'rtacha foyda bilan qilinadi.
 - 120 lidning holati: sotildi 30, rad etildi 42, o'ylayapti 24, javobsiz 24.
 
@@ -365,7 +365,7 @@ Video, «Navro'z qutisini yig'ish», 12-mart, 24 soniya, 9:16 (27–29-darslar).
 | K5 | 4 | tasma bog'lanadi, yon tomondan | yozuvsiz | gapsiz, atrof tovushi |
 | K6 | 4 | tayyor quti, yozuv uchun bo'sh joy | Kimga sovg'a qilardingiz? | «Kimga sovg'a qilardingiz? Izohda yozing» |
 
-Sahifa tavsifi (31-dars): «Bolali oilalar uchun uy torti, Toshkent. Tarkibi va narxi har postda. Buyurtma — kamida 2 kun oldin, dushanba–shanba, 09:00–19:00». Birinchi 9 ta post — mart rejasidagi 1–9-postlar. Telegram kanalida (33-dars) qadalgan xabar qatorlari: sotuvchining nomi, manzili va telefoni; narxlar jadvali; buyurtma muddati; yetkazish va to'lov; «Bekor qilish» (matni birinchi jadvalda); shikoyat qayerga yozilishi. Sahifa maketida shu qatorlar «Shartlar» degan saqlangan Stories katagida turadi. Kanaldagi uchta post: 8-mart qutisi, «Shu haftadagi bo'sh kunlar», «Qaysi ta'm yoqadi?» so'rovnomasi.
+Sahifa tavsifi (31-dars): «Bolali oilalar uchun uy torti, Toshkent. Tarkibi va narxi har postda. Buyurtma — kamida 2 kun oldin, dushanba–shanba, 09:00–19:00». Birinchi 9 ta post — mart rejasidagi 1–8-postlar va Malikaning fikri (24-mart posti). Telegram kanalida (33-dars) qadalgan xabar qatorlari: sotuvchining nomi, manzili va telefoni; narxlar jadvali; buyurtma muddati; yetkazish va to'lov; «Bekor qilish» (matni birinchi jadvalda); shikoyat qayerga yozilishi. Sahifa maketida shu qatorlar «Shartlar» degan saqlangan Stories katagida turadi. Kanaldagi uchta post: 8-mart qutisi, «Shu haftadagi bo'sh kunlar», «Qaysi ta'm yoqadi?» so'rovnomasi.
 
 ### Yozishma skripti va buyurtma varag'i (36-, 37-darslar)
 
@@ -408,8 +408,8 @@ Dars ishlanmasidagi «Ko'p uchraydigan xatolar» bo'limi shulardan boshlanadi. D
 | Surat va video | o'quvchining o'z telefoni, telefon bilan kelgan kamera ilovasi | markazning 2 ta zaxira telefoni | 17 (uyda), 23, 28 |
 | Montaj | CapCut telefon ilovasi, shablonsiz, bepul imkoniyatlari (manba: 24) | Instagram ichidagi video muharriri | 29, 30 |
 | Instagram | telefon ilovasi; professional akkaunt sozlamasi o'qituvchi ekranida (manba: 21) | sahifa maketi jadvalda yoki qog'ozda | 31, 32 |
-| Telegram | telefon ilovasi, yopiq sinov kanali (manba: 22) | xabar maketi qog'ozda | 33 |
-| Reklama kabineti | Meta Ads Manager, faqat o'qituvchi ekranida: markazning to'lov usuli ulanmagan akkaunti, qoralama holatida (manba: 19, 20) | «Kampaniya varag'i», jadvalda yoki bosma | 41–46, 51 |
+| Telegram | telefon ilovasi, yopiq sinov kanali (manba: 22) | xabar maketi qog'ozda | 9, 33 |
+| Reklama kabineti | Meta Ads Manager, faqat o'qituvchi ekranida: markazning to'lov usuli ulanmagan, mijoz kampaniyasi yo'q akkaunti, qoralama holatida (manba: 19, 20) | «Kampaniya varag'i», jadvalda yoki bosma | 41–46, 51 |
 | Sun'iy intellekt yordamchisi | bittasi, bepul tarifda, faqat o'qituvchi ekranida | darsga ilova qilingan tayyor matn | 21 |
 | Suratga olish jihozi | stol shtativi, oq karton fon, namuna mahsulot — har biri 5 tadan | kitoblardan tirgak, oq qog'oz | 23, 28 |
 | Fayl o'tkazish | o'qituvchi ochgan Google Drive umumiy papkasi | Telegram ilovasidagi «Saqlangan xabarlar» yoki USB sim | 23, 28–30 |
@@ -454,7 +454,7 @@ Varaqlar darslarda aynan shu bandlar bilan beriladi, yangi band qo'shilmaydi.
 
 Biznesning o'z sahifasidagi oddiy mahsulot postiga bu Qonun tatbiq etilmaydi (manba: 9, 2-modda), lekin kursda varaq unga ham qo'llanadi. «Reklama» belgisi pullik post va e'lonlarda talab qilinadi.
 
-**4. Biznes pasporti** (7-dars): nomi va faoliyati; 3–5 mahsulot, narxi va tannarxi; mijozi kim; hozirgi sahifasi; oylik buyurtma soni; bir kunda ko'pi bilan nechta buyurtma; asosiy muammo bitta gapda; kerakli hujjatlari bormi (egasining so'zi bilan); egasining roziligi (sana bilan) yoki «o'quv keysi».
+**4. Biznes pasporti** (7-dars): nomi va faoliyati; 3–5 mahsulot, narxi va tannarxi; mijozi kim; hozirgi sahifasi; oylik buyurtma soni; bir kunda ko'pi bilan nechta buyurtma; asosiy muammo bitta gapda; kerakli hujjatlari bormi (egasining so'zi bilan); egasining roziligi: olingan sana, «uyda olinadi» yoki «o'quv keysi».
 
 **5. Strategiya varag'i** (14-dars): kim uchun; pozitsiya gapi; oylik maqsad va uch ko'rsatkich; kanallar va har birining vazifasi; nimani qilmaymiz.
 
@@ -534,26 +534,26 @@ Har o'quvchida bitta loyiha papkasi bo'ladi: `Ism_loyiha`. «Norqand» fayllari 
 
 ## Yakuniy loyiha bosqichlari
 
-Loyiha — mahalliy biznes uchun bir oylik SMM strategiya va reklama kampaniyasi maketi. Har ko'nikma avval «Norqand» misolida birga, keyin shu darsning o'zida yoki uyda o'z loyihasida bajariladi. Imtihonda tayyor loyihaga bitta o'zgarish kiritiladi va loyiha himoya qilinadi. Real reklama ishga tushirilmaydi.
+Loyiha — mahalliy biznes uchun bir oylik SMM strategiya va reklama kampaniyasi maketi. Imtihonda tayyor loyihaga bitta o'zgarish kiritiladi va loyiha himoya qilinadi. Real reklama ishga tushirilmaydi.
 
 | Mashg'ulot | Loyihaning qaysi qismi tayyorlanadi | Natija qanday ko'rinadi |
 |---|---|---|
-| 7 | biznes tanlanadi, pasporti to'ldiriladi | `01_biznes_pasporti`, bir bet, egasining roziligi belgilangan |
-| 8–13 | segment, portret, pozitsiya, brend varag'i, maqsad | alohida varaqlar va `02_brend_varagi` |
-| 14 | strategiya yig'iladi | `03_strategiya`, bir bet, besh qism |
-| 15–21 | rukn, mavzu, sarlavha va matnlar | g'oyalar banki va kamida uchta tayyor post |
-| 22 | oylik kontent-reja | `04_kontent_reja`, 12 qator, har birida maqsad va chaqiriq |
-| 23–30 | surat, maket va video | `05_vizual`: post, karusel, Stories, video muqovasi va 20–30 soniyalik video |
+| 7 | biznes pasporti | `01_biznes_pasporti`, bir bet |
+| 8–13 | segment, portret, pozitsiya, brend, maqsad | alohida varaqlar va `02_brend_varagi` |
+| 14 | strategiya | `03_strategiya`, bir bet |
+| 15–21 | rukn, mavzu va matnlar | `Postlar`, kamida uchta tayyor post |
+| 22 | oylik reja | `04_kontent_reja`, 12 qator |
+| 23–30 | surat, maket va video | `05_vizual`: post, karusel, Stories, muqova va video |
 | 31–40 | sahifa maketi, voronka, skript | `06_sahifa_va_skript` |
-| 42–51 | kampaniya maketi | `07_kampaniya_varagi`: ikkita guruh, to'rtta e'lon nomi, ulardan ikkitasi to'liq tayyor; lid forma, budjet, prognoz |
-| 57 | strategiya, reja va vizual bitta hujjatga yig'iladi | loyiha hujjatining birinchi yarmi, zid joylari tuzatilgan |
-| 58 | kampaniya qo'shiladi, taqdimot tayyorlanadi | `08_taqdimot`, 6–8 slayd, 3 daqiqalik nutq |
-| 59 | yakuniy test va imtihon ishi | 40 savol, 40 daqiqa; variant bo'yicha o'zgarish, 30 daqiqa; taqdimotlar bitta papkada |
-| 60 | himoya | 12 kishigacha — 5 daqiqadan: 3 daqiqa nutq, 2 daqiqa savol; 13–15 kishi — 4 daqiqadan: 3 va 1 |
+| 42–51 | kampaniya maketi | `07_kampaniya_varagi`: ikkita guruh, to'rtta e'lon nomi, ulardan ikkitasi to'liq tayyor |
+| 57 | strategiya, reja va vizual yig'iladi | loyiha hujjati, zid joylari tuzatilgan |
+| 58 | kampaniya va taqdimot | `08_taqdimot`, 6–8 slayd |
+| 59 | yakuniy test va imtihon ishi | 40 savol; loyihaga bitta o'zgarish kiritilgan |
+| 60 | himoya | 12 kishigacha — 5 daqiqadan: 3 daqiqa nutq, 2 daqiqada ikki savol; 13–15 kishi — 4 daqiqadan: 3 daqiqa nutq, 1 daqiqada bitta savol |
 
 | Imtihon ishi varianti | Mijoz nima deydi | O'quvchi nimani qayta ishlaydi | «Norqand» namunasi |
 |---|---|---|---|
-| 1 | «Budjetni 20 foiz kamaytiramiz» | kunlik va umumiy budjet, QQS, prognoz | 960 000 so'm: kuniga 48 000; 76 800 ko'rsatish, 960 bosish, taxminan 77 lid va 19 sotuv |
+| 1 | «Budjetni 20 foiz kamaytiramiz» | kunlik va umumiy budjet, QQS, prognoz | 960 000 so'm, QQS — 115 200, jami 1 075 200 so'm; kuniga 48 000; 76 800 ko'rsatish, 960 bosish, taxminan 77 lid va 19 sotuv |
 | 2 | «Endi asosiy mijozimiz boshqa guruh» | guruh sozlamasi, bitta e'lon matni, rejadagi ikkita post | A o'rniga B: joylashuv o'sha, matn soat va narx haqida |
 | 3 | «Boshqa mahsulotni oldinga chiqaramiz» | taklif, e'lon matni, eng katta CPA | kapkeyk: foyda 45 000 so'm, prognozdagi CPA 50 000 so'm — reklama zarar keltiradi, shuni aytish kerak |
 
@@ -568,7 +568,7 @@ Baholash qoidasi hamma nazoratda bir xil (markaz talabi). Ichki chegara — 71 b
 
 | O'rgatiladi | O'rgatilmaydi | Shunday holat chiqsa |
 |---|---|---|
-| reklama kabinetining tuzilishi, qoralama, prognoz | real reklamani ishga tushirish, karta ulash | o'qituvchi kampaniyani darhol o'chiradi (Off) va holatini qayta tekshiradi: o'chishi bir necha daqiqa olishi mumkin (manba: 19). Ish «Kampaniya varag'i»da davom etadi |
+| reklama kabinetining tuzilishi, qoralama, prognoz; «E'lon qilish» (Publish) tugmasi faqat o'quv maketida ko'rsatiladi | real reklamani ishga tushirish, karta ulash, o'qituvchining ishlaydigan akkauntini ochish | o'qituvchi kampaniyani darhol o'chiradi (Off) va holatini qayta tekshiradi: o'chishi bir necha daqiqa olishi mumkin (manba: 19). Dars «Kampaniya varag'i» bilan davom etadi; markaz akkaunti bo'lmasa, boshidan shunday o'tadi |
 | akkauntni himoyalash, soxta xabarni tanish | birovning akkauntiga kirish, parolni ko'rsatish yoki daftarga yozish | parol ko'rinib qolsa, egasi uni shu zahoti almashtiradi |
 | kuzatuvchini foydali kontent bilan ko'paytirish | obunachi, yoqtirish va sharh sotib olish, soxta profil ochish | nega zararli ekani «Shirin olam» misolida ko'rsatiladi |
 | o'zi yozgan yoki rozi bo'lgan odam bilan yozishish | ommaviy xabar, telefon bazasini yig'ish yoki sotib olish | ro'yxat ochilmaydi, egasiga o'chirish maslahat beriladi |
@@ -577,24 +577,21 @@ Baholash qoidasi hamma nazoratda bir xil (markaz talabi). Ichki chegara — 71 b
 | oddiy tovar va xizmat reklamasi | dori, BFQ (biologik faol qo'shimcha), alkogol, tamaki, qimor, kredit va investitsiya reklamasi | loyiha uchun boshqa mahsulot yoki zaxira keys tanlanadi |
 | o'z surati, ruxsatli musiqa va element | birovning rasmi, musiqasi yoki maketini ko'chirish | fayl to'plamdan olinadi, mualliflik jadvaliga yoziladi |
 
-Pul ketishi mumkin bo'lgan joylar darsda ham, uy vazifasida ham yopiq turadi:
+Pul ketishi mumkin bo'lgan yana ikki joy darsda ham, uy vazifasida ham yopiq turadi:
 
 | Qayerda | Qanday yopiladi | Darslar |
 |---|---|---|
-| Meta reklama kabineti | faqat markazning to'lov usuli ulanmagan, mijoz kampaniyasi yo'q akkaunti; o'qituvchining ishlaydigan akkaunti ochilmaydi. «E'lon qilish» (Publish) tugmasi bosilmaydi, u faqat o'quv maketida ko'rsatiladi. Markaz akkaunti bo'lmasa, dars «Kampaniya varag'i» bilan o'tadi | 41–46, 51 |
-| Instagram'dagi «Reklama qilish» (Boost) tugmasi | bosilmaydi: u oddiy postni pullik e'longa aylantiradi (manba: 21). Mashq sahifa maketida bajariladi | 31, 32 |
-| Canva, CapCut va SI yordamchisining pullik tarifi | faqat bepul tarif; «bepul sinov» yoqilmaydi, karta kiritilmaydi | 21, 24, 25, 29, 30, 44 |
 | Bloger va Telegram Ads | faqat ochiq ma'lumot ko'riladi, kelishuv varag'i maketda to'ldiriladi: hech kimga yozilmaydi, balans to'ldirilmaydi | 39 |
 | To'lov va ro'yxatdan o'tish mashqlari | ma'lumot o'ylab topilgan; pul o'tkazilmaydi, soliq ilovasida ariza yuborilmaydi | 37, 54 |
 
-Dars matnida aynan shunday turadigan ogohlantirishlar:
+Dars matnida aynan shunday turadigan ogohlantirishlar, uyda ham amal qiladi:
 
 | Darslar | Tayyor matn |
 |---|---|
 | 2, 31, 33 | Parol va SMS-kodni hech kimga aytmang: o'qituvchiga ham, «yordam xizmati»ga ham. Kod so'ragan odam — firibgar. Sahifaga xabardagi havoladan emas, ilovaning o'zidan kiring. |
 | 21 | Sun'iy intellektga mijozning ismi, telefoni va suratini kiritmang. U yozgan narx, sana va faktni o'zingiz tekshiring: xato uchun sahifa egasi javob beradi. |
 | 23, 28 | Suratga olayotib orqaga yurmang, oyoq ostidagi simni oldin yig'ing. Issiq idish va pichoq yonida olmang. Kadrga odam tushsa, roziligini so'rang, rozi bo'lmasa, kadrni o'chiring. |
-| 24, 25, 29 | Faqat bepul tarifda ishlaymiz. «Bepul sinov» taklifini yoping, karta ma'lumotini kiritmang: sinov muddati tugagach, pul yechilishi mumkin. |
+| 24, 25, 29, 30, 44 | Faqat bepul tarifda ishlaymiz. «Bepul sinov» taklifini yoping, karta ma'lumotini kiritmang: sinov muddati tugagach, pul yechilishi mumkin. |
 | 31 | Yopiq shaxsiy sahifangizni professional turga o'tkazmang: u hammaga ochiq bo'lib qoladi. Mashq sahifa maketida bajariladi. |
 | 31, 32 | Post ostidagi «Reklama qilish» (Boost) tugmasini bosmang: u postni pullik e'longa aylantiradi. Ilovaga karta ma'lumotini kiritmang. |
 | 34, 36, 37 | Mijoz allergiya haqida yozsa, «bemalol yeyavering» demang: tarkibini va oshxonada yana nima ishlatilishini aniq ayting. Odamning ahvoli yomonlashgan bo'lsa, avval 103 ga qo'ng'iroq qilishni ayting. |
@@ -613,7 +610,7 @@ Hamma modulda uchta gap yozilmaydi: «kurs SMM menejeri malakasini beradi», «d
 - **Albatta kiradi:** kirish yo'l-yo'rig'i, beshta og'zaki savol va imzo, 12 kishidan katta guruh ikkiga bo'linadi (manba: 6, 2-ilova, 8-, 16- va 17-bandlar); SMM mutaxassisining besh vazifasi: reja, matn, vizual, mijoz bilan yozishma, hisobot (1); soxta xabarning belgilari: shoshiltirish, havola, kod so'rash (2); 7P va eng zaif qator (3); katak, `=B2-C2`, foiz va yig'indi (4); raqobatchini faqat ochiq sahifadan o'rganish (5); 13 bandli varaq, aksiya sharti va muddatini oldindan e'lon qilish, fuqaroga solinadigan jarima — `05-yangilanadigan-raqamlar.md`, 9-qator (6); biznes tanlash va egasining roziligi (7).
 - **Boshqa modulga qoldiriladi:** segment va portret — 8–10-darslarga; kontent turlari — 15-darsga; mualliflik huquqi — 26-darsga; lid ma'lumoti va rozilik matni — 38- va 45-darslarga; QQS — 46-darsga.
 - **Ko'p qiynaladigan joy:** foyda ulushini narxga emas, tannarxga bo'lish. Bitta mahsulot birga, qolgan to'rttasi mustaqil hisoblanadi va kalkulyatorda tekshiriladi. 7-darsda biznes topmagan o'quvchi kutib o'tirmaydi, zaxira keysni oladi.
-- **Oraliq nazorat:** 7-dars, biznes pasporti. 40 daqiqada biznes yoki keys tanlanadi, pasport to'ldiriladi, narx va foyda hisoblanadi. 10 savoldan kamida 4 tasi ish joyi va akkaunt xavfsizligidan. Mezonlar: ma'lumot to'liq; narx va foyda hisobi to'g'ri; muammo bitta aniq gapda; rozilik va maxfiylik saqlangan.
+- **Oraliq nazorat:** 7-dars, biznes pasporti. 40 daqiqada biznes yoki keys tanlanadi, pasport to'ldiriladi, narx va foyda hisoblanadi. Real biznes tanlagan o'quvchi bilmagan ma'lumotini «taxmin», rozilik qatorini «uyda olinadi» deb belgilaydi va uyda egasidan aniqlashtiradi: bu belgilar uchun ball kamaymaydi. 10 savoldan kamida 4 tasi ish joyi va akkaunt xavfsizligidan. Mezonlar: hamma qator to'ldirilgan, noma'lumi belgilangan; narx va foyda hisobi to'g'ri; muammo bitta aniq gapda; rozilik qatori belgilangan, shaxsga doir ma'lumot yo'q.
 
 **Zaxira keyslar (7-dars).** O'quvchi real biznes topmasa yoki egasi rozi bo'lmasa, shulardan birini oladi. Uchalasi ham — o'quv misoli.
 
@@ -623,11 +620,11 @@ Hamma modulda uchta gap yozilmaydi: «kurs SMM menejeri malakasini beradi», «d
 | «Epchil» tikuv xizmati | shim qisqartirish 40 000 / 10 000; ko'ylak tikish 250 000 / 130 000; parda tikish 300 000 / 180 000 | 30 + 10 + 5 = 45 buyurtma | 5 200 000 va 2 700 000 | mijoz faqat mahalladan keladi, sahifa yo'q |
 | «Toza qadam» poyabzal ustaxonasi | poshna almashtirish 60 000 / 20 000; krossovka tozalash 50 000 / 15 000; to'liq ta'mirlash 150 000 / 75 000 | 30 + 30 + 10 = 70 buyurtma | 4 800 000 va 3 000 000 | Telegram kanal bor, uch oydan beri post yo'q |
 
-«Lola»da 37-dars uchun qo'shimcha tovar bor: sopol vaza, 80 000 so'm; u oylik tushum hisobiga kirmaydi. Keys egasi yo'q, shuning uchun savolga o'qituvchi javob beradi: jadvalda yo'q ma'lumotni o'quvchi «taxmin» deb belgilab, o'zi yozadi. Real biznes nomi loyihada faqat egasining roziligi bilan yoziladi, bo'lmasa shartli nom qo'yiladi.
+«Lola»da 37-dars uchun qo'shimcha tovar bor: sopol vaza, 80 000 so'm; u oylik tushum hisobiga kirmaydi. Keys egasi yo'q, shuning uchun savolga o'qituvchi javob beradi: jadvalda yo'q ma'lumotni o'quvchi «taxmin» deb belgilab, o'zi yozadi. Real biznes nomi loyihada faqat egasining roziligi bilan yoziladi, ungacha shartli nom turadi.
 
 ### 2-modul. Auditoriya, brend va strategiya (8–14-mashg'ulotlar)
 
-- **Albatta kiradi:** asosiy segmentni son bilan asoslash — 20 buyurtmadan 12 tasi (8); javobga yo'naltiruvchi savolni tuzatish (9); portret faqat suhbat javobidan (10); pozitsiya gapi va dalili (11); matn va fon farqini telefonda tekshirish (12); «nima, qancha, qachongacha, hozir qancha» (13); bir betlik strategiya, 1 daqiqada aytib berish (14).
+- **Albatta kiradi:** asosiy segmentni son bilan asoslash — 20 buyurtmadan 12 tasi (8); javobga yo'naltiruvchi savolni tuzatish (9); Telegram so'rovnomasi o'qituvchi ekranida ko'rsatiladi: ikki savol, har biri alohida so'rovnoma (9); portret faqat suhbat javobidan (10); pozitsiya gapi va dalili (11); matn va fon farqini telefonda tekshirish (12); «nima, qancha, qachongacha, hozir qancha» (13); bir betlik strategiya, 1 daqiqada aytib berish (14).
 - **Boshqa modulga qoldiriladi:** Canva — 24-darsga, 12-darsda brend varag'i Google Slaydlarda yoki qog'ozda tuziladi; reklama auditoriyasi sozlamasi — 43-darsga; voronka — 35-darsga.
 - **Ko'p qiynaladigan joy:** «mijozim — hamma» va «sifatli, arzon» degan javoblar. «Raqobatchi ham shunday deb yozsa bo'ladimi?» degan savol yordam beradi. Maqsad o'rniga «obunachi ko'paysin» yozilsa, u buyurtma yoki murojaat soniga aylantiriladi.
 - **Oraliq nazorat:** 14-dars, strategiya. 40 daqiqada tayyor varaqlardan (segment, portret, pozitsiya, maqsad) bir bet yig'iladi va juftlikda 1 daqiqada aytib beriladi. Mezonlar: auditoriya aniq; pozitsiya dalilli; maqsad o'lchanadigan; qismlari bir-biriga zid emas.
@@ -681,7 +678,7 @@ Xulosa: arzon ko'ringan post 2,5 baravar qimmat. Kelishuv varag'i: mahsulot va m
 - **Albatta kiradi:** soatbay narx, qo'shimcha ish alohida (52); brif mashqida mijoz — «Lola» egasi, javoblar 1-moduldagi zaxira keysdan, tijorat taklifi esa Nilufarga yoziladi: natija emas, bajariladigan ish va'da qilinadi (53); ikki maqom jadvali, 2026-yil holatiga (54); o'n bandli shartnoma va hisobot shakli (55); Sardorning portfoliosi: brend varag'i, mart rejasi, «Navro'z qutisini yig'ish» videosi, sahifa maketi va skript, aprel hisoboti; shubhali ish e'loni belgilari; kasbegasi.uz da «marketolog» yoki «marketing» so'zi bilan qidirish: «SMM» deb qidirilsa, e'lon chiqmasligi mumkin (56); malaka haqida halol gap: kurs hujjati 4-daraja emas; Marketolog imtihoni malakani baholash markazida, standart 18 yosh va 1–2 yil tajribani ham so'raydi (56); yig'ish va mashq (57, 58).
 - **Boshqa modulga qoldiriladi:** soliq hisoboti topshirish va YaTT buxgalteriyasi kursga kirmaydi. 57-darsdan boshlab yangi mavzu berilmaydi, faqat yig'ish va tuzatish.
 - **Ko'p qiynaladigan joy:** narx aytishdan uyalib, soatini hisoblamasdan arzon narx qo'yish; slaydni o'qib turib himoya qilish. Narx mashqida avval soat sanaladi, himoya mashqida slaydda ko'pi bilan 12 so'z qoladi.
-- **Oraliq nazorat:** alohida oraliq nazorat yo'q, uning o'rnida yakuniy test va yakuniy amaliy imtihon (59, 60). 59-dars: test 40 daqiqa, imtihon ishi 30, tashkiliy qism 10. Shu kuni taqdimotlar bitta papkaga yig'iladi va 30 kunlik reja topshirig'i tushuntiriladi. 60-dars: tashkiliy qism 5 daqiqa, himoya ko'pi bilan 60, natija va yakun 15. Guruhda 12 kishigacha bo'lsa, himoya 5 daqiqadan (3 daqiqa nutq, ikki savol), 13–15 kishi bo'lsa, 4 daqiqadan (3 daqiqa nutq, bitta savol).
+- **Oraliq nazorat:** alohida oraliq nazorat yo'q, uning o'rnida yakuniy test va yakuniy amaliy imtihon (59, 60). 59-dars: test 40 daqiqa, imtihon ishi 30, tashkiliy qism 10. Shu kuni taqdimotlar bitta papkaga yig'iladi va 30 kunlik reja topshirig'i tushuntiriladi. 60-dars: tashkiliy qism 5 daqiqa, himoya ko'pi bilan 60, natija va yakun 15; bir kishining vaqti — «Yakuniy loyiha bosqichlari» jadvalida.
 
 **O'zini o'zi band qilish yoki YaTT (54-dars).** Raqamlar 2026-yil holatiga; asosi — `05-yangilanadigan-raqamlar.md`, 1–7-qatorlar.
 

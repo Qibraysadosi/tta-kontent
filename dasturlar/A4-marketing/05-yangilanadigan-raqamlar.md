@@ -1,7 +1,7 @@
 ---
 dastur: A4-marketing
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -14,7 +14,7 @@ mutaxassis_tekshiruvi: tavsiya
 | № | Ko'rsatkich | Qiymati | Qachondan amal qiladi | Manba | Tekshirilgan | Qayerda ishlatilgan |
 |---|---|---|---|---|---|---|
 | 1 | Bazaviy hisoblash miqdori (BHM) | 440 000 so'm | 2026-yil 1-sentabr | Prezidentning 2026-yil 23-iyundagi PF-115-son Farmoni, 3-band: https://lex.uz/uz/docs/-8283656 | 2026-12-22 | 54-mashg'ulot; shu jadvalning 4–9- va 11-qatorlari |
-| 2 | Qo'shilgan qiymat solig'i (QQS) stavkasi | 12 foiz | 2023-yil 1-yanvar | Soliq kodeksi, 258-modda; internetdagi reklama elektron xizmat ekani — 282-modda, 3-band: https://lex.uz/uz/docs/-4674902 | 2026-12-22 | `06-yozuvchi-yoriqnomasi.md` (kampaniya hisobi); 46-, 48-, 50-, 51-, 58-mashg'ulotlar |
+| 2 | Qo'shilgan qiymat solig'i (QQS) stavkasi | 12 foiz | 2023-yil 1-yanvar | Soliq kodeksi, 258-modda; internetdagi reklama elektron xizmat ekani — 282-modda, 3-band: https://lex.uz/uz/docs/-4674902 | 2026-12-22 | `06-yozuvchi-yoriqnomasi.md` (kampaniya hisobi, imtihon ishi namunasi); 46-, 48-, 50-, 51-, 58-, 59-mashg'ulotlar |
 | 3 | Aylanmadan olinadigan soliq: o'zini o'zi band qilgan shaxs va YaTT uchun | 1 foiz | 2026-yil 1-yanvar | Soliq kodeksi, 467-modda | 2026-12-22 | `04-manbalar.md`; `06-yozuvchi-yoriqnomasi.md` (paket narxi); 52-, 54-mashg'ulotlar |
 | 4 | Shu soliq qo'llanadigan yillik daromad chegarasi | BHM ning 12 000 baravari: 12 000 × 440 000 = 5 280 000 000 so'm | 2026-yil 1-iyun; BHM — 2026-yil 1-sentabr | Prezidentning 2026-yil 26-maydagi PF-100-son Farmoni, 2-band: https://lex.uz/uz/docs/-8236831. Soliq kodeksining 461- va 462-moddalarida hali eski son — 1 mlrd so'm turibdi | 2026-12-22 | `04-manbalar.md`; `06-yozuvchi-yoriqnomasi.md`; 54-mashg'ulot |
 | 5 | YaTT ijtimoiy solig'i (majburiy) | oyiga kamida 1 BHM, ya'ni 440 000 so'm | BHM — 2026-yil 1-sentabr | Soliq kodeksi, 408-modda | 2026-12-22 | `06-yozuvchi-yoriqnomasi.md`; 54-mashg'ulot |

@@ -1,7 +1,7 @@
 ---
 dastur: A4-marketing
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
