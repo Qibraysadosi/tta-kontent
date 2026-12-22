@@ -25,7 +25,7 @@ Hajmi — 240 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 Dastur 14 yoshga to'lgan va 31 yoshga to'lmagan, nogironligi bo'lgan yoshlar uchun tuzilgan. Asosiy tinglovchi — kasb egallayotgan 18–30 yoshli bo'lajak mutaxassis. Kompyuter bilimi talab qilinmaydi: kurs noldan boshlanadi, o'zbekcha matnni o'qish yoki eshitib tushunish va o'ziga qulay usulda yozish yetadi.
 
-Qabul paytida 15 daqiqalik suhbat o'tkaziladi, unda maqsad va qanday ishlash qulayligi so'raladi. Suhbat o'quv soatlariga kirmaydi. 18 yoshga to'lmagan tinglovchining o'qish shartnomasi ota-onasining yozma roziligi bilan tuziladi.
+Qabul paytida 15 daqiqalik suhbat o'tkaziladi, unda maqsad va qanday ishlash qulayligi so'raladi. Kasbiy standartdagi salomatlikka oid talab ham shu yerda ochiq aytiladi. Suhbat o'quv soatlariga kirmaydi. 18 yoshga to'lmagan tinglovchining o'qish shartnomasi ota-onasining yozma roziligi bilan tuziladi.
 
 Kurs kompyuterda bajariladigan ishlarga tayyorlaydi: hujjat va ma'lumot kiritish, mijozga masofadan yordam berish, kontent tayyorlash, kodsiz sayt va oddiy avtomatlashtirish. Asosiy kasb — 41320003 «Kompyuter operatori», 3-daraja.
 
@@ -57,6 +57,7 @@ Kurs kompyuterda bajariladigan ishlarga tayyorlaydi: hujjat va ma'lumot kiritish
 9. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-4396419
 10. Vazirlar Mahkamasining 2026-yil 29-sentabrdagi 526-son qarori, 1-ilova, 84-band: ikki akademik soat — 80 daqiqa — https://lex.uz/uz/docs/-8516575
 11. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova: xavfsizlik bo'yicha yo'l-yo'riq tartibi — https://lex.uz/uz/docs/-7942768
+12. Raqamli texnologiyalar vazirining 2026-yil 24-fevraldagi 284-mh-son buyrug'i (ro'yxat raqami 3787): sun'iy intellektga asoslangan yechimlarni yaratish, joriy qilish va ulardan foydalanish bo'yicha etika qoidalari — https://lex.uz/uz/docs/-8083233
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
@@ -255,7 +256,7 @@ Modullar haftalar bo'yicha shunday taqsimlanadi:
 
 **5.8. Birinchi portfolio: tanlash, tekshirish, taqdimot** (6 soat, 69–71-mashg'ulotlar). Ishni tanlash mezonlari: vazifaga moslik, mustaqillik, aniq natija, tozalik, qulaylik. Faylni hammaga qulay qilish ro'yxati. Taqdimot: vazifa, usul, natija, o'rgangani. Tinglovchi beshta ishini tanlab izohlaydi, kamida olti kamchilikni tuzatadi va portfoliosini 3 daqiqada ko'rsatadi. Portfolio 30 ballgacha baholanadi, bali 24-hafta nazoratiga qo'shiladi.
 
-**5.9. 24-hafta nazorati** (2 soat, 72-mashg'ulot). 80 daqiqa: 15 savol (30 ball) va yangi buyurtma (40 ball); portfolio (30 ball) oldingi mashg'ulotda baholangan. Tinglovchi mijoz xatidan shaxsiy ma'lumotni olib tashlab so'rov yozadi, narx jadvalini tuzadi, yordamchi javobini tekshiradi, xatni PDF qiladi va ochiqlik izohini qo'shadi. Shu yerda o'qishni yakunlaydigan tinglovchiga natija va xatolar tahlili yozma beriladi.
+**5.9. 24-hafta nazorati** (2 soat, 72-mashg'ulot). 80 daqiqa: 15 savol (30 ball) va yangi buyurtma (40 ball); portfolio (30 ball) oldingi mashg'ulotda baholangan. Tinglovchi mijoz xatidan shaxsiy ma'lumotni olib tashlab so'rov yozadi, narx jadvalini tuzadi, yordamchi javobini tekshiradi, xatni PDF qiladi va ochiqlik izohini qo'shadi. Shu yerda o'qishni yakunlaydigan tinglovchiga natija va xatolar tahlili yozma beriladi, alohida uchrashuvda rezyume tuzish va ish qidirishda yordam ko'rsatiladi.
 
 ### 6-modul. Matn va vizual kontent (24 soat)
 
@@ -350,7 +351,7 @@ Ustundagi raqamlar — nazorat o'tkaziladigan mashg'ulotlar.
 | Videoyozuv qurilmasi | mashg'ulotni ovozi bilan yozadi, yozuv kamida bir oy saqlanadi; monitorlarga qaratilmaydi | 1 dona |
 | Internet | hamma ish joyida | 1 ulanish |
 | Ofis dasturlari | matn, jadval va taqdimot; bepul muqobili — LibreOffice | 13 ish joyi |
-| Ekranni ovozda o'qiydigan dastur | NVDA, bepul; Windows tarkibidagi Narrator | 13 ish joyi |
+| Ekranni ovozda o'qiydigan dastur | NVDA, bepul, o'zbekcha ovozi bor; Windows tarkibidagi Narrator — faqat ruscha menyu uchun | 13 ish joyi |
 | O'quv akkauntlari | pochta, bulut, forma, sayt va avtomatlashtirish vositasi uchun, markaz nomidan ochilgan | 13 ta |
 | Sun'iy intellekt xizmati | kamida ikki xizmat; yosh sharti bajarilmasa, o'qituvchi ekrani yoki chop etilgan javob namunasi | 13 ish joyi |
 | Dizayn vositasi | onlayn shablonli vosita; bepul muqobili — LibreOffice Draw | 13 ish joyi |

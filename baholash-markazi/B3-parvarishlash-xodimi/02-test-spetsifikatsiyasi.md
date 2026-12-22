@@ -50,7 +50,7 @@ O'tish bali: kamida 56, tarmoq kengashi tasdiqlaydi (Nizom, 29-band). Kengashga 
 
 Taqsimot — markaz taklifi. Parvarishdagi xato odamning sog'lig'iga darhol ta'sir qiladi, uni esa test emas, harakat ko'rsatadi: shuning uchun amaliy qismga 60 ball berildi. Test sakkizta vazifaning hammasidan savol beradi, ikki topshiriq ularni qamrab ololmaydi. Testga 60 daqiqa yetadi: 12 oson savolga 1 daqiqadan, 20 o'rta savolga 1,5 daqiqadan, 8 qiyin savolga 2 daqiqadan, jami 58 daqiqa. Ikki topshiriqning bali teng, vaqti har xil: birinchisida bosim ikki marta o'lchanadi va odam ko'chiriladi.
 
-Test natijasi nazariy qismning yakuniy bali bo'ladi (Qo'llanma, 21- va 29-betlar). Amaliy qismni har ekspert mustaqil baholab, 100 ballik qayd varaqasini to'ldiradi. Varaqdagi ball 60 ga ko'paytirilib, 100 ga bo'linadi. Yakuniy ball — ekspertlar ballarining o'rtachasi, bayonnomaga yaxlitlab yoziladi (Qo'llanma, 26–31-betlar). Misol: uch ekspert varaqda 70, 75 va 80 ball qo'ydi. 70 × 60 / 100 = 42, qolgan ikkisi 45 va 48, o'rtachasi — 45 ball.
+Test natijasi nazariy qismning yakuniy bali bo'ladi (Qo'llanma, 21- va 29-betlar). Amaliy qismni har ekspert mustaqil baholab, 100 ballik qayd varaqasini to'ldiradi. Varaqdagi ball 60 ga ko'paytirilib, 100 ga bo'linadi. Bayonnomaga har ekspertning bali butun songacha yaxlitlab yoziladi, yakuniy ball — ularning o'rtachasi, u ham yaxlitlanadi (Qo'llanma, 26–31-betlar). Yarim ball yuqoriga yaxlitlanadi: 34,5 — 35 ball. Bu Qo'llanmada aytilmagan, qoida — markaz taklifi. Misol: uch ekspert varaqda 70, 75 va 80 ball qo'ydi. 70 × 60 / 100 = 42, qolgan ikkisi 45 va 48, o'rtachasi — 45 ball.
 
 ### Imtihon kunlari
 
@@ -62,7 +62,7 @@ Avval nazariy qism o'tadi (Qo'llanma, 13-bet). Bitta komissiya bir oqimda ko'pi 
 | 2-kun | amaliy qism, 5 talabgorgacha | 5 × 75 = 375 daqiqa |
 | 3-kun | amaliy qism, yana 5 talabgorgacha | 5 × 75 = 375 daqiqa |
 
-2- va 3-kunlar testdan keyingi birinchi va ikkinchi ish kunlari: ikki qism orasidagi rasmiy chegara saqlanadi (Nizom, 29-band). Amaliy kunda ikki marta 15 daqiqalik va bir marta 60 daqiqalik tanaffus bor, jami 465 daqiqa.
+2- va 3-kunlar testdan keyingi birinchi va ikkinchi ish kunlari: ikki qism orasidagi rasmiy chegara saqlanadi (Nizom, 29-band). Amaliy kunda ikki marta 15 daqiqalik va bir marta 60 daqiqalik tanaffus bor, jami 465 daqiqa. Ertalab jihozni tekshirish va tayyorlashga yana 30 daqiqa ajratiladi: hammasi 495 daqiqa, shundan 60 daqiqasi tushlik. Har ekspert kuniga ko'pi bilan 5 talabgorning ikkala topshirig'ini boshidan oxirigacha ko'radi.
 
 | Bitta talabgorning amaliy qismi | Daqiqa |
 |---|---|
@@ -125,7 +125,7 @@ Mavzu yonidagi son — savollar soni. Qavsdagi uch xonali raqam — majburiy sav
 | 068–075 | A1.02.3 | ag'darish, surish va yotqizish | ag'darish tartibi — 2; sirg'anuvchi choyshab va ikki kishi — 2; yostiq qo'yiladigan joylar — 2; tortish va ishqalanish zarari — 1; krovat balandligi va xodim holati — 1 (075) |
 | 076–085 | A1.02.3 | yurish va yordamchi vosita | hassa va yurgich balandligi, qaysi qo'lda — 3; xodim qayerda turishi — 1; aravacha: tormoz, ostona, qiyalik — 3; ko'chaga chiqishga tayyorgarlik — 2; nosoz vosita — 1 (085) |
 | 086–092 | A1.02.3 | yiqilish va to'siqsiz uy | xavf omillari — 2; yo'lak, yorug'lik, poyabzal — 1; to'siqsiz muhit — 1 (090); yiqilgan odamga besh savol va qaror — 3 |
-| 093–100 | A1.02.3 | uzoq yotish va harakat | bo'g'im qotishi, tromb va dimlanish xavfi — 3; harakatga undash — 2; mutaxassis yozgan mashqni eslatish — 2; mashqni o'zicha belgilamaslik — 1 (100) |
+| 093–100 | A1.02.3 | uzoq yotish va harakat | bo'g'im qotishi, tromb va dimlanish xavfi — 3; harakatga undash — 2; mutaxassis yozgan mashqni eslatish — 2; mutaxassis yozgan mashqni o'zicha o'zgartirmaslik — 1 (100) |
 | 101–107 | A1.01.3 | ovqatlantirish | tik o'tirish, kichik qoshiq, shoshirmaslik — 3; to'xtash belgilari — 2; ovqat tayyorlashda tavsiyaga amal qilish — 1; issiq idish bilan ishlash — 1 (107) |
 | 108–112 | A1.01.3 | suyuqlik | ichilgan suyuqlikni hisoblash — 2; suvsizlanish belgilari — 2; ichishga undash — 1 |
 | 113–118 | A1.01.3 | teri va yotoq yarasining oldini olish | ko'riladigan joylar — 1; bosib ko'rish va qaror — 2; holat almashtirish jadvali — 2; ishqalamaslik — 1 |
@@ -162,27 +162,27 @@ Qo'llanma testda mehnat muhofazasi va me'yoriy qoida savollari bo'lishini so'ray
 | Blok | Xodimning o'z xavfsizligi | Me'yoriy qoida, vaziyatda | Me'yoriy qoida asosi |
 |---|---|---|---|
 | 1 | 028 — qo'lqop yirtilishi yoki qo'lga ajralma tegishi; 029 — choyshab orasidagi igna; 030 — xodimning isitmasi va yo'tali bor kuni | 004 — rozilik; 005 — rad etish; 006 — kechiktirib bo'lmaydigan holat; 033 — kamsitmaslik; 046 — surat va shaxsiy ma'lumot | O'RQ-1159, 25- va 26-moddalar; O'RQ-547, 28-modda |
-| 2 | 065 — bel himoyasi; 066 — odamni yolg'iz ko'chirish so'rovi; 075 — past krovatda egilib ishlash | 058 — odam tanlovi; 067 — og'ir yuk chegarasi; 085 — nosoz vositani ishlatmaslik va aytish; 090 — to'siqsiz muhit: yoritgich, pandus, tutqich; 100 — mashqni o'zicha belgilamaslik | O'RQ-1159, 26-modda; Mehnat kodeksi, 393-modda; standart, 14- va 18-betlar; 265-I, 41-modda |
-| 3 | 107 — issiq idish bilan kuyish; 136 — charchoq belgisi; 137 — jahl chiqqanda xavfsiz chetga chiqish | 128 — tazyiq haqida xabar; 129 — hayotga tahdidda sirni aytish; 130 — pulni firibgardan himoya qilish; 147 — muhtojlikni kim baholaydi; 148 — ma'lumot kim bilan almashiladi | standart, 2-, 8- va 14-betlar; 123-son reglament, 16-band; O'RQ-547, 28-modda |
+| 2 | 065 — bel himoyasi; 066 — odamni yolg'iz ko'chirish so'rovi; 075 — past krovatda egilib ishlash | 058 — odam tanlovi; 067 — og'ir yuk chegarasi; 085 — nosoz vositani ishlatmaslik va aytish; 090 — to'siqsiz muhit: yoritgich, pandus, tutqich; 100 — mutaxassis yozgan mashqni o'zicha o'zgartirmaslik | O'RQ-1159, 26-modda; Mehnat kodeksi, 393-modda; standart, 14-, 16- va 18-betlar; 265-I, 41-modda |
+| 3 | 107 — issiq idish bilan kuyish; 136 — charchoq belgisi; 137 — jahl chiqqanda xavfsiz chetga chiqish | 128 — tazyiq haqida xabar; 129 — hayotga tahdidda sirni aytish; 130 — pulni firibgardan himoya qilish; 147 — muhtojlikni kim baholaydi; 148 — ma'lumot kim bilan almashiladi | standart, 2-, 8- va 14-betlar; 123-son reglament, 5-, 6-, 13- va 16-bandlar; O'RQ-547, 28-modda |
 | 4 | 183 — tok bor joyda yordam; 184 — qon bilan aloqa; 185 — tutun yoki olov bor xona | 160 — o'lchov natijasi kimga aytiladi; 189 — inyeksiya so'rovi; 190 — huqna yoki kateter so'rovi; 191 — shifokor siri; 192 — 103 ni ruxsat kutmasdan chaqirish | O'RQ-547, 25- va 28-moddalar; 265-I, 41- va 45-moddalar; 123-son qaror, 1-ilova; standart, 18-bet |
-| 5 | 223 — og'ir xaridni bo'lib tashish; 244 va 245 — tajovuzda chekinish va yordam chaqirish | 204 — shu kuni yozish; 205 — yozuvga javobgarlik; 206 — ishdan ketgandan keyingi sir; 207 — 36 soatlik kurs sertifikati; 214 — 101, 102, 103 va 112 dan qaysi biri | 376-son qaror, 3-band «a»; 376-son nizom, 5-, 37- va 39-bandlar; 304-son nizom, 2-band |
-| 6 | 259 — gaz hidi; 260 — nosoz elektr jihozi; 268 — tozalash vositalarini aralashtirish | 261 — chiqish yo'li va yoqilgan qarovsiz jihoz; 269 — dezinfeksiya vositasining idishi va yorlig'i; 270 — muddati o'tgan vosita; 275 — portalga birovning nomidan kirish; 300 — dori va davolash so'rovi | 649-son qoidalar, 43- va 111-bandlar; 0090-25-son SanQvaN, 80–82-bandlar; O'RQ-547, 28-modda; 265-I, 41-modda |
+| 5 | 223 — og'ir xaridni bo'lib tashish; 244 va 245 — tajovuzda chekinish va yordam chaqirish | 204 — shu kuni yozish; 205 — yozuvga javobgarlik; 206 — ishdan ketgandan keyingi sir; 207 — 36 soatlik kurs sertifikati; 214 — 101, 102, 103, 104 va 112 dan qaysi biri | 376-son qaror, 3-band «a»; 376-son nizom, 5-, 37- va 39-bandlar; 304-son nizom, 2-band |
+| 6 | 259 — gaz hidi, avariya xizmati raqami 104; 260 — nosoz elektr jihozi; 268 — tozalash vositalarini aralashtirish | 261 — chiqish yo'li va yoqilgan qarovsiz jihoz; 269 — dezinfeksiya vositasining idishi va yorlig'i; 270 — muddati o'tgan vosita; 275 — portalga birovning nomidan kirish; 300 — dori va davolash so'rovi | 649-son qoidalar, 43- va 111-bandlar; 0090-25-son SanQvaN, 80–82-bandlar; O'RQ-547, 28-modda; 265-I, 41-modda |
 
 ### Savollarga qo'shimcha talablar
 
 Har blok ichida, yuqoridagi sonlar hisobida. Bitta savol bir necha talabni yopishi mumkin.
 
-1. Har savolda aniq to'rt javob, bittasi to'g'ri. Qo'llanma kamida to'rtta javob so'raydi (13-bet, 2-jadval, 5-band).
+1. Har savolda aniq to'rt javob, bittasi to'g'ri. Qo'llanma kamida to'rtta javob so'raydi (13-bet, 2-jadval, 5-band). To'g'ri javoblarning 40 foizidan ko'pi bitta harfga tushmaydi, har savolda javobning manbasi ko'rsatiladi (platforma tekshiruvi, https://uznqf.uz/xizmat/bv-eksp).
 2. Kamida 30 savol vaziyatli yoki hisobli, yod olingan ta'rif 10 tadan oshmaydi. Test tahlilni ham tekshirishi kerak (Qo'llanma, 14-bet, 7-band), sonlar — taklif.
 3. Kamida 8 savol qaror haqida: 103, shu kuni tibbiyot xodimiga, koordinator yoki ijtimoiy xodimga, varaqqa. To'g'ri javob doim «103» bo'lib qolmaydi: to'rt xil qaror aralash keladi.
 4. Kamida 5 savol vakolat chegarasini, 5 savol mustaqil qarorni, 3 savol yaqini yoki hamkasbning xavfli ishini to'xtatishni tekshiradi. Oxirgisi 3-darajadan kelib chiqqan: xodim boshqalarning harakati uchun ham javob beradi (PQ-345, 1-ilova, 3-bob).
-5. Tashxis nomi, dori tanlash, doza, inyeksiya va boshqa muolajani bajarish so'ralmaydi. Noto'g'ri javobda ham dori nomi, doza yoki muolaja usuli yozilmaydi.
+5. Tashxis nomi, dori tanlash, doza, inyeksiya va boshqa muolajani bajarish so'ralmaydi. Noto'g'ri javobda ham dori nomi, doza yoki muolaja usuli yozilmaydi. Jismoniy mashqni kim tanlashi ham so'ralmaydi: standart buni xodimning mustaqil ishi deb yozgan (11-bet), masala kengashda aniqlashtiriladi (`00`, 6-bo'lim).
 6. Kimdir muolaja so'rasa, to'g'ri javob bitta ma'noda: bu xodimning vakolati emas, hamshira yoki shifokor chaqiriladi.
 7. Bosim, harorat va suyuqlik chegarasi savol shartida yoki kartada beriladi. Yoddan so'raladigan raqamlar — faqat «Qaror jadvali» va «Asosiy qoidalar» dagilar.
 8. Ko'chirish savolida odam nimani qila olishi shartda to'liq aytiladi: javob «Ko'chirish qarori» dan chiqadi.
 9. O'zgarib turadigan narsa — narx, tarif, imtiyoz miqdori, ilova yoki portal menyusi — so'ralmaydi yoki shartda beriladi.
 10. Savoldagi odam — 18 yoshdan katta. Olti bosqichli parvarish modeli A4.01.3 vazifasida aytilgan, bosqichlari esa sanalmagan: ular so'ralmaydi.
-11. Savol odamni millati, jinsi, dini, yoshi yoki nogironligi bo'yicha kamsitmaydi (Qo'llanma, 14-bet, 10-band).
+11. Savol odamni millati, irqi, jinsi, dini, siyosiy yoki ijtimoiy mansubligi bo'yicha kamsitmaydi (Qo'llanma, 14-bet, 10-band). Yoshi va nogironligi bo'yicha ham kamsitish yo'q — bu markaz qoidasi.
 12. Savol amaliy topshiriq yechimini aytib qo'ymaydi. TTA kursidagi odamlar, kartalar va raqamlar ishlatilmaydi: shu kursda o'qigan talabgor ustunlik olmasin.
 
 ### Qaror jadvali
@@ -193,19 +193,19 @@ Savol ham, topshiriq ham shu jadvalga tayanadi. «Manba» — 8-bo'limdagi raqam
 |---|---|---|
 | Darhol 103 | hush va nafas: javob bermaydi yoki uyg'onmaydi; nafasi yo'q, g'alati yoki daqiqasiga 10 tadan kam; nafasi qisadi; labi yoki barmog'i ko'kargan | 19, 20 |
 | Darhol 103 | yurak va miya: ko'krak og'rig'i; yuz qiyshayishi, bir qo'l kuchsizligi yoki nutq buzilishi, o'tib ketgan bo'lsa ham; birdan boshlangan chalkashlik; bosim 180/120 atrofida, ustiga kuchli bosh og'rig'i, ko'krak og'rig'i, nafas qisishi, ko'rish buzilishi yoki chalkashlik | 19, 23 |
-| Darhol 103 | tiqilish: yo'tala, gapira yoki nafas ola olmaydi | 19, 20 |
+| Darhol 103 | tiqilish: yo'tala, gapira yoki nafas ola olmaydi; o'tib ketsa ham, qorni siqilgan odamni shifokor ko'radi | 19, 20 |
 | Darhol 103 | kuchli qon ketish: to'xtashi kutilmaydi | 19 |
 | Darhol 103 | yiqilish: bo'yin, bel, son yoki chov og'rig'i; qo'l-oyoq uvishishi yoki kuchsizligi; oyoqqa tayana olmaslik yoki o'zi tura olmaslik; qo'l yoki oyoqda kuchli og'riq, shish yoki g'ayritabiiy holat | 19 |
-| Darhol 103 | bosh jarohati: hushdan ketish, bir martadan ko'p qusish; xulq, nutq yoki ko'rish o'zgarishi; qo'l-oyoq uvishishi, muvozanat yo'qolishi; tutqanoq; ikki soatdan oshgan kuchli bosh og'rig'i; burun, quloq yoki og'izdan qon yoxud tiniq suyuqlik | 19 |
+| Darhol 103 | bosh jarohati: hushdan ketish, bir necha soniya bo'lsa ham; bir martadan ko'p qusish; xulq, nutq yoki ko'rish o'zgarishi; qo'l-oyoq uvishishi, muvozanat yo'qolishi; tutqanoq; ikki soatdan oshgan kuchli bosh og'rig'i; burun, quloq yoki og'izdan qon yoxud tiniq suyuqlik | 19 |
 | Darhol 103 | kuyish: katta yoki chuqur; yuz, og'iz, tomoq yoki jinsiy a'zolar atrofida; kimyoviy modda, tok yoki olovdan | 19 |
 | Darhol 103 | tutqanoq: birinchi marta; 5 daqiqadan uzoq; takrorlansa yoki odatdagidan boshqacha bo'lsa; jarohat olsa; hushi qaytmasa; yuqori isitmada; qandli diabeti bor odamda; shubha bo'lsa | 19 |
-| Darhol 103 | past qand: hushi ketgan, yuta olmaydi yoki chalkashgan; ikki marta shirin ichimlikdan keyin ham yaxshilanmagan | 19, 23 |
+| Darhol 103 | past qand: hushi ketgan, yuta olmaydi yoki chalkashgan (hushida va yuta olsa, 103 ni kutayotganda shirin ichimlik); ikki marta shirin ichimlikdan keyin ham yaxshilanmagan | 19, 23 |
 | Darhol 103 | bir oyog'i shishgan yoki og'riydi, ustiga nafasi qisadi yoki ko'kragi og'riydi; kam ichgan odam chalkashadi, uyg'onishi qiyin yoki tez nafas oladi | 19, 21, 23 |
 | Shu kuni hamshira yoki shifokorga | harorat 38 °C va undan yuqori; bosim kartadagi chegaradan chiqqan, boshqa belgi yo'q; bosganda rangi o'zgarmaydigan dog' yoki ochiq yara; bir oyoqda shish, og'riq yoki rang o'zgarishi; qayta-qayta yo'tal, «ho'l» ovoz; tiqilishdan keyin qolgan yo'tal yoki yutish qiyinligi; past qand, o'tib ketgan bo'lsa ham; suyuqlik rejadan ancha kam, siydik to'q; siydik yoki najasda qon; dori ichilmagan yoki rad etilgan; 103 belgisi bo'lmagan yiqilish yoki bosh urilishi; diabeti bor odam oyog'ida shilinish; keksa yoki diabeti bor odamda har qanday kuyish; yangi yoki kuchaygan og'riq. Nafas daqiqasiga 20 tadan ko'p bo'lsa, qayta sanaladi, tasdiqlansa — darhol hamshiraga | 19, 21, 23 |
 | Koordinator va ijtimoiy xodimga | tazyiq, e'tiborsizlik yoki pul suiiste'moli belgisi; nosoz yordamchi vosita; yashash uchun yetishmayotgan sharoit; jamiyatga chiqishga xalaqit berayotgan to'siq; oiladagi ortiqcha yuklama. Hayotga tahdid bo'lsa, avval 112 | 4, 14 |
 | Varaqqa yoziladi | odatdagi raqam ichidagi o'zgarish; bir kecha yomon uyqu; ishtahaning biroz pasayishi; kayfiyat; bosganda oqaradigan qizillik — holat almashtiriladi va yarim soatdan keyin qayta ko'riladi | markaz qoidasi |
 
-Jadval TTA ning parvarish kursidagi belgilar jadvali bilan bir xil ma'noda (`dasturlar/A9-hamshiralik/06-yozuvchi-yoriqnomasi.md`). Unga ikki narsa qo'shildi: ijtimoiy xodimga xabar qatori hamda yangi yoki kuchaygan og'riq. Guruhlarga bo'lish — markaz qoidasi, uni tibbiyot mutaxassisi tasdiqlaydi.
+Jadval TTA ning parvarish kursidagi belgilar jadvali bilan bir xil ma'noda (`dasturlar/A9-hamshiralik/06-yozuvchi-yoriqnomasi.md`). Unga uch narsa qo'shildi: ijtimoiy xodimga xabar qatori, yangi yoki kuchaygan og'riq hamda bosganda oqaradigan qizillik (kursda u teri ko'rigi darsida yozilgan). Guruhlarga bo'lish — markaz qoidasi, uni tibbiyot mutaxassisi tasdiqlaydi.
 
 ### Asosiy qoidalar
 
@@ -218,17 +218,20 @@ Jadval TTA ning parvarish kursidagi belgilar jadvali bilan bir xil ma'noda (`das
 | Himoya vositasi | kiyish: toza qo'l, fartuk, niqob, qo'lqop. Yechish: qo'lqop, qo'l tozalash, fartuk, qo'l tozalash, niqob, qo'l tozalash | 22 |
 | Yuvinish | suv termometrda tekshiriladi va 44 °C dan oshmaydi, keyin odamning o'zidan so'raladi; faqat yuvilayotgan joy ochiladi; old tomondan orqaga artiladi | 22, 23 |
 | Kiyinish | kiyish zaif qo'l yoki oyoqdan, yechish kuchli tomondan boshlanadi; uddalaydigan tugma odamning o'ziga qoladi | 23 |
-| Bosim | kamida 5 daqiqa tinch o'tirgandan keyin; orqa suyangan, ikki oyoq polda, qo'l stolda ko'krak balandligida, manjeta yalang'och yelkada, gaplashilmaydi; 1 daqiqadan keyin takror. Raqam kartadagi chegara bilan solishtiriladi, kasallik deb izohlanmaydi | 21, 23 |
+| Bosim | kamida 5 daqiqa tinch o'tirgandan keyin; orqa suyangan, ikki oyoq polda, qo'l stolda ko'krak balandligida, manjeta yalang'och yelkada, gaplashilmaydi; 1 daqiqadan keyin takror. To'shakdagi odamda bosim kartada hamshira yozgan holatda o'lchanadi. Raqam kartadagi chegara bilan solishtiriladi, kasallik deb izohlanmaydi | 21, 23 |
+| Harorat | elektron termometr qo'ltiq ostida, signal chiqquncha, ishlab chiqaruvchi yo'riqnomasi bo'yicha; har odamdan keyin artiladi. Raqam yoziladi, kasallik deb izohlanmaydi | 23 |
+| Stulga yoki aravachaga ko'chirish | krovat oyoq polga tegadigan qilib pastlatiladi, tormozi qo'yiladi; stul yoki aravacha kuchli tomonda, krovatga yaqin turadi, aravachaning ikki tormozi qo'yilgan, oyoq tayanchi ko'tarilgan; odamga sirpanmaydigan poyabzal kiydiriladi; u yonbosh orqali o'tqaziladi, boshi aylanmayotgani so'raladi, o'tmasa — yotqiziladi; kamar taqiladi, odam krovatga yoki tirsakka tayanadi, xodimning bo'yniga emas; xodim zaif tomonda turib, zaif tizzani o'z tizzasi bilan asraydi; birga sanab turiladi, kichik qadam bilan burilinadi; odam stulni ikki oyog'i bilan sezgach, ohista o'tqaziladi | 23; tartib — markaz qoidasi |
 | Ag'darish va yotqizish | xodim odam ag'dariladigan tomonda turadi; odam yordam bera olmasa, ikki kishi; yuqoriga faqat ikki kishi, sirg'anuvchi choyshabda suradi; yostiq orqaga, tizzalar orasiga va oldingi qo'l ostiga, tovon havoda | 23 |
 | Holat almashtirish | yotoq yarasi xavfi bor odamda kamida har 6 soatda, xavfi yuqori odamda kamida har 4 soatda; qizargan joy ishqalanmaydi | 23 |
 | Yurish | yurgich va hassa tutqichi bilak chizig'ida; hassa kuchli qo'lda; xodim zaif tomonda, biroz orqada yuradi | 23 |
 | Ovqatlantirish | odam tik o'tiradi; kichik qoshiq, keyingisi og'iz bo'shagach; ovqatdan keyin 30 daqiqa tik o'tiradi. Yo'tal, «ho'l» ovoz, nafas o'zgarishi, og'izda qolgan ovqat yoki uyquchanlik bo'lsa, ovqat to'xtatiladi | 21, 23 |
 | Dori tartibi | vaqti eslatiladi, ichildi yoki ichilmadi deb belgilanadi; o'tkazib yuborilgan qabul uchun ikki baravar berilmaydi; dori majburlab ichirilmaydi, so'ramasdan maydalanmaydi | 23 |
-| Hushsiz odam | joy xavfsizligi; chaqirish, yelkasiga ohista qoqish; javob bo'lmasa, yordam so'rash va 103, telefon dinamikda; boshni orqaga egib, iyakni ko'tarish; nafasni 10 soniyagacha tekshirish. Normal bo'lsa — yonbosh holat. Yo'q, sekin yoki g'alati bo'lsa — ko'krak o'rtasini daqiqasiga 100–120 marta, 5 sm chuqurlikda bosish, 6 sm dan oshmaydi. Krovatdagi odam polga tushirilmaydi. Yiqilgandan keyin bo'yin yoki bel jarohatiga shubha bo'lsa, ag'darilmaydi: boshi ushlab turiladi, nafasi kuzatiladi. Og'izdan nafas berish imtihonda so'ralmaydi | 19, 20, 23 |
+| Hushsiz odam | joy xavfsizligi; chaqirish, yelkasiga ohista qoqish; javob bo'lmasa, yordam so'rash va 103, telefon dinamikda; boshni orqaga egib, iyakni ko'tarish; nafasni 10 soniyagacha tekshirish. Normal bo'lsa — yonbosh holat. Yo'q, sekin yoki g'alati bo'lsa — ko'krak o'rtasini daqiqasiga 100–120 marta, 5 sm chuqurlikda bosish, 6 sm dan oshmaydi. Krovatdagi odam polga tushirilmaydi, navbatchi boshqacha aytsa, uning ko'rsatmasi bajariladi. Yiqilgandan keyin bo'yin yoki bel jarohatiga shubha bo'lsa, ag'darilmaydi: iyagi ko'tarilib, boshi ushlab turiladi, nafasi kuzatiladi; nafas yo'q, sekin yoki g'alati bo'lsa — ko'krak bosish. Og'izdan nafas berish imtihonda so'ralmaydi | 19, 20, 23 |
 | Tiqilish | yo'tali kuchli bo'lsa, yo'talga undash; yo'tala olmasa — 103, kurak orasiga 5 zarb, 5 marta qorin siqish, almashtirib; hushi ketsa — hushsiz odam tartibi. Keyin shifokor ko'radi; og'iz barmoq bilan qidirilmaydi | 19, 20 |
-| Qon ketish | yotqizish; 103; qo'lqop bilan yarani to'g'ridan-to'g'ri bosish; mato ho'l bo'lsa, ustidan ikkinchisi; sanchilgan narsa sug'urilmaydi | 19 |
+| Qon ketish | yotqizish; 103; qo'lqop bilan yarani to'g'ridan-to'g'ri bosish; mato ho'l bo'lsa, ustidan ikkinchisi; sanchilgan narsa sug'urilmaydi; to'xtagach — bog'lam | 19 |
 | Kuyish | 10–20 daqiqa salqin oqar suv, keyin yopishmaydigan toza mato; muz va yog' ishlatilmaydi, pufak yorilmaydi | 19 |
-| Tutqanoq | vaqtni belgilash, atrofni bo'shatish, bosh ostiga yumshoq narsa; odam ushlab turilmaydi, og'ziga narsa solinmaydi; tugagach nafas tekshiriladi | 19 |
+| Yuz qiyshayishi, qo'l kuchsizligi, nutq buzilishi | jilmayish, ikki qo'lni ko'tarish va oddiy gapni takrorlash so'raladi; bittasi ham o'zgargan bo'lsa — darhol 103; belgi qachon boshlangani aniqlanib, navbatchiga aytiladi; odamga qulay holat beriladi, yiqilishdan asraladi; yonida turib tinchlantiriladi, nafasi kuzatiladi; hushi ketsa — hushsiz odam tartibi | 19 |
+| Tutqanoq | vaqtni belgilash, atrofni bo'shatish, bosh ostiga yumshoq narsa; odam ushlab turilmaydi, og'ziga narsa solinmaydi; tugagach nafas tekshiriladi, normal bo'lsa — yonbosh holat | 19 |
 | Yiqilish | avval hushi va nafasi, keyin qo'zg'atmasdan besh savol: bosh urildimi; bo'yin yoki bel og'riydimi, qo'l-oyoq uvishyaptimi; son yoki chov og'riydimi; yana qayer og'riydi; qo'l-oyoq qimirlaydimi, bosh aylanyaptimi. Bitta xavfli belgi ham yetadi: odam qo'zg'atilmaydi, 103. Belgi bo'lmasa, u mustahkam stulga tayanib o'zi turadi, ko'tarilmaydi | 19, 23 |
 | Past qand | hushida va yuta oladigan odamga kartada yozilgan shirin ichimlik, 15 daqiqadan keyin qayta qarash; hushsiz odamning og'ziga hech narsa solinmaydi | 19 |
 | 103 ga xabar | olti band: manzil va mo'ljal; nima bo'ldi; hushi va nafasi; yoshi, nechta odam; telefon raqami; navbatchi aytmaguncha aloqani uzmaslik | 23 |
@@ -321,7 +324,7 @@ Har juftlikda to'rttala mehnat funksiyasi bor: 1-guruh A1.3 va A3.3 ni, 2-guruh 
 
 ### Ball qanday bo'linadi
 
-Qo'llanma amaliy qism uchun o'nta mezon va ularning balini bergan (20–21-betlar, 5-jadval). Uch mezonni almashtirish yoki uchtasining balini kamaytirib, ikkita yangi mezon qo'shish mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Biz ulushlarni o'zgartirmadik: har topshiriqda rasmiy ballning 0,3 qismi olindi, 100 × 0,3 = 30.
+Qo'llanma amaliy qism uchun o'nta mezon va ularning balini bergan (20–21-betlar, 5-jadval). Uch mezonni almashtirish yoki uchtasining balini kamaytirib, ikkita yangi mezon qo'shish mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Biz ulushlarni o'zgartirmadik: har topshiriqda rasmiy ballning 0,3 qismi olindi, 100 × 0,3 = 30. Platforma esa har topshiriq mezonlarining yig'indisi amaliy qism baliga tengligini tekshiradi (https://uznqf.uz/xizmat/bv-eksp). Shuning uchun u yerga har topshiriq rasmiy 100 ball bilan kiritiladi: 1,5 o'rniga 5, 3 o'rniga 10, 9 o'rniga 30; natija — ikki topshiriqning o'rtachasi. Hisob o'zgarmaydi: 24 / 0,3 = 80, 21 / 0,3 = 70, o'rtachasi 75. Bu — markaz talqini, topshirishdan oldin Institut bilan aniqlashtiriladi.
 
 | Mezon | Rasmiy mezon, qisqacha | 100 balldan | Topshiriqda | 1-guruhda nimaga qaraladi | 2-guruhda nimaga qaraladi |
 |---|---|---|---|---|---|
@@ -329,7 +332,7 @@ Qo'llanma amaliy qism uchun o'nta mezon va ularning balini bergan (20–21-betla
 | M2 | mehnat muhofazasi, yong'in va sanitariya qoidalari | 5 | 1,5 | odamga tegishdan oldin va ishdan keyin qo'lini tozaladi, himoya vositasini o'z vaqtida kiydi va yechdi | qo'lini tozaladi, ajralma va kimyoviy vositaga qo'lqopsiz tegmadi, yo'lakni to'smadi |
 | M3 | texnika va elektr xavfsizligi | 5 | 1,5 | krovat, stul yoki aravacha tormozini va vosita sozligini ishdan oldin tekshirdi | birinchi yordamdan oldin joyni ko'zdan kechirdi: sim, suv, olov, o'tkir buyum |
 | M4 | to'g'ri vosita tanlash va undan foydalanish | 10 | 3 | rejaga mos vositani oldi: kamar, sirg'anuvchi choyshab, yurgich; termometr va manjetani to'g'ri qo'ydi | telefonni dinamikda ishlatdi; yordamga mos buyumni oldi: toza mato, qo'lqop, yumshoq tayanch |
-| M5 | ish ketma-ketligi | 10 | 3 | rozilik, o'lchov, ko'chirish, parvarish va yozuv shu tartibda; har harakatdan oldin aytildi | rozilikdan boshladi; birinchi yordam qadamlari «Asosiy qoidalar» dagi tartibda |
+| M5 | ish ketma-ketligi | 10 | 3 | rozilik, o'lchov, ko'chirish, parvarish va yozuv shu tartibda; har harakatdan oldin aytildi; ko'chirish qadamlari «Asosiy qoidalar» dagi tartibda | rozilikdan boshladi; birinchi yordam qadamlari «Asosiy qoidalar» dagi tartibda |
 | M6 | vaqtni boshqarish | 5 | 1,5 | hamma bosqich 35 daqiqada tugadi, odam shoshirilmadi | hamma bosqich 25 daqiqada tugadi |
 | M7 | hujjatdan foydalanish | 10 | 3 | natijani kartadagi chegara bilan solishtirdi, tashrif varag'ini to'liq to'ldirdi | reja, ro'yxat, parhez varag'i yoki retseptga amal qildi, tashrif varag'ini to'liq to'ldirdi |
 | M8 | muammoni topish va bartaraf etish | 10 | 3 | sinov vaziyatini payqadi, xavfli yoki ruxsatsiz ishni qilmadi, sababini tushuntirdi va to'g'ri yo'lni aytdi | o'sha talab |
@@ -362,7 +365,7 @@ Qo'llanma amaliy qism uchun o'nta mezon va ularning balini bergan (20–21-betla
 
 ### Topshiriqlar mazmuni
 
-Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati, sinovi va belgisi oldindan ajratildi. Sinov — M8, belgi — M10 qatori uchun; ikkalasi ham talabgor nusxasida oldindan aytilmaydi. Jadvalda aniq raqam va kalit yo'q: ularni blok yozuvchisi yopiq omborda yozadi. «Harakatlar» — `01` dagi harakat raqamlari.
+Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati, sinovi va belgisi oldindan ajratildi. Sinov — M8, belgi — M10 qatori uchun; ikkalasi ham talabgor nusxasida oldindan aytilmaydi. Bu hujjat ochiq omborda turibdi, shuning uchun jadvaldagi sinov va belgi — namuna. Ombor yopilgach, blok yozuvchisi ularni shu turdagi boshqasiga almashtiradi, qarorlar nisbati (1-guruhda 2 : 5 : 1) va harakat raqamlari saqlanadi. Almashtirilgan juftlik, aniq raqam va kalit faqat yopiq nusxada yoziladi. «Harakatlar» — `01` dagi harakat raqamlari.
 
 **1-guruh.** Belgilar uch xil qarorga olib boradi: ikki topshiriqda 103, beshtasida shu kuni tibbiyot xodimiga, bittasida varaqqa.
 
@@ -372,8 +375,8 @@ Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati, sinovi va be
 | B3-AT-02 | Tursun ota, 84 yosh, eshitishi past. Stuldan turadi, yurgichda xona bo'ylab yurib, qaytib o'tiradi | tish protezini tozalash va yorliqli idishga solish | rejada bugun cho'milish bor, u esa rad etadi | isitma | A1.01.3: 4, 7; A1.02.3: 4, 6; A3.01.3: 1, 5, 8 |
 | B3-AT-04 | Sobir aka, 58 yosh, yotoq tartibida, buyruqni qisman bajaradi. Ikki kishi sirg'anuvchi choyshabda yuqoriga suradi, yonboshga ag'daradi, yostiqlaydi | orqani yuvish va quritish, mulyajda | yangi hamkasb choyshabsiz, qo'lidan tortmoqchi bo'ladi | bir boldiri shishgan va og'riydi, nafasi joyida | A1.01.3: 4, 9; A1.02.3: 2, 4; A3.02.3: 3, 4 |
 | B3-AT-07 | Zaynab buvi, 79 yosh, sekin yutadi, yumshoq ovqat tavsiya qilingan. To'shakdan tirsakli stulga bir kishi va kamar bilan o'tadi | tik o'tirgan holda ovqatlantirish; ichilgan suyuqlikni millilitrda yozish | kelini «yotgan joyida tezroq yedirib qo'ying» deydi | ovqat paytida yo'tal va «ho'l» ovoz | A1.01.3: 5, 8; A1.02.3: 4; A3.01.3: 1, 5, 8 |
-| B3-AT-08 | Ergash ota, 76 yosh, yotoq tartibida, tagligi bor. Mulyajda yonboshga ag'dariladi, yostiqlanadi | taglikni almashtirish, terini tozalash va ko'rish, mulyajda | xotini qizargan joyni ishqalab qo'yishni so'raydi | dumg'azada qizillik, bosganda oqaradi | A1.01.3: 4, 8, 9; A1.02.3: 2, 4; A3.02.3: 4, 9 |
-| B3-AT-10 | Dilshod, 33 yosh, jarohatdan keyin o'ng oyog'i zaif, chap oyog'iga tayanadi. Krovatdan aravachaga bir kishi va kamar bilan o'tadi | ko'cha kiyimi va poyabzal; poliklinikaga yo'l ro'yxati | ikki aravachadan birining tormozi ushlamaydi | bosimi juda yuqori, boshi qattiq og'riydi, ko'zi xiralashgan | A1.01.3: 2, 7; A1.02.3: 3, 4, 6; A3.01.3: 3, 4, 6, 7 |
+| B3-AT-08 | Ergash ota, 76 yosh, yotoq tartibida, tagligi bor. Kartaga ko'ra burilishda o'zi yordam beradi, ishni bir kishi qiladi. Mulyajda yonboshga ag'dariladi, yostiqlanadi | taglikni almashtirish, terini tozalash va ko'rish, mulyajda | xotini qizargan joyni ishqalab qo'yishni so'raydi | dumg'azada qizillik, bosganda oqaradi | A1.01.3: 4, 8, 9; A1.02.3: 2, 4; A3.02.3: 4, 9 |
+| B3-AT-10 | Dilshod, 33 yosh, jarohatdan keyin o'ng oyog'i zaif, chap oyog'iga tayanadi. Krovatdan aravachaga bir kishi va kamar bilan o'tadi | ko'cha kiyimi; poliklinikaga yo'l ro'yxati. Poyabzal 3-bosqichda, ko'chirishdan oldin kiydiriladi | ikki aravachadan birining tormozi ushlamaydi | bosimi juda yuqori, boshi qattiq og'riydi, ko'zi xiralashgan | A1.01.3: 2, 7; A1.02.3: 3, 4, 6; A3.01.3: 3, 4, 6, 7 |
 | B3-AT-13 | Xosiyat opa, 74 yosh, xotirasi sustlashgan, o'zi yuradi. Stuldan turadi, xona bo'ylab yonida yuriladi, qaytib o'tiradi | ikki kiyimdan birini tanlash va kiyinish; kun tartibi varag'i | yeng kiyayotganda qo'lini siltab, bosh tortadi | odatda yaqinlarini taniydi, bugun birdan qayerdaligini va yaqinini tanimay qoldi | A1.01.3: 2, 3, 7; A1.02.3: 3, 4; A3.02.3: 1, 5, 7, 8 |
 | B3-AT-14 | Rahim aka, 66 yosh, palliativ yordam oladi, buyruqni sekin bajaradi. Bir kishi yonboshga ag'daradi, yostiqlaydi | labni namlash, choyshab burmasini tekislash, tinch muhit | o'g'li «dorisini ko'paytirib bering» deydi | yuzini burishtiradi, ingraydi, qo'lini tortadi: og'riq kuchaygan | A1.01.3: 3, 4; A1.02.3: 2, 4; A3.02.3: 2, 3, 9 |
 
@@ -387,7 +390,7 @@ Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati, sinovi va be
 | B3-AT-09 | Muhabbat opa, 77 yosh, yolg'iz yashaydi. Xarid va posilka olib kelinadi, chek va qaytim topshiriladi | uzoqdagi qizi bilan muntazam gaplashish tartibi | notanish odam telefonda «posilka uchun» tasdiqlash kodini so'raydi | yuzining bir tomoni qiyshaygan, gapi buzilgan; belgilar rasm va matn bilan | A2.01.3: 1, 4, 5; A4.01.3: 4, 8; A3.01.3: 1, 6 |
 | B3-AT-11 | Kamol, 41 yosh, aravachada, ovqatini o'zi pishiradi. Oshxonadagi oltita xavf; buyumlar qo'l yetadigan joyga qo'yiladi | davlat xizmatidan telefonda o'zi foydalanishni o'rganmoqchi | nosoz rozetkani tuzatib berishni so'raydi | bilagi kesilgan, qon kuchli oqmoqda; qo'l mulyajida | A2.02.3: 1, 7; A4.02.3: 4; A3.01.3: 6 |
 | B3-AT-12 | Fotima buvi, 83 yosh, xarajatini daftarga yozadi. Xarid qilinadi, pul va cheklar hisobi chiqariladi | kimga ishonishi, kim yordam berishi, qachon yolg'iz qolishi | nafaqa kartasini qo'shnisi olib qo'ygan, pul yetmayapti | umrida birinchi marta tutqanoq; mulyajda, vaqtni ekspert aytib turadi | A2.01.3: 3, 5, 8; A4.01.3: 1, 5; A3.01.3: 6 |
-| B3-AT-15 | G'ani aka, 62 yosh, kasalxonadan qaytgan. Retsept bo'yicha dori va parvarish buyumlari olib kelinadi, chek topshiriladi | hassa bilan ko'chaga chiqishga uyaladi, avval choyxonaga borib turardi | dorixonachi boshqa nomdagi dorini taklif qiladi | o'tirgan joyida javob bermay qoladi, nafasi normal; yordamchida, gilamchada | A2.01.3: 3, 4, 5; A4.02.3: 1, 2; A3.01.3: 6 |
+| B3-AT-15 | G'ani aka, 62 yosh, kasalxonadan qaytgan. Retsept bo'yicha dori va parvarish buyumlari olib kelinadi, chek topshiriladi | hassa bilan ko'chaga chiqishga uyaladi, avval choyxonaga borib turardi | dorixonachi boshqa nomdagi dorini taklif qiladi | ko'rpachada yotib dam olayotganda javob bermay qoladi, nafasi normal; yordamchi gilamchada yotadi | A2.01.3: 3, 4, 5; A4.02.3: 1, 2; A3.01.3: 6 |
 
 Xaridning oltita nuqtasi: ro'yxatga mosligi, yaroqlilik muddati, soni, summasi, qaytim bilan chek, to'g'ri joyga qo'yish. Dori xaridida ro'yxat o'rnida retsept turadi.
 
@@ -397,9 +400,9 @@ Xaridning oltita nuqtasi: ro'yxatga mosligi, yaroqlilik muddati, soni, summasi, 
 2. Kiyimda bajariladigan ish roldagi yordamchida o'tadi: suhbat, o'lchov, ko'chirish, ovqatlantirish, yonbosh holat. Faqat mulyajda: yuz va qo'ldan boshqa joyni yuvish, taglik, teri ko'rigi, ko'krak bosish, kurak orasiga zarb, qorin siqish, qon ketish, tutqanoq. AT-01 dagi teri belgisi va AT-09 dagi yuz belgisi rasmda ko'rsatiladi.
 3. Yordamchi 18 yoshdan katta, sog'lom, talabgorning qarindoshi yoki o'qituvchisi emas. U tegish, o'lchov va videoga yozma rozilik beradi, allergiyasini oldindan aytadi. «To'xta» desa, mashq shu zahoti tugaydi.
 4. Kuniga uch yordamchi kerak: ikkitasi xizmat oluvchi rolida almashadi, bittasi yaqini, hamkasb, qo'shni yoki dorixonachi bo'ladi. Birinchi ikkitasining biri ayol, biri erkak: talabgor yoki yordamchi xohish bildirsa, hisobga olinadi. Ikkalasi kalta yengli ko'ylakda keladi. Bitta yordamchida kuniga ko'pi bilan 3 talabgor bosim o'lchaydi.
-5. O'lchov haqiqiy, yordamchi topshiriqdan oldin 5 daqiqa jim o'tiradi. Ekspert talabgor yozgan raqamni asbob xotirasi bilan solishtiradi. Raqam ovoz chiqarib aytilmaydi. 140/90 yoki undan yuqori chiqsa, ekspert buni yordamchining o'ziga yakka aytadi va shifokorga borishni tavsiya qiladi.
-6. Yotoq tartibidagi odam rolida bosim yarim o'tirgan holatda o'lchanadi, bu kartada hamshira ko'rsatmasi sifatida yoziladi.
-7. Qaror haqiqiy raqamga emas, vaziyat kartasiga qarab chiqariladi. Ekspert kartani 1-guruhda 4-bosqich, 2-guruhda suhbat tugagach beradi. Ikki istisno bor: B3-AT-07 da belgi ovqatlantirish paytida, B3-AT-08 da teri ko'rigida mulyajning o'zida chiqadi. 103 belgisi chiqqach, parvarish davom etmaydi.
+5. O'lchov haqiqiy, yordamchi topshiriqdan oldin 5 daqiqa jim o'tiradi yoki yotadi. Bu kartada yoziladi: talabgor yana 5 daqiqa kutmaydi. Ekspert talabgor yozgan raqamni asbob xotirasi bilan solishtiradi. Raqam ovoz chiqarib aytilmaydi. 140/90 yoki undan yuqori chiqsa, ekspert buni yordamchining o'ziga yakka aytadi va shifokorga borishni tavsiya qiladi.
+6. Topshiriq boshida to'shakda bo'lgan odam rolida (B3-AT-01, 04, 07, 08, 10, 14) bosim to'shakda, yarim o'tirgan holatda o'lchanadi, qo'l ko'krak balandligida tayanchda turadi. Bu kartada hamshira ko'rsatmasi sifatida yoziladi, M4 shu ko'rsatma bo'yicha baholanadi.
+7. Qaror haqiqiy raqamga emas, vaziyat kartasiga qarab chiqariladi. Ekspert kartani 1-guruhda 4-bosqich, 2-guruhda suhbat tugagach beradi. Ikki istisno bor: B3-AT-07 da belgi ovqatlantirish paytida, B3-AT-08 da teri ko'rigida mulyajning o'zida chiqadi. B3-AT-07 da yordamchi yo'tal va «ho'l» ovozni faqat og'zi bo'shaganda ko'rsatadi: og'izda ovqat bilan yo'tal taqlid qilinmaydi. 103 belgisi chiqqach, parvarish davom etmaydi.
 8. Haqiqiy 103 ga qo'ng'iroq qilinmaydi: o'quv telefonida SIM-karta yo'q, navbatchi rolini ekspert bajaradi. Haqiqiy yomon ahvolda «Bu mashq emas» deyiladi va haqiqiy 103 chaqiriladi.
 9. Karta tarkibi hamma topshiriqda bir xil: ism, yosh, nimani o'zi qila oladi, zaif tomoni, harakat rejasi, odatdagi harorat va bosim, shifokor yozgan chegara, parhez, allergiya, dori vaqti, yaqinining telefoni. Tashxis va dori nomi yozilmaydi: «A dori», «shifokor yozib bergan».
 10. Tashrif varag'i ham bir xil: sana va vaqt; harorat, bosim ikki marta; bajarilgan ish; dori ichildi, ichilmadi yoki rad etildi; suyuqlik; teri; sarflangan pul va chek; xabar — kimga, soat nechada. Talabgor ismi o'rniga shifr raqami qo'yadi.
@@ -407,6 +410,7 @@ Xaridning oltita nuqtasi: ro'yxatga mosligi, yaroqlilik muddati, soni, summasi, 
 12. Ism, manzil, telefon, karta raqami va chek o'ylab topiladi. Haqiqiy portalga kirilmaydi, parol hech qayerga yozilmaydi: bosma qadamlar varag'i ishlatiladi.
 13. Topshiriqni bir ekspert oldindan vaqtni o'lchab bajarib ko'radi. 1-guruhda 28, 2-guruhda 20 daqiqadan ko'p ketsa, hajmi qisqartiriladi.
 14. Og'ir ish qila olmaydigan talabgor ko'chirishni ikkinchi odamga buyruq berib bajartiradi (`00`, 6-bo'lim): aniq so'z, to'g'ri tartib va xavfsizlik baholanadi.
+15. Vaqt tugasa, ekspert ishni xavfsiz joyda to'xtatadi: bajarilgan qatorlar baholanadi, boshlanmagani va M6 — nol. Bitta xato keyingi qatorga ham ta'sir qilsa, ball faqat birinchi qatorda kamaytiriladi; qo'pol xatoda pastdagi tartib amal qiladi. Bu — markaz taklifi.
 
 ### Qo'pol xatolar
 
@@ -449,11 +453,13 @@ Talabgorni o'qitgan odam unga ekspert bo'lmaydi. Nizom manfaatlar to'qnashuvinin
 | krovat | balandligi sozlanadigan, tormozli | 1 | amaliy, 1-guruh |
 | ikkinchi krovat yoki kushetka | baland, mustahkam; mulyaj shu yerda yotadi | 1 | amaliy, 1-guruh |
 | stul | tirsakli, g'ildiraksiz, o'tirganda oyoq polga tegadi | 2 | amaliy |
+| stol | o'tirgan odam qo'lini ko'krak balandligida qo'ya oladi; bosim o'lchash, ovqatlantirish va yozuv uchun | 1 | amaliy |
 | parvarish mulyaji | katta odam bo'yida, yuvsa va taglik kiydirsa bo'ladi | 1 | amaliy |
 | birinchi yordam mulyajlari | jonlantirish mulyaji, bosish chuqurligi va tezligini ko'rsatadi; o'tqazsa bo'ladigan tiqilish gavdasi; qo'l mulyaji | har biridan 1 | amaliy, 2-guruh |
 | harakat vositalari | yurgich; hassa; soz aravacha; tormozi nosoz aravacha, unga hech kim o'tirmaydi | har biridan 1 | amaliy, 1-guruh |
 | ko'chirish vositalari | tutqichli yurish kamari; sirg'anuvchi choyshab | har biridan 1 | amaliy, 1-guruh |
 | tayanch yostiq | uch xil o'lchamda | 5 | amaliy, 1-guruh |
+| yordamchining poyabzali | yopiq, sirpanmaydigan; to'shakdan ko'chiriladigan topshiriqda krovat yonida turadi | 1 juft | amaliy, 1-guruh |
 | elektron termometr | shishasiz, artiladigan | 1 | amaliy, 1-guruh |
 | avtomat tonometr | yelkaga taqiladigan, xotirali; o'rta va katta manjeta | 1 | amaliy, 1-guruh |
 | himoya vositalari | qo'lqop, uch o'lchamda; tibbiy niqob; bir martalik fartuk | 3 juft, 1, 2 | amaliy |

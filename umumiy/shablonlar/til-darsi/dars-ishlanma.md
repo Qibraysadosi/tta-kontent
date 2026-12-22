@@ -41,7 +41,7 @@ Dars oxirida o'quvchi:
 | 00:13–00:28 | 15 | Yangi mavzu | <Yangi so'z va grammatikani vaziyat ichida ochadi, qoidani savol bilan chiqartiradi> | <Misollardan qoidani topadi, birga takrorlaydi> |
 | 00:28–00:46 | 18 | Boshqariladigan mashq: o'qish, tinglash | <Matn va dialog bilan ishlash tartibi, 3-, 4-, 5-topshiriqlar> | <O'qiydi, tinglaydi, belgilaydi, juftlikda tekshiradi> |
 | 00:46–00:51 | 5 | Tanaffus | <Xonani shamollatadi, keyingi mashq uchun joylarni tayyorlaydi> | <Dam oladi, qo'l va ko'z uchun yengil mashq qiladi> |
-| 00:51–01:10 | 19 | Erkin nutq: gapirish, yozish | <2–3 kartochkani tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin yozadi. Asosiy ko'nikma yozish bo'lsa: A2 da to'liq matn, B1–C1 da reja va birinchi qism; boshqa darsda 2–4 gap> |
+| 00:51–01:10 | 19 | Erkin nutq: gapirish, yozish | <2–3 kartochkani tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin 2–4 gap yozadi. Asosiy ko'nikma yozish bo'lsa, vaqtning ko'pi yozishga ketadi: A2 da to'liq matn, B1–C1 da reja va birinchi qism, yozma portfolio darsida to'liq qoralama> |
 | 01:10–01:15 | 5 | Xatolar ustida ishlash | <Eshitilgan 3–4 gapni ismsiz doskaga yozadi> | <Xatoni o'zi topib tuzatadi> |
 | 01:15–01:20 | 5 | Yakun va uy vazifasi | <Natijani so'raydi, uy vazifasini tushuntiradi> | <«I can …» ro'yxatini belgilaydi, vazifani yozib oladi> |
 | Jami | 80 | | | |
@@ -143,11 +143,11 @@ Keyingi darsning «Takrorlash» bosqichida eng ko'p xato qilingan 1–2 savol ko
 
 ### Yozma ish: namunaviy javob va mezon
 
-<Topshiriq hajmidagi bitta namunaviy javob (ingliz tilida; B1–C1 da darsda yoziladigan birinchi qismi ajratib ko'rsatiladi) va 3–4 bandli mezon: vazifa bajarilgani, tushunarliligi, shu darsdagi grammatika, so'z boyligi.>
+<Topshiriq hajmidagi bitta namunaviy javob (ingliz tilida; matn uyda tugatiladigan bo'lsa, darsda yoziladigan birinchi qismi ajratib ko'rsatiladi) va 3–4 bandli mezon: vazifa bajarilgani, tushunarliligi, shu darsdagi grammatika, so'z boyligi.>
 
 ## Uy vazifasi
 
-<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa, D2 da 20–30), keyingi darsda qanday tekshiriladi. B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa — shu matnni tugatish. Boshqa darsda rejadagi vazifaning o'zi beriladi, ikkinchi yozma ish qo'shilmaydi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
+<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa, D2 da 20–30), keyingi darsda qanday tekshiriladi. B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa odatda shu matnni tugatish, yozma portfolio darsida — toza nusxasini yozish. Boshqa darsda rejadagi vazifaning o'zi beriladi, ikkinchi yozma ish qo'shilmaydi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
 
 ## Keyingi darsga ko'prik
 

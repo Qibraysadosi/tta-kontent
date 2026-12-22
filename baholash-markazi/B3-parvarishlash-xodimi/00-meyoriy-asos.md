@@ -26,7 +26,7 @@ Har talab yonida hujjat va bandi yozilgan, talabning o'zi qisqartirib, o'z so'zi
 | Ko'rsatkich | Qiymati | Manba |
 |---|---|---|
 | Kasb nomi | Parvarishlash xizmatlarini ko'rsatuvchi xodim | standart, 5- va 8-betlar, https://mmtri.uz/uz/pdf-opke/336/ (2026-12-22) |
-| MMK-2025 kodi | 53220; standartda faqat besh xonali kod bor | o'sha betlar |
+| MMK-2025 kodi | 53220; standartda faqat besh xonali kod bor. MMK da bu — guruh, nomi «Bemorga uyda parvarishlash bo'yicha yakka tartibda xizmat ko'rsatuvchi xodim yordamchisi» | o'sha betlar; https://uznqf.uz/reestr/kasb (2026-12-22) |
 | Malaka darajasi | 3 | o'sha betlar |
 | Kasbiy standart | «Parvarish xizmatlarini ko'rsatish bo'yicha mutaxassis va xodimlar», UZ-KS-2026-T1.0-0158 — tasdiqlangan: tarmoq kengashining 2026-yil 2-sentabrdagi 3-son bayoni, Institutning 2026-yil 4-avgustdagi KS-0184-son xulosasi. Qayta ko'rish sanasi — 2031-yil 4-avgust | standart, 1- va 29-betlar |
 | Tarmoq kengashi | Ijtimoiy himoya sohasidagi kasbiy malakalarni rivojlantirish bo'yicha tarmoq kengashi | PQ-345-son qaror, 4-ilova, 17-qator; standart muqovasi |
@@ -57,14 +57,14 @@ Standart bu kasb egasiga malakani baholashni tavsiya qiladi (8-bet). Shu hujjatd
 | 17 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2- va 3-ilovalar | xavfsizlik yo'l-yo'rig'i; kompyuterda ishlash yo'riqnomasi | https://lex.uz/uz/docs/-7942768 | 2026-12-22 |
 | 18 | Yong'in xavfsizligi qoidalari, Vazirlar Mahkamasining 2020-yil 20-oktabrdagi 649-son qarori | chiqish yo'li, elektr jihozi | https://lex.uz/uz/docs/-5056473 | 2026-12-22 |
 | 19 | 0090-25-son SanQvaN, Sanitariya qo'mitasining 2025-yil 5-maydagi 8-son qarori | dezinfeksiya vositasini saqlash va ishlatish | https://lex.uz/uz/docs/-7556121 | 2026-12-22 |
-| 20 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori, 3-ilovadagi nizom | 101, 102, 103, 112 va 1146 raqamlari | https://lex.uz/uz/docs/-6945899 | 2026-12-22 |
+| 20 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori, 3-ilovadagi nizom | 101, 102, 103, 104, 112 va 1146 raqamlari | https://lex.uz/uz/docs/-6945899 | 2026-12-22 |
 
 Birinchi yordam, qo'l gigiyenasi va o'lchash bo'yicha xalqaro manbalar me'yoriy hujjat emas: ular `02-test-spetsifikatsiyasi.md` ning 8-bo'limida.
 
 ## 3. Baholash vositalariga qo'yilgan talablar
 
 - Har kasb uchun yagona baholash vositalari kasbiy standart va malaka talablari asosida tuziladi va platformaga joylanadi; ular besh yil amal qiladi (Nizom, 16-band).
-- Vositalarni markaz ishlab chiqadi, tarmoq kengashi ekspertizadan o'tkazadi, Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar).
+- Vositalarni markaz ishlab chiqadi, tarmoq kengashi ekspertizadan o'tkazadi, Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar). Ekspertizaga yuborishdan oldin shu kasb bo'yicha tarmoq kengashining ijobiy xulosasi ham olinadi (https://uznqf.uz/xizmat/bv-eksp, 2026-12-22).
 - Institut baholash vositalarini ishlab chiqish bo'yicha uslubiy qo'llanma tasdiqlaydi (Nizom, 18-band). Shu nomdagi alohida qo'llanma ochiq ro'yxatda hali yo'q (https://uznqf.uz/uslubiyqollanma, 2026-12-22). Baholash mezonlari qo'llanmasi bor: 2-bo'lim, 7-qator. Undagi talablar pastdagi birinchi jadvalda.
 - Ishlab chiqishga mahalliy va xorijiy mutaxassislar shartnoma asosida jalb qilinishi mumkin (Nizom, 19-band). Bu kasbda tibbiyot xodimi shu yo'l bilan taklif qilinadi.
 
@@ -74,7 +74,7 @@ Birinchi yordam, qo'l gigiyenasi va o'lchash bo'yicha xalqaro manbalar me'yoriy 
 | Test savoli standartdagi darajaga mos, sodda va bir ma'noli, kamida to'rt javobli; javoblar aralashtiriladi. Tahlil, mehnat muhofazasi va me'yoriy qoida haqida savollar ham bor. Kamsituvchi savol yo'q | 13–14 | `02`, 3-bo'lim; har variantga kafolat — 5-bo'lim |
 | Amaliy qismdan oldin komissiya a'zosi topshiriq, mezon, vaqt va xavfsizlik qoidasini tushuntiradi. Hamma talabgorga bir xil vaqt va sharoit beriladi | 14 | `02`, 2-bo'lim: imtihon kunlari jadvalida alohida vaqt; `08-ekspert-qollanmasi.md` |
 | Amaliy qism 100 ballik varaqda, o'nta mezon bo'yicha baholanadi. Kasbga moslab uchta mezonni almashtirish yoki uchtasining balini kamaytirib, yana ikkita mezon qo'shish mumkin. 2-, 3- va 10-mezon bali kamaytirilmaydi: xavfsizlikka 100 balldan kamida 10 to'g'ri keladi | 20–22 | `02`, 4-bo'lim: rasmiy ulushlar o'zgartirilmadi |
-| Har ekspert mustaqil baholaydi, uning bali qism ulushiga ko'paytiriladi. Yakuniy natija — ekspertlar ballarining o'rtachasi, bayonnomaga yaxlitlab yoziladi. Markaz rahbari va xodimlari baholashga aralashmaydi | 23, 26–31 | `02`, 4-bo'lim; `05-baholash-mezonlari.md` |
+| Har ekspert mustaqil baholaydi, uning bali qism ulushiga ko'paytiriladi. Bayonnomaga har ekspertning bali yaxlitlab yoziladi, yakuniy natija — ularning o'rtachasi, u ham yaxlitlanadi. Markaz rahbari va xodimlari baholashga aralashmaydi | 23, 26–31 | `02`, 4-bo'lim; `05-baholash-mezonlari.md` |
 | O'tish bali va qismlar ulushi vositaning o'zida ko'rsatiladi. Kengash xulosasida bu ulush kasbga mosligi izohlanadi | 23 | `02`, 2-bo'lim: taklif va asosi |
 | Imtihon shakli va mezonlari oldindan ochiq e'lon qilinadi | 23 | `07-talabgor-qollanmasi.md` |
 | Savol, topshiriq, javob kaliti va ekspertiza xulosasi sir saqlanadi: elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa alohida shkaf yoki arxivda turadi | 31–32 | `02`, 5-bo'lim |
@@ -106,7 +106,7 @@ Rasmiy tarkib va uning bizdagi joyi:
 | Ball | 100 ballik tizim. O'tish balini tarmoq kengashi belgilaydi, u 56 dan kam bo'lmaydi. Nazariy va amaliy qism ballarini ham kengash belgilaydi, ular baholash vositalarida ko'rsatiladi | 29 |
 | Yutuqlar | diplom, sertifikat va boshqa hujjatlar inobatga olinadi | 29 |
 | Yozib borish | imtihon internetda jonli ko'rsatiladi va ovozli videoga olinadi; yozuv markazda besh yil saqlanadi | 29 |
-| Ruxsat va taqiq | suv, dori, ko'zoynak va linza mumkin; o'z telefoni va kompyuteri, kitob, lug'at, yozuv va suhbat mumkin emas. Buzgan talabgor dalolatnoma asosida chetlashtiriladi | 30 |
+| Ruxsat va taqiq | suv, dori, ko'zoynak va linza mumkin; telefon, kompyuter, kitob, lug'at va yozuv olib kirish, boshqa talabgor bilan gaplashish mumkin emas. Buzgan talabgor dalolatnoma asosida chetlashtiriladi | 30 |
 | Begona shaxslar | kiritilmaydi; amaliy qism korxonada o'tsa, uning bir xodimi kuzatuvchi bo'ladi. Kengashlar va Institut vakillari ham kuzatuvchi bo'lib kelishi mumkin | 26, 31 |
 | Natija | Nizomning 4-ilovasidagi shaklda bayonnoma: har ekspertning nazariy, amaliy va yakuniy bali, ularning o'rtachasi. Uni komissiya a'zolari tasdiqlaydi | 32 |
 | Malaka hujjati | besh ish kuni ichida, QR-kodli, platforma orqali; besh yil amal qiladi | 8, 33 |
@@ -142,7 +142,7 @@ Jadval imtihonning hamma savoli va topshirig'ida amal qiladi. Ma'nosi TTA ning p
 | yuvinish, kiyinish, hojat, ovqatlanish va harakatda yordam beradi | huqna, shamcha, kolostoma va kateter parvarishini qilmaydi | patronaj hamshira | standart, A1.01.3 va A1.02.3; 123-son qaror, 1-ilova |
 | ruhiy holati o'zgargan yoki palliativ yordamga muhtoj odamga tibbiy ko'rsatma bo'yicha qaraydi | ko'rsatmasiz o'zboshimcha ish qilmaydi, odamni bog'lab yoki qulflab qo'ymaydi | shifokor, hamshira | standart, A3.02.3 |
 | shoshilinch holatda birinchi yordam beradi va 103 ni chaqiradi | tez yordamni kutmasdan davolashga kirishmaydi | tez yordam | standart, A3.01.3, 18-bet |
-| kundalik ehtiyojni ko'radi, ariza berishga yordam qiladi | muhtojlik darajasiga ball qo'ymaydi | «Inson» ijtimoiy xizmatlar markazi | 123-son reglament, 16-band |
+| kundalik ehtiyojni ko'radi, ariza berishga yordam qiladi | muhtojlik darajasiga ball qo'ymaydi | «Inson» ijtimoiy xizmatlar markazi: uning xodimi, oilaviy shifokor va mahalla raisidan iborat guruh baholaydi, toifani markaz belgilaydi | 123-son reglament, 5-, 6-, 13- va 16-bandlar |
 | pul va to'lovni chek bilan hisobga oladi | karta parolini so'ramaydi, pulni o'zicha sarflamaydi | xizmat oluvchi, koordinator, ijtimoiy xodim | standart, 12- va 14-betlar |
 | sirni saqlaydi; hayotga xavf bo'lsa, tez yordamga kerakli ma'lumotni aytadi | odam haqida begonaga gapirmaydi, suratini tarqatmaydi | xizmat oluvchining o'zi, qonuniy vakili | standart, 2-bet; 265-I, 45-modda |
 
@@ -151,12 +151,13 @@ Jadval imtihonning hamma savoli va topshirig'ida amal qiladi. Ma'nosi TTA ning p
 | Nima aniq emas | Qayerda | Hozirgi yechim |
 |---|---|---|
 | Qonun va 369-son qaror turlicha: Qonunda akkreditatsiya vazirlikda (82-modda), natija besh ballik (84-modda); qarorda — Institut va 100 ballik tizim | 2-bo'lim, 1-, 2- va 4-qatorlar | 369-son qaror bo'yicha ishlanadi, farqni yurist ko'rishi kerak |
-| Qo'llanma asosan baholash mezonlari haqida. Vositani tuzish bo'yicha Institutning yana boshqa hujjati ham bormi, unda aytilmagan | Nizom, 18-band; Qo'llanma, 6-bet | tarkib Nizomning 17-bandi, savol va ballar Qo'llanma bo'yicha tuzildi; vosita kengashga berilishidan oldin Institutdan so'raladi |
+| Vositani tuzish bo'yicha alohida qo'llanma hali yo'q. Platformada esa yagona shablon bor: muqova, yetti bob va o'zgarishlar varag'i; tizim matnni yuborishdan oldin o'zi tekshiradi | Nizom, 18-band; https://uznqf.uz/mbm/bv, https://uznqf.uz/xizmat/bv-eksp (2026-12-22) | tarkib Nizomning 17-bandi, savol va ballar Qo'llanma bo'yicha tuzildi; topshirishdan oldin matn shablonga ko'chiriladi, «Malaka razryadlari» bobiga bu kasbda razryad yo'qligi yoziladi |
+| Platformada kasb MMK ro'yxatidan tanlanadi, u yerda 53220 kasb emas, to'rt kasbli guruh. Ulardan 3-darajalisi — 53220003 «Uyda keksalarni parvarishlash xizmatlarini ko'rsatish bo'yicha yordamchi» | https://uznqf.uz/reestr/kasb, https://uznqf.uz/xizmat/bv-eksp (2026-12-22) | [TEKSHIRILSIN: 53220 platformada qanday tanlanadi — Institutdan so'raladi]. Unga qadar standartdagi kod va nom yoziladi |
 | O'tish bali va qismlar ulushi belgilanmagan | Nizom, 29-band; Qo'llanma, 23-bet | markaz taklifi: nazariy 40, amaliy 60, o'tish bali kamida 56; qarorni tarmoq kengashi beradi |
 | Qismlar uchun alohida chegara yo'q: testdan 40, amaliy qismdan 16 ball olgan odam ham 56 ga yetadi. Bu kasbda amaliy xato odam sog'lig'iga zarar qiladi | Nizom, 29-band | kengashga taklif: amaliy qismdan kamida 34 ball ham shart bo'lsin. Qaror chiqquncha bu shart qo'llanmaydi |
 | Qoida buzilsa nima qilinadi: Nizomda dalolatnoma va chetlashtirish, Qo'llanmada avval bir marta og'zaki ogohlantirish | Nizom, 30-band; Qo'llanma, 13-bet | Nizom bo'yicha ishlanadi: uni hukumat qarori tasdiqlagan. Institutdan aniqlik so'raladi |
 | Mezonlar ochiqmi yoki sirmi: Qo'llanma ularni e'lon qilishni ham, sir saqlashni ham aytadi | Qo'llanma, 23- va 31-betlar | ochiq: qismlar, ballar, o'nta rasmiy mezon, qo'pol xatolar, «Qaror jadvali» va «Asosiy qoidalar». Sir: savollar, vaziyat kartalari, kuzatuv varaqalari va kalit |
-| Bank va kalit sir saqlanishi kerak, loyiha ombori esa hozir ochiq | Qo'llanma, 31–32-betlar; `QARORLAR.md`, 31-qaror | bank va topshiriqlar ombor yopilgandan keyin yoziladi. `02` dagi reja mavzuni aytadi, aniq raqam va kalit unda yo'q |
+| Bank, topshiriqlar va kalit sir saqlanishi kerak, loyiha ombori esa hozir ochiq | Qo'llanma, 31–32-betlar; `QARORLAR.md`, 31-qaror | bank va topshiriqlar ombor yopilgandan keyin yoziladi. `02` dagi sinov va belgilar — namuna: ochiq turgani uchun yopiq omborda almashtiriladi, aniq raqam va kalit unda yo'q |
 | Telefon va kompyuter taqiqlangan narsalar qatorida turadi, test esa kompyuterda o'tadi, topshiriqlarda telefon ham kerak | Nizom, 30-band; standart, 21-bet | taqiq talabgor o'zi olib kiradigan narsa haqida deb olindi. Kompyuter va o'quv telefonini markaz beradi; Institut tasdiqlashi kerak |
 | Yutuq hujjatlari qanday hisobga olinishi Nizomda ham, Qo'llanmada ham yozilmagan | Nizom, 29-band | hujjat qabul qilinadi, ball qo'shilmaydi: [TEKSHIRILSIN: yutuq hujjatlarini hisobga olish tartibi] |
 | 62 soatlik (birinchi darajali) va 144 soatlik (ikkinchi darajali) parvarishlovchi sertifikatini kim beradi | standart, 3-bet; 123-, 271-, 316-, 376-, 461- va 484-son qarorlarda javob yo'q | [TEKSHIRILSIN: 62 va 144 soatlik sertifikatni kim beradi — Ijtimoiy himoya milliy agentligidan so'raladi]. Talabgorga bu hujjatlar va'da qilinmaydi: ular 3-malaka darajasi bilan bir narsa emas |

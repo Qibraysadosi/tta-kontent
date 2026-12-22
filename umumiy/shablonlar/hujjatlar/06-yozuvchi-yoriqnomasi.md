@@ -49,7 +49,7 @@ Hamma yozuvchi o'qiydi: «Doimiy o'quv misoli», «Dars vaqti», «Moslashtirish
 
 ## Atamalar
 
-Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi, yangi atamani xulosasida aytadi.
+Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi, yangi atamani `holat/qoshimchalar/` ga yozadi.
 
 | Shunday yozamiz | Shunday yozmaymiz |
 |---|---|

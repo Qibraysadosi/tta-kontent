@@ -11,7 +11,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 Matritsa uch kasbiy standartga tayanadi. A kodlari — «Kompyuter operatori» (41320003, 3-daraja): «Ma'lumotlarni kiritish operatorlari» standartining 2026-yilgi loyihasi (manba: 26). Loyiha tasdiqlansa, jadval qayta ko'riladi. D1.3 — tasdiqlangan «Call-markaz operatori» standartidan, UZ-KS-2026-T1.0-0263 (manba: 27), B1.4 va B2.4 — «Kompyuter grafikasi mutaxassisi» standartidan, UZ-KS-2026-T1.0-0068 (manba: 28). Oxirgi ikkitasi boshlang'ich hajmda o'rgatiladi, ularning darajasi va'da qilinmaydi.
 
-Standartlarda bo'lmagan umumiy raqamli ko'nikmalar DigComp 3.0 dan olindi, kodi DC (manba: 54). Sun'iy intellektdan halol foydalanish, kodsiz sayt, avtomatlashtirish va frilans — «Dastur» kodli qatorlar: bu kursning o'z talabi, kasb kodi emas. Sun'iy intellekt qismi UNESCO ramkasi bilan solishtirildi (manba: 56).
+Standartlarda bo'lmagan umumiy raqamli ko'nikmalar DigComp 3.0 dan olindi, kodi DC (manba: 54). Sun'iy intellektdan halol foydalanish, kodsiz sayt, avtomatlashtirish va frilans — «Dastur» kodli qatorlar: bu kursning o'z talabi, kasb kodi emas. Sun'iy intellekt qismi UNESCO ramkasi (manba: 56) va rasmiy etika qoidalari (manba: 62) bilan solishtirildi.
 
 ## Talablar va mashg'ulotlar
 
@@ -82,7 +82,8 @@ Raqamlar kalendar-rejaning «Natijalar» ustunidan olingan. Nazorat kunlariga fa
 | Talab | Nega dasturga kirmadi | Qayerda o'rganiladi |
 |---|---|---|
 | B3.4: chop etish va raqamli tayyorlov ishlari (41320) | bosmaxona fayli uchun maxsus dastur va qurilma kerak; 20-mashg'ulotda faqat ofis hujjatini chop etish bor | ish joyida yoki grafika kursida |
-| D1.3 ning avtovokzalga oid qismi va call-markaz dasturi (42220003) | standart transport tashkiloti uchun yozilgan, har markazning o'z dasturi bor | ish joyida, birinchi haftalarda |
+| B2.01.4 va B2.02.4 dagi professional grafik dasturlar, planshet va plotter (41320) | kursda bepul dastur va tayyor shablon ishlatiladi | ish joyida yoki grafika kursida |
+| D1.3 ning avtovokzalga oid qismi, xizmat sifatini kuzatish vazifasi (D1.02.3) va call-markaz dasturi (42220003) | standart transport tashkiloti uchun yozilgan, har markazning o'z dasturi bor | ish joyida, birinchi haftalarda |
 | B1.3–B4.3: ma'lumotlar bazasiga kiritish, tekshirish, izlash (41320004) | ma'lumotlar bazasi dasturi kerak; jadvalda tozalash va jamlama asosi 85- va 86-mashg'ulotlarda bor | keyingi kursda yoki ish joyida |
 | Sayt serverini va sun'iy intellekt tizimini sozlash (35140008, 25112) | 5-daraja: professional ta'lim va tajriba kerak | kasbiy ta'limda |
-| 18 yosh, dastlabki tibbiy ko'rik, ta'lim darajasi | o'quv mavzusi emas, ishga qabul sharti | 112- va 113-mashg'ulotlarda aytiladi, ish beruvchi tekshiradi |
+| 18 yosh, dastlabki tibbiy ko'rik, ta'lim darajasi; ko'rish va qo'l barmoqlari harakatining yetarliligi (41320003, loyiha); ko'rish va ranglarni farqlash (41320) | o'quv mavzusi emas, ishga qabul sharti (manba: 26, 28) | 112- va 113-mashg'ulotlarda aytiladi, ish beruvchi tekshiradi |

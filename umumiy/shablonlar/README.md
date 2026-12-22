@@ -222,7 +222,7 @@ Ingliz tilida ham shunday: o'quvchi varag'i — takrorlash mashqlari, tinglash m
 
 - Imtihon bir necha kun davom etsa, har kunning to'plami shu kun ishiga yoziladi: test kuni — takrorlash rejasi va sinov testi, amaliy ish kuni — sinov topshirig'i, himoya kuni — chiqish rejasi va ko'p beriladigan savollar. Kunlar taqsimoti — dasturning `02` va `06` fayllarida.
 - Konspekt, sinov topshirig'i, sinov testi va video oldingi mashg'ulotda beriladi: imtihon kuni kech bo'ladi. Sinov topshirig'ining «Vaqt» jadvali haqiqiy imtihondagidek. U ixtiyoriy mashq, uy vazifasi hisoblanmaydi.
-- Imtihon jadvalda «Amaliy ish: yakuniy imtihon» deb yoziladi, «Takrorlash» va «Yangi mavzu» bo'lmasligi mumkin; jami 80. Ingliz tilida bosqich va daqiqalar — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim.
+- Imtihon jadvalda «Amaliy ish: yakuniy imtihon» deb yoziladi, «Takrorlash» va «Yangi mavzu» bo'lmasligi mumkin; jami 80. Ingliz tilida daqiqalar dasturning `06` faylida, bosqich nomlari bo'lim testidagidek: «Boshqariladigan mashq: tinglash», «Erkin nutq: yozish», himoya kuni «Erkin nutq: loyiha himoyasi».
 - Shablondagi sarlavhalar o'zgarmaydi. «Qadam-baqadam» da tayyorgarlik qadamlari, «Yangi atamalar» da kursda ko'p adashtirilgan 5–8 atama turadi. Oxirgi mashg'ulotda «Keyingi darsga ko'prik» — kursdan keyingi birinchi qadam.
 
 ### O'tish sharti va yakuniy hujjat

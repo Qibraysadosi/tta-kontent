@@ -141,8 +141,8 @@ manbalar:
 **Nomi:** Writing
 
 - <Kimga, nima yoziladi>
-- <Hajmi, uch bandli reja>
-- <Vaqti va hajmi, varaqdagidek, masalan: «Time: 8 minutes, 2–4 sentences»>
+- <Asosiy ko'nikma yozish bo'lsa, uch bandli reja; boshqa darsda gap boshi yoki namuna gap>
+- <Hajmi varaqdagidek, vaqti ishlanmadagidek, masalan: «Time: 8 minutes, 2–4 sentences»>
 
 **Tasvir:** <Yozma ish shakli: xat, xabar yoki e'lon ko'rinishi>
 

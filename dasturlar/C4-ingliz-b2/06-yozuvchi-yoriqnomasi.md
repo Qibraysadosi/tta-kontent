@@ -7,7 +7,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 # Yozuvchi yo'riqnomasi: Ingliz tili, B2
 
-120 ta dars bitta masofaviy jamoa atrofida qurilgan. Pastdagi ism, sana, narx va raqam hamma darsda aynan shunday yoziladi, boshqa varianti o'ylab topilmaydi. Hamma yozuvchi o'qiydi: «Doimiy o'quv misoli» boshi, «Yozish qoidalari», «Dars vaqti», «Xavfsizlik chegaralari», «Darslar xaritasi» dagi o'z qatori va o'z modulining eslatmasi. Qolganiga mashg'ulot raqami bo'yicha qaraladi.
+120 ta dars bitta masofaviy jamoa atrofida qurilgan. Pastdagi ism, sana, narx va raqam hamma darsda aynan shunday yoziladi, boshqa varianti o'ylab topilmaydi. Hamma yozuvchi o'qiydi: «Doimiy o'quv misoli» boshi, «Yozish qoidalari», «Dars vaqti», «Moslashtirish», «Xavfsizlik chegaralari», «Darslar xaritasi» dagi o'z qatori va o'z modulining eslatmasi. Qolganiga mashg'ulot raqami bo'yicha qaraladi.
 
 ## Doimiy o'quv misoli
 

@@ -15,7 +15,7 @@ Mustaqil tekshiruvchi uchun mezonlar va hukm formati (`TZ.md` 5.8-band). Tekshir
 2. Fayllarni **o'quvchi va o'qituvchi ko'zi bilan** boshidan oxirigacha o'qing. Sirtdan ko'rib chiqish — tekshiruv emas.
 3. Har hisob-kitobni o'zingiz qayta hisoblang. Har test savolini javobiga qaramasdan yeching, keyin solishtiring. `togri` 0 dan sanaladi: 0 — birinchi variant, 1 — ikkinchi, 2 — uchinchi, 3 — to'rtinchi.
 4. Shubhali faktni rasmiy manbadan o'zingiz tekshiring (lex.uz uchun `tools/lexmatn.py`).
-5. Fayllarni o'zgartirmang. Faqat hukm faylini yozasiz: odatda `tekshiruv.json`, boshqa nomlari 5-, 7- va 8-bo'limlarda.
+5. Fayllarni o'zgartirmang. Faqat hukm faylini yozasiz: odatda `tekshiruv.json`, boshqa nomlari 5-, 7- va 8-bo'limlarda. Dars tekshiruvida bitta istisno bor: ildizi umumiy hujjatda (`04`, `05`, `06`, glossariy) bo'lgan xato `holat/qoshimchalar/` ga ham yoziladi (tartibi — `umumiy/topshiriqlar/dars-tekshirish.md`).
 
 **Xolislik.** Maqsad — xato topib berish ham, bekorga to'xtatish ham emas. Kamchilik yozsangiz, u aniq bo'lsin: fayl, joy, nima noto'g'ri, qanday tuzatiladi. «Yaxshiroq yozsa bo'lardi» — kamchilik emas. Hammasi joyida bo'lsa, «otdi» deb yozing; shubhangiz bo'lsa va tekshirib aniqlay olmasangiz, bandni `false` qilib, shubhani yozing.
 
@@ -112,10 +112,10 @@ Dars papkasida (yoki dastur, kasb papkasida) `tekshiruv.json`:
 - `hukm` faqat `otdi` yoki `otmadi`. `bandlar` da 12 kalitning hammasi bo'lsin.
 - «Otmadi» bo'lsa, `false` bo'lgan har band uchun kamida bitta `jiddiy` kamchilik yoziladi; 7-band uchun beshtadan ko'p `mayda` ham yetadi. `muammo` band raqamidan boshlanadi: «5-band: …». Blok hukmi `bank/tekshiruv-blok-<K>.json` ga yoziladi.
 - `joy` — sarlavha nomi, jadval qatori yoki savol `id` si; «butun fayl» deb yozilmaydi.
-- `yamoq` — tayyor almashtirish: boshqaruvchi uni skript bilan qo'llaydi (`tools/boshqaruv.py yamoq`). Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi.
+- `yamoq` — tayyor almashtirish: boshqaruvchi uni skript bilan qo'llaydi (`tools/boshqaruv.py yamoq`). Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi. Oxirida sinaladi: `python3 tools/boshqaruv.py yamoq <papka> --sinov`, hukm fayli boshqa nomda bo'lsa, `--fayl <nomi>` qo'shiladi.
   - `eski` — fayldan aynan ko'chirilgan bo'lak, faylda bir marta uchraydigan: odatda bitta gap yoki jadval katagi. Qator boshidagi belgilar va qalin yozuv yulduzchalari ham aynan. `yangi` — to'liq tayyor matn. O'chirish kerak bo'lsa, `yangi` bo'sh; qo'shish kerak bo'lsa, `eski` — yonidagi gap, `yangi` — shu gap va davomi.
   - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin. Ikki kamchilik bitta gapga tegsa, tuzatish bitta yamoqqa yig'iladi.
-  - `fayl` — tekshirilgan papka ichidagi yo'l. Papkadan tashqaridagi fayl (`06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi.
+  - `fayl` — tekshirilgan papka ichidagi yo'l. Papkadan tashqaridagi fayl (darsda — `06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi, dars tekshiruvida `holat/qoshimchalar/` ga ham yoziladi.
   - `yamaldi` kalitini vosita qo'yadi, tekshiruvchi yozmaydi. U hukmni o'zgartirmaydi: «otmadi» faqat qayta tekshiruvda «otdi» bo'ladi.
   - Katta qayta ishlash kerak bo'lsa (vaqt jadvali, yangi bo'lim, boshqa topshiriq), yamoq yozilmaydi: `tuzatish` da aniq ko'rsatma beriladi, uni yozuvchi bajaradi.
 

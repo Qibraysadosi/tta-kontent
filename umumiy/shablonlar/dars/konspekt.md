@@ -74,4 +74,4 @@ Bu darsdan keyin siz:
 |---|---|---|
 | ish stoli | рабочий стол | kompyuter yongach ochiladigan asosiy ekran, yorliqlar shu yerda turadi |
 
-<Jami 5–10 atama. Yozilishi va ruschasi `qoshimcha/glossariy.md` dagidek, izoh 15 so'zgacha. U yerda yo'q atama kiritilsa, xulosada aytiladi.>
+<Jami 5–10 atama. Yozilishi va ruschasi `qoshimcha/glossariy.md` dagidek, izoh 15 so'zgacha. U yerda yo'q atama kiritilsa, `holat/qoshimchalar/` ga yoziladi.>

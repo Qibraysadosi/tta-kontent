@@ -1,5 +1,5 @@
 {
-  "hukm": "otmadi",
+  "hukm": "otdi",
   "bandlar": {
     "1": true,
     "2": true,
@@ -9,545 +9,208 @@
     "6": true,
     "7": true,
     "8": true,
-    "9": false,
+    "9": true,
     "10": true,
     "11": true,
     "12": true
   },
   "kamchiliklar": [
     {
-      "fayl": "umumiy/shablonlar/til-darsi/oquvchi-varagi.md",
-      "joy": "«7. Writing» bo'limi",
-      "ogirlik": "jiddiy",
-      "muammo": "9-band: shablon har darsda to'liq yozma ish so'raydi: A2 da 40–60 so'z, B1–C1 da reja va birinchi qism, davomi uyda. `umumiy/ingliz-tili-xaritasi.md` (5-bo'lim) va beshta `06` buni faqat asosiy ko'nikmasi yozish bo'lgan darsda so'raydi: C2 da 25, C3 da 28, C4 da 27, C5 da 28, D2 da 14, jami 122 dars. Nazorat 47 ta. Qolgan 383 darsning deyarli hammasida yozuv — 2–4 gap yoki qisqa ro'yxat. Shablonga amal qilinsa, shu darslarda nutq bosqichiga ortiqcha ish tushadi, B1–C1 da esa rejadagi uy vazifasi yoniga ikkinchisi qo'shiladi. Masalan, C3 ning 2-darsi: xaritada «tanishi haqida to'rt gap», rejada uyga 8 gaplik ta'rif. Qaysi biri ustunligi yozuvchiga ham, tekshiruvchiga ham aytilmagan.",
-      "tuzatish": "Yozma ish hajmini darsning asosiy ko'nikmasiga bog'lang: yozish bo'lsa — to'liq tartib, boshqa darsda — 2–4 gap. Qoida varaq, ishlanma, slayd va ikki topshiriqda bir xil bo'lsin.",
+      "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
+      "joy": "«Darsning borishi» jadvali, «Erkin nutq» qatori; «Yozma ish: namunaviy javob va mezon»; «Uy vazifasi»",
+      "ogirlik": "mayda",
+      "muammo": "4-band: asosiy qoida hamma faylda bir xil, lekin portfolio istisnosi faqat o'quvchi varag'ida. Xaritaning 5-bo'limi va `06` fayllar yozma portfolio darsida to'liq qoralamani darsda yozdiradi: C3 da 5, C4 da 7, C5 da 6, D2 da 3 dars. Ishlanma shabloni va ikki topshiriq esa B1–C1 dagi hamma yozish darsiga «reja va birinchi qism» deydi. Rejadagi uy vazifasi ham har doim matnni tugatish emas (C3 da 39, 115). C2 da yozish darsining «Erkin nutq» bosqichi asosan yozishga ketadi, jadvalda bu ko'rinmaydi. Varaqdagi «portfolio darsi» og'zaki portfoliodan ajratilmagan (C2 da 36, C3 da 12, 48, 96).",
+      "tuzatish": "Istisnoni ishlanma shabloni va ikki topshiriqqa ham qo'shing, varaqda «yozma portfolio» deb yozing.",
       "yamoq": [
         {
+          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
+          "eski": "<Rolli suhbat o'tkazadi, keyin yozadi. Asosiy ko'nikma yozish bo'lsa: A2 da to'liq matn, B1–C1 da reja va birinchi qism; boshqa darsda 2–4 gap>",
+          "yangi": "<Rolli suhbat o'tkazadi, keyin 2–4 gap yozadi. Asosiy ko'nikma yozish bo'lsa, vaqtning ko'pi yozishga ketadi: A2 da to'liq matn, B1–C1 da reja va birinchi qism, yozma portfolio darsida to'liq qoralama>"
+        },
+        {
+          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
+          "eski": "(ingliz tilida; B1–C1 da darsda yoziladigan birinchi qismi ajratib ko'rsatiladi)",
+          "yangi": "(ingliz tilida; matn uyda tugatiladigan bo'lsa, darsda yoziladigan birinchi qismi ajratib ko'rsatiladi)"
+        },
+        {
+          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
+          "eski": "B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa — shu matnni tugatish.",
+          "yangi": "B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa odatda shu matnni tugatish, yozma portfolio darsida — toza nusxasini yozish."
+        },
+        {
           "fayl": "umumiy/shablonlar/til-darsi/oquvchi-varagi.md",
-          "eski": "<Janri, kimga yozilishi va hajmi. A2 — 40–60 so'z, darsda yoziladi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, to'liq matn uy vazifasida tugatiladi. Reja 3–4 bandda. Namunaviy javob bu yerda emas, dars ishlanmasida.>",
-          "yangi": "<Hajm darsning asosiy ko'nikmasiga bog'liq (`06`, «Darslar xaritasi»). Asosiy ko'nikma yozish bo'lsa: janri, kimga yozilishi, 3–4 bandli reja va hajmi. A2 — 40–60 so'z, darsda tugaydi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, davomi — uy vazifasi. Portfolio darsida to'liq qoralama darsda yoziladi. Boshqa darsda 2–4 gap yoki xaritadagi qisqa ish (ro'yxat, savollar, jadval), u darsda tugaydi. `06` da shu dars uchun boshqa tartib yozilgan bo'lsa, o'sha ustun. Namunaviy javob bu yerda emas, dars ishlanmasida.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "<Rolli suhbat o'tkazadi, keyin 8 daqiqada A2 da to'liq matnni, B1–C1 da reja va birinchi qismni yozadi>",
-          "yangi": "<Rolli suhbat o'tkazadi, keyin yozadi. Asosiy ko'nikma yozish bo'lsa: A2 da to'liq matn, B1–C1 da reja va birinchi qism; boshqa darsda 2–4 gap>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "B1–C1 da odatda shu darsdagi yozma ish tugatiladi.",
-          "yangi": "B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa — shu matnni tugatish. Boshqa darsda rejadagi vazifaning o'zi beriladi, ikkinchi yozma ish qo'shilmaydi."
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/slaydlar.md",
-          "eski": "- Time: 8 minutes (A2: full text; B1–C1: plan and first part)",
-          "yangi": "- <Vaqti va hajmi, varaqdagidek, masalan: «Time: 8 minutes, 2–4 sentences»>"
+          "eski": "Portfolio darsida to'liq qoralama darsda yoziladi.",
+          "yangi": "Yozma portfolio darsida to'liq qoralama darsda yoziladi, uyga toza nusxa qoladi."
         },
         {
           "fayl": "umumiy/topshiriqlar/til-darsi-yozish.md",
-          "eski": "A2 da matn darsda tugatiladi, B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi.",
-          "yangi": "To'liq hajm faqat asosiy ko'nikmasi yozish bo'lgan darsda (`06`, «Darslar xaritasi»): A2 da matn darsda tugatiladi, B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi. Boshqa darslarda 2–4 gap, uy vazifasi — rejadagisi."
+          "eski": "B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi. Boshqa darslarda 2–4 gap, uy vazifasi — rejadagisi.",
+          "yangi": "B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi. Yozma portfolio darsida to'liq qoralama darsda yoziladi, uyga toza nusxa qoladi. Boshqa darslarda 2–4 gap, uy vazifasi — rejadagisi. `06` da shu dars uchun boshqa tartib yozilgan bo'lsa, o'sha ustun."
         },
         {
           "fayl": "umumiy/topshiriqlar/dasturga-xos.md",
-          "eski": "- B1–C1 darajasida «Writing» bor darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).",
-          "yangi": "- B1–C1 darajasida asosiy ko'nikmasi yozish bo'lgan darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa)."
+          "eski": "- B1–C1 darajasida asosiy ko'nikmasi yozish bo'lgan darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).",
+          "yangi": "- B1–C1 darajasida asosiy ko'nikmasi yozish bo'lgan darsning uy vazifasi odatda shu matnni tugatish, yozma portfolio darsida — toza nusxasini yozish (30–40 daqiqa)."
         }
       ],
       "yamaldi": true
     },
     {
-      "fayl": "umumiy/shablonlar/README.md",
-      "joy": "5-bo'lim, jadvallar ostidagi bandlar",
+      "fayl": "umumiy/shablonlar/til-darsi/slaydlar.md",
+      "joy": "Slayd 11, 2- va 3-band",
       "ogirlik": "mayda",
-      "muammo": "4-band: to'qqiz dasturning `06` faylida o'z «Dars vaqti» yoki «Vaqt hisobi» jadvali bor (A3, A7, A8, C2–C5, D1, D2). Ingliz tilida u README dagidan ancha farq qiladi: C2 ning 1-darsida «Takrorlash» 18 daqiqa (README da 6), portfolio darsida erkin nutq 27 (19), D2 ning 64-darsida 38 (20). README, tekshiruv ro'yxati va shablonlar qaysi jadval ustunligini aytmaydi: tekshiruvchi to'g'ri darsga 4-bandni `false` qo'yishi mumkin. D dagi 15 daqiqalik tanaffus va kompyuterdagi 30 daqiqalik chegara (`umumiy/meyoriy-baza.md`, 11-bo'lim) ham shu to'rt faylda yo'q.",
-      "tuzatish": "`06` dagi jadval ustunligini va D tanaffusi qayerda aytilishini to'rt faylda yozing.",
+      "muammo": "4-band: ikkala band ham hajmni so'raydi. «Uch bandli reja» hamma darsga yozilgan, varaq shabloni esa rejani faqat asosiy ko'nikmasi yozish bo'lgan darsda so'raydi: 2–4 gapga reja kerak emas. Vaqt «varaqdagidek» deyilgan, varaqda vaqt yo'q, u ishlanmada.",
+      "tuzatish": "Rejani asosiy ko'nikmaga bog'lang, vaqtni ishlanmadan oldiring.",
       "yamoq": [
-        {
-          "fayl": "umumiy/shablonlar/README.md",
-          "eski": "- Nazariy darsda 40 daqiqa ikki bo'lakka bo'linadi, orada mashq yoki savol-javob turadi.",
-          "yangi": "- Nazariy darsda 40 daqiqa ikki bo'lakka bo'linadi, orada mashq yoki savol-javob turadi.\n- Dasturning `06` faylida «Dars vaqti» yoki «Vaqt hisobi» jadvali bo'lsa, o'sha ustun: u navbat, yuvish, ekran vaqti va portfolio kunlarini hisobga oladi. Yig'indi baribir 80, amaliy va aralash darsda amaliy ish kamida 30 daqiqa."
-        },
-        {
-          "fayl": "umumiy/shablonlar/README.md",
-          "eski": "C-dasturlarda tanaffus dars vaqtining ichida (`TZ.md` 3.3-band) va jadvalda alohida qator bo'ladi.",
-          "yangi": "C-dasturlarda tanaffus dars vaqtining ichida (`TZ.md` 3.3-band) va jadvalda alohida qator bo'ladi. D-dasturlarda 40-daqiqadan keyin 15 daqiqa tanaffus bor. U 80 daqiqaga kirmaydi, jadvalga qator qilib yozilmaydi, jadval ostida bitta gap bilan aytiladi. D1 da o'quvchi bir mashg'ulotda kompyuterda jami 30 daqiqagacha, uzluksiz 20 (9-sinfda 15) daqiqagacha ishlaydi (`umumiy/meyoriy-baza.md`, 11-bo'lim)."
-        },
-        {
-          "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "taqsimot `umumiy/shablonlar/README.md` 5-bo'limidagidek, nazorat mashg'ulotida — 8-bo'limidagidek",
-          "yangi": "taqsimot dasturning `06` faylidagi «Dars vaqti» yoki «Vaqt hisobi» jadvalidagidek, u yerda yo'q bo'lsa — `umumiy/shablonlar/README.md` 5-bo'limidagidek, nazorat mashg'ulotida — 8-bo'limidagidek; D da jadval ostida 15 daqiqalik tanaffus aytilgan"
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "uzun bosqichni ikki qatorga bo'lish mumkin.>",
-          "yangi": "uzun bosqichni ikki qatorga bo'lish mumkin. `06` da «Dars vaqti» yoki «Vaqt hisobi» jadvali bo'lsa, daqiqalar o'shandan olinadi. D1 da jadval ostiga bitta gap yoziladi: 40-daqiqadan keyin 15 daqiqa tanaffus (80 daqiqaga kirmaydi) va kompyuterda jami necha daqiqa ishlanishi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "Yuqoridagi taqsimot C2–C5 uchun; D2 da «Tanaffus» qatori yo'q, daqiqalari — `umumiy/shablonlar/README.md`, 5-bo'lim.",
-          "yangi": "Yuqoridagi taqsimot C2–C5 dagi oddiy dars uchun. `06` dagi «Dars vaqti» jadvalida shu dars yoki shu tur uchun alohida qator bo'lsa, o'sha ustun. D2 da «Tanaffus» qatori yo'q, daqiqalari — `umumiy/shablonlar/README.md`, 5-bo'lim; 40-daqiqadan keyingi 15 daqiqalik tanaffus (80 daqiqaga kirmaydi) jadval ostida bitta gap bilan aytiladi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/shablonlar/README.md",
-      "joy": "8-bo'lim, «Yakuniy imtihon mashg'uloti»",
-      "ogirlik": "mayda",
-      "muammo": "12-band: imtihon ko'pincha bir necha kun davom etadi (A9 da 58–60-, C2–C5 da 118–120-mashg'ulotlar), jadval esa hamma kunga bitta mazmun beradi: to'plamlar bir-birini takrorlaydi. Konspekt, sinov testi va video o'quvchiga qachon berilishi, skript talab qiladigan sarlavhalar (masalan, «Yangi atamalar», «Keyingi darsga ko'prik») nima bilan to'ldirilishi ham aytilmagan. 7-bo'limdagi «har kodga kamida 2 savol» 6 kodli imtihonda 10 ta savolga sig'maydi.",
-      "tuzatish": "Har kunning mazmuni, materiallar qachon berilishi va sarlavhalar qanday to'ldirilishini yozing; 4 tadan ko'p kod uchun savol sonini kamaytiring.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/shablonlar/README.md",
-          "eski": "Ingliz tilida ham shunday: o'quvchi varag'i — takrorlash mashqlari, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy topshiriq va kalitlar `baholash/` papkasida turadi.",
-          "yangi": "Ingliz tilida ham shunday: o'quvchi varag'i — takrorlash mashqlari, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy topshiriq va kalitlar `baholash/` papkasida turadi.\n\n- Imtihon bir necha kun davom etsa, har kunning to'plami shu kun ishiga yoziladi: test kuni — takrorlash rejasi va sinov testi, amaliy ish kuni — sinov topshirig'i, himoya kuni — chiqish rejasi va ko'p beriladigan savollar. Kunlar taqsimoti — dasturning `02` va `06` fayllarida.\n- Konspekt, sinov topshirig'i, sinov testi va video oldingi mashg'ulotda beriladi: imtihon kuni kech bo'ladi. Sinov topshirig'ining «Vaqt» jadvali haqiqiy imtihondagidek. U ixtiyoriy mashq, uy vazifasi hisoblanmaydi.\n- Imtihon jadvalda «Amaliy ish: yakuniy imtihon» deb yoziladi, «Takrorlash» va «Yangi mavzu» bo'lmasligi mumkin; jami 80. Ingliz tilida bosqich va daqiqalar — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim.\n- Shablondagi sarlavhalar o'zgarmaydi. «Qadam-baqadam» da tayyorgarlik qadamlari, «Yangi atamalar» da kursda ko'p adashtirilgan 5–8 atama turadi. Oxirgi mashg'ulotda «Keyingi darsga ko'prik» — kursdan keyingi birinchi qadam."
-        },
-        {
-          "fayl": "umumiy/shablonlar/README.md",
-          "eski": "har kodga kamida 2 savol.",
-          "yangi": "har kodga kamida 2 savol (mashg'ulotda 4 tadan ko'p kod bo'lsa, kamida bittadan)."
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "o'quvchi nima olib keladi yoki saqlab qo'yadi.>",
-          "yangi": "o'quvchi nima olib keladi yoki saqlab qo'yadi. Oxirgi mashg'ulotda — kursdan keyingi birinchi qadam: hujjat qachon beriladi, ish qidirish nimadan boshlanadi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "bugungi so'z va shakl unda qayerda ishlatiladi, o'quvchi nima olib keladi.>",
-          "yangi": "bugungi so'z va shakl unda qayerda ishlatiladi, o'quvchi nima olib keladi. Oxirgi mashg'ulotda — kursdan keyingi birinchi qadam: hujjat qachon beriladi, tilni qanday saqlab turadi.>"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-      "joy": "«Yozing» bo'limi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: to'plam «aynan shu 6 fayl», lekin tarqatma kartochka va so'rov varag'i qaysi faylda turishi hech qayerda aytilmagan. Imzo varag'i uchun shablon `qoshimcha/xavfsizlik.md` ga yuboradi, bu fayl hali hech bir dasturda yo'q. Namuna darsda bu varaqlar ishlanmaning «Kerakli jihoz va tayyorgarlik» bo'limida. Shu topshiriq uyga beriladigan narsani yakun matnida va oxirgi slaydda aytishni talab qiladi, shablonlarda bunday joy yo'q.",
-      "tuzatish": "Tarqatma matnining joyini namuna darsdagidek belgilang, yakun va oxirgi slayd shabloniga uyga beriladigan narsani qo'shing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-          "eski": "`dars-ishlanma.md`, `konspekt.md`, `amaliy.md`, `test.json`, `slaydlar.md`, `video-ssenariy.md` — aynan shu 6 fayl.",
-          "yangi": "`dars-ishlanma.md`, `konspekt.md`, `amaliy.md`, `test.json`, `slaydlar.md`, `video-ssenariy.md` — aynan shu 6 fayl. Tarqatma uchun alohida fayl ochilmaydi. O'quvchi ish paytida ishlatadigan jadval yoki karta `amaliy.md` ning «Bosqichlar» bo'limida turadi. O'qituvchi tarqatadigan so'rov, imzo varag'i va kartochkalar `dars-ishlanma.md` ning «Kerakli jihoz va tayyorgarlik» bo'limida, `###` sarlavha ostida to'liq matni bilan yoziladi."
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`). Vaqt yetmasa, yangi mavzu shunga qisqaradi.",
-          "yangi": "o'quvchi imzo varag'iga qo'l qo'yadi. So'rov va imzo varag'ining shakli shu faylda, «Kerakli jihoz va tayyorgarlik» bo'limida to'liq turadi. Vaqt yetmasa, yangi mavzu shunga qisqaradi."
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "<Hajmi 3–4 gap: bugun nima qila olgani, uy vazifasi nimadan iborat va nega kerak, keyingi dars mavzusi.>",
-          "yangi": "<Hajmi 3–5 gap: bugun nima qila olgani, uyga nima berilgani (konspekt, test), uy vazifasi nimadan iborat va nega kerak, keyingi dars mavzusi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/slaydlar.md",
-          "eski": "- <Vaqti, natijasi>",
-          "yangi": "- <Vaqti, natijasi; uyga beriladi: konspekt va test>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`).>",
-          "yangi": "o'quvchi imzo varag'iga qo'l qo'yadi. Varaq shakli shu faylda, «Kerakli jihoz va tayyorgarlik» bo'limida to'liq turadi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "<Hajmi 3–4 gap: bugun nima qila olgani, uy vazifasi, keyingi dars mavzusi.>",
-          "yangi": "<Hajmi 3–4 gap: bugun nima qila olgani, uyga nima olib ketishi (varaq, test), uy vazifasi, keyingi dars mavzusi.>"
-        },
         {
           "fayl": "umumiy/shablonlar/til-darsi/slaydlar.md",
-          "eski": "- <Homework, bitta gap>",
-          "yangi": "- <Homework va uyda yechiladigan test, bitta gap>"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/tekshiruv-royxati.md",
-      "joy": "2-bo'lim jadvali, 9-band",
-      "ogirlik": "mayda",
-      "muammo": "9-band: jihoz «pasportdagi» bo'lishi kerak deyilgan. Pasportda esa faqat 5–10 asosiy nom turadi, to'liq ro'yxat `01-oquv-dasturi.md` ning 5-bo'limida. Masalan, A8 da bigudi, lupa va folga pasportda yo'q: shu sabab bilan to'g'ri dars qaytishi mumkin. Pasport shabloni to'liq ro'yxat uchun `qoshimcha/jihozlar.md` ga yuboradi, u faqat T4 da yoziladi. Guruh hajmi ham C2–C5 da boshqa: 10–12 kishi.",
-      "tuzatish": "Hamma joyda jihoz manbasi qilib `01-oquv-dasturi.md` ning 5-bo'limini ko'rsating.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "oddiy sinfda, 10–15 kishilik guruhda, pasportdagi jihoz bilan bajariladi;",
-          "yangi": "oddiy sinfda, pasportdagi guruh hajmida (odatda 10–15 kishi, C2–C5 da 10–12), `01-oquv-dasturi.md` 5-bo'limidagi jihoz bilan bajariladi;"
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "faqat pasportdagi ro'yxatdan>",
-          "yangi": "faqat `01-oquv-dasturi.md` 5-bo'limidagi ro'yxatdan>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md",
-          "eski": "faqat pasportdagi ro'yxatdan.",
-          "yangi": "faqat `01-oquv-dasturi.md` 5-bo'limidagi ro'yxatdan."
-        },
-        {
-          "fayl": "umumiy/shablonlar/dars/amaliy.md",
-          "eski": "10–15 kishilik guruhda, pasportdagi jihoz bilan bajariladi.>",
-          "yangi": "10–15 kishilik guruhda, `01-oquv-dasturi.md` 5-bo'limidagi jihoz bilan bajariladi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/hujjatlar/00-pasport.md",
-          "eski": "to'liq ro'yxat `qoshimcha/jihozlar.md` da>",
-          "yangi": "to'liq ro'yxat `01-oquv-dasturi.md` ning 5-bo'limida>"
-        },
-        {
-          "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-          "eski": "`00-pasport.md` — «Xona, jihoz va sarf materiallari».",
-          "yangi": "`01-oquv-dasturi.md` ning 5-bo'limi — jihoz va materiallarning to'liq ro'yxati."
-        },
-        {
-          "fayl": "umumiy/topshiriqlar/dars-tekshirish.md",
-          "eski": "nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'limi ham.",
-          "yangi": "nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'limi ham. Jihoz ro'yxati — dasturning `01-oquv-dasturi.md` faylida, 5-bo'lim."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/tekshiruv-royxati.md",
-      "joy": "5-bo'lim, `yamoq` qoidasi; 6-bo'lim",
-      "ogirlik": "mayda",
-      "muammo": "12-band: qoida `tools/boshqaruv.py yamoq` ishiga to'liq mos emas. Vosita faqat tekshirilgan papka ichidagi faylni yamaydi, bitta gapga ikkinchi yamoqni qo'llay olmaydi va `yamaldi` kalitini o'zi qo'yadi — bular yozilmagan. 6-bo'lim esa yamoqni bilmaydi: «Yozuvchi tuzatgach», «mayda kamchiliklar `tuzatish.md` bo'yicha tuzatiladi».",
-      "tuzatish": "5-bo'limga uchta qoida qo'shing, 6-bo'limda avval yamoq, keyin tuzatuvchi kelishini yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "  - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin.",
-          "yangi": "  - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin. Ikki kamchilik bitta gapga tegsa, tuzatish bitta yamoqqa yig'iladi.\n  - `fayl` — tekshirilgan papka ichidagi yo'l. Papkadan tashqaridagi fayl (`06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi.\n  - `yamaldi` kalitini vosita qo'yadi, tekshiruvchi yozmaydi. U hukmni o'zgartirmaydi: «otmadi» faqat qayta tekshiruvda «otdi» bo'ladi."
-        },
-        {
-          "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "Yozuvchi tuzatgach, boshqa tekshiruvchi butun to'plamni qayta ko'radi:",
-          "yangi": "Yamoqlar qo'llanib, qolganini yozuvchi tuzatgach, boshqa tekshiruvchi butun to'plamni qayta ko'radi:"
-        },
-        {
-          "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "«Otdi» hukmida qolgan mayda kamchiliklar `umumiy/topshiriqlar/tuzatish.md` bo'yicha tuzatiladi.",
-          "yangi": "«Otdi» hukmida qolgan mayda kamchiliklarga avval yamoq qo'llanadi (`tools/boshqaruv.py yamoq`), yamoqsizi `umumiy/topshiriqlar/tuzatish.md` bo'yicha tuzatiladi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/shablonlar/README.md",
-      "joy": "7-bo'lim, `tekshiruv.json` bandi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: bo'lim boshida «yangi kalit qo'shilmaydi» deyilgan, tekshiruv ro'yxatining 5-bo'limi esa `yamoq` kalitini talab qiladi, vosita `yamaldi` ni qo'shadi.",
-      "tuzatish": "Ikki kalitga ruxsatni yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/shablonlar/README.md",
-          "eski": "`otdi` namunasi `umumiy/tekshiruv-royxati.md` 5-bo'limida; unda 12 bandning hammasi `true`.",
-          "yangi": "`otdi` namunasi `umumiy/tekshiruv-royxati.md` 5-bo'limida; unda 12 bandning hammasi `true`. Kamchilikda `yamoq` ham bo'lishi mumkin (qoidasi o'sha bo'limda), `yamaldi` kalitini vosita qo'shadi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/shablonlar/tekshiruv.json",
-      "joy": "`kamchiliklar`, ikkala yozuv",
-      "ogirlik": "mayda",
-      "muammo": "12-band: namunada `yamoq` yo'q, holbuki ikkala kamchilik ham aniq matn bilan tuzatiladi. Tekshiruvchi namunaga qarab yamoqsiz yozadi, dars tuzatuvchini kutib qoladi.",
-      "tuzatish": "Vosita hukm fayllarini yamamaydi, shuning uchun qo'lda qo'shing. 1-kamchilikka: `\"yamoq\": [{\"fayl\": \"konspekt.md\", \"eski\": \"jami 25 000 000 so'm\", \"yangi\": \"jami 25 500 000 so'm\"}, {\"fayl\": \"test.json\", \"eski\": \"25 000 000 so'm\", \"yangi\": \"25 500 000 so'm\"}]`. 2-kamchilikka: `\"yamoq\": [{\"fayl\": \"slaydlar.md\", \"eski\": \"- Yangi jild oching\", \"yangi\": \"- Yangi papka oching\"}]`."
-    },
-    {
-      "fayl": "umumiy/topshiriqlar/tuzatish.md",
-      "joy": "1- va 2-qadamlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: yamoqdan keyin tuzatuvchiga aynan katta ishlar qoladi: vaqt jadvali, yangi bo'lim, boshqa topshiriq. Topshiriqda esa README ning 5-, 6-, 8-bo'limlari va shablon o'qilishi aytilmagan, `yamaldi` belgisi tushuntirilmagan: tuzatuvchi yamalgan joyni qayta yozib yuborishi mumkin. `06` ni butunlay o'qish so'ralgan, dars yozuvchiga esa buyruq ko'rsatgan bo'limlar yetadi.",
-      "tuzatish": "O'qiladigan ro'yxatni to'ldiring va `yamaldi` belgisi nimani bildirishini yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/topshiriqlar/tuzatish.md",
-          "eski": "Dars bo'lsa: `python3 tools/boshqaruv.py topshiriq <KOD> <N>` va dasturning `06-yozuvchi-yoriqnomasi.md` fayli.",
-          "yangi": "Dars bo'lsa: `python3 tools/boshqaruv.py topshiriq <KOD> <N>` va uning oxirida ko'rsatilgan `06` bo'limlari, `umumiy/shablonlar/README.md` ning 5-, 6-, 8-bo'limlari, tuzatilayotgan faylning shabloni."
-        },
-        {
-          "fayl": "umumiy/topshiriqlar/tuzatish.md",
-          "eski": "2. Har kamchilikni tuzating — jiddiysini ham, maydasini ham.",
-          "yangi": "2. Har kamchilikni tuzating — jiddiysini ham, maydasini ham. `\"yamaldi\": true` belgisi bor kamchilik skript bilan tuzatilgan: uni qayta yozmang, faqat matn joyiga tushganini va boshqa fayllarga mosligini ko'ring."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/topshiriqlar/qayta-tekshirish.md",
-      "joy": "1- va 7-qadamlar",
-      "ogirlik": "mayda",
-      "muammo": "12-band: qadamlar faqat `tekshiruv.json` ni biladi. B bloki, T4 va oraliq nazorat hukmi boshqa faylda turadi: qayta tekshiruvchi uni o'qimay qolishi yoki hujjatlar hukmining ustiga yozib yuborishi mumkin. T4 (7-bo'lim) va ruscha tarjima (8-bo'lim) mezonlari, uslub qo'llanmasi, dars rejasi va vaqt jadvali o'qiladigan ro'yxatda yo'q. `yamoq` yozish va uni sinash ham so'ralmagan.",
-      "tuzatish": "Hukm fayli nomlarini, qolgan mezonlarni va yamoq sinovini qo'shing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/topshiriqlar/qayta-tekshirish.md",
-          "eski": "(dars — 2-, hujjatlar — 3-, baholash vositalari — 4-bo'lim); papkadagi `tekshiruv.json`.",
-          "yangi": "(dars — 2-, hujjatlar — 3-, baholash vositalari — 4-, T4 — 7-, ruscha tarjima — 8-bo'lim); `umumiy/uslub-qollanma.md`; avvalgi hukm fayli: `tekshiruv.json`, B blokida `bank/tekshiruv-blok-<K>.json`, T4 da `tekshiruv-T4.json`, oraliq nazoratda `tekshiruv-oraliq-<N>.json`. Dars bo'lsa: `python3 tools/boshqaruv.py topshiriq <KOD> <N>` va `umumiy/shablonlar/README.md` ning 5-bo'limi, nazorat yoki imtihonda 8-bo'limi ham."
-        },
-        {
-          "fayl": "umumiy/topshiriqlar/qayta-tekshirish.md",
-          "eski": "`tekshiruv.json` ni yangi hukm bilan to'liq qayta yozing (eski kamchiliklar tuzatilgan bo'lsa, ro'yxatga kirmaydi).",
-          "yangi": "O'sha hukm faylini yangi hukm bilan to'liq qayta yozing (eski kamchiliklar tuzatilgan bo'lsa, ro'yxatga kirmaydi). Aniq matn bilan tuzatsa bo'ladigan kamchilikka `yamoq` yozing va sinang: `python3 tools/boshqaruv.py yamoq <papka> --sinov`, hukm fayli boshqa nomda bo'lsa, `--fayl <nomi>` qo'shiladi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
-      "joy": "Fayl boshidagi ko'rsatma va «Dastur va jihozlar» bo'limi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: `topshiriq` buyrug'i o'qiladigan bo'limlarni fayl boshidagi «Hamma yozuvchi o'qiydi: …» gapidan oladi, shablonda bu gap yo'q. U yozilmasa, buyruq to'rtta umumiy bo'limni ko'rsatadi: vaqt jadvali va «Moslashtirish» tushib qoladi. C1 (120 dars) hali yozilmagan. Vaqt jadvali uchun shablonda joy ham yo'q, 9 ta dasturda esa u bor.",
-      "tuzatish": "Shablonga tayyor gap va «Dars vaqti» ichki bo'limini qo'shing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
-          "eski": "dars yozuvchi o'quv misoli, xavfsizlik va o'z modulini o'qiydi, qolganini raqam bo'yicha qidiradi.>",
-          "yangi": "dars yozuvchi o'quv misoli, xavfsizlik va o'z modulini o'qiydi, qolganini raqam bo'yicha qidiradi.>\n\nHamma yozuvchi o'qiydi: «Doimiy o'quv misoli», «Dars vaqti», «Moslashtirish», «Xavfsizlik chegaralari», «Vakolat chegarasi» va o'z modulining eslatmasi.\n\n<Yuqoridagi gap shart: `tools/boshqaruv.py topshiriq` o'qiladigan bo'limlarni shundan oladi. Bo'lim nomi sarlavhadagidek, qo'shtirnoqda. Faylda yo'q bo'lim gapdan ham olib tashlanadi.>"
-        },
-        {
-          "fayl": "umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
-          "eski": "Menyu nomi matnda qanday berilishini ham ayting: o'zbekchasi qalin, ruschasi qavsda.>",
-          "yangi": "Menyu nomi matnda qanday berilishini ham ayting: o'zbekchasi qalin, ruschasi qavsda.>\n\n### Dars vaqti\n\n<Vaqt `umumiy/shablonlar/README.md` 5-bo'limidagidan farq qilsa, jadval: har dars turi, 1-mashg'ulot, nazorat va imtihon kunlariga bittadan qator, yig'indisi 80. Navbat, tanaffus va ekran vaqti ham shu yerda. Farq bo'lmasa, sarlavhasi bilan o'chiriladi.>"
+          "eski": "- <Hajmi, uch bandli reja>\n- <Vaqti va hajmi, varaqdagidek, masalan: «Time: 8 minutes, 2–4 sentences»>",
+          "yangi": "- <Asosiy ko'nikma yozish bo'lsa, uch bandli reja; boshqa darsda gap boshi yoki namuna gap>\n- <Hajmi varaqdagidek, vaqti ishlanmadagidek, masalan: «Time: 8 minutes, 2–4 sentences»>"
         }
       ],
       "yamaldi": true
     },
     {
       "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-      "joy": "«Avval o'qing», 8-band",
+      "joy": "«Tekshirish va qaytarish», `holat/qoshimchalar/` haqidagi band",
       "ogirlik": "mayda",
-      "muammo": "2-band: «Takrorlash» shabloni oldingi dars testidan 1–2 qiyin savol va uy vazifasidagi ko'p uchragan xatoni so'raydi. O'qiladigan ro'yxatda oldingi darsning testi ham, uy vazifasi ham yo'q.",
-      "tuzatish": "Oldingi darsdan o'qiladigan fayllarga ikkalasini qo'shing.",
+      "muammo": "12-band: yangi atama va raqam endi `holat/qoshimchalar/` ga yoziladi, xulosada aytilmaydi. Ishchi yo'riqnomasi (2-bo'lim), uslub qo'llanmasi (6-bo'lim), uch shablon va 15 dasturning `06` fayli esa hali «xulosasida aytadi» deydi. Yozuvchi eski yo'lni tanlasa, atama 50 so'zlik javobga sig'may qoladi. C-dasturda fayl nomi uch raqamli bo'lishi va ingliz tilida glossariy ustunlari boshqa ekani (inglizcha, o'zbekcha) ham aytilmagan.",
+      "tuzatish": "Besh faylni yangi tartibga moslang. Dasturlarning `06` fayllariga tegmaslik uchun qoidani shu topshiriqda ayting.",
       "yamoq": [
         {
           "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-          "eski": "uning `konspekt.md` va `amaliy.md` fayllarini ko'zdan kechiring: takrorlamang, unga tayaning.",
-          "yangi": "uning `konspekt.md` va `amaliy.md` fayllarini ko'zdan kechiring: takrorlamang, unga tayaning. «Takrorlash» uchun `test.json` faylini va ishlanmaning «Uy vazifasi» bo'limini ham oling."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-      "joy": "«Tekshirish va qaytarish», oxirgi band",
-      "ogirlik": "mayda",
-      "muammo": "5-band: yozuvchi yangi me'yorni rasmiy manbadan topishi mumkin, lekin xulosasida faqat raqamni aytadi, manbani emas. Dars papkasidan boshqa faylga u yozmaydi: `04-manbalar.md` to'ldirilmay qoladi, keyingi dars shu manbani qayta qidiradi.",
-      "tuzatish": "Javobga yangi manbalarni ham qo'shing.",
-      "yamoq": [
+          "eski": "(masalan, `A1-M05.md`; hech narsa bo'lmasa, fayl ochilmaydi).",
+          "yangi": "(masalan, `A1-M05.md`, `C2-M005.md`; hech narsa bo'lmasa, fayl ochilmaydi). `06` da «xulosasida aytadi» deyilgan narsa ham shu yerga yoziladi."
+        },
         {
           "fayl": "umumiy/topshiriqlar/dars-yozish.md",
-          "eski": "`05-yangilanadigan-raqamlar.md` ga kiritiladigan yangi raqamlar (bo'lsa).",
-          "yangi": "`05-yangilanadigan-raqamlar.md` ga kiritiladigan yangi raqamlar va `04-manbalar.md` ga qo'shiladigan yangi manbalar, havolasi bilan (bo'lsa)."
+          "eski": "`glossariy: atama | ruscha | izoh | o'rniga ishlatilmaydi`;",
+          "yangi": "`glossariy: atama | ruscha | izoh | o'rniga ishlatilmaydi` (C2–C5 va D2 da `glossariy: inglizcha | o'zbekcha | izoh | o'rniga ishlatilmaydi`);"
+        },
+        {
+          "fayl": "umumiy/ishchi-yoriqnoma.md",
+          "eski": "Raqam yangi bo'lsa, dars yozuvchi uni xulosasida aytadi, `05-yangilanadigan-raqamlar.md` ga boshqaruvchi kiritadi.",
+          "yangi": "Raqam yangi bo'lsa, dars yozuvchi uni `holat/qoshimchalar/` ga yozadi (tartibi — `umumiy/topshiriqlar/dars-yozish.md` oxirida), `05-yangilanadigan-raqamlar.md` ga boshqaruvchi kiritadi."
+        },
+        {
+          "fayl": "umumiy/uslub-qollanma.md",
+          "eski": "u yerda yo'q yangi atama kiritsangiz, xulosangizda ayting.",
+          "yangi": "u yerda yo'q yangi atamani dars yozuvchi `holat/qoshimchalar/` ga yozadi (tartibi — `umumiy/topshiriqlar/dars-yozish.md` oxirida), boshqa ishchi xulosasida aytadi."
+        },
+        {
+          "fayl": "umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
+          "eski": "Yozuvchi atamani o'sha yerdan oladi, yangi atamani xulosasida aytadi.",
+          "yangi": "Yozuvchi atamani o'sha yerdan oladi, yangi atamani `holat/qoshimchalar/` ga yozadi."
+        },
+        {
+          "fayl": "umumiy/shablonlar/hujjatlar/05-yangilanadigan-raqamlar.md",
+          "eski": "Dars yozilayotganda yangi raqam chiqsa, yozuvchi uni xulosasida aytadi, shu faylga boshqaruvchi kiritadi.",
+          "yangi": "Dars yozilayotganda yangi raqam chiqsa, yozuvchi uni `holat/qoshimchalar/` ga yozadi, shu faylga boshqaruvchi kiritadi."
+        },
+        {
+          "fayl": "umumiy/shablonlar/dars/konspekt.md",
+          "eski": "U yerda yo'q atama kiritilsa, xulosada aytiladi.",
+          "yangi": "U yerda yo'q atama kiritilsa, `holat/qoshimchalar/` ga yoziladi."
         }
       ],
       "yamaldi": true
     },
     {
       "fayl": "umumiy/topshiriqlar/dars-tekshirish.md",
-      "joy": "«O'qing», 6-band",
+      "joy": "«Tekshiring» bo'limi, 4-band, va undan keyingi abzas",
       "ogirlik": "mayda",
-      "muammo": "2-band: ro'yxatda «oldingi dars takrorlangan» bo'lsa, band `false` bo'ladi. Tekshiruvchining o'qish ro'yxatida esa oldingi dars yo'q, u faqat reja qatorini ko'radi: takrorni sezmaydi.",
-      "tuzatish": "Oldingi mashg'ulot konspektini ham o'qishni qo'shing.",
+      "muammo": "12-band: band «faqat `tekshiruv.json` yozing» deydi, pastdagi abzas esa `holat/qoshimchalar/` ga ham yozdiradi. Tekshiruv ro'yxatining 1-bo'limida «faqat hukm faylini yozasiz», 5-bo'limida `06` dagi xato faqat `tuzatish` da aytiladi. Qayta tekshiruvchiga bu fayl umuman aytilmagan. Umumiy hujjatdagi xato qayd etilmasa, keyingi darslarga o'tadi.",
+      "tuzatish": "Ro'yxat va qayta tekshirish topshirig'ini shu tartibga moslang.",
       "yamoq": [
         {
           "fayl": "umumiy/topshiriqlar/dars-tekshirish.md",
-          "eski": "6. Dars papkasidagi hamma fayllar, boshidan oxirigacha.",
-          "yangi": "6. Dars papkasidagi hamma fayllar, boshidan oxirigacha. Oldingi mashg'ulot yozilgan bo'lsa, uning `konspekt.md` fayli ham (ingliz tilida `oquvchi-varagi.md`): takror yoki zidlik bormi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/topshiriqlar/til-darsi-yozish.md",
-      "joy": "«Avval o'qing» bo'limi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: topshiriq sifat namunasi uchun `umumiy/namuna-dars/` ga yuboradi, unda faqat oddiy to'plam (A3) bor. Varaq, tinglash matni va kartochkalar uchun namuna yo'q, bu aytilmagan ham: 552 dars turli ishchilarda har xil chuqurlikda chiqishi mumkin.",
-      "tuzatish": "Namunadan nima olinishini ayting. Birinchi yozilgan C2 darsini ikki tekshiruvchidan o'tkazib, ingliz tili namunasi qilib qo'yish ma'qul.",
-      "yamoq": [
+          "eski": "- Fayllarni o'zgartirmang; faqat dars papkasida `tekshiruv.json` yozing",
+          "yangi": "- Fayllarni o'zgartirmang; dars papkasida faqat `tekshiruv.json` yozing"
+        },
         {
-          "fayl": "umumiy/topshiriqlar/til-darsi-yozish.md",
-          "eski": "shablonlar esa `umumiy/shablonlar/til-darsi/` dan.",
-          "yangi": "shablonlar esa `umumiy/shablonlar/til-darsi/` dan. `umumiy/namuna-dars/` — oddiy to'plam namunasi: undan ishlanma, test va slaydlar chuqurligini oling. Varaq, tinglash matni va kartochkalar uchun me'yor — shablon va `06` dagi «Darslar xaritasi»."
+          "fayl": "umumiy/tekshiruv-royxati.md",
+          "eski": "Faqat hukm faylini yozasiz: odatda `tekshiruv.json`, boshqa nomlari 5-, 7- va 8-bo'limlarda.",
+          "yangi": "Faqat hukm faylini yozasiz: odatda `tekshiruv.json`, boshqa nomlari 5-, 7- va 8-bo'limlarda. Dars tekshiruvida bitta istisno bor: ildizi umumiy hujjatda (`04`, `05`, `06`, glossariy) bo'lgan xato `holat/qoshimchalar/` ga ham yoziladi (tartibi — `umumiy/topshiriqlar/dars-tekshirish.md`)."
+        },
+        {
+          "fayl": "umumiy/tekshiruv-royxati.md",
+          "eski": "Papkadan tashqaridagi fayl (`06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi.",
+          "yangi": "Papkadan tashqaridagi fayl (darsda — `06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi, dars tekshiruvida `holat/qoshimchalar/` ga ham yoziladi."
+        },
+        {
+          "fayl": "umumiy/topshiriqlar/qayta-tekshirish.md",
+          "eski": "ro'yxatda aniq yozing, boshqaruvchi tuzattiradi.",
+          "yangi": "ro'yxatda aniq yozing, boshqaruvchi tuzattiradi. Dars bo'lsa va xatoning ildizi umumiy hujjatda bo'lsa, `umumiy/topshiriqlar/dars-tekshirish.md` dagidek `holat/qoshimchalar/` ga ham yozing."
         }
       ],
       "yamaldi": true
     },
     {
       "fayl": "umumiy/tekshiruv-royxati.md",
-      "joy": "2-bo'lim jadvali, 6-band",
+      "joy": "5-bo'lim, `yamoq` bandi",
       "ogirlik": "mayda",
-      "muammo": "6-band: «5.4-dagi dasturda `mutaxassis_tekshiruvi: shart` yo'q» — A7 va A8 ham 5.4-banddagi dastur, lekin ularda belgi faqat kimyoviy vosita yoki sanitariya darslarida shart (README, 3-bo'lim). Shu gapga ko'ra A7 ning portfolio yoki narx darsi asossiz qaytishi mumkin.",
-      "tuzatish": "A7 va A8 ni alohida ayting.",
+      "muammo": "12-band: yamoqni sinash faqat dars va qayta tekshirish topshiriqlarida so'ralgan. Yamoq qoidasi hamma hukmga tegishli, lekin T1, B va T4 tekshiruvchisiga sinov aytilmagan: matni mos kelmagan yamoq boshqaruvchida to'xtaydi.",
+      "tuzatish": "Sinov buyrug'ini umumiy qoidaga qo'shing.",
       "yamoq": [
         {
           "fayl": "umumiy/tekshiruv-royxati.md",
-          "eski": "5.4-dagi dasturda `mutaxassis_tekshiruvi: shart` yo'q;",
-          "yangi": "A5, A6, A9 ning har darsida, A7 va A8 ning kimyoviy vosita yoki sanitariya bo'lgan darsida `mutaxassis_tekshiruvi: shart` yo'q;"
+          "eski": "Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi.",
+          "yangi": "Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi. Oxirida sinaladi: `python3 tools/boshqaruv.py yamoq <papka> --sinov`, hukm fayli boshqa nomda bo'lsa, `--fayl <nomi>` qo'shiladi."
         }
       ],
       "yamaldi": true
     },
     {
-      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-      "joy": "«Darsning borishi» ostidagi 1-mashg'ulot ko'rsatmasi",
+      "fayl": "umumiy/shablonlar/README.md",
+      "joy": "8-bo'lim, «Yakuniy imtihon mashg'uloti», «Imtihon jadvalda …» bandi",
       "ogirlik": "mayda",
-      "muammo": "5-band: shablon guruhni faqat stend yoki korxona amaliyotida ikkiga bo'ladi. A1–A4 va A6–A9 hujjatlarida esa 12 kishidan katta guruh yo'l-yo'riqda har doim ikkiga bo'linadi (markaz qoidasi), namuna dars ham shunday qurilgan.",
-      "tuzatish": "Rasmiy talab va markaz qoidasini alohida ayting.",
+      "muammo": "4-band: ingliz tilida bosqich va daqiqa uchun xaritaga yuborilgan. Xaritaning boshida esa «dars yozuvchi bu faylni o'qimaydi» deyilgan, daqiqalar beshala `06` da bor. Bosqich xaritadagi nom bilan yozilsa («Tinglash», «Yozish», «Himoya»), `tekshir.py` amaliy vaqtni 0 deb sanab, ogohlantiradi: 14 ta imtihon darsi. Bo'lim testi uchun to'g'ri nom `baholash/oraliq.md` da bor, imtihon uchun yo'q.",
+      "tuzatish": "Daqiqalar uchun `06` ni ko'rsating, bosqich nomini ayting.",
       "yamoq": [
         {
-          "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
-          "eski": "Amaliyot stendda yoki korxonada bo'lsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi (819-son qaror, 2-ilova, 8-band).>",
-          "yangi": "12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi: amaliyot stendda yoki korxonada bo'lsa, bu rasmiy talab (819-son qaror, 2-ilova, 8-band), boshqa kursda — markaz qoidasi.>"
+          "fayl": "umumiy/shablonlar/README.md",
+          "eski": "Ingliz tilida bosqich va daqiqalar — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim.",
+          "yangi": "Ingliz tilida daqiqalar dasturning `06` faylida, bosqich nomlari bo'lim testidagidek: «Boshqariladigan mashq: tinglash», «Erkin nutq: yozish», himoya kuni «Erkin nutq: loyiha himoyasi»."
         }
       ],
       "yamaldi": true
     },
     {
-      "fayl": "umumiy/shablonlar/baholash/yakuniy-amaliy.md",
-      "joy": "«Umumiy ma'lumot», ingliz tili haqidagi ko'rsatma",
+      "fayl": "umumiy/shablonlar/baholash-markazi/06-jarayon-hujjatlari/baholash-varagi.md",
+      "joy": "2-bo'lim, «Amaliy qism» jadvali va izohi",
       "ogirlik": "mayda",
-      "muammo": "4-band: ko'rsatma tinglash, o'qish va grammatikani alohida «yakuniy test»ga chiqaradi. Pasportlar, xarita va QARORLAR 24-band bo'yicha yakuniy imtihon bitta: besh qism, 20 balldan. `baholash-mezonlari.md` esa yozish va gapirish balini har doim 5 ga ko'paytiradi, imtihonda 20 ball o'zicha qo'shiladi, ko'paytirish faqat portfolioda.",
-      "tuzatish": "Ikki shablonni xaritaning 5-bo'limiga moslang.",
+      "muammo": "5-band: fayl boshiga rasmiy shakl kiritilgan (o'nta mezon, 100 ball), jadval va izoh esa eskicha: mezonlar kuzatuv varag'idan ko'chiriladi, jami 60. B1–B3 ning `02` fayli (4-bo'lim) rasmiy o'nta mezonni oladi va varaqdagi ballni 60 ga ko'paytirib, 100 ga bo'ladi. `05-baholash-mezonlari.md` shablonida ham bu mezonlar tilga olinmagan, me'yoriy baza (1-bo'lim, jadval) esa ularni shu faylga yozdiradi. 6-blok yozuvchisi ikki xil ko'rsatma oladi.",
+      "tuzatish": "Jadvalni 100 ballik rasmiy shaklga o'tkazing, ikkala shablonda `02` ning 4-bo'limiga havola bering.",
       "yamoq": [
         {
-          "fayl": "umumiy/shablonlar/baholash/yakuniy-amaliy.md",
-          "eski": "<Ingliz tilida: yozma ish (ikki topshiriq) va juftlikda gapirish; tinglash, o'qish va grammatika yakuniy testda. Mezon —",
-          "yangi": "<Ingliz tilida imtihon besh qism, 20 balldan: tinglash, o'qish, grammatika va leksika, yozish, gapirish. Yozma qism 118-mashg'ulotda (D2 da 71), loyiha himoyasi va juftlik suhbati 119- va 120-mashg'ulotlarda (D2 da himoya 72, suhbat 69 va 70). Vaqti va ballari — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim. Mezon —"
+          "fayl": "umumiy/shablonlar/baholash-markazi/06-jarayon-hujjatlari/baholash-varagi.md",
+          "eski": "| 1 | kirim orderidagi summa raqam va so'z bilan to'g'ri yozilgan | 4 | | |\n| Jami | | 60 | | |\n\n<Mezonlar tanlangan topshiriqning kuzatuv varag'idan aynan ko'chiriladi. «Dalil» ustuni",
+          "yangi": "| 1 | ish joyini tayyorlash | 5 | | |\n| Jami | | 100 | | |\n\nAmaliy ball = varaqdagi jami ball × 60 ÷ 100.\n\n<O'nta rasmiy mezon va bali — `02-test-spetsifikatsiyasi.md`, 4-bo'limdagi jadvaldan. Kuzatuv varag'idagi ball shu o'lchovga qanday o'tkazilishi ham o'sha yerda. «Dalil» ustuni"
         },
         {
-          "fayl": "umumiy/shablonlar/baholash/baholash-mezonlari.md",
-          "eski": "Har biri 5 balldan, jami 20; ball 5 ga ko'paytirilib, 100 ballik shkalaga o'tkaziladi.>",
-          "yangi": "Har biri 5 balldan, jami 20. Bo'lim testi va yakuniy imtihonda bu 20 ball o'zicha qo'shiladi: besh qism × 20 = 100. Portfolioda sakkiz ishning o'rtachasi 5 ga ko'paytiriladi. Ulushlar: bo'lim testlari 30, portfolio 20, yakuniy imtihon 50 foiz; yuqoridagi jadval shunga moslanadi.>"
+          "fayl": "umumiy/shablonlar/baholash-markazi/05-baholash-mezonlari.md",
+          "eski": "<Har ekspert mustaqil baholaydi, boshqalar bilan ball kelishilmaydi.",
+          "yangi": "<Avval o'nta rasmiy mezon va bali: `02-test-spetsifikatsiyasi.md`, 4-bo'limdagi jadvaldan. Har ekspert mustaqil baholaydi, boshqalar bilan ball kelishilmaydi."
         }
       ],
       "yamaldi": true
     },
     {
-      "fayl": "umumiy/uslub-qollanma.md",
-      "joy": "10-bo'lim jadvali, `tinglash-matni.md` qatori",
+      "fayl": "dasturlar/C4-ingliz-b2/06-yozuvchi-yoriqnomasi.md",
+      "joy": "Fayl boshi, «Hamma yozuvchi o'qiydi: …» gapi",
       "ogirlik": "mayda",
-      "muammo": "12-band: C1 darajasida shablon bo'yicha skriptning o'zi 280–350 so'z. Savol, javob va o'qituvchi eslatmasi bilan fayl 480–610 so'z chiqadi (hisobimiz), chegara esa 500. `tekshir.py` 600 dan keyin ogohlantiradi.",
-      "tuzatish": "B2 va C1 uchun chegarani 600 ga chiqaring.",
+      "muammo": "12-band: `06` shabloniga qo'shilgan gapda C-dastur uchun «Moslashtirish» ham bor. C1, C2, C3 va C5 da u sanalgan, C4 da tushib qolgan: `topshiriq` buyrug'i 120 darsning yozuvchisiga bu bo'limni ko'rsatmaydi. Fayl `umumiy/` dan tashqarida, shablonni solishtirganda chiqdi.",
+      "tuzatish": "Bo'lim nomini gapga qo'shing.",
       "yamoq": [
         {
-          "fayl": "umumiy/uslub-qollanma.md",
-          "eski": "| `tinglash-matni.md` | 200–500 so'z |",
-          "yangi": "| `tinglash-matni.md` | 200–500 so'z, B2 va C1 darajasida 600 gacha |"
-        },
-        {
-          "fayl": "umumiy/shablonlar/til-darsi/tinglash-matni.md",
-          "eski": "<Butun fayl 200–500 so'z.",
-          "yangi": "<Butun fayl 200–500 so'z, B2 va C1 darajasida 600 gacha."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/uslub-qollanma.md",
-      "joy": "9-bo'lim, qalin yozuv bandi",
-      "ogirlik": "mayda",
-      "muammo": "7-band: qalin yozuv «faqat atama va blok nomi uchun» deyilgan, shu bo'limning oxirgi bandi va `06` shabloni esa menyu nomini ham qalin yozadi: **Fayl → Saqlash**. Kompyuter darslarida bitta paragrafda ikki-uch menyu nomi uchraydi.",
-      "tuzatish": "Menyu nomini istisno qiling.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/uslub-qollanma.md",
-          "eski": "- Qalin yozuv — faqat asosiy atama va ajratilgan blok nomi uchun, paragrafda bittadan oshmasin.",
-          "yangi": "- Qalin yozuv — faqat asosiy atama, menyu nomi, blok yoki band nomi uchun. Atama paragrafda bittadan oshmasin."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/uslub-qollanma.md",
-      "joy": "6-bo'lim, umumiy atamalar jadvali, «mashg'ulot» qatori",
-      "ogirlik": "mayda",
-      "muammo": "7-band: «lektsiya» yozilgan. 4-bo'limdagi qoida (undoshdan keyin `s`) bo'yicha — «leksiya», pastdagi qatorda ham shunday; `tekshir.py` ogohlantiradi.",
-      "tuzatish": "«leksiya» deb yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/uslub-qollanma.md",
-          "eski": "para, lektsiya",
-          "yangi": "para, leksiya"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "tools/tekshir.py",
-      "joy": "`TAQIQLANGAN_VARIANTLAR`",
-      "ogirlik": "mayda",
-      "muammo": "8-band: uslub qo'llanmasining 11-bo'limi «Hammasi to'g'ri», «hech biri», «A va B» variantlarini taqiqlaydi. Skript «A va B» ni umuman ko'rmaydi, inglizcha «All of the above» va «None of the above» ni ham o'tkazadi: 552 ta ingliz tili darsining testi shu tilda.",
-      "tuzatish": "Ifodani kengaytiring. Yamoq sinaldi: «A va E vitaminlari» kabi to'g'ri variant ushlanmaydi.",
-      "yamoq": [
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "    r\"(hammasi\\s+to.?g.?ri|barchasi\\s+to.?g.?ri|hech\\s+biri|yuqoridagilarning\\s+(hammasi|barchasi))\",\n",
-          "yangi": "    r\"(hammasi\\s+to.?g.?ri|barchasi\\s+to.?g.?ri|hech\\s+biri|yuqoridagilarning\\s+(hammasi|barchasi)\"\n    r\"|^\\s*[abcd]\\s+va\\s+[abcd](\\s+(javob|variant)\\w*)?(\\s+to.?g.?ri)?\\W*$\"\n    r\"|\\b(all|none)\\s+of\\s+the\\s+above\\b|^\\s*(both\\s+)?[abcd]\\s+and\\s+[abcd]\\W*$)\",\n"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "tools/tekshir.py",
-      "joy": "`MAJBURIY_SARLAVHALAR`",
-      "ogirlik": "mayda",
-      "muammo": "1-band: ingliz tili to'plamidagi uch faylning sarlavhalari tekshirilmaydi: «7. Writing» yoki «Answers» tushib qolsa ham, skript «O'TDI» deydi. Oddiy to'plamda shunday xato ushlanadi.",
-      "tuzatish": "Uch faylning shablondagi sarlavhalarini qo'shing. Yamoq shablondan yig'ilgan 552 ta sun'iy darsda sinaldi, ortiqcha xato chiqmadi.",
-      "yamoq": [
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "    \"video-ssenariy.md\": [\"Kirish\", \"Reja\", \"Kadrlar jadvali\", \"Yakun va amaliy chaqiriq\"],\n",
-          "yangi": "    \"video-ssenariy.md\": [\"Kirish\", \"Reja\", \"Kadrlar jadvali\", \"Yakun va amaliy chaqiriq\"],\n    \"oquvchi-varagi.md\": [\n        \"Today you will\", \"1. Warm-up\", \"2. New words\", \"3. Reading\", \"4. Grammar\", \"5. Listening\", \"6. Speaking\",\n        \"7. Writing\", \"8. Check yourself\",\n    ],\n    \"tinglash-matni.md\": [\"Before you listen\", \"Script\", \"Questions\", \"Answers\", \"O'qituvchi uchun eslatma\"],\n    \"gapirish-kartochkalari.md\": [\"Useful phrases\", \"Card 1\", \"Card 6\"],\n"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "tools/tekshir.py",
-      "joy": "`dars_fayli_tekshiruvi` va `test_tekshir`",
-      "ogirlik": "mayda",
-      "muammo": "2-band: README ning 3-bo'limi `mavzu`, `modul` va `mashgulot_turi` ni kalendar-rejadagidek yozishni, 7-bo'limi har kodga kamida 2 savolni talab qiladi. Skript bularni reja bilan solishtirmaydi: mavzusi, turi yoki kodi boshqa dars ham «O'TDI» oladi.",
-      "tuzatish": "Reja qatori bilan solishtirishni qo'shing. Yamoq 15 dasturning 1 164 ta mashg'ulotida sinaldi, yolg'on xato chiqmadi; ruscha tarjima va namuna dars solishtirilmaydi.",
-      "yamoq": [
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "    return _KOD_KESHI[papka]\n",
-          "yangi": "    return _KOD_KESHI[papka]\n\n\n_REJA_KESHI: dict[Path, dict[int, dict[str, str]]] = {}\n\n\ndef reja_qatori(fayl: Path) -> dict[str, str]:\n    \"\"\"Dars faylining kalendar-rejadagi qatori (ustun nomi -> katak). Namuna dars va ruscha tarjimada bo'sh lug'at.\"\"\"\n    papka = dastur_papkasi(fayl)\n    m = re.match(r\"^M(\\d{2,3})-\", fayl.parent.name)\n    if papka is None or m is None or \"ru\" in fayl.resolve().relative_to(papka).parts:\n        return {}\n    if papka not in _REJA_KESHI:\n        _REJA_KESHI[papka] = {}\n        f = papka / \"02-kalendar-reja.md\"\n        for bosh, qatorlar in jadvallar(sarlavha_va_matn(f.read_text(encoding=\"utf-8\"))[1]) if f.exists() else []:\n            u = {n: ustun_raqami(bosh, n) for n in (\"№\", \"Modul\", \"Mavzu\", \"Turi\", \"Soat\", \"Natijalar\")}\n            if None in u.values():\n                continue\n            for q in qatorlar:\n                n = son(q[u[\"№\"]]) if len(q) >= len(bosh) else None\n                if n is not None:\n                    _REJA_KESHI[papka][int(n)] = {k: q[i] for k, i in u.items()}\n            break\n    return _REJA_KESHI[papka].get(int(m.group(1)), {})\n\n\ndef sodda(matn: object) -> str:\n    \"\"\"Solishtirish uchun: belgilash va qo'shtirnoqlarsiz, kichik harfda, bitta bo'sh joy bilan.\"\"\"\n    return re.sub(r\"\\s+\", \" \", re.sub(r\"[*`\\\"«»“”]\", \"\", str(matn or \"\"))).strip().lower()\n"
-        },
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "    if tur and tur not in MASHGULOT_TURLARI:\n        h.xato(fayl, f\"mashgulot_turi «{tur}» — faqat {sorted(MASHGULOT_TURLARI)}\")\n",
-          "yangi": "    if tur and tur not in MASHGULOT_TURLARI:\n        h.xato(fayl, f\"mashgulot_turi «{tur}» — faqat {sorted(MASHGULOT_TURLARI)}\")\n    for maydon, ustun in ((\"mavzu\", \"Mavzu\"), (\"modul\", \"Modul\"), (\"mashgulot_turi\", \"Turi\")):\n        rejada = sodda(reja_qatori(fayl).get(ustun))\n        rejada = (re.findall(r\"\\d+\", rejada) or [\"\"])[0] if maydon == \"modul\" else rejada\n        if rejada and sarlavha.get(maydon) and sodda(sarlavha[maydon]) != rejada:\n            h.xato(fayl, f\"sarlavhada {maydon} «{str(sarlavha[maydon])[:60]}» — kalendar-rejada «{rejada[:60]}»\")\n"
-        },
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "    n = len(savollar)\n    if dars_testi and n == 10:\n",
-          "yangi": "    n = len(savollar)\n    rejada = reja_qatori(fayl) if dars_testi else {}\n    if rejada:\n        if sodda(d.get(\"mavzu\")) != sodda(rejada[\"Mavzu\"]):\n            h.xato(fayl, f\"mavzu «{str(d.get('mavzu'))[:60]}» — kalendar-rejada «{rejada['Mavzu'][:60]}»\")\n        sanoq = {k: 0 for k in NATIJA_KODI.findall(rejada[\"Natijalar\"])}\n        begona = set()\n        for s in (x for x in savollar if isinstance(x, dict)):\n            for k in NATIJA_KODI.findall(str(s.get(\"natija\"))):\n                if k in sanoq:\n                    sanoq[k] += 1\n                else:\n                    begona.add(k)\n        if begona:\n            h.ogoh(fayl, f\"savoldagi {', '.join(sorted(begona))} rejada shu darsga yozilmagan (rejada: {', '.join(sanoq)})\")\n        kam = [k for k, soni in sanoq.items() if soni < (2 if len(sanoq) < 5 else 1)]\n        if kam:\n            h.ogoh(fayl, f\"{', '.join(kam)} bo'yicha savol kam — har kodga kamida {2 if len(sanoq) < 5 else 1} ta\")\n    if dars_testi and n == 10:\n"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "tools/tekshir.py",
-      "joy": "`hukm_tekshiruvi`",
-      "ogirlik": "mayda",
-      "muammo": "1-band: skript hukmdagi `kamchiliklar` shaklini tekshirmaydi: bo'sh `joy`, noto'g'ri `ogirlik`, «otdi» yonidagi jiddiy kamchilik va hamma bandi `true` bo'lgan «otmadi» sezilmaydi. Yamoq vositasi shu shaklga tayanadi.",
-      "tuzatish": "Ogohlantirishlar qo'shing. Yamoq repodagi 21 ta hukm faylida sinaldi, yangi ogohlantirish chiqmadi.",
-      "yamoq": [
-        {
-          "fayl": "tools/tekshir.py",
-          "eski": "        h.xato(fayl, \"hukm «otdi», lekin false band bor\")\n",
-          "yangi": "        h.xato(fayl, \"hukm «otdi», lekin false band bor\")\n    elif hukm == \"otmadi\" and all(v is True for v in bandlar.values()):\n        h.ogoh(fayl, \"hukm «otmadi», lekin hamma band true — o'tmagan bandni false qiling\")\n    kamchiliklar = d.get(\"kamchiliklar\")\n    if not isinstance(kamchiliklar, list):\n        h.xato(fayl, \"«kamchiliklar» ro'yxati yo'q (kamchilik bo'lmasa, bo'sh ro'yxat)\")\n        kamchiliklar = []\n    for i, k in enumerate(kamchiliklar, 1):\n        if not isinstance(k, dict):\n            h.ogoh(fayl, f\"{i}-kamchilik obyekt emas (format: umumiy/tekshiruv-royxati.md, 5-bo'lim)\")\n            continue\n        yoq = [x for x in (\"joy\", \"muammo\", \"tuzatish\") if not str(k.get(x) or \"\").strip()]\n        yamoqlar = k.get(\"yamoq\") or []\n        if yoq:\n            h.ogoh(fayl, f\"{i}-kamchilikda bo'sh: {', '.join(yoq)}\")\n        if k.get(\"ogirlik\") not in (\"jiddiy\", \"mayda\"):\n            h.ogoh(fayl, f\"{i}-kamchilik ogirlik «{k.get('ogirlik')}» — faqat jiddiy yoki mayda\")\n        elif k[\"ogirlik\"] == \"jiddiy\" and hukm == \"otdi\":\n            h.ogoh(fayl, f\"hukm «otdi», lekin {i}-kamchilik jiddiy\")\n        if not isinstance(yamoqlar, list) or not all(isinstance(y, dict) and {\"eski\", \"yangi\"} <= set(y) for y in yamoqlar):\n            h.ogoh(fayl, f\"{i}-kamchilikdagi yamoq shakli noto'g'ri: [{{fayl, eski, yangi}}] bo'lishi kerak\")\n"
+          "fayl": "dasturlar/C4-ingliz-b2/06-yozuvchi-yoriqnomasi.md",
+          "eski": "«Dars vaqti», «Xavfsizlik chegaralari», «Darslar xaritasi» dagi o'z qatori",
+          "yangi": "«Dars vaqti», «Moslashtirish», «Xavfsizlik chegaralari», «Darslar xaritasi» dagi o'z qatori"
         }
       ],
       "yamaldi": true
     }
   ],
-  "tekshiruvchi_izohi": "Avvalgi 50 kamchilikning hammasi yopilgan, `tashkilot.yaml` TZ ning A-ilovasiga aynan mos; yamoqlar repo nusxasida sinaldi, `tekshir.py` 15 dasturda yangi xato bermadi. Qo'shimcha: A7 va A8 `06` faylidagi X5 matni 220 belgidan uzun, `tekshir.py` uni darslar orasida takror deb sanaydi.",
+  "tekshiruvchi_izohi": "Jiddiy kamchilik yopildi: yozma ish hajmi varaq, ishlanma, slayd va topshiriqlarda darsning asosiy ko'nikmasiga bog'langan; avvalgi 24 maydaning hammasi ham yopilgan (13-chisi yangi `holat/qoshimchalar/` tartibi bilan). Qolgan 8 tasi mayda, 23 yamoq repo nusxasida qo'llab ko'rildi va `tekshir.py --hammasi` 0 xato berdi; 3- va 10-bandlar qo'llanmaydi, `umumiy/meyoriy-baza.md` va klassifikator bu yerda ko'rilmadi (hukmi — `holat/tekshiruv-T0-03.json`).",
   "tekshirildi": "2026-12-22"
 }

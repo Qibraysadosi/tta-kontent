@@ -1,0 +1,496 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md; 05-yangilanadigan-raqamlar.md",
+      "joy": "06: 4-modul ma'lumotlari, 37-dars; 04: 6-bo'lim, «Mehnat huquqlari»; 05: 11-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: 30 kunlik yillik ta'til hamma nogironligi bo'lgan xodimga tegishli deb yozilgan. Mehnat kodeksining 429-moddasi uni faqat I va II guruhga beradi. 37-darsda bu — topshiriqning «ishonchli» javobi, 113-darsda — huquq: III guruhdagi o'quvchi ish beruvchidan qonunda yo'q narsani talab qiladi. 04 dagi shu gapda yana ikki narsa yetishmaydi: rad etish taqiqining istisnosi (425-modda, tibbiy-ijtimoiy ekspert komissiyasining xulosasi) va ishga kirishdan oldingi tibbiy ko'rik ish beruvchi hisobidan bo'lishi (426-modda).",
+      "tuzatish": "Uch faylda guruhni ayting, 04 ga 425- va 426-moddalarni qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "nogironligi bo'lgan xodimning yillik ta'tili kamida necha kun (rasmiy manba — lex.uz, 30 kalendar kun)",
+          "yangi": "I yoki II guruh nogironligi bo'lgan xodimning yillik ta'tili kamida necha kun (rasmiy manba — lex.uz, Mehnat kodeksi, 429-modda: 30 kalendar kun; modda III guruhga tegishli emas)"
+        },
+        {
+          "fayl": "05-yangilanadigan-raqamlar.md",
+          "eski": "| 11 | Nogironligi bo'lgan xodimning yillik ta'tili | kamida 30 kalendar kun | amalda | Mehnat kodeksi, 429-modda | 2026-12-22 | 113-mashg'ulot |",
+          "yangi": "| 11 | I va II guruh nogironligi bo'lgan xodimning yillik ta'tili | kamida 30 kalendar kun | amalda | Mehnat kodeksi, 429-modda | 2026-12-22 | 37-, 113-mashg'ulotlar |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Nogironligi sababli ishga olmaslik mumkin emas; I va II guruh uchun ish vaqti haftasiga 36 soatgacha, haqi to'liq; yillik ta'til kamida 30 kalendar kun (manba: 10, 425-, 427-, 429-, 431-moddalar).",
+          "yangi": "Nogironligi sababli ishga olmaslik mumkin emas. Istisno bitta: tibbiy-ijtimoiy ekspert komissiyasi odamning sog'lig'i shu ishga to'g'ri kelmaydi yoki xavf tug'diradi, deb xulosa bergan bo'lsa (manba: 10, 425-modda). Nogironligi bo'lgan odam ishga dastlabki tibbiy ko'rikdan keyin olinadi, ko'rik haqini ish beruvchi to'laydi (426-modda). Ikki imtiyoz faqat I va II guruhga tegishli: ish vaqti haftasiga 36 soatgacha, haqi to'liq; yillik ta'til kamida 30 kalendar kun (427-, 429-, 431-moddalar)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md; 01-oquv-dasturi.md; 00-pasport.md",
+      "joy": "06: 1-modul ma'lumotlari, 3-dars; «Dastur va jihozlar», ekran o'qiydigan dastur qatori; «Moslashtirish» jadvali, 1-qator; 04: 5-bo'lim jadvali va «Ovoz va o'zbek tili»; 01: 5-bo'lim; 00: «Moslashtirish»",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: 3-darsda ekranni o'qish `Win+Ctrl+N` bilan yoqiladi deyilgan. 44-manbada bu tugma faqat ekran diktorining sozlamasini ochadi, diktorni `Win+Ctrl+Enter` yoqadi. Ko'rmaydigan o'quvchi birinchi haftada ochilgan oynani eshitmaydi, topshiriq bajarilmaydi. Bundan tashqari, Narrator NVDA ning teng o'rinbosari qilib ko'rsatilgan (04 da hatto asosiy vosita), lekin Microsoft ro'yxatida uning o'zbekcha ovozi yo'q, ruschasi bor. O'zbekcha dars matni, varaq va nazorat savolini faqat NVDA o'qiydi.",
+      "tuzatish": "Tugmani tuzating, NVDA ni asosiy vosita qiling, Narrator'ning chegarasini yozing. Yangi manba (66) 4-kamchilikning yamog'ida qo'shiladi.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "ekranni o'qish — `Win+Ctrl+N` yoki NVDA;",
+          "yangi": "ekranni o'qish — NVDA, uning o'zbekcha ovozi bor; Ekran diktori (Narrator) `Win+Ctrl+Enter` bilan yoqiladi va o'chiriladi, o'zbekcha ovozi yo'q (`Win+Ctrl+N` faqat uning sozlamasini ochadi; manba: 44, 66);"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| NVDA 2026.3.3, bepul | Narrator |",
+          "yangi": "| NVDA 2026.3.3, bepul, o'zbekcha ovozi bor | Narrator: ruscha menyu uchun, o'zbekcha ovozi yo'q |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| NVDA yoki Narrator, quloqchin, bo'rtma belgili klaviatura |",
+          "yangi": "| NVDA, quloqchin, bo'rtma belgili klaviatura |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Ekranni ovozda eshitish | Narrator, Windows ichida | NVDA 2026.3.3, bepul | 39, 44 |",
+          "yangi": "| Ekranni ovozda eshitish | NVDA 2026.3.3, bepul, o'zbekcha ovozi bor | Narrator, Windows ichida: ruscha menyu uchun, o'zbekcha ovozi yo'q | 39, 40, 44, 66 |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Talaffuz sifati darsdan oldin eshitib ko'riladi.",
+          "yangi": "Talaffuz sifati darsdan oldin eshitib ko'riladi. Narrator ovozlari ro'yxatida o'zbek tili yo'q, rus tili bor (manba: 66), shuning uchun o'zbekcha matn faqat NVDA bilan eshitiladi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "NVDA, bepul; Windows tarkibidagi Narrator",
+          "yangi": "NVDA, bepul, o'zbekcha ovozi bor; Windows tarkibidagi Narrator — faqat ruscha menyu uchun"
+        },
+        {
+          "fayl": "00-pasport.md",
+          "eski": "NVDA yoki Narrator, Lupa, yirik yozuv, kontrast mavzu.",
+          "yangi": "NVDA, Lupa, yirik yozuv, kontrast mavzu."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md; 03-kompetensiya-matritsasi.md; 01-oquv-dasturi.md; 00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "04: 1-bo'lim, ishga kirish shartlari haqidagi abzas; 03: «Bog'lanmagan talablar», oxirgi qator; 01: 1.1; 00: «Bitiruvchi qayerda ishlay oladi»; 06: 113-dars",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: kasbiy standartning tinglovchilarimizga eng muhim sharti aytilmagan. 41320003 loyihasida «Ko'z ko'rishi va qo'l barmoqlari motorik qobiliyatlari» ishga yetarli bo'lishi, 41320 da ko'rish va ranglarni farqlash talab qilinadi (26-manba, 6-bet; 28-manba, 15-bet). Hujjatlarda esa shartlar ro'yxati to'liqdek berilgan: 18 yosh, tibbiy ko'rik, ma'lumot. Ko'rmaydigan yoki qo'l harakati cheklangan odam «asosiy kasb» shartini 240 soat o'qib bo'lgach biladi. Call-markaz operatorida bunday shart yo'q.",
+      "tuzatish": "Shartni ochiq yozing, qabul suhbatida va 113-darsda aytiladigan qiling, yonida qonuniy himoyani (425-modda) ko'rsating.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Uchalasida ham staj so'ralmaydi (manba: 26, 27, 28).",
+          "yangi": "Uchalasida ham staj so'ralmaydi (manba: 26, 27, 28).\n\n**Salomatlikka oid talab.** Ikki standartda tinglovchilarimizga bevosita tegadigan shart bor. Kompyuter operatori loyihasida ko'rish va qo'l barmoqlari harakati ishni to'liq bajarishga yetarli bo'lishi yozilgan (manba: 26, 6-bet). Grafika operatoridan ko'rish va ranglarni farqlash ham so'raladi (manba: 28, 15-bet). Call-markaz operatorida bunday shart yo'q (manba: 27, 11-bet). Bu qabul suhbatida va 113-mashg'ulotda ochiq aytiladi. Ekranni eshitib yoki bir qo'lda ishlaydigan odam ishni o'z usulida to'liq bajarishini portfoliosi bilan ko'rsatadi. Nogironligi sababli rad etishga qonun yo'l qo'ymaydi, istisnosi — 6-bo'limda."
+        },
+        {
+          "fayl": "03-kompetensiya-matritsasi.md",
+          "eski": "| 18 yosh, dastlabki tibbiy ko'rik, ta'lim darajasi | o'quv mavzusi emas, ishga qabul sharti |",
+          "yangi": "| 18 yosh, dastlabki tibbiy ko'rik, ta'lim darajasi; ko'rish va qo'l barmoqlari harakatining yetarliligi (41320003, loyiha); ko'rish va ranglarni farqlash (41320) | o'quv mavzusi emas, ishga qabul sharti (manba: 26, 28) |"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Suhbat o'quv soatlariga kirmaydi.",
+          "yangi": "Kasbiy standartdagi salomatlikka oid talab ham shu yerda ochiq aytiladi. Suhbat o'quv soatlariga kirmaydi."
+        },
+        {
+          "fayl": "00-pasport.md",
+          "eski": "kompyuter operatori, 41320003 (manba: 26).",
+          "yangi": "kompyuter operatori, 41320003 (manba: 26; salomatlik talabi — `04`, 1-bo'lim)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "18 yoshga to'lmagan va zaxira ish o'rniga yuborilgan odamga sinov belgilanmaydi (Mehnat kodeksi, 129-modda).",
+          "yangi": "18 yoshga to'lmagan va zaxira ish o'rniga yuborilgan odamga sinov belgilanmaydi (Mehnat kodeksi, 129-modda). Kasbiy standartdagi ko'rish va qo'l harakatiga oid talab ochiq aytiladi (`04`, 1- va 6-bo'limlar): o'quvchi ishni o'z usulida to'liq bajarishini portfoliosi bilan ko'rsatadi. Nogironligi sababli rad etish mumkin emas, istisnosi — tibbiy-ijtimoiy ekspert komissiyasining xulosasi (425-modda)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 04-manbalar.md; 03-kompetensiya-matritsasi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "01: 1.3-band; 04: 4-bo'lim, «Sun'iy intellekt va shaxsiy ma'lumot», manbalar jadvali va «Topilmagan ma'lumotlar»; 03: «Asos»; 06: 5-modul, «Albatta kiradi»",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: kursning o'z mavzusidagi majburiy hujjat yo'q. Sun'iy intellektdan foydalanish etika qoidalari 2026-yil 17-iyundan amalda (284-mh-son buyruq, ro'yxat raqami 3787, https://lex.uz/uz/docs/-8083233) va 2-bandiga ko'ra oddiy foydalanuvchiga ham majburiy. Ularda 5-modulda o'rgatiladigan narsaning o'zi bor: yakuniy qaror odamniki (6-, 11-), javob doim to'g'ri emas (10-), jismoniy holatidan qat'i nazar kamsitmaslik (12-), shaxsga doir ma'lumot (14-), huquq va sog'liqqa oid qarorda faqat xulosaga tayanmaslik (15-), mualliflik (19-). 03 da halol foydalanish «kursning o'z talabi» deb berilgan, dars yozuvchi ham shunday yozadi.",
+      "tuzatish": "Hujjatni me'yoriy asos, manbalar va 5-modul eslatmasiga qo'shing. 04 ning manbalar jadvaliga hamma yangi qator (62–68) shu yerda, bitta yamoqda qo'shiladi: boshqa kamchiliklar ham shu raqamlarga tayanadi.",
+      "yamoq": [
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "11. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova: xavfsizlik bo'yicha yo'l-yo'riq tartibi — https://lex.uz/uz/docs/-7942768",
+          "yangi": "11. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova: xavfsizlik bo'yicha yo'l-yo'riq tartibi — https://lex.uz/uz/docs/-7942768\n12. Raqamli texnologiyalar vazirining 2026-yil 24-fevraldagi 284-mh-son buyrug'i (ro'yxat raqami 3787): sun'iy intellektga asoslangan yechimlarni yaratish, joriy qilish va ulardan foydalanish bo'yicha etika qoidalari — https://lex.uz/uz/docs/-8083233"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Sun'iy intellekt kontentini belgilash majburiyati qonun matnida topilmadi: ishtirokini yozish — kursning o'z qoidasi.",
+          "yangi": "Sun'iy intellekt kontentini belgilash majburiyati qonunda ham, etika qoidalarida ham topilmadi (manba: 12, 62): ishtirokini yozish — kursning o'z qoidasi.\n- **Etika qoidalari.** 2026-yil 17-iyundan sun'iy intellektdan foydalanishning rasmiy etika qoidalari amal qiladi, oddiy foydalanuvchi ham ularga rioya qilishi shart (manba: 62, 1-, 2-bandlar). Yakuniy qarorni odam qabul qiladi (6-, 11-bandlar), javob doim to'g'ri bo'lavermaydi (10-band). Hech kim jinsi, tili, jismoniy holati yoki boshqa belgisi uchun kamsitilmaydi (12-band). Shaxsiy ma'lumot himoyalanadi, huquq va sog'liqqa oid qarorda faqat sun'iy intellekt xulosasiga tayanilmaydi (14-, 15-bandlar), boshqa odamning mualliflik huquqi buzilmaydi (19-band). 49-, 51-, 55-, 61-, 65- va 68-mashg'ulotlar shunga tayanadi."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| 61 | Google: Gemini'da tarixni boshqarish va o'chirish | https://support.google.com/gemini/answer/13278892?hl=en | 2026-12-22 | ma'lumot sozlamasi: 50-, 51-mashg'ulotlar |",
+          "yangi": "| 61 | Google: Gemini'da tarixni boshqarish va o'chirish | https://support.google.com/gemini/answer/13278892?hl=en | 2026-12-22 | ma'lumot sozlamasi: 50-, 51-mashg'ulotlar |\n| 62 | Raqamli texnologiyalar vazirining 2026-yil 24-fevraldagi 284-mh-son buyrug'i, ro'yxat raqami 3787: sun'iy intellekt bo'yicha etika qoidalari (kirill yozuvida) | https://lex.uz/uz/docs/-8083233 | 2026-12-22 | foydalanuvchining majburiyatlari (2-, 6-, 10–12-, 14-, 15-, 19-bandlar): 49-, 51-, 55-, 61-, 65-, 68-mashg'ulotlar |\n| 63 | Creative Commons: litsenziya turlari | https://creativecommons.org/cc-licenses/ | 2026-12-22 | erkin litsenziya belgilari: 61-, 79-mashg'ulotlar |\n| 64 | Wikimedia Commons: fayldan boshqa joyda foydalanish qoidasi | https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia | 2026-12-22 | erkin litsenziyali rasm manbasi: 79-mashg'ulot |\n| 65 | Google: jadvaldagi bildirishnomalar | https://support.google.com/docs/answer/91588?hl=ru | 2026-12-22 | forma yuborilganda keladigan xabar: 100-mashg'ulot |\n| 66 | Microsoft Support: Narrator ovozlari (A ilova) va tugmalari (B ilova) | https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices; https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-b-narrator-keyboard-commands-and-touch-gestures | 2026-12-22 | ekran diktorini yoqish, ovoz tillari: 3-mashg'ulot |\n| 67 | Google: Chrome'da parollarni boshqarish; Microsoft: Edge'dagi parol menejeri | https://support.google.com/chrome/answer/95606?hl=ru; https://support.microsoft.com/en-us/accounts-billing/manage/view-or-edit-your-passwords-in-microsoft-password-manager | 2026-12-22 | parol menejeri: 42-, 47-mashg'ulotlar |\n| 68 | Canva: foydalanish shartlari, 2026-yil 11-dekabrdan | https://www.canva.com/policies/terms-of-use/ | 2026-12-22 | yosh sharti va maxfiylik sozlamasi: 77–84-mashg'ulotlar |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "O'RQ-1115 va 560-II-son qonun matni",
+          "yangi": "O'RQ-1115, 560-II-son qonun va etika qoidalari (62-manba)"
+        },
+        {
+          "fayl": "03-kompetensiya-matritsasi.md",
+          "eski": "Sun'iy intellekt qismi UNESCO ramkasi bilan solishtirildi (manba: 56).",
+          "yangi": "Sun'iy intellekt qismi UNESCO ramkasi (manba: 56) va rasmiy etika qoidalari (manba: 62) bilan solishtirildi."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "xolislik (65); chegara (68).",
+          "yangi": "xolislik (65); chegara (68). 49-, 51-, 55-, 61-, 65- va 68-darslarda rasmiy etika qoidalarining tegishli bandi bitta gap bilan aytiladi (`04`, 4-bo'lim; manba: 62): bu kurs qoidasi emas, har foydalanuvchining majburiyati."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md; 05-yangilanadigan-raqamlar.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "04: «Sun'iy intellekt xizmatlarining qoidalari», Gemini qatori; 05: 16-qator; 06: «Yordamchi bilan ishlash tartibi», 1-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: akkauntlarni markaz ochadi, lekin turi aytilmagan, Gemini'ning yosh sharti esa aynan shunga bog'liq. 34- va 61-manbalarda uch tur bor: shaxsiy (13 yosh), ish (18 yosh) va ta'lim tashkiloti akkaunti (administrator yoqadi). Uchinchisi hujjatlarda yo'q. Markaz ish akkaunti ochsa, 14–17 yoshli o'quvchi Gemini'ga kira olmaydi, 50-darsdagi sozlamani ham o'quvchi emas, administrator boshqaradi.",
+      "tuzatish": "Uchinchi turni qo'shing va turni 38-darsgacha tanlashni yozing.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "ish akkaunti — 18 yosh; ayrim imkoniyat akkauntsiz ham ochiladi",
+          "yangi": "ish akkaunti — 18 yosh; ta'lim tashkiloti akkaunti — administrator yoqsa; ayrim imkoniyat akkauntsiz ham ochiladi"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "tarix o'chiq bo'lsa ham suhbat taxminan ikki oy saqlanadi",
+          "yangi": "tarix o'chiq bo'lsa ham suhbat taxminan ikki oy saqlanadi; ish va ta'lim akkauntida bu sozlamani administrator boshqaradi"
+        },
+        {
+          "fayl": "05-yangilanadigan-raqamlar.md",
+          "eski": "shaxsiy Google akkaunti — 13 yosh yoki mamlakatdagi yosh; ish akkaunti — 18 yosh",
+          "yangi": "shaxsiy Google akkaunti — 13 yosh yoki mamlakatdagi yosh; ish akkaunti — 18 yosh; ta'lim tashkiloti akkaunti — administrator yoqsa"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Bitta akkaunt bir necha kishiga berilmaydi.",
+          "yangi": "Bitta akkaunt bir necha kishiga berilmaydi. Markaz akkaunt turini 38-darsgacha tanlaydi: ish akkauntida Gemini 18 yoshdan ochiladi, ta'lim akkauntida uni administrator yoqadi, 50-darsdagi sozlamani ham u boshqaradi (`04`, 5-bo'lim)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md",
+      "joy": "«Sun'iy intellekt xizmatlarining qoidalari» ostidagi 3-band; «Topilmagan ma'lumotlar», Google yoshi qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Google akkauntining yoshi ochiq qoldirilgan. 35-manbaning «Asia» bo'limini ochdim: unda faqat Janubiy Koreya (14 yosh) va Vyetnam (15 yosh) bor, ro'yxatda yo'q mamlakatga umumiy qoida — 13 yosh. Kurs 14 yoshdan, demak shart bajariladi.",
+      "tuzatish": "Belgini oling, javobni yozing, «Topilmagan ma'lumotlar» dagi qatorni o'chiring.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "- Google akkaunti uchun O'zbekistondagi yosh ro'yxatda alohida ko'rinmadi, umumiy qoida — 13 yosh. [TEKSHIRILSIN: «Asia» bo'limi, manba 35].",
+          "yangi": "- Shaxsiy Google akkaunti O'zbekistonda 13 yoshdan: «Asia» bo'limida faqat Janubiy Koreya (14 yosh) va Vyetnam (15 yosh) alohida ko'rsatilgan, boshqa mamlakatga umumiy qoida qo'llanadi (manba: 35)."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Google akkaunti uchun O'zbekistondagi yosh | 35-manba, «Asia» bo'limi ochilmadi | 2026-12-22 | umumiy qoida — 13 yosh; 5-bo'limda belgi qo'yildi |",
+          "yangi": ""
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
+      "joy": "06: 5-modul ma'lumotlari, 50-dars; 04: «Rasm yoki videoni tekshirish» bandi va 37-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: ikki xizmat haqidagi ma'lumot chala. 33-manbada aytilishicha, ChatGPT'da sozlama o'chirilgan bo'lsa ham, javobga baho belgisi qo'yilsa, shu suhbat o'rgatishga ishlatilishi mumkin: o'quvchi buni bilmay suhbatni topshirib qo'yadi. 37-manbada Gemini endi rasm va videodan tashqari ovozni ham tekshiradi va buning uchun akkauntga kirish kerak: 64-darsdagi ovozli firibgarlikka foydali.",
+      "tuzatish": "Ikkala ma'lumotni qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "ChatGPT — Settings, Data controls, «Improve the model for everyone»;",
+          "yangi": "ChatGPT — Settings, Data controls, «Improve the model for everyone»; sozlama o'chiq bo'lsa ham, javobga baho belgisi (yoqdi yoki yoqmadi) bosilsa, shu suhbat o'rgatishga ishlatilishi mumkin (manba: 33), shuning uchun belgi bosilmaydi;"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "- Rasm yoki videoni tekshirish: Gemini Google vositasi qo'ygan belgini va faylga yozilgan kelib chiqish ma'lumotini qidiradi.",
+          "yangi": "- Rasm, video yoki ovozni tekshirish: akkauntga kirilib, fayl Gemini'ga yuklanadi, u Google vositasi qo'ygan belgini va faylga yozilgan kelib chiqish ma'lumotini qidiradi."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| 37 | Google: Gemini'da rasm va videoni tekshirish | https://support.google.com/gemini/answer/16722517?hl=en | 2026-12-22 | soxta material belgilari: 63-mashg'ulot |",
+          "yangi": "| 37 | Google: Gemini'da rasm, video va ovozni tekshirish | https://support.google.com/gemini/answer/16722517?hl=en | 2026-12-22 | soxta material belgilari: 63-, 64-mashg'ulotlar |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "04: «Sun'iy intellekt xizmatlarining qoidalari» jadvali; 06: «Yordamchi bilan ishlash tartibi», oxirgi band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Canva'ning ichida ham sun'iy intellekt vositalari bor va 77–84-darslarda har o'quvchi unda ishlaydi, lekin yoshi va ma'lumot qoidasi yozilmagan. Foydalanish shartlarida (2026-yil 11-dekabrdan): 13 yoshgacha yoki mamlakatdagi rozilik yoshigacha bo'lgan bola kira olmaydi, akkaunt har odamda alohida, yuklangan material sun'iy intellekt vositalarini yaxshilashga ishlatilishi maxfiylik sozlamasiga bog'liq.",
+      "tuzatish": "Jadvalga qator, 06 ga tekshirish muddati qo'shing. Canva'ning sun'iy intellekt vositalari uchun alohida shartlarini ochmadim, ularni 77-darsdan oldin o'qituvchi ko'radi.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Claude | 18 yosh | tekshirilmadi | tekshirilmadi | 38 |",
+          "yangi": "| Claude | 18 yosh | tekshirilmadi | tekshirilmadi | 38 |\n| Canva (dizayn vositasi, ichida sun'iy intellekt ham bor) | 13 yosh yoki mamlakatdagi rozilik yoshi; har odamga alohida akkaunt | tekshirilmadi | yuklangan material sun'iy intellekt vositalarini yaxshilashga ishlatilishi mumkin, maxfiylik sozlamasidan boshqariladi | 68 |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Xizmatning yoshi, sozlamasi va O'zbekistonda ishlashi 49-darsdan bir hafta oldin rasmiy sahifadan qayta ko'riladi.",
+          "yangi": "Xizmatning yoshi, sozlamasi va O'zbekistonda ishlashi 49-darsdan bir hafta oldin rasmiy sahifadan qayta ko'riladi. Canva'ning yosh sharti va maxfiylik sozlamasi 77-darsdan oldin shunday tekshiriladi (`04`, 5-bo'lim)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md; 05-yangilanadigan-raqamlar.md",
+      "joy": "04: 4-bo'lim, «Kompyuterda ishlash», va 5-qator; 05: «2027-yil 1-yanvardan o'zgaradigan raqamlar» jadvali, 1-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 103-dars 2027-yil 15-martdan keyin o'tiladi, o'sha kundan 0224-07 kuchini yo'qotadi. Yangi 0113-26-son SanQvaN'da tanaffus me'yori yo'q, hujjatlar esa buni aytmaydi: 2 soat va 15 daqiqa qoidasi manbasiz qoladi. Shu me'yor 819-son qarorda bor: 3-ilovadagi nizomga 8-ilova, 19-, 20-bandlar.",
+      "tuzatish": "Ikkinchi manbani ko'rsating.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "ekrangacha 600–700 mm (manba: 7, 2-, 28-bandlar). Ikkala hujjat kasbiy ish haqida, kursda mo'ljal qilib olindi.",
+          "yangi": "ekrangacha 600–700 mm (manba: 7, 2-, 28-bandlar). Unda tanaffus me'yori yo'q, shuning uchun 15-martdan keyin 2 soat va 15 daqiqa qoidasi namunaviy yo'riqnomadan olinadi (manba: 5, 3-ilovadagi nizomga 8-ilova, 19-, 20-bandlar). Bu hujjatlar kasbiy ish haqida, kursda mo'ljal qilib olindi."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "819-son qarori, 2-ilova | https://lex.uz/uz/docs/-7942768 | 2026-12-22 | xavfsizlik yo'l-yo'rig'i: 1-mashg'ulot |",
+          "yangi": "819-son qarori, 2- va 3-ilovalar | https://lex.uz/uz/docs/-7942768 | 2026-12-22 | xavfsizlik yo'l-yo'rig'i: 1-mashg'ulot; kompyuterda tanaffus: 103-mashg'ulot |"
+        },
+        {
+          "fayl": "05-yangilanadigan-raqamlar.md",
+          "eski": "ekran 600–700 mm (28-band), bir ish joyiga 6 m² (2-band) | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: https://lex.uz/uz/docs/-8667602 |",
+          "yangi": "ekran 600–700 mm (28-band), bir ish joyiga 6 m² (2-band). Tanaffus me'yori unda yo'q, 819-son qarorda bor: uzluksiz 2 soatgacha, keyin 15 daqiqa (3-ilovadagi nizomga 8-ilova, 19-, 20-bandlar) | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: https://lex.uz/uz/docs/-8667602; 819-son qaror: https://lex.uz/uz/docs/-7942768 |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md",
+      "joy": "«Dastur va xizmat versiyalari», Windows 11 qatori; «Qanday yangilanadi», 5-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 49-manbaga ko'ra Windows 11 ning 25H2 versiyasi 2027-yil 12-oktabrda xizmatdan chiqadi, 26H2 — 2028-yil 9-oktabrda. Kurs 10 oy: 2027-yil yanvardan keyin boshlangan guruh uni eskirgan versiyada tugatadi. Jadvalda faqat versiya nomlari bor, muddat yo'q.",
+      "tuzatish": "Muddatni va yangilash qadamini yozing.",
+      "yamoq": [
+        {
+          "fayl": "05-yangilanadigan-raqamlar.md",
+          "eski": "| Windows 11 | 25H2 va 26H2 |",
+          "yangi": "| Windows 11 | 25H2 — xizmat muddati 2027-yil 12-oktabrgacha; 26H2 — 2028-yil 9-oktabrgacha |"
+        },
+        {
+          "fayl": "05-yangilanadigan-raqamlar.md",
+          "eski": "5. 2027-yil aprelda yangi harflar uchun klaviatura tartibi e'lon qilingan-qilinmagani tekshiriladi, 5-mashg'ulot shunga moslanadi.",
+          "yangi": "5. 2027-yil aprelda yangi harflar uchun klaviatura tartibi e'lon qilingan-qilinmagani tekshiriladi, 5-mashg'ulot shunga moslanadi.\n6. 2027-yil oktabrgacha sinf kompyuterlari 26H2 versiyasiga o'tkaziladi: 25H2 undan keyin xavfsizlik yangilanishini olmaydi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "04: 3-bo'lim, «Yoshi 18 ga to'lmagan tinglovchi»; 06: 8-modul ma'lumotlari, 108- va 111-darslar bandi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: YaTT bo'lish uchun ota-ona roziligi «xuddi shunday», ya'ni yozma deyilgan. 21-manbaning 6¹-bandida u boshqacha: rozilik Yagona identifikatsiyalash tizimi yoki Face-ID orqali tasdiqlanadi.",
+      "tuzatish": "Rozilik shaklini to'g'rilang.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Yakka tartibdagi tadbirkor bo'lish — 16 yoshdan, xuddi shunday rozilik bilan (manba: 21, 6¹-band).",
+          "yangi": "Yakka tartibdagi tadbirkor bo'lish — 16 yoshdan; ota-onaning roziligi Yagona identifikatsiyalash tizimi yoki Face-ID orqali tasdiqlanadi (manba: 21, 6¹-band)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "YaTT bo'lish 16 yoshdan, shunday rozilik bilan.",
+          "yangi": "YaTT bo'lish 16 yoshdan, ota-onaning Yagona identifikatsiyalash tizimi yoki Face-ID orqali tasdiqlangan roziligi bilan (`04`, 3-bo'lim)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "04-manbalar.md",
+      "joy": "4-bo'lim, «Mualliflik»; 13-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: muallif jismoniy shaxs ekani O'RQ-42 ning 4- emas, 3-moddasida yozilgan. Fuqarolik kodeksining 99-moddasi faqat tasvirga huquqni sanaydi, «rozilik kerak» degan gap unda yo'q. Sun'iy intellekt asari haqida «alohida qoida topilmadi» deyilgan, lekin 8-moddadagi eng yaqin qoida ko'rsatilmagan: inson ijodi qatnashmay, texnika vositasi bilan olingan natija mualliflik huquqi obyekti emas. 61-dars shunga tayanadi.",
+      "tuzatish": "Modda raqamlarini to'g'rilang, roziliksiz ishlatmaslikni kurs qoidasi deb yozing, 8-moddani qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "(manba: 13, 4-, 5-, 26-moddalar). Odam tasviridan foydalanish uchun uning roziligi kerak (manba: 14, 99-modda). Sun'iy intellekt yaratgan asar haqida alohida qoida topilmadi.",
+          "yangi": "(manba: 13, 3-, 5-, 26-moddalar). Odamning o'z tasviriga huquqi bor (manba: 14, 99-modda), shuning uchun kurs qoidasi: surat undagi odamning roziligisiz ishlatilmaydi. Sun'iy intellekt yaratgan asar haqida alohida qoida topilmadi. Eng yaqini — 8-modda: inson ijodi qatnashmay, texnika vositasi bilan olingan natija mualliflik huquqi obyekti emas (manba: 13)."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "muallif, manba ko'rsatish (4-, 5-, 26-moddalar): 61-, 79-mashg'ulotlar",
+          "yangi": "muallif, himoyalanmaydigan natija, manba ko'rsatish (3-, 5-, 8-, 26-moddalar): 61-, 79-mashg'ulotlar"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: 5-modul, «24-hafta nazorati (72)»; 01: 5.9-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 72-mashg'ulotda bosqich haqiqatan mustaqil tugaydi: portfolio, nazorat va guvohnoma bor. Lekin shu yerda ketadigan odam ish qidirishga oid hech narsa olmaydi, rezyume, suhbat va o'zini o'zi band qilish 111–113-darslarda. TZ 2.6 ikkala muddatga ham ishga joylashishga ko'mak va'da qiladi, uy vazifasida esa ish qidirish rejasi so'raladi.",
+      "tuzatish": "Ketadigan o'quvchi bilan bo'ladigan uchrashuvning mazmunini yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Shu yerda ketadigan o'quvchi uni portfoliosi bilan bir hafta ichida alohida uchrashuvda oladi.",
+          "yangi": "Shu yerda ketadigan o'quvchi uni portfoliosi bilan bir hafta ichida alohida uchrashuvda oladi. O'sha uchrashuvda rezyumesining birinchi nusxasi birga yoziladi (112-dars qolipi), unga ish taklifidagi besh shart (113-dars), o'zini o'zi band qilish varag'i (111-dars) va kasbegasi.uz dan qidirish yo'li beriladi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Shu yerda o'qishni yakunlaydigan tinglovchiga natija va xatolar tahlili yozma beriladi.",
+          "yangi": "Shu yerda o'qishni yakunlaydigan tinglovchiga natija va xatolar tahlili yozma beriladi, alohida uchrashuvda rezyume tuzish va ish qidirishda yordam ko'rsatiladi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Moslashtirish»: jadvalning oxirgi qatori va «Tugma soni» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: TZ 3.3 da C-darslar uchun majburiy oltita moslashtirishdan ikkitasi shu bo'limda yo'q: jihozni joylashtirish va tez-tez tanaffus. Aravacha faqat odob qoidasida tilga olingan. Smartfon ishlatiladigan darslarda (11, 81, 92, 93) ko'rmaydigan o'quvchi telefonni qanday boshqarishi ham aytilmagan. Dars yozuvchi bo'limni shu jadvaldan tuzadi, demak ular darslarga ham tushmaydi.",
+      "tuzatish": "Jadvalga qator, bandlarga telefon qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| Gapirish qiyin bo'lsa | oldindan yozilgan ovoz, matnni ovozda o'qiydigan dastur, yozma chat | 23-, 71-, 106-, 117-, 119- va 120-darslarda shu yo'l tanlanadi, mezon o'sha |",
+          "yangi": "| Gapirish qiyin bo'lsa | oldindan yozilgan ovoz, matnni ovozda o'qiydigan dastur, yozma chat | 23-, 71-, 106-, 117-, 119- va 120-darslarda shu yo'l tanlanadi, mezon o'sha |\n| Aravachada yoki tez charchab ishlash | aravachaga mos stol, suriladigan monitor va klaviatura, telefon taglik | jihoz qo'l yetadigan joyga qo'yiladi, o'tish yo'li ochiq turadi; 10-darsda skanerga, 81-darsda suratga olish joyiga borish shart emas — varaq yoki telefonni sherigi olib keladi; qisqa tanaffus istalgan payt beriladi |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "- **Tugma soni.** Har amaliy ishda eng qisqa yo'l beriladi.",
+          "yangi": "- **Telefon.** 11-, 81-, 92- va 93-darslarda telefonning o'z ekran o'qiydigan dasturi (Android'da TalkBack, iPhone'da VoiceOver) yoki kattalashtirish yoqiladi; telefon taglikda turadi.\n- **Tugma soni.** Har amaliy ishda eng qisqa yo'l beriladi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "7-modul, «Ekranni eshitib ishlash»",
+      "ogirlik": "mayda",
+      "muammo": "12-band: ekranni eshitib ishlaydigan o'quvchi uchun 7-modulda faqat 93-dars aytilgan, u ham boshqalarga ko'rsatib berish. O'zi 88-darsdagi ikki diagrammani, 91-darsdagi sahifa joylashuvini va 101-darsdagi oqimni qanday bajarishi yozilmagan. 3- va 6-modulda bunday yo'l bor.",
+      "tuzatish": "Uch dars uchun yo'l yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Bu majburlanmaydi, xohlagani so'raladi.",
+          "yangi": "Bu majburlanmaydi, xohlagani so'raladi. 88-darsda diagramma o'rnini jamlama jadval va yozma xulosa bosadi, diagramma turini o'quvchi tanlaydi. 91-darsda bo'limlar tartibi, sarlavha va matnni o'zi kiritadi, joylashuvini sherigi ko'rib tasdiqlaydi. 101-darsda amallar tartibini o'quvchi aytadi, klaviaturada ochilmagan joyini sherigi bosadi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
+      "joy": "06: «Dastur va jihozlar» jadvali; 04: 5-bo'lim jadvali, «Kompyuter» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 42-dars mavzusi — parol menejeri, 4-modulda uzun parolni ham u to'ldiradi, lekin qaysi dastur ekani hech qayerda yozilmagan. Ro'yxatda brauzer ham yo'q, ro'yxatda yo'q narsa esa «darsda talab qilinmaydi». Microsoft sahifasiga ko'ra (67) Edge'dagi menejer shaxsiy Microsoft akkauntini talab qiladi, kurs esa Google akkauntida ishlaydi: Chrome mosroq. Pullik Windows'ning muqobili o'rnida izohsiz «—» turibdi.",
+      "tuzatish": "Ikki jadvalga brauzer qatorini qo'shing, Windows'da muqobil nega yo'qligini yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| Kompyuter | Windows 11 (25H2 yoki 26H2), menyusi ruscha | — | hammasi |",
+          "yangi": "| Kompyuter | Windows 11 (25H2 yoki 26H2), menyusi ruscha | yo'q: kurs aynan Windows haqida | hammasi |\n| Brauzer | Google Chrome, o'quv akkaunti bilan; parol menejeri shuning ichida | Microsoft Edge, Windows tarkibida; undagi parol menejeriga shaxsiy Microsoft akkaunti kerak | 37–60, 65–67, 72, 87–96; parol menejeri — 42, 47 |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Kompyuter | Windows 11, 25H2 yoki 26H2 | — | 49 |",
+          "yangi": "| Kompyuter | Windows 11, 25H2 yoki 26H2 | yo'q: kurs aynan Windows haqida | 49 |\n| Brauzer va parol menejeri | Google Chrome, ichidagi Google parol menejeri bilan | Microsoft Edge, Windows tarkibida | 67 |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
+      "joy": "06: 7-modul ma'lumotlari, 100-dars; «Ruscha menyu» jadvali; 04: 5-bo'lim jadvali, «Forma» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: N13 ning asosi — forma–jadval–xabar zanjiri, lekin xabarni nima yuborishi aytilmagan: dars yozuvchi vositani o'zi o'ylab topadi. 65-manbada tayyor yo'l bor: jadvalning bildirishnoma sozlamasi, «Отправлена форма». U yerda muhim shart ham bor: odamning o'zi kiritgan o'zgarish haqida xabar kelmaydi. O'quvchi formani o'zi to'ldirib sinasa, xabarni kutib qoladi.",
+      "tuzatish": "Zanjirning uch bo'g'ini, menyu nomi va sinov shartini yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "- **100:** uch sinov: to'g'ri javob, bo'sh qoldirilgan majburiy savol, ikki marta yuborilgan javob.",
+          "yangi": "- **100:** zanjir: forma, unga ulangan jadval va jadvaldan o'quv pochtasiga keladigan xabar (menyu nomlari — pastdagi jadvalda; manba: 47, 65). To'xtatish yo'li — jadvaldagi shu qoidani o'chirish. Odamning o'zi kiritgan o'zgarish haqida xabar kelmaydi, shuning uchun sinov javobini sherigi yuboradi. Uch sinov: to'g'ri javob, bo'sh qoldirilgan majburiy savol, ikki marta yuborilgan javob."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Xat tarqatish (Рассылки), Birlashtirishni boshlash (Начать слияние) |",
+          "yangi": "Xat tarqatish (Рассылки), Birlashtirishni boshlash (Начать слияние) |\n| 100 | Asboblar (Инструменты), Bildirishnoma sozlamalari (Настройки уведомлений), Bildirishnomani sozlash (Настроить уведомления), Forma yuborildi (Отправлена форма) |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Forma | Google Forms | qog'oz so'rovnoma va jadval | 47 |",
+          "yangi": "| Forma va undan keladigan xabar | Google Forms, unga ulangan jadvalning bildirishnomasi | qog'oz so'rovnoma va jadval | 47, 65 |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "6-modul ma'lumotlari, 79-dars",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 79-darsda o'quvchi «erkin litsenziyali uch rasm» topadi, lekin ularni qayerdan olishi va litsenziya belgilari nimani bildirishi hech bir hujjatda yo'q; 04 da faqat Canva litsenziyasi (52) bor. Loyiha mijoz uchun, NC belgili rasmni esa tijoratda ishlatib bo'lmaydi: bilmasa, o'quvchi mijozga litsenziyani buzgan banner topshiradi.",
+      "tuzatish": "Rasm manbasi va to'rt belgini yozing (63-, 64-manbalar 4-kamchilikning yamog'ida qo'shiladi).",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "- **79:** ro'yxat ustunlari: rasm, muallif, havola, litsenziya, olingan sana, qayerda ishlatildi.",
+          "yangi": "- **79:** rasm erkin litsenziyali fayllar omboridan, masalan, Wikimedia Commons'dan olinadi (manba: 64). Litsenziya belgisi: BY — muallif ko'rsatiladi; SA — o'zgartirilgani ham shu shart bilan tarqatiladi; ND — o'zgartirib bo'lmaydi; NC — tijoratda ishlatilmaydi (manba: 63). Loyiha mijoz uchun, shuning uchun NC va ND belgili rasm olinmaydi. Ro'yxat ustunlari: rasm, muallif, havola, litsenziya, olingan sana, qayerda ishlatildi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "03-kompetensiya-matritsasi.md",
+      "joy": "«Bog'lanmagan talablar» jadvali, 1- va 2-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "5-band: ikki standartdan olingan funksiyalarning o'rgatilmaydigan uch vazifasi ro'yxatda yo'q: D1.02.3 (xizmat sifatini kuzatish va taklif berish), B2.01.4 dagi professional grafik dasturlar va B2.02.4 dagi planshet va plotter. Jadval aynan shunday vazifalar uchun tuzilgan.",
+      "tuzatish": "Birinchi vazifani 2-qatorga, qolganini yangi qatorga yozing.",
+      "yamoq": [
+        {
+          "fayl": "03-kompetensiya-matritsasi.md",
+          "eski": "| D1.3 ning avtovokzalga oid qismi va call-markaz dasturi (42220003) |",
+          "yangi": "| D1.3 ning avtovokzalga oid qismi, xizmat sifatini kuzatish vazifasi (D1.02.3) va call-markaz dasturi (42220003) |"
+        },
+        {
+          "fayl": "03-kompetensiya-matritsasi.md",
+          "eski": "20-mashg'ulotda faqat ofis hujjatini chop etish bor | ish joyida yoki grafika kursida |",
+          "yangi": "20-mashg'ulotda faqat ofis hujjatini chop etish bor | ish joyida yoki grafika kursida |\n| B2.01.4 va B2.02.4 dagi professional grafik dasturlar, planshet va plotter (41320) | kursda bepul dastur va tayyor shablon ishlatiladi | ish joyida yoki grafika kursida |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-pasport.md",
+      "joy": "«Moslashtirish», «Ovoz bilan yozish» bandi",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «yordamchiga aytib yozdirish» deyilgan. Kursda «yordamchi» — sun'iy intellekt yordamchisi (glossariy va 06, «Yozish qoidalari»), bu yerda esa odam nazarda tutilgan: 06 da xuddi shu joyda «sherikka» yozilgan. Ekran klaviaturasi oldingi bandda bor.",
+      "tuzatish": "Atamani 06 dagidek yozing.",
+      "yamoq": [
+        {
+          "fayl": "00-pasport.md",
+          "eski": "o'rniga telefon, ekran klaviaturasi yoki yordamchiga aytib yozdirish.",
+          "yangi": "o'rniga telefon yoki sherigiga aytib yozdirish."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Soat (72 + 168 = 240), modul, natija kodlari, hafta kunlari va 06 dagi hisoblar skript bilan qayta sanaldi, farq yo'q; majburiy mazmun to'liq, 72-mashg'ulotda bosqich mustaqil tugaydi, C2–C5 ga bog'liqlik yo'q, 14–17 yoshlilar uchun ikki yo'l bor. To'rtta jiddiy kamchilik faktlarda, hammasining yamog'i tayyor va nusxada sinaldi. Boshqa ishchilardan olingan manbalardan sakkiztasini o'zim ochdim (7, 21, 26, 27, 28, 43, 48, 49): sonlar va bandlar mos, lekin 7 da tanaffus me'yori yo'qligi, 21 dagi rozilik shakli, 26 va 28 dagi salomatlik sharti, 49 dagi xizmat muddati hujjatlarga ko'chmagan; 29, 30, 50–58 va 60 ni ochmadim. Etika qoidalari (3787) `umumiy/meyoriy-baza.md` da ham yo'q.",
+  "tekshirildi": "2026-12-22"
+}

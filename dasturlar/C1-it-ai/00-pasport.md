@@ -95,10 +95,10 @@ Har nazorat — 100 ball. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda berila
 Birinchi darsda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tashxis so'ralmaydi. Javob «Menga qulay» kartasiga yoziladi.
 
 - **Xona va stol:** stol aravachaga mos, o'tish yo'li ochiq, simlar yig'ilgan, monitor va klaviatura suriladi.
-- **Ekranni eshitib yoki kattalashtirib ishlash:** NVDA yoki Narrator, Lupa, yirik yozuv, kontrast mavzu. Slayd mazmuni ovozda aytiladi, varaq matnli fayl bo'lib ham beriladi.
+- **Ekranni eshitib yoki kattalashtirib ishlash:** NVDA, Lupa, yirik yozuv, kontrast mavzu. Slayd mazmuni ovozda aytiladi, varaq matnli fayl bo'lib ham beriladi.
 - **Bir qo'l yoki kam harakat bilan ishlash:** yopishqoq tugmalar (`Shift` besh marta), ekran klaviaturasi (`Win+Ctrl+O`), filtr va sichqoncha tugmalari, trekbol (manba: 44). Har topshiriqni bitta qurilma bilan bajarish yo'li ko'rsatiladi.
 - **Eshitishi sust tinglovchi:** ko'rsatma yozuvda ham beriladi, video subtitrli, uchrashuvda chat bor. Imo-ishora tarjimoni qabul suhbatida kelishiladi.
-- **Ovoz bilan yozish:** Windows'da o'zbekcha yo'q (manba: 43), o'rniga telefon, ekran klaviaturasi yoki yordamchiga aytib yozdirish.
+- **Ovoz bilan yozish:** Windows'da o'zbekcha yo'q (manba: 43), o'rniga telefon yoki sherigiga aytib yozdirish.
 - **Vaqt:** har darsda 5 daqiqa tanaffus. Nazoratda yana 20 daqiqagacha vaqt berilishi, ish ikki bo'lakda topshirilishi mumkin.
 
 ## O'qituvchiga talablar
@@ -111,7 +111,7 @@ Birinchi darsda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tashxis so
 
 ## Bitiruvchi qayerda ishlay oladi
 
-- Hujjat va ma'lumot kiritish — kompyuter operatori, 41320003 (manba: 26).
+- Hujjat va ma'lumot kiritish — kompyuter operatori, 41320003 (manba: 26; salomatlik talabi — `04`, 1-bo'lim).
 - Mijozga chat, xat va telefonda yordam — call-markaz operatori, 42220003 (manba: 27).
 - Post, banner va qisqa video tayyorlash — kontent yordamchisi; keyingi qadam — kompyuter grafikasi operatori, 41320 (manba: 28).
 - Onlayn do'kon yoki xizmatda yordamchi: buyurtma jadvali, forma, sahifa matni (markaz mo'ljali).

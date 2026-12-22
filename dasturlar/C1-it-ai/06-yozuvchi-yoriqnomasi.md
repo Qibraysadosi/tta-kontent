@@ -72,7 +72,7 @@ Jami 79 soat, 3 950 000 so'm. Aylanmadan 1 foiz soliq — 39 500 so'm (2026-yil 
 
 - **1:** «Menga qulay» kartasi olti band: ekran, qo'l, eshitish, o'tirish joyi, tanaffus, yordam qanday so'raladi. Kartani o'quvchining o'zi to'ldiradi, tashxis yozilmaydi.
 - **2:** ikki dastur — Bloknot va Kalkulyator. Takrorlash o'rnida o'n amalli so'rov: «bajaraman», «yordam bilan», «hali yo'q». Tajribali o'quvchi sherigiga yordam beradigan qilib o'tqaziladi.
-- **3:** yirik yozuv, kontrast va lupa — `Win+U` oynasida; ekranni o'qish — `Win+Ctrl+N` yoki NVDA; yopishqoq tugma — `Shift` besh marta; subtitr — `Win+Ctrl+L`.
+- **3:** yirik yozuv, kontrast va lupa — `Win+U` oynasida; ekranni o'qish — NVDA, uning o'zbekcha ovozi bor; Ekran diktori (Narrator) `Win+Ctrl+Enter` bilan yoqiladi va o'chiriladi, o'zbekcha ovozi yo'q (`Win+Ctrl+N` faqat uning sozlamasini ochadi; manba: 44, 66); yopishqoq tugma — `Shift` besh marta; subtitr — `Win+Ctrl+L`.
 - **4:** 40 so'zlik matn — Shahloning kutib olish xabari. Uch usul: klaviatura, ekran klaviaturasi (`Win+Ctrl+O`), telefonda ovoz bilan. Ovoz o'zbekchani tanimasa, bir gap boshqa tilda sinaladi, matn esa birinchi ikki usulda kiritiladi.
 - **5:** 80 so'zlik matn — «Yelkan» haqida tanishtiruv, unda o' yoki g' harfli 12 so'z bor. Xato hisobi: noto'g'ri, tushib qolgan yoki ortiqcha belgi — bitta xato.
 - **6:** papkalar: `Yelkan` ichida `01-hujjat`, `02-jadval`, `03-kontent`, `04-sayt`, `zaxira`. Nom qoidasi: `yil-oy-kun_mijoz_ish`, probel o'rniga tire, `o'` va `g'` apostrofsiz. Olti fayl: `2027-01-11_Yelkan_tanishtiruv`, `2027-01-12_Yelkan_vazifalar`, `2027-01-13_Tutzor_xona-rasmi`, `2027-01-14_Naqsh_narxlar`, `2027-01-15_Naqsh_piyola-rasmi`, `2027-01-18_Sayr_qoida`.
@@ -154,7 +154,7 @@ Fevral savdosi, 25–35-darslarda ishlatiladi:
 
 ### 4-modul ma'lumotlari
 
-- **37:** uch savol: nogironligi bo'lgan xodimning yillik ta'tili kamida necha kun (rasmiy manba — lex.uz, 30 kalendar kun); sopol idish yo'lga qanday o'raladi; ertangi ob-havo.
+- **37:** uch savol: I yoki II guruh nogironligi bo'lgan xodimning yillik ta'tili kamida necha kun (rasmiy manba — lex.uz, Mehnat kodeksi, 429-modda: 30 kalendar kun; modda III guruhga tegishli emas); sopol idish yo'lga qanday o'raladi; ertangi ob-havo.
 - **38:** Sitora Shahloga `2027-03-12_Naqsh_hisobot.pdf` faylini yuboradi va mart hisoboti ham kerakmi, deb so'raydi.
 - **39:** `Yelkan-umumiy` papkasi. Narxlar jadvali — Ulug'bek tahrirlaydi; hisobot — Hulkar izoh beradi; taklif shabloni — «Tutzor» mudiri faqat ko'radi.
 - **40:** umumiy hujjat — «Mijozga javob berish qoidalari», yetti gap. Rollar: yozuvchi, tahrirchi, tekshiruvchi.
@@ -180,7 +180,7 @@ Fevral savdosi, 25–35-darslarda ishlatiladi:
 | Velosipedlar | 20 ta: 16 ta kattalarga, 4 ta bolalarga; 14 yoshgacha bola katta odam bilan |
 
 - **49:** to'rt xil xato: to'qilgan fakt, noto'g'ri hisob, eskirgan ma'lumot, savolga javob bo'lmagan matn.
-- **50:** solishtirish varag'i: yosh, mamlakat, til, ma'lumot sozlamasi, akkauntsiz ishlashi. Yosh qoidasi — `05` ning 15–17-qatorlaridan. Sozlama yo'li (2026-yil 22-dekabrda xizmat sahifasidan): ChatGPT — Settings, Data controls, «Improve the model for everyone»; Gemini — Settings, Gemini History, «Chat content including text & uploads». Tarix o'chiq bo'lsa ham Gemini suhbatni taxminan ikki oy saqlaydi: sozlama shaxsiy ma'lumot yozishga ruxsat emas.
+- **50:** solishtirish varag'i: yosh, mamlakat, til, ma'lumot sozlamasi, akkauntsiz ishlashi. Yosh qoidasi — `05` ning 15–17-qatorlaridan. Sozlama yo'li (2026-yil 22-dekabrda xizmat sahifasidan): ChatGPT — Settings, Data controls, «Improve the model for everyone»; sozlama o'chiq bo'lsa ham, javobga baho belgisi (yoqdi yoki yoqmadi) bosilsa, shu suhbat o'rgatishga ishlatilishi mumkin (manba: 33), shuning uchun belgi bosilmaydi; Gemini — Settings, Gemini History, «Chat content including text & uploads». Tarix o'chiq bo'lsa ham Gemini suhbatni taxminan ikki oy saqlaydi: sozlama shaxsiy ma'lumot yozishga ruxsat emas.
 - **51, 52:** mijoz xati: 14-may, juma, uch soatlik ijara, ikki soat kechikkan, garovdan 2 × 15 000 = 30 000 so'm ushlangan, sababini so'raydi. Xatda olti shaxsiy ma'lumot: ism-familiya, telefon, manzil, tug'ilgan sana, karta raqami (nolli), salomatlik haqida gap. Almashtirish belgisi: `MIJOZ`, `TELEFON`, `MANZIL`, `SANA`; karta va salomatlik gapi butunlay o'chiriladi.
 - **53:** to'rt savol: garov qachon qaytadi, yomg'ir yog'sa nima bo'ladi, bolaga velosiped bormi, kechiksam qancha to'layman.
 - **54:** 51-darsdagi xatga yozilgan zaif javob uzun va quruq. Uch qadam: 60 so'zga qisqartirish, ohangni yumshatish, summa va qoidani qo'shish.
@@ -224,7 +224,7 @@ Yarmarka: 14–15-avgust, 10:00–20:00, Namuna bog'i, 12-stend. Bepul 15 daqiqa
 - **76:** sakkiz quruq ibora: betakror, yuqori sifatli, unutilmas taassurot, innovatsion, ajoyib imkoniyat, shoshiling, sizni kutmoqda, eng yaxshi. Ikki noto'g'ri da'vo: «yuz yillik ustaxona» (2019-yildan), «to'plam 150 000 so'm» (171 000).
 - **77:** besh xato: oq fonda och kulrang yozuv, to'rt xil shrift, chetga yopishgan matn, 40 so'zlik matn, sana yo'q.
 - **78:** o'lcham: 1080 × 1080 va 1080 × 1920 piksel, matn 12 so'zgacha. «Naqsh» ning uchinchi, 1200 × 628 lik bannerini o'qituvchi namuna qilib ko'rsatadi.
-- **79:** ro'yxat ustunlari: rasm, muallif, havola, litsenziya, olingan sana, qayerda ishlatildi.
+- **79:** rasm erkin litsenziyali fayllar omboridan, masalan, Wikimedia Commons'dan olinadi (manba: 64). Litsenziya belgisi: BY — muallif ko'rsatiladi; SA — o'zgartirilgani ham shu shart bilan tarqatiladi; ND — o'zgartirib bo'lmaydi; NC — tijoratda ishlatilmaydi (manba: 63). Loyiha mijoz uchun, shuning uchun NC va ND belgili rasm olinmaydi. Ro'yxat ustunlari: rasm, muallif, havola, litsenziya, olingan sana, qayerda ishlatildi.
 - **80, 81:** video — olti kadr, har biri 5 soniya: loy, charx, shakl, naqsh, tayyor piyola, sana va joy. Olti subtitr, bir ekranda ikki qatordan oshmaydi.
 - **82:** olti post: 2-, 4-, 6-, 9-, 11- va 13-avgust, dushanba, chorshanba va juma kunlari.
 - **83:** besh izoh: «yozuvni kattalashtiring» va «sana xato» — bajariladi; «jonliroq bo'lsin» — aniqlashtiriladi; «yana to'rt banner» va «internetdagi mana bu suratni qo'ying» — alohida kelishiladi yoki rad etiladi, sababi bilan.
@@ -276,7 +276,7 @@ Avgust buyurtmalari, tozalangan holati, 85–89- va 99-darslarda ishlatiladi:
 - **97, natija:** birinchi uchtasi haftasiga 126 daqiqa oladi.
 - **98:** uch shablon: buyurtma qabul qilindi, savolga javob, kechikish. Xat o'quv pochtasida ertasi kuni 09:30 ga rejalashtiriladi va darsdan keyin bekor qilinadi.
 - **99:** o'n mijoz — jadvaldagi birinchi o'n xil ism. Taklifnoma: ochiq eshik kuni, 2-oktabr, shanba, 11:00. Bo'sh joylar: ism, buyum, sana, soat, joy, javob muddati (24-sentabr, juma).
-- **100:** uch sinov: to'g'ri javob, bo'sh qoldirilgan majburiy savol, ikki marta yuborilgan javob.
+- **100:** zanjir: forma, unga ulangan jadval va jadvaldan o'quv pochtasiga keladigan xabar (menyu nomlari — pastdagi jadvalda; manba: 47, 65). To'xtatish yo'li — jadvaldagi shu qoidani o'chirish. Odamning o'zi kiritgan o'zgarish haqida xabar kelmaydi, shuning uchun sinov javobini sherigi yuboradi. Uch sinov: to'g'ri javob, bo'sh qoldirilgan majburiy savol, ikki marta yuborilgan javob.
 - **101:** `kelgan` papkasida 12 fayl; oqim ularni nomidagi so'zga qarab `Naqsh`, `Tutzor` va `Sayr` papkalariga to'rttadan ko'chiradi.
 
 ### 8-modul ma'lumotlari
@@ -291,9 +291,9 @@ Avgust buyurtmalari, tozalangan holati, 85–89- va 99-darslarda ishlatiladi:
 - **109:** uch kanal: tanishlar va mahalla, ijtimoiy tarmoq guruhi, frilans maydonchasi. Namunaviy e'lon: kitob klubi ro'yxatdan o'tish formasi va bir sahifali sayt izlaydi, 15-noyabrgacha, budjeti 1 000 000 so'm.
 - **110:** olti taklif: to'rttasi xavfli (ish uchun oldindan pul; pasport nusxasi va karta kodi; 20 ta bepul «sinov» banneri; begona dasturni o'rnatish), ikkitasi oddiy. Nizoda to'rt qadam: kelishuv hujjatini ko'rish; muloyim eslatma; yangi muddatli yozma talab; ishni to'xtatib, huquqshunosdan maslahat olish. Bu yerda to'lamagan mijoz — ismsiz, «Naqsh» emas.
 - **111:** yiliga 36 000 000 so'm daromad — soliq 360 000; 96 000 000 so'm — 960 000. O'zini o'zi band qilganda ijtimoiy soliq ixtiyoriy, yiliga 440 000 so'mdan; YaTTda majburiy, 12 × 440 000 = 5 280 000 so'm; I va II guruhga kamida yarmi. Raqamlar `05` dan, 2026-yil holatiga.
-- **108, 111, yoshi 18 ga to'lmaganlar uchun:** bitim ota-onaning yozma roziligi bilan tuziladi (Fuqarolik kodeksi, 27-modda); YaTT bo'lish 16 yoshdan, shunday rozilik bilan.
+- **108, 111, yoshi 18 ga to'lmaganlar uchun:** bitim ota-onaning yozma roziligi bilan tuziladi (Fuqarolik kodeksi, 27-modda); YaTT bo'lish 16 yoshdan, ota-onaning Yagona identifikatsiyalash tizimi yoki Face-ID orqali tasdiqlangan roziligi bilan (`04`, 3-bo'lim).
 - **112:** A e'lon: onlayn do'kon operatori — chat va xat, buyurtma jadvali, video suhbat, xushmuomalalik, diqqat; masofadan, haftasiga 36 soat. B e'lon: kontent yordamchisi — post, banner, kontent-reja, sun'iy intellekt javobini tekshirish, portfolio; haftasiga 20 soat. Har birida besh talab.
-- **113:** ish taklifidagi besh shart: vazifa, ish vaqti, haq, masofadan ishlash sharti (uskuna va xarajat), sinov muddati. So'rash qolipi: «Ishlashim uchun … qulay. Shunda vazifani … usulida bajaraman». 18 yoshga to'lmagan va zaxira ish o'rniga yuborilgan odamga sinov belgilanmaydi (Mehnat kodeksi, 129-modda).
+- **113:** ish taklifidagi besh shart: vazifa, ish vaqti, haq, masofadan ishlash sharti (uskuna va xarajat), sinov muddati. So'rash qolipi: «Ishlashim uchun … qulay. Shunda vazifani … usulida bajaraman». 18 yoshga to'lmagan va zaxira ish o'rniga yuborilgan odamga sinov belgilanmaydi (Mehnat kodeksi, 129-modda). Kasbiy standartdagi ko'rish va qo'l harakatiga oid talab ochiq aytiladi (`04`, 1- va 6-bo'limlar): o'quvchi ishni o'z usulida to'liq bajarishini portfoliosi bilan ko'rsatadi. Nogironligi sababli rad etish mumkin emas, istisnosi — tibbiy-ijtimoiy ekspert komissiyasining xulosasi (425-modda).
 - **114:** 6–7 slayd: muammo, yechim, sayt va kontent, zanjir, natija va narx, ochiqlik, keyingi qadam. Dizayn qoidasi 22-darsdan.
 - **116:** yigirma band: beshtasi matn va raqam, beshtasi havola va forma, beshtasi qulaylik, beshtasi shaxsiy ma'lumot, manba va ochiqlik.
 - **117:** ikki qiyin savol: «Nega aynan shu vositani tanladingiz?», «Nimani o'zingiz, nimani yordamchi qildi?»
@@ -320,11 +320,12 @@ Tamoyil o'rgatiladi, mahsulot nomi — misol. Darsda ikki vosita ko'rsatiladi: b
 
 | Nima | Aniq nomi, versiyasi | Bepul muqobili | Mashg'ulotlar |
 |---|---|---|---|
-| Kompyuter | Windows 11 (25H2 yoki 26H2), menyusi ruscha | — | hammasi |
+| Kompyuter | Windows 11 (25H2 yoki 26H2), menyusi ruscha | yo'q: kurs aynan Windows haqida | hammasi |
+| Brauzer | Google Chrome, o'quv akkaunti bilan; parol menejeri shuning ichida | Microsoft Edge, Windows tarkibida; undagi parol menejeriga shaxsiy Microsoft akkaunti kerak | 37–60, 65–67, 72, 87–96; parol menejeri — 42, 47 |
 | Hujjat | Microsoft Word (Microsoft 365) | LibreOffice Writer 26.8, Google hujjati | 13–20, 24, 35, 36, 40, 56, 57, 70, 72, 96, 99, 108, 112, 114 |
 | Slayd | Microsoft PowerPoint | LibreOffice Impress | 21–24, 71, 114, 117, 119, 120 |
 | Jadval | Microsoft Excel | LibreOffice Calc, Google jadvali | 25–36, 41, 58, 72, 79, 82, 85, 86, 88, 89, 97, 102, 107, 118 |
-| Ekranni ovozda o'qiydigan dastur | NVDA 2026.3.3, bepul | Narrator | 3, 14, 17, 70, 93, 102, 116 |
+| Ekranni ovozda o'qiydigan dastur | NVDA 2026.3.3, bepul, o'zbekcha ovozi bor | Narrator: ruscha menyu uchun, o'zbekcha ovozi yo'q | 3, 14, 17, 70, 93, 102, 116 |
 | Pochta, bulut, birga ishlash | Gmail va Google Drive, o'quv akkaunti | Outlook va OneDrive | 38–41, 48, 83, 98, 99, 105, 118 |
 | Video uchrashuv | Google Meet | qo'ng'iroq dasturi, bir xonada rolli suhbat | 46, 106 |
 | Yordamchi | Gemini va ChatGPT | o'qituvchi ekrani, chop etilgan javob namunasi | 49–60, 65–67, 72, 76, 84, 118 |
@@ -347,6 +348,7 @@ Ro'yxatda yo'q narsa darsda talab qilinmaydi. Tekin yoki pullik imkoniyat haqida
 | 39–41 | Ulashish (Поделиться): ko'radi (Читатель), izoh beradi (Комментатор), tahrirlaydi (Редактор); Versiyalar tarixi (История версий) |
 | 85, 86 | Takrorlarni o'chirish (Удалить дубликаты), Jamlama jadval (Сводная таблица) |
 | 98, 99 | Yuborishni rejalashtirish (Запланировать отправку), Xat tarqatish (Рассылки), Birlashtirishni boshlash (Начать слияние) |
+| 100 | Asboblar (Инструменты), Bildirishnoma sozlamalari (Настройки уведомлений), Bildirishnomani sozlash (Настроить уведомления), Forma yuborildi (Отправлена форма) |
 
 ### Yozish qoidalari
 
@@ -371,7 +373,7 @@ Ro'yxatda yo'q narsa darsda talab qilinmaydi. Tekin yoki pullik imkoniyat haqida
 
 ### Yordamchi bilan ishlash tartibi
 
-1. **O'quvchi ekranida:** yosh sharti bajarilsa (`05`, 15–17-qatorlar), o'zining o'quv akkaunti bilan yoki xizmat ruxsat bergan joyda akkauntsiz. Bitta akkaunt bir necha kishiga berilmaydi.
+1. **O'quvchi ekranida:** yosh sharti bajarilsa (`05`, 15–17-qatorlar), o'zining o'quv akkaunti bilan yoki xizmat ruxsat bergan joyda akkauntsiz. Bitta akkaunt bir necha kishiga berilmaydi. Markaz akkaunt turini 38-darsgacha tanlaydi: ish akkauntida Gemini 18 yoshdan ochiladi, ta'lim akkauntida uni administrator yoqadi, 50-darsdagi sozlamani ham u boshqaradi (`04`, 5-bo'lim).
 2. **O'qituvchi ekranida:** 18 yoshga to'lmagan, ota-ona roziligi yo'q o'quvchi uchun yoki xizmat ochilmaganda. So'rovni o'quvchi yozadi, o'qituvchi yuboradi.
 3. **Chop etilgan namunada:** internet yo'q kuni. Shuning uchun 49–60-, 65–67- va 76-darslarning ishlanmasida namuna so'rov va namuna javob to'liq turadi, shu jumladan ichidagi xatolar.
 
@@ -379,7 +381,7 @@ Ro'yxatda yo'q narsa darsda talab qilinmaydi. Tekin yoki pullik imkoniyat haqida
 - So'rovga ism, telefon, manzil, hujjat va karta raqami, salomatlik ma'lumoti, parol va mijoz fayli kiritilmaydi. Dars oxirida o'quvchi suhbatni o'chiradi.
 - Har natija uch savoldan o'tadi: to'g'rimi, kimga zarari yo'qmi, ishtiroki yozilganmi.
 - Model nomi, versiyasi va «eng yaxshi xizmat» degan baho yozilmaydi.
-- Xizmatning yoshi, sozlamasi va O'zbekistonda ishlashi 49-darsdan bir hafta oldin rasmiy sahifadan qayta ko'riladi.
+- Xizmatning yoshi, sozlamasi va O'zbekistonda ishlashi 49-darsdan bir hafta oldin rasmiy sahifadan qayta ko'riladi. Canva'ning yosh sharti va maxfiylik sozlamasi 77-darsdan oldin shunday tekshiriladi (`04`, 5-bo'lim).
 
 ### Dars vaqti
 
@@ -490,15 +492,17 @@ Har dars ishlanmasida «Moslashtirish» bo'limi bor. Unda pastdagi jadval ko'chi
 
 | Qulay ish usuli | Vosita | Darsda qanday beriladi |
 |---|---|---|
-| Ekranni eshitib ishlash | NVDA yoki Narrator, quloqchin, bo'rtma belgili klaviatura | varaq matnli fayl holida oldindan beriladi; jadvalda katak manzili aytiladi; slayd mazmuni nutqda aytiladi |
+| Ekranni eshitib ishlash | NVDA, quloqchin, bo'rtma belgili klaviatura | varaq matnli fayl holida oldindan beriladi; jadvalda katak manzili aytiladi; slayd mazmuni nutqda aytiladi |
 | Yirik ko'rinishda ishlash | lupa, yozuv kattaligi, kontrast mavzu | varaq 16–18 o'lchamda, proyektor yonidagi o'rin, rangga suyanmagan ko'rsatma |
 | Bir qo'l bilan ishlash | yopishqoq tugmalar, kichik klaviatura, trekbol | ikki tugmali birikma ketma-ket bosiladi; sudrash o'rniga kesish va joylashtirish |
 | Kam harakat bilan ishlash | ekran klaviaturasi, filtr tugmalari, tanlash ro'yxati, shablon | matn hajmi qisqartirilmaydi, tayyor qismidan foydalaniladi; vaqt 20 daqiqagacha uzayadi |
 | Eshitishi sust o'quvchi | yozma ko'rsatma, subtitr, chat | o'qituvchi yuzi bilan qarab gapiradi, vazifa doskada yoki ekranda turadi; ovozli mashq matn bilan beriladi |
 | Gapirish qiyin bo'lsa | oldindan yozilgan ovoz, matnni ovozda o'qiydigan dastur, yozma chat | 23-, 71-, 106-, 117-, 119- va 120-darslarda shu yo'l tanlanadi, mezon o'sha |
+| Aravachada yoki tez charchab ishlash | aravachaga mos stol, suriladigan monitor va klaviatura, telefon taglik | jihoz qo'l yetadigan joyga qo'yiladi, o'tish yo'li ochiq turadi; 10-darsda skanerga, 81-darsda suratga olish joyiga borish shart emas — varaq yoki telefonni sherigi olib keladi; qisqa tanaffus istalgan payt beriladi |
 
 - **O'zbekcha ovozli kiritish.** Windows'da yo'q, telefonda sifati har xil: darsda unga tayanilmaydi. Muqobili — ekran klaviaturasi, telefondagi so'z taklifi, sherikka aytib yozdirish. Ekranni o'qishda o'zbekcha ovoz buzib aytsa, harf-harf o'qish yoqiladi.
 - **Ko'rish kerak bo'lgan ish.** Dizayn, rasm va video darslarida (59, 63, 77, 78, 81) ekranni eshitib ishlaydigan o'quvchi qaror qiladi, sherigi qo'li bilan bajaradi: texnik topshiriqda o'lcham, matn, rang jufti, joylashuv va tekshirish savoli bo'ladi. Baho shu qarorga qo'yiladi.
+- **Telefon.** 11-, 81-, 92- va 93-darslarda telefonning o'z ekran o'qiydigan dasturi (Android'da TalkBack, iPhone'da VoiceOver) yoki kattalashtirish yoqiladi; telefon taglikda turadi.
 - **Tugma soni.** Har amaliy ishda eng qisqa yo'l beriladi. Uchdan ko'p tugmani birga bosish talab qilinmaydi.
 - **Yordam beradigan odam.** Yaqini yoki imo-ishora tili tarjimoni darsda o'tirishi mumkin: u topshiriqni bajarib bermaydi. Tarjimonga atamalar va varaq bir kun oldin beriladi.
 - **Mezon.** Talab hammaga bir xil, faqat vaqt, usul va shakl o'zgaradi. Tezlik baholanmaydi.
@@ -574,10 +578,10 @@ Tayyor ogohlantirishlar (`Esda tuting` blokiga so'zma-so'z):
 
 ### 5-modul. Sun'iy intellekt savodxonligi va birinchi portfolio (49–72-mashg'ulotlar)
 
-- **Albatta kiradi:** yosh sharti va sozlama (50); shaxsiy ma'lumotsiz so'rov (51); besh qism (52); olti da'voni tekshirish (55); ochiqlik izohi (62); soxta material (63); ovozli firibgarlik (64); xolislik (65); chegara (68). Yordamchi qatnashgan har darsda tekshirish qadami alohida bosqich bo'ladi.
+- **Albatta kiradi:** yosh sharti va sozlama (50); shaxsiy ma'lumotsiz so'rov (51); besh qism (52); olti da'voni tekshirish (55); ochiqlik izohi (62); soxta material (63); ovozli firibgarlik (64); xolislik (65); chegara (68). 49-, 51-, 55-, 61-, 65- va 68-darslarda rasmiy etika qoidalarining tegishli bandi bitta gap bilan aytiladi (`04`, 4-bo'lim; manba: 62): bu kurs qoidasi emas, har foydalanuvchining majburiyati. Yordamchi qatnashgan har darsda tekshirish qadami alohida bosqich bo'ladi.
 - **Boshqa modulga qoldiriladi:** post uslubi — 75, 76; banner — 78; rasm litsenziyasi ro'yxati — 79; mijoz loyihasi — 73.
 - **Ko'p qiynaladigan joy:** birinchi javob tayyor deb olinadi — «qaysi so'zni tekshirdingiz?» savoli; so'rovga hamma narsa yoziladi — besh qism kartochkasi; tekshiruvni yordamchining o'zidan so'rash — ikkinchi manba shart; soxta material darsida hamma narsa «soxta» deyiladi — «aniqlanmadi» ham to'g'ri xulosa.
-- **24-hafta nazorati (72):** ballar «Yakuniy loyiha bosqichlari» bo'limida. Natija va xatolar tahlili hammaga yozma beriladi. Shu yerda ketadigan o'quvchi uni portfoliosi bilan bir hafta ichida alohida uchrashuvda oladi.
+- **24-hafta nazorati (72):** ballar «Yakuniy loyiha bosqichlari» bo'limida. Natija va xatolar tahlili hammaga yozma beriladi. Shu yerda ketadigan o'quvchi uni portfoliosi bilan bir hafta ichida alohida uchrashuvda oladi. O'sha uchrashuvda rezyumesining birinchi nusxasi birga yoziladi (112-dars qolipi), unga ish taklifidagi besh shart (113-dars), o'zini o'zi band qilish varag'i (111-dars) va kasbegasi.uz dan qidirish yo'li beriladi.
 - **Ekranni eshitib ishlash:** javob avval matn faylga ko'chiriladi, keyin sarlavhalar bilan o'qiladi; 59- va 63-darslarda rasm tavsifi beriladi, o'quvchi tavsif va manbaga qarab xulosa qiladi.
 - **Bir qo'l yoki kam harakat:** so'rov qolipdan yig'iladi, faqat besh joyi almashtiriladi; 60-darsda o'n qolipning oltitasi tayyor matndan tuziladi.
 - **Eshitish:** 64-darsdagi qo'ng'iroq yozma suhbat bo'lib ham beriladi: firibgar xabar ham shunday tekshiriladi.
@@ -598,7 +602,7 @@ Tayyor ogohlantirishlar (`Esda tuting` blokiga so'zma-so'z):
 - **Boshqa modulga qoldiriladi:** narx va taklif — 107, 108; portfolio sahifasi — 109; dasturlash va o'z domeni — kursda yo'q.
 - **Ko'p qiynaladigan joy:** takror deb Dilfuzaning ikkinchi buyurtmasi ham o'chiriladi — sana va buyum solishtiriladi; sayt bezagiga vaqt ketadi — avval matn va tugma; zanjir ishlamay qoladi — qaysi bo'g'in to'xtaganini oxiridan boshlab tekshirish.
 - **Oraliq nazorat (102):** 10 savol; tozalash va jamlama 20 daqiqa, forma va klaviatura sinovi 15, zanjir 10. Sayt bo'limi va forma qolipi oldindan tayyor turadi.
-- **Ekranni eshitib ishlash:** 93-darsda shu o'quvchi sinov yo'lini ko'rsatib beradi: sarlavhalar, havola matni, forma maydoni nomi. Bu majburlanmaydi, xohlagani so'raladi.
+- **Ekranni eshitib ishlash:** 93-darsda shu o'quvchi sinov yo'lini ko'rsatib beradi: sarlavhalar, havola matni, forma maydoni nomi. Bu majburlanmaydi, xohlagani so'raladi. 88-darsda diagramma o'rnini jamlama jadval va yozma xulosa bosadi, diagramma turini o'quvchi tanlaydi. 91-darsda bo'limlar tartibi, sarlavha va matnni o'zi kiritadi, joylashuvini sherigi ko'rib tasdiqlaydi. 101-darsda amallar tartibini o'quvchi aytadi, klaviaturada ochilmagan joyini sherigi bosadi.
 - **Bir qo'l yoki kam harakat:** sahifa tayyor bo'lim qolipidan yig'iladi; 101-darsda oqim amallari ro'yxatdan tanlanadi, sudrash o'rniga ikki marta bosiladi.
 - **Eshitish:** 95-darsda sinov kuzatuvi yozma savol va belgi bilan o'tadi.
 

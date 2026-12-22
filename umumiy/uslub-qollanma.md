@@ -70,7 +70,7 @@ Har gapni yozishdan oldin savol: **bu gap o'quvchiga nima qilishni yoki nimani t
 ## 6. Atamalar
 
 - Atama birinchi uchraganda ruschasi qavsda: `qoldiq (остаток)`. Keyin faqat o'zbekchasi. C2–C5 va D2 da atamaning ruschasi emas, inglizchasi beriladi.
-- Bir tushuncha — bitta atama, butun dastur bo'ylab. Dastur glossariysi: `dasturlar/<kod>/qoshimcha/glossariy.md`. Yozishdan oldin o'sha yerga qarang; u yerda yo'q yangi atama kiritsangiz, xulosangizda ayting.
+- Bir tushuncha — bitta atama, butun dastur bo'ylab. Dastur glossariysi: `dasturlar/<kod>/qoshimcha/glossariy.md`. Yozishdan oldin o'sha yerga qarang; u yerda yo'q yangi atamani dars yozuvchi `holat/qoshimchalar/` ga yozadi (tartibi — `umumiy/topshiriqlar/dars-yozish.md` oxirida), boshqa ishchi xulosasida aytadi.
 - Inglizcha atama tarjimasi yo'q bo'lsa, o'zbekcha izoh bilan beriladi: `lid (ariza qoldirgan odam)`.
 
 Umumiy atamalar (hamma dasturda bir xil):

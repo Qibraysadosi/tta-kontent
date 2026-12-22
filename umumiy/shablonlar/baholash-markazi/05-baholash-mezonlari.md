@@ -45,7 +45,7 @@ O'tish balini kasb xususiyati va malaka darajasiga qarab tarmoq kengashi belgila
 | yarim ball | mezonda aytilgan qismi bajarildi |
 | ball berilmaydi | bajarilmadi, xato yoki xavfsizlik qoidasi buzildi |
 
-<Har ekspert mustaqil baholaydi, boshqalar bilan ball kelishilmaydi. Qo'pol xatolar ro'yxati (topshiriqni to'xtatadigan) — shu kasb bo'yicha 3–6 ta. Ekspertlar bali orasidagi farq qancha bo'lsa, muhokama qilinishi — taklif sifatida.>
+<Avval o'nta rasmiy mezon va bali: `02-test-spetsifikatsiyasi.md`, 4-bo'limdagi jadvaldan. Har ekspert mustaqil baholaydi, boshqalar bilan ball kelishilmaydi. Qo'pol xatolar ro'yxati (topshiriqni to'xtatadigan) — shu kasb bo'yicha 3–6 ta. Ekspertlar bali orasidagi farq qancha bo'lsa, muhokama qilinishi — taklif sifatida.>
 
 ## 5. Yutuqlarni tasdiqlovchi hujjatlar
 

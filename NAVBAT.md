@@ -4,8 +4,8 @@ Qoidalar: `TZ.md` 6-bo'lim va 10-bo'lim F-ilova. Belgilar: `[ ]` bajarilmagan ·
 Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; yangi bandlar tegishli bosqich ostiga qo'shiladi.
 
 ## T0 — tayyorgarlik
-- [ ] T0-01 — umumiy/uslub-qollanma.md va umumiy/tekshiruv-royxati.md (umumiy/tashkilot.yaml tayyor — tekshirib chiqing)
-- [ ] T0-02 — umumiy/shablonlar/: har bir fayl turi uchun shablon
+- [x] T0-01 — umumiy/uslub-qollanma.md va umumiy/tekshiruv-royxati.md (umumiy/tashkilot.yaml tayyor — tekshirib chiqing)
+- [x] T0-02 — umumiy/shablonlar/: har bir fayl turi uchun shablon
 - [!] T0-03 — umumiy/meyoriy-baza.md: me'yoriy hujjatlar, rasmiy matndan, havolalari bilan
 - [x] T0-04 — umumiy/namuna-dars/M01-…/: A3 dan bitta to'liq mashg'ulot, ikki mustaqil tekshiruvchi bilan
 

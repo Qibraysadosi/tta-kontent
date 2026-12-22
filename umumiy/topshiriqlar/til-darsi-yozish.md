@@ -30,7 +30,7 @@ Bu yerda va til darsi shablonlarida A2, B1, B2, C1 — CEFR darajasi, dastur kod
 - Har mashqning to'liq javobi `dars-ishlanma.md` da («Javoblar» ichki bo'limi) — o'qituvchi javob izlamaydi.
 - `tinglash-matni.md`: dialog yoki monolog skripti, 5–8 savol va javoblari, o'qituvchi o'qib berishi uchun eslatma (tezlik, pauza). Audio yo'q.
 - `gapirish-kartochkalari.md`: juftlik va guruh uchun 6–10 kartochka, foydali iboralar bilan; darsda 2–3 tasi ishlatiladi, sarlavhasida (in class).
-- Yozish topshirig'i uchun namunaviy javob va qisqa mezon. To'liq hajm faqat asosiy ko'nikmasi yozish bo'lgan darsda (`06`, «Darslar xaritasi»): A2 da matn darsda tugatiladi, B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi. Boshqa darslarda 2–4 gap, uy vazifasi — rejadagisi.
+- Yozish topshirig'i uchun namunaviy javob va qisqa mezon. To'liq hajm faqat asosiy ko'nikmasi yozish bo'lgan darsda (`06`, «Darslar xaritasi»): A2 da matn darsda tugatiladi, B1–C1 da darsda reja va birinchi qism yoziladi, qolgani — uy vazifasi. Yozma portfolio darsida to'liq qoralama darsda yoziladi, uyga toza nusxa qoladi. Boshqa darslarda 2–4 gap, uy vazifasi — rejadagisi. `06` da shu dars uchun boshqa tartib yozilgan bo'lsa, o'sha ustun.
 - `test.json`: grammatika, leksika, o'qib tushunish; savol matni inglizcha, `izoh` o'zbekcha.
 - **Nashr etilgan darslikdan matn, dialog, mashq yoki uning o'zgartirilgan nusxasi olinmaydi.** Mashhur darslik qahramonlari va mavzu ketma-ketligi takrorlanmaydi.
 - C2–C5 da `## Moslashtirish` bo'limi va dars jadvalida «Tanaffus» qatori shart.

@@ -38,10 +38,12 @@ manbalar:
 
 | № | Mezon | Eng ko'p ball | Qo'yilgan ball | Nima ko'rindi (dalil) |
 |---|---|---|---|---|
-| 1 | kirim orderidagi summa raqam va so'z bilan to'g'ri yozilgan | 4 | | |
-| Jami | | 60 | | |
+| 1 | ish joyini tayyorlash | 5 | | |
+| Jami | | 100 | | |
 
-<Mezonlar tanlangan topshiriqning kuzatuv varag'idan aynan ko'chiriladi. «Dalil» ustuni ball to'liq qo'yilmaganda albatta to'ldiriladi: nima bajarilmadi yoki qayerda xato.>
+Amaliy ball = varaqdagi jami ball × 60 ÷ 100.
+
+<O'nta rasmiy mezon va bali — `02-test-spetsifikatsiyasi.md`, 4-bo'limdagi jadvaldan. Kuzatuv varag'idagi ball shu o'lchovga qanday o'tkazilishi ham o'sha yerda. «Dalil» ustuni ball to'liq qo'yilmaganda albatta to'ldiriladi: nima bajarilmadi yoki qayerda xato.>
 
 ## 3. Vaqt va qoidabuzarlik
 

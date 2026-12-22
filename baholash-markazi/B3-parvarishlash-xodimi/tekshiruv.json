@@ -1,0 +1,421 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": false,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Savollar rejasi», 093–100 qatori; «Majburiy savollar» jadvali, 2-blok; «Savollarga qo'shimcha talablar», 5-punkt",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: 100-savol «mashqni o'zicha belgilamaslik» deb rejalangan va 265-I-son Qonunning 41-moddasidan kelib chiqqan me'yoriy qoida qilib ko'rsatilgan. Standart buning aksini yozadi: A1.02.3 da odamga mos mashqni tanlash shu xodimning ko'nikmasi va mustaqil ishi (11-bet). 41-moddada mashq haqida gap yo'q. Hujjatlarning o'zi ham buni kengash hal qiladigan ochiq savol deb qoldirgan va «baholanmaydi» degan (`00`, 6-bo'lim; `01`, 4-bo'lim). Natijada standartga tayangan talabgorning to'g'ri javobi xato sanaladi.",
+      "tuzatish": "100-savol mazmunini almashtirish: mutaxassis yozgan mashqni o'zicha o'zgartirmaslik. Bu standartga ham, Qonunga ham zid emas. Mashqni kim tanlashi kengash javob berguncha so'ralmaydi.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "mashqni o'zicha belgilamaslik — 1 (100)",
+          "yangi": "mutaxassis yozgan mashqni o'zicha o'zgartirmaslik — 1 (100)"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "100 — mashqni o'zicha belgilamaslik",
+          "yangi": "100 — mutaxassis yozgan mashqni o'zicha o'zgartirmaslik"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "standart, 14- va 18-betlar; 265-I, 41-modda",
+          "yangi": "standart, 14-, 16- va 18-betlar; 265-I, 41-modda"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Noto'g'ri javobda ham dori nomi, doza yoki muolaja usuli yozilmaydi.",
+          "yangi": "Noto'g'ri javobda ham dori nomi, doza yoki muolaja usuli yozilmaydi. Jismoniy mashqni kim tanlashi ham so'ralmaydi: standart buni xodimning mustaqil ishi deb yozgan (11-bet), masala kengashda aniqlashtiriladi (`00`, 6-bo'lim)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Asosiy qoidalar» jadvali; 4-bo'lim, «Ball qanday bo'linadi», M5 qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: jadval imtihonning yagona asosi deb atalgan va talabgorga to'liq beriladi, lekin unda uch qoida yo'q. 1) Harorat o'lchash: u 1-guruhning sakkizta topshirig'ida ham, 151–160-savollarda ham bor. 2) To'shakdan stulga yoki aravachaga ko'chirish: AT-01, 07 va 10 ning asosiy harakati, M4, M5 va M10 da baholanadi; «Ko'chirish qarori» esa faqat necha kishi kerakligini aytadi. 3) Yuz, qo'l va nutq belgisida nima qilinadi: AT-09 shunga qurilgan, M5 birinchi yordam qadamlarini «Asosiy qoidalar» dagi tartibda so'raydi. Bu topshiriqlarni 1-, 3- va 4-blok yozuvchilari alohida yozadi, har biri o'z tartibini qo'yadi. TTA kursida o'qigan talabgor ko'chirishning o'n qadamini biladi, boshqasi bilmaydi.",
+      "tuzatish": "Uch qatorni qo'shish. Ko'chirish tartibi TTA kursidagi o'n qadam bilan bir ma'noda (`dasturlar/A9-hamshiralik/06-yozuvchi-yoriqnomasi.md`, 22- va 24-mashg'ulotlar), uchinchi qator — 19-manba, 271–272-betlar. Tutqanoq va qon ketish qatorlariga oxirgi qadam qo'shiladi. Yangi qatorlarni ham tibbiyot mutaxassisi tasdiqlaydi.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| Ag'darish va yotqizish | xodim odam ag'dariladigan tomonda turadi;",
+          "yangi": "| Harorat | elektron termometr qo'ltiq ostida, signal chiqquncha, ishlab chiqaruvchi yo'riqnomasi bo'yicha; har odamdan keyin artiladi. Raqam yoziladi, kasallik deb izohlanmaydi | 23 |\n| Stulga yoki aravachaga ko'chirish | krovat oyoq polga tegadigan qilib pastlatiladi, tormozi qo'yiladi; stul yoki aravacha kuchli tomonda, krovatga yaqin turadi, aravachaning ikki tormozi qo'yilgan, oyoq tayanchi ko'tarilgan; odamga sirpanmaydigan poyabzal kiydiriladi; u yonbosh orqali o'tqaziladi, boshi aylanmayotgani so'raladi, o'tmasa — yotqiziladi; kamar taqiladi, odam krovatga yoki tirsakka tayanadi, xodimning bo'yniga emas; xodim zaif tomonda turib, zaif tizzani o'z tizzasi bilan asraydi; birga sanab turiladi, kichik qadam bilan burilinadi; odam stulni ikki oyog'i bilan sezgach, ohista o'tqaziladi | 23; tartib — markaz qoidasi |\n| Ag'darish va yotqizish | xodim odam ag'dariladigan tomonda turadi;"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| Tutqanoq | vaqtni belgilash, atrofni bo'shatish,",
+          "yangi": "| Yuz qiyshayishi, qo'l kuchsizligi, nutq buzilishi | jilmayish, ikki qo'lni ko'tarish va oddiy gapni takrorlash so'raladi; bittasi ham o'zgargan bo'lsa — darhol 103; belgi qachon boshlangani aniqlanib, navbatchiga aytiladi; odamga qulay holat beriladi, yiqilishdan asraladi; yonida turib tinchlantiriladi, nafasi kuzatiladi; hushi ketsa — hushsiz odam tartibi | 19 |\n| Tutqanoq | vaqtni belgilash, atrofni bo'shatish,"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "tugagach nafas tekshiriladi | 19 |",
+          "yangi": "tugagach nafas tekshiriladi, normal bo'lsa — yonbosh holat | 19 |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "sanchilgan narsa sug'urilmaydi | 19 |",
+          "yangi": "sanchilgan narsa sug'urilmaydi; to'xtagach — bog'lam | 19 |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "rozilik, o'lchov, ko'chirish, parvarish va yozuv shu tartibda; har harakatdan oldin aytildi",
+          "yangi": "rozilik, o'lchov, ko'chirish, parvarish va yozuv shu tartibda; har harakatdan oldin aytildi; ko'chirish qadamlari «Asosiy qoidalar» dagi tartibda"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Asosiy qoidalar», «Bosim» qatori; 4-bo'lim, «Hamma topshiriqqa umumiy shartlar», 5- va 6-punktlar",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: bosim qoidasi «orqa suyangan, ikki oyoq polda, qo'l stolda» deydi, topshiriq qolipida va M5 da esa o'lchov ko'chirishdan oldin turadi. AT-01, 07 va 10 da odam shu paytda hali to'shakda, AT-14 da u umuman o'tirmaydi. Istisno faqat «yotoq tartibidagi odam» uchun yozilgan, ya'ni AT-04 va 08 uchun. Qolgan to'rttasida qoidani bajarib bo'lmaydi, M4 ni ikki ekspert ikki xil baholaydi. 5 daqiqalik tinch turishni talabgor kutadimi, bu ham aytilmagan: kutsa, 8 daqiqalik bosqichga sig'maydi.",
+      "tuzatish": "Istisnoni topshiriq raqamlari bilan yozish, M4 ni kartadagi ko'rsatma bo'yicha baholash va 5 daqiqalik dam olish topshiriqdan oldin o'tganini kartada aytish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "6. Yotoq tartibidagi odam rolida bosim yarim o'tirgan holatda o'lchanadi, bu kartada hamshira ko'rsatmasi sifatida yoziladi.",
+          "yangi": "6. Topshiriq boshida to'shakda bo'lgan odam rolida (B3-AT-01, 04, 07, 08, 10, 14) bosim to'shakda, yarim o'tirgan holatda o'lchanadi, qo'l ko'krak balandligida tayanchda turadi. Bu kartada hamshira ko'rsatmasi sifatida yoziladi, M4 shu ko'rsatma bo'yicha baholanadi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "5. O'lchov haqiqiy, yordamchi topshiriqdan oldin 5 daqiqa jim o'tiradi.",
+          "yangi": "5. O'lchov haqiqiy, yordamchi topshiriqdan oldin 5 daqiqa jim o'tiradi yoki yotadi. Bu kartada yoziladi: talabgor yana 5 daqiqa kutmaydi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "1 daqiqadan keyin takror. Raqam kartadagi chegara bilan solishtiriladi,",
+          "yangi": "1 daqiqadan keyin takror. To'shakdagi odamda bosim kartada hamshira yozgan holatda o'lchanadi. Raqam kartadagi chegara bilan solishtiriladi,"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Topshiriqlar mazmuni», B3-AT-10 va B3-AT-15 qatorlari; «Hamma topshiriqqa umumiy shartlar», 7-punkt (B3-AT-07); 6-bo'lim, umumiy jadval",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: uch topshiriqda tartib xavfli. AT-10 da poyabzal parvarish bosqichiga, ya'ni ko'chirishdan keyinga qo'yilgan: zaif oyoqli odam aravachaga poyabzalsiz turib o'tadi. AT-15 da yordamchi «o'tirgan joyida» javob bermay qoladi, yonbosh holat esa gilamchada qilinadi: o'tirgan odamni yerga olish uchun uni ko'tarish kerak, bu shu hujjatda qo'pol xato. AT-07 da yordamchi haqiqiy ovqat yeb turib yo'tal ko'rsatadi: og'zida ovqat bo'lsa, tiqilib qolishi mumkin. Jihozlar ro'yxatida yordamchi poyabzali ham yo'q.",
+      "tuzatish": "AT-10 da poyabzalni 3-bosqichga, ko'chirishdan oldinga olish; AT-15 da belgini yotgan holatdan boshlash; AT-07 da yo'talni faqat og'iz bo'shaganda ko'rsatish; ro'yxatga yordamchi poyabzalini qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "ko'cha kiyimi va poyabzal; poliklinikaga yo'l ro'yxati",
+          "yangi": "ko'cha kiyimi; poliklinikaga yo'l ro'yxati. Poyabzal 3-bosqichda, ko'chirishdan oldin kiydiriladi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "o'tirgan joyida javob bermay qoladi, nafasi normal; yordamchida, gilamchada",
+          "yangi": "ko'rpachada yotib dam olayotganda javob bermay qoladi, nafasi normal; yordamchi gilamchada yotadi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Ikki istisno bor: B3-AT-07 da belgi ovqatlantirish paytida, B3-AT-08 da teri ko'rigida mulyajning o'zida chiqadi.",
+          "yangi": "Ikki istisno bor: B3-AT-07 da belgi ovqatlantirish paytida, B3-AT-08 da teri ko'rigida mulyajning o'zida chiqadi. B3-AT-07 da yordamchi yo'tal va «ho'l» ovozni faqat og'zi bo'shaganda ko'rsatadi: og'izda ovqat bilan yo'tal taqlid qilinmaydi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| tayanch yostiq | uch xil o'lchamda | 5 | amaliy, 1-guruh |",
+          "yangi": "| tayanch yostiq | uch xil o'lchamda | 5 | amaliy, 1-guruh |\n| yordamchining poyabzali | yopiq, sirpanmaydigan; to'shakdan ko'chiriladigan topshiriqda krovat yonida turadi | 1 juft | amaliy, 1-guruh |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Qaror jadvali»: tiqilish, bosh jarohati va past qand qatorlari hamda jadval ostidagi abzas; «Asosiy qoidalar», «Hushsiz odam» qatori",
+      "ogirlik": "mayda",
+      "muammo": "6-band: hamma belgi H2 dagi guruhida turibdi, lekin uch qatorda izoh tushib qolgan: qisqa hushdan ketish ham hisobga olinishi, qorni siqilgan odamni shifokor ko'rishi, 103 ni kutayotganda past qandda shirin ichimlik. Jadvalga qo'shilgan uchinchi narsa — bosganda oqaradigan qizillik — jadval ostida sanalmagan. «Hushsiz odam» qatorida kursdagi ikki shart yo'q: navbatchi ko'rsatmasi ustun turishi va umurtqasi shikastlangan odamda nafas bo'lmasa, ko'krak bosilishi.",
+      "tuzatish": "Tushib qolgan so'zlarni H2 dan va kursning 8-mashg'ulotidan qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "bosh jarohati: hushdan ketish, bir martadan ko'p qusish; xulq,",
+          "yangi": "bosh jarohati: hushdan ketish, bir necha soniya bo'lsa ham; bir martadan ko'p qusish; xulq,"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "tiqilish: yo'tala, gapira yoki nafas ola olmaydi |",
+          "yangi": "tiqilish: yo'tala, gapira yoki nafas ola olmaydi; o'tib ketsa ham, qorni siqilgan odamni shifokor ko'radi |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "past qand: hushi ketgan, yuta olmaydi yoki chalkashgan; ikki marta",
+          "yangi": "past qand: hushi ketgan, yuta olmaydi yoki chalkashgan (hushida va yuta olsa, 103 ni kutayotganda shirin ichimlik); ikki marta"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Unga ikki narsa qo'shildi: ijtimoiy xodimga xabar qatori hamda yangi yoki kuchaygan og'riq.",
+          "yangi": "Unga uch narsa qo'shildi: ijtimoiy xodimga xabar qatori, yangi yoki kuchaygan og'riq hamda bosganda oqaradigan qizillik (kursda u teri ko'rigi darsida yozilgan)."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Krovatdagi odam polga tushirilmaydi. Yiqilgandan keyin bo'yin yoki bel jarohatiga shubha bo'lsa, ag'darilmaydi: boshi ushlab turiladi, nafasi kuzatiladi.",
+          "yangi": "Krovatdagi odam polga tushirilmaydi, navbatchi boshqacha aytsa, uning ko'rsatmasi bajariladi. Yiqilgandan keyin bo'yin yoki bel jarohatiga shubha bo'lsa, ag'darilmaydi: iyagi ko'tarilib, boshi ushlab turiladi, nafasi kuzatiladi; nafas yo'q, sekin yoki g'alati bo'lsa — ko'krak bosish."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Topshiriqlar mazmuni», jadvallar oldidagi abzas; «Sinov» va «Belgi» ustunlari. `00-meyoriy-asos.md`, 6-bo'lim, «Bank va kalit sir saqlanishi kerak…» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Qo'llanma imtihon topshiriqlarini ham sir saqlashni so'raydi (31-bet), `02` ning o'zi ham sinov va belgi oldindan aytilmasligini yozgan. Jadvalda esa 15 topshiriqning sinovi va belgisi ochiq omborda turibdi. `00` dagi qator faqat bank va kalitni hisobga olgan.",
+      "tuzatish": "Jadvaldagi sinov va belgini namuna deb atash, haqiqiysini yopiq omborda shu turdagi boshqasiga almashtirish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Jadvalda aniq raqam va kalit yo'q: ularni blok yozuvchisi yopiq omborda yozadi.",
+          "yangi": "Bu hujjat ochiq omborda turibdi, shuning uchun jadvaldagi sinov va belgi — namuna. Ombor yopilgach, blok yozuvchisi ularni shu turdagi boshqasiga almashtiradi, qarorlar nisbati (1-guruhda 2 : 5 : 1) va harakat raqamlari saqlanadi. Almashtirilgan juftlik, aniq raqam va kalit faqat yopiq nusxada yoziladi."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Bank va kalit sir saqlanishi kerak, loyiha ombori esa hozir ochiq | Qo'llanma, 31–32-betlar; `QARORLAR.md`, 31-qaror | bank va topshiriqlar ombor yopilgandan keyin yoziladi. `02` dagi reja mavzuni aytadi, aniq raqam va kalit unda yo'q |",
+          "yangi": "| Bank, topshiriqlar va kalit sir saqlanishi kerak, loyiha ombori esa hozir ochiq | Qo'llanma, 31–32-betlar; `QARORLAR.md`, 31-qaror | bank va topshiriqlar ombor yopilgandan keyin yoziladi. `02` dagi sinov va belgilar — namuna: ochiq turgani uchun yopiq omborda almashtiriladi, aniq raqam va kalit unda yo'q |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "01-kasbiy-standart-tahlili.md",
+      "joy": "2-bo'lim: A1.01.3, A1.02.3, A3.01.3, A3.02.3 va A4.01.3 qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "3-band: funksiya, vazifa va 66 harakatning soni, nomi va tartibi standartga mos, lekin qisqartirishda sakkiz joyda mazmun tushib qolgan. Bular: individual parvarish rejasini tuzish va bajarilishini ta'minlash (10-bet); ijtimoiy vaziyatni baholash (10-bet); muhtojlikni oshiradigan xavfni baholash (11-bet); idoralar hamkorligiga yordam (15-bet); vositadagi qiyinchilikni bartaraf qilish, bio-psixo-ijtimoiy baholash usullari, xulq o'zgarishini baholash (16-bet); xizmatlarni muvofiqlashtirish (18-bet). Savol yozuvchi shu jadvalga tayanadi, bu talablar savolsiz qolishi mumkin.",
+      "tuzatish": "Tushib qolgan so'zlarni o'sha kataklarga qaytarish. Savollar soni va rejasi o'zgarmaydi.",
+      "yamoq": [
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "individual parvarish rejasi bilan ishlash",
+          "yangi": "individual parvarish rejasini tuzish va bajarilishini ta'minlash"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "(1) kundalik ishlarning qaysi birini odam o'zi bajara olishini baholaydi",
+          "yangi": "(1) ijtimoiy vaziyatni va kundalik ishlarning qaysi birini odam o'zi bajara olishini baholaydi"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "tromb va dimlanish xavfini kamaytiradi",
+          "yangi": "tromb va dimlanish xavfini kamaytiradi, parvarishga muhtojlikni oshiradigan xavfni baholaydi"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "vosita yo'riqnomasiga amal qilish, qiyinchilikni sezish",
+          "yangi": "vosita yo'riqnomasiga amal qilish, qiyinchilikni sezish va uni bartaraf qilish chorasini ko'rish"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "palliativ yordam haqida umumiy bilim",
+          "yangi": "palliativ yordam haqida umumiy bilim; bio-psixo-ijtimoiy baholash usullari"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "(8) kuzatuv natijasini ijtimoiy va tibbiy muassasaga aytadi",
+          "yangi": "(8) kuzatuv natijasini ijtimoiy va tibbiy muassasaga aytadi, idoralar hamkorligiga yordam beradi"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "(1) ruhiy holati buzilgan odam xulqidagi o'zgarishni kuzatadi, mutaxassisga aytadi",
+          "yangi": "(1) ruhiy holati buzilgan odam xulqidagi o'zgarishni kuzatadi va baholaydi, mutaxassisga aytadi"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "(3) kundalik ishlar, ehtiyoj va oila muhiti haqida ma'lumot almashadi",
+          "yangi": "(3) kundalik ishlar, ehtiyoj va oila muhiti haqida ma'lumot almashadi, xizmatlarni muvofiqlashtirishda qatnashadi"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "5-bo'lim, «Vakolat chegarasi» jadvali, muhtojlik qatori. `01-kasbiy-standart-tahlili.md`, 4-bo'lim, «Muhtojlikni ball bilan baholash» qatori; `02-test-spetsifikatsiyasi.md`, «Majburiy savollar», 3-blok",
+      "ogirlik": "mayda",
+      "muammo": "5-band: muhtojlikni kim baholashi 123-son reglamentning 16-bandida yozilmagan, u yerda faqat Bartel va Lauton shkalalari aytilgan. Kim baholashi 5-, 13- va 14-bandlarda: «Inson» markazi xodimi, oilaviy shifokor va mahalla raisidan iborat guruh; toifani 6-band bo'yicha markaz belgilaydi. Hujjatlarda faqat «Inson» markazi aytilgan: 147-savolning javoblari orasida «oilaviy shifokor» tursa, u ham to'g'ri chiqib qoladi.",
+      "tuzatish": "Guruh tarkibini va to'g'ri bandlarni uch joyda yozish.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| «Inson» ijtimoiy xizmatlar markazi | 123-son reglament, 16-band |",
+          "yangi": "| «Inson» ijtimoiy xizmatlar markazi: uning xodimi, oilaviy shifokor va mahalla raisidan iborat guruh baholaydi, toifani markaz belgilaydi | 123-son reglament, 5-, 6-, 13- va 16-bandlar |"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "bu ishni «Inson» ijtimoiy xizmatlar markazi bajaradi (123-son qaror, 1-ilova, 16-band)",
+          "yangi": "bu — «Inson» ijtimoiy xizmatlar markazi xodimi, oilaviy shifokor va mahalla raisidan iborat guruh ishi, toifani markaz belgilaydi (123-son qaror, 1-ilova, 5-, 6-, 13- va 16-bandlar)"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "123-son reglament, 16-band",
+          "yangi": "123-son reglament, 5-, 6-, 13- va 16-bandlar"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "2-bo'lim, «Test natijasi nazariy qismning yakuniy bali bo'ladi…» abzasi. `00-meyoriy-asos.md`, 3-bo'lim, «Har ekspert mustaqil baholaydi…» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Qo'llanmada avval har ekspertning bali yaxlitlanib bayonnomaga yoziladi, keyin o'rtachasi olinib, u ham yaxlitlanadi (29–30-betlar). Hujjatda faqat oxirgi natija yaxlitlanadigandek chiqqan. Bizda ball 1,5 qadam bilan yuradi, shuning uchun amaliy ballarning deyarli yarmi yarimta bilan tugaydi (masalan, 34,5), uni qaysi tomonga yaxlitlash esa aytilmagan: test 21, amaliy 34,5 bo'lsa, natija 56 yoki 55 chiqadi, ya'ni o'tgan yoki o'tmagan.",
+      "tuzatish": "Yaxlitlash tartibini Qo'llanmadagidek yozish, yarim ball qoidasini markaz taklifi sifatida qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Yakuniy ball — ekspertlar ballarining o'rtachasi, bayonnomaga yaxlitlab yoziladi (Qo'llanma, 26–31-betlar).",
+          "yangi": "Bayonnomaga har ekspertning bali butun songacha yaxlitlab yoziladi, yakuniy ball — ularning o'rtachasi, u ham yaxlitlanadi (Qo'llanma, 26–31-betlar). Yarim ball yuqoriga yaxlitlanadi: 34,5 — 35 ball. Bu Qo'llanmada aytilmagan, qoida — markaz taklifi."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "Yakuniy natija — ekspertlar ballarining o'rtachasi, bayonnomaga yaxlitlab yoziladi.",
+          "yangi": "Bayonnomaga har ekspertning bali yaxlitlab yoziladi, yakuniy natija — ularning o'rtachasi, u ham yaxlitlanadi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "4-bo'lim, «Ruxsat va taqiq» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Nizomning 30-bandida «o'z» degan so'z yo'q, telefon va kompyuterni olib kirish ham, ishlatish ham taqiqlangan. «O'z telefoni va kompyuteri» — markaz talqini, u rasmiy talab ustuniga tushib qolgan. Talqinning joyi — 6-bo'lim, u yerda yozilgan.",
+      "tuzatish": "Qatorni Nizomdagidek yozish; B1 va B2 da shunday.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "o'z telefoni va kompyuteri, kitob, lug'at, yozuv va suhbat mumkin emas.",
+          "yangi": "telefon, kompyuter, kitob, lug'at va yozuv olib kirish, boshqa talabgor bilan gaplashish mumkin emas."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Savollarga qo'shimcha talablar», 11-punkt",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Qo'llanmaning 14-betida millat, irq, jins, din, siyosiy va ijtimoiy mansublik sanalgan. Hujjatda irq, siyosiy va ijtimoiy mansublik tushib qolgan, yosh va nogironlik qo'shilgan, manba qilib esa hammasiga Qo'llanma ko'rsatilgan.",
+      "tuzatish": "Rasmiy ro'yxatni to'liq yozish, qo'shilganini markaz qoidasi deb ajratish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "11. Savol odamni millati, jinsi, dini, yoshi yoki nogironligi bo'yicha kamsitmaydi (Qo'llanma, 14-bet, 10-band).",
+          "yangi": "11. Savol odamni millati, irqi, jinsi, dini, siyosiy yoki ijtimoiy mansubligi bo'yicha kamsitmaydi (Qo'llanma, 14-bet, 10-band). Yoshi va nogironligi bo'yicha ham kamsitish yo'q — bu markaz qoidasi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "2-bo'lim, «Imtihon kunlari» jadvali ostidagi abzas; 4-bo'lim, «Hamma topshiriqqa umumiy shartlar» ro'yxatining oxiri",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 35 va 25 daqiqa yetadi (qadamlar bo'yicha hisob: 1-guruhda 28–34, 2-guruhda 20–25 daqiqa), lekin zaxira kam, vaqt tugasa ekspert nima qilishi esa yozilmagan. Ertalab jihoz tekshiriladi (7-bo'lim), kun hisobida bunga vaqt yo'q. Bitta ekspert kuniga nechta talabgorni ko'rishi ham aytilmagan: jadvaldan 5 ta chiqadi.",
+      "tuzatish": "Vaqt tugaganda ishlaydigan qoidani, ertalabki 30 daqiqani va ekspert yuklamasini yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "14. Og'ir ish qila olmaydigan talabgor ko'chirishni ikkinchi odamga buyruq berib bajartiradi (`00`, 6-bo'lim): aniq so'z, to'g'ri tartib va xavfsizlik baholanadi.",
+          "yangi": "14. Og'ir ish qila olmaydigan talabgor ko'chirishni ikkinchi odamga buyruq berib bajartiradi (`00`, 6-bo'lim): aniq so'z, to'g'ri tartib va xavfsizlik baholanadi.\n15. Vaqt tugasa, ekspert ishni xavfsiz joyda to'xtatadi: bajarilgan qatorlar baholanadi, boshlanmagani va M6 — nol. Bitta xato keyingi qatorga ham ta'sir qilsa, ball faqat birinchi qatorda kamaytiriladi; qo'pol xatoda pastdagi tartib amal qiladi. Bu — markaz taklifi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Amaliy kunda ikki marta 15 daqiqalik va bir marta 60 daqiqalik tanaffus bor, jami 465 daqiqa.",
+          "yangi": "Amaliy kunda ikki marta 15 daqiqalik va bir marta 60 daqiqalik tanaffus bor, jami 465 daqiqa. Ertalab jihozni tekshirish va tayyorlashga yana 30 daqiqa ajratiladi: hammasi 495 daqiqa, shundan 60 daqiqasi tushlik. Har ekspert kuniga ko'pi bilan 5 talabgorning ikkala topshirig'ini boshidan oxirigacha ko'radi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "6-bo'lim, umumiy jadval, «stul» qatori; 4-bo'lim, «Topshiriqlar mazmuni», B3-AT-08 qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: bosim qoidasi qo'lni stolga qo'yishni so'raydi, ovqatlantirish va yozuvga ham stol kerak, jihozlar ro'yxatida esa stol yo'q. AT-08 da necha kishi ag'darishi aytilmagan: qoida bo'yicha yordam bera olmaydigan odamni ikki kishi ag'daradi, topshiriqda ikkinchi odam ko'rsatilmagan.",
+      "tuzatish": "Ro'yxatga stol qo'shish, AT-08 da odam o'zi yordam berishini va ishni bir kishi qilishini yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| stul | tirsakli, g'ildiraksiz, o'tirganda oyoq polga tegadi | 2 | amaliy |",
+          "yangi": "| stul | tirsakli, g'ildiraksiz, o'tirganda oyoq polga tegadi | 2 | amaliy |\n| stol | o'tirgan odam qo'lini ko'krak balandligida qo'ya oladi; bosim o'lchash, ovqatlantirish va yozuv uchun | 1 | amaliy |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Ergash ota, 76 yosh, yotoq tartibida, tagligi bor. Mulyajda yonboshga ag'dariladi, yostiqlanadi",
+          "yangi": "Ergash ota, 76 yosh, yotoq tartibida, tagligi bor. Kartaga ko'ra burilishda o'zi yordam beradi, ishni bir kishi qiladi. Mulyajda yonboshga ag'dariladi, yostiqlanadi"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "2-bo'lim, 20-qator. `02-test-spetsifikatsiyasi.md`, «Majburiy savollar», 5- va 6-bloklar",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 304-son nizomning 2-bandida gaz tarmog'i avariya xizmatining raqami ham bor — 104. Hujjatlarda u tushib qolgan, 259-savol esa gaz hidi haqida, 214-savolda tezkor xizmatni tanlash so'raladi.",
+      "tuzatish": "104 raqamini uch joyga qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| 101, 102, 103, 112 va 1146 raqamlari |",
+          "yangi": "| 101, 102, 103, 104, 112 va 1146 raqamlari |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "214 — 101, 102, 103 va 112 dan qaysi biri",
+          "yangi": "214 — 101, 102, 103, 104 va 112 dan qaysi biri"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "259 — gaz hidi; 260",
+          "yangi": "259 — gaz hidi, avariya xizmati raqami 104; 260"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "1-bo'lim, «MMK-2025 kodi» qatori; 3-bo'lim, ikkinchi punkt; 6-bo'lim, «Qo'llanma asosan baholash mezonlari haqida…» qatori. `02-test-spetsifikatsiyasi.md`, 3-bo'lim, «Savollarga qo'shimcha talablar», 1-punkt; 4-bo'lim, «Ball qanday bo'linadi», birinchi abzas",
+      "ogirlik": "mayda",
+      "muammo": "5-band: platformaning rasmiy qoidalari hujjatlarga kirmagan (https://uznqf.uz/mbm/bv, https://uznqf.uz/xizmat/bv-eksp). Vosita yagona shablonda topshiriladi; oldin shu kasb bo'yicha tarmoq kengashining ijobiy xulosasi olinadi; to'g'ri javoblarning 40 foizidan ko'pi bitta harfga tushmaydi; har topshiriq mezonlarining yig'indisi amaliy qism baliga teng bo'ladi. Bizda bitta topshiriq 30, amaliy qism 60 ball: shu ko'rinishda tizim uni yubormaydi. Kasb MMK ro'yxatidan tanlanadi, 53220 esa u yerda kasb emas, guruh va nomi boshqa (https://uznqf.uz/reestr/kasb).",
+      "tuzatish": "Qoidalarni besh joyga qo'shish. Topshiriqlar bali o'zaro teng, ichki hisob o'zgarmaydi, faqat platformaga kiritish yo'li yoziladi.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| MMK-2025 kodi | 53220; standartda faqat besh xonali kod bor | o'sha betlar |",
+          "yangi": "| MMK-2025 kodi | 53220; standartda faqat besh xonali kod bor. MMK da bu — guruh, nomi «Bemorga uyda parvarishlash bo'yicha yakka tartibda xizmat ko'rsatuvchi xodim yordamchisi» | o'sha betlar; https://uznqf.uz/reestr/kasb (2026-12-22) |"
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar).",
+          "yangi": "Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar). Ekspertizaga yuborishdan oldin shu kasb bo'yicha tarmoq kengashining ijobiy xulosasi ham olinadi (https://uznqf.uz/xizmat/bv-eksp, 2026-12-22)."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Qo'llanma asosan baholash mezonlari haqida. Vositani tuzish bo'yicha Institutning yana boshqa hujjati ham bormi, unda aytilmagan | Nizom, 18-band; Qo'llanma, 6-bet | tarkib Nizomning 17-bandi, savol va ballar Qo'llanma bo'yicha tuzildi; vosita kengashga berilishidan oldin Institutdan so'raladi |",
+          "yangi": "| Vositani tuzish bo'yicha alohida qo'llanma hali yo'q. Platformada esa yagona shablon bor: muqova, yetti bob va o'zgarishlar varag'i; tizim matnni yuborishdan oldin o'zi tekshiradi | Nizom, 18-band; https://uznqf.uz/mbm/bv, https://uznqf.uz/xizmat/bv-eksp (2026-12-22) | tarkib Nizomning 17-bandi, savol va ballar Qo'llanma bo'yicha tuzildi; topshirishdan oldin matn shablonga ko'chiriladi, «Malaka razryadlari» bobiga bu kasbda razryad yo'qligi yoziladi |\n| Platformada kasb MMK ro'yxatidan tanlanadi, u yerda 53220 kasb emas, to'rt kasbli guruh. Ulardan 3-darajalisi — 53220003 «Uyda keksalarni parvarishlash xizmatlarini ko'rsatish bo'yicha yordamchi» | https://uznqf.uz/reestr/kasb, https://uznqf.uz/xizmat/bv-eksp (2026-12-22) | [TEKSHIRILSIN: 53220 platformada qanday tanlanadi — Institutdan so'raladi]. Unga qadar standartdagi kod va nom yoziladi |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "1. Har savolda aniq to'rt javob, bittasi to'g'ri. Qo'llanma kamida to'rtta javob so'raydi (13-bet, 2-jadval, 5-band).",
+          "yangi": "1. Har savolda aniq to'rt javob, bittasi to'g'ri. Qo'llanma kamida to'rtta javob so'raydi (13-bet, 2-jadval, 5-band). To'g'ri javoblarning 40 foizidan ko'pi bitta harfga tushmaydi, har savolda javobning manbasi ko'rsatiladi (platforma tekshiruvi, https://uznqf.uz/xizmat/bv-eksp)."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Biz ulushlarni o'zgartirmadik: har topshiriqda rasmiy ballning 0,3 qismi olindi, 100 × 0,3 = 30.",
+          "yangi": "Biz ulushlarni o'zgartirmadik: har topshiriqda rasmiy ballning 0,3 qismi olindi, 100 × 0,3 = 30. Platforma esa har topshiriq mezonlarining yig'indisi amaliy qism baliga tengligini tekshiradi (https://uznqf.uz/xizmat/bv-eksp). Shuning uchun u yerga har topshiriq rasmiy 100 ball bilan kiritiladi: 1,5 o'rniga 5, 3 o'rniga 10, 9 o'rniga 30; natija — ikki topshiriqning o'rtachasi. Hisob o'zgarmaydi: 24 / 0,3 = 80, 21 / 0,3 = 70, o'rtachasi 75. Bu — markaz talqini, topshirishdan oldin Institut bilan aniqlashtiriladi."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Standart 0158 va Qo'llanma bulut brauzerida ochildi: 4 funksiya, 8 vazifa, 66 harakat va o'nta mezon ulushi mos; savol, ball va vaqt yig'indilari python bilan to'g'ri chiqdi, tashxis, dori tanlash, doza, inyeksiya va yara davolash baholanmaydi, 35 va 25 daqiqa yetadi, har ekspert kuniga ko'pi bilan 5 talabgorni ko'radi. 8, 9 — T1 da qo'llanmaydi; hamma yamoq nusxada birga sinalgan; test natijasi haqidagi gap Qo'llanmaning 18-betida ham, 21-betida ham bor, demak B1, B2 va B3 dagi bet raqamlari to'g'ri.",
+  "tekshirildi": "2026-12-22"
+}
