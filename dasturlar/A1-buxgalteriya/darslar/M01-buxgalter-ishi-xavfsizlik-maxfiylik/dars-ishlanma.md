@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Buxgalter ishi, xavfsizlik va maxfiylik"
 soat: 2
 mashgulot_turi: nazariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror: 2-ilova, 8-, 16- va 17-bandlar (yo'l-yo'riq); 3-ilovadagi nizomning 8-ilovasi, 11-, 16-, 19-, 20-, 24- va 25-bandlar (kompyuterda ishlash yo'riqnomasi) (tekshirilgan: 2026-12-22)"
@@ -15,6 +15,7 @@ manbalar:
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 va 103 raqamlari (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-4745555 — 3221-son qaror, 8-ilova: soliq hisoboti shaklida rahbar va bosh buxgalter imzosi bor (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-4396419 — O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 28-modda (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6257288 — Mehnat kodeksi, 176-, 178- va 179-moddalar (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 3-, 4- va 27-moddalar (tekshirilgan: 2026-12-22)"
@@ -178,7 +179,7 @@ Mato hujjati 7-slaydda, jadval doskada to'ladi. Doskaning chetida turing.
 3. Ikkinchi qator — Hisobvaraqqa yozish. «Hisobvaraq (счёт) — bir turdagi summa yig'iladigan varaq. Mato ko'paydi, sotuvchiga qarz paydo bo'ldi: ikkalasini o'z varag'iga yozaman». To'xtayman: «Mato 900 metr emas, 850 metr kelsa-chi?» Kutilgan javob: yozmaymiz, avval sababini topamiz.
 4. Uchinchi qator — Oyni yopish. «30-noyabr. Daromaddan xarajatni ayiraman, sotilgan xalatlarga ketgan mato ham shu xarajatda». Ko'rinadi: «daromad − xarajat = foyda yoki zarar» yozuvi.
 5. To'rtinchi qator — Soliqni hisoblash. «Raqamlar tayyor, budjetga qancha to'lashni endi chiqaraman». Ko'rinadi: uchinchi qatordan to'rtinchisiga strelka.
-6. Beshinchi qator — Hisobot tayyorlash. «Shakllarni to'ldiraman. Soliq hisobotiga Sardor imzo qo'yadi, mulk va foyda hisobotiga — ikkalamiz». Ko'rinadi: to'la jadval.
+6. Beshinchi qator — Hisobot tayyorlash. «Shakllarni to'ldiraman: soliq hisoboti, mulk va foyda hisoboti. Imzo — Sardordan va mendan». Ko'rinadi: to'la jadval.
 7. Barmoq bilan sanayman: «Yig'aman, yozaman, yopaman, hisoblayman, hisobot beraman». To'xtayman: sinf ikki marta takrorlaydi.
 
 ## Ko'p uchraydigan xatolar

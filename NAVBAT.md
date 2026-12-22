@@ -33,7 +33,7 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 ## T2 — chuqurlik: A dars to'plamlari va B baholash vositalari
 T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulot — bitta band; aylanma tartib: TZ.md 6.3-band).
 - [ ] T2-A1-INT — A1: 02b-kalendar-reja-intensiv.md (40 mashg'ulot × 3 soat)
-- [ ] T2-A1-M01 — Buxgalter ishi, xavfsizlik va maxfiylik: dars to'plami
+- [x] T2-A1-M01 — Buxgalter ishi, xavfsizlik va maxfiylik: dars to'plami
 - [ ] T2-A1-M02 — Korxona mulki: aktivlar ro'yxati: dars to'plami
 - [ ] T2-A1-M03 — Passivlar: kapital va majburiyatlar: dars to'plami
 - [ ] T2-A1-M04 — Boshlang'ich balansni elektron jadvalda tuzish: dars to'plami

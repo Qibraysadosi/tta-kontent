@@ -6,11 +6,12 @@ modul: 1
 mavzu: "Buxgalter ishi, xavfsizlik va maxfiylik"
 soat: 2
 mashgulot_turi: nazariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-4745555 — 3221-son qaror, 8-ilova: soliq hisoboti shaklida rahbar va bosh buxgalter imzosi bor (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-4396419 — O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 28-modda (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6257288 — Mehnat kodeksi, 176-, 178- va 179-moddalar: xodimning shaxsiy ma'lumoti (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 3-, 4- va 27-moddalar (tekshirilgan: 2026-12-22)"
@@ -52,7 +53,7 @@ Uyda kommunal to'lovlarni qanday yuritasiz? Kvitansiyani olasiz, daftarga yozasi
 
 Hisobvaraq (счёт) — bir turdagi summa yig'iladigan raqamli varaq: mato alohida, bankdagi pul alohida, qarz alohida. Dastlabki ikki bosqich oy davomida har hujjat bilan takrorlanadi. Omborga 900 metrdan kam mato kelgan bo'lsa-chi? Unda hujjat hisobvaraqqa yozilmaydi, avval farqning sababi topiladi.
 
-Oyni yopish (закрытие месяца) oxirgi kuni bajariladi, soliq shundan keyin hisoblanadi. Hisobot ikki xil bo'ladi. Soliq hisoboti (налоговая отчётность) davlatga topshiriladi. Mulk, qarz va foyda ko'rsatilgan hisobot esa rahbarga ham kerak. Ikkalasini rahbar yoki undan yozma vakolat olgan odam imzolaydi. Ikkinchisiga buxgalter ham imzo qo'yadi. Noyabrning soliq hisoboti dekabrda topshiriladi. Shuning uchun dekabr boshida buxgalterning stolida ikki oy yotadi: noyabr hisoboti va dekabr hujjatlari.
+Oyni yopish (закрытие месяца) oxirgi kuni bajariladi, soliq shundan keyin hisoblanadi. Hisobot ikki xil bo'ladi. Soliq hisoboti (налоговая отчётность) davlatga topshiriladi. Mulk, qarz va foyda ko'rsatilgan hisobot esa rahbarga ham kerak. Ikkalasini rahbar yoki undan yozma vakolat olgan odam imzolaydi. Shakllarga buxgalter ham imzo qo'yadi, lekin uning imzosi rahbarnikining o'rnini bosmaydi. Noyabrning soliq hisoboti dekabrda topshiriladi. Shuning uchun dekabr boshida buxgalterning stolida ikki oy yotadi: noyabr hisoboti va dekabr hujjatlari.
 
 Bosqichlarning o'rni almashmaydi. Ofis ijarasi oyiga 1 500 000 so'm turadi. Direktor Sardor shu hujjatni Malikaga aytishni unutdi, deylik. Noyabr xarajati 1 500 000 so'mga kam yoziladi, foyda esa shuncha so'mga ko'p ko'rinadi. Keyin soliq ham, hisobot ham xato chiqadi.
 

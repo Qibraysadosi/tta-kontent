@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Buxgalter ishi, xavfsizlik va maxfiylik"
 soat: 2
 mashgulot_turi: nazariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)"

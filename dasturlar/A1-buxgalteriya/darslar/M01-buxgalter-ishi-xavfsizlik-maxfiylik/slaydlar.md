@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Buxgalter ishi, xavfsizlik va maxfiylik"
 soat: 2
 mashgulot_turi: nazariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi, 11-, 16-, 19-, 20-, 24- va 25-bandlar (tekshirilgan: 2026-12-22)"
