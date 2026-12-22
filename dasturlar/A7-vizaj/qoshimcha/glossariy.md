@@ -1,7 +1,7 @@
 ---
 dastur: A7-vizaj
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -13,11 +13,11 @@ Dasturning yagona atamalar ro'yxati, 94 ta. Rasmiy hujjatdagi atama ustun: dezin
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
-| adrenalin shprits-ruchkasi | шприц-ручка с адреналином, автоинъектор | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi, vizajist faqat olib beradi | ukol | 7 |
+| adrenalin shprits-ruchkasi | шприц-ручка с адреналином, автоинъектор | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi, vizajist faqat olib beradi | ukol | 1 |
 | aerozol | аэрозоль | bosim ostidagi idishdan sepiladigan vosita; olov va issiq lampadan uzoqda, spirtdan alohida saqlanadi | — | 1 |
 | allergen | аллерген | allergik reaksiya chaqiradigan modda: atir, lateks, konservant, bo'yoq, metall | — | 4 |
 | allergik reaksiya | аллергическая реакция | vositaga javoban teri qizarishi, qichishishi yoki shishishi | — | 4 |
-| anafilaksiya | анафилаксия, анафилактический шок | hayotga xavfli og'ir allergik reaksiya, «allergik shok» ham deyiladi; 103 chaqiriladi, odam shu joyda yotqiziladi va turg'izilmaydi | allergiya | 7 |
+| anafilaksiya | анафилаксия, анафилактический шок | hayotga xavfli og'ir allergik reaksiya, «allergik shok» ham deyiladi; 103 chaqiriladi, odam shu joyda yotqiziladi va turg'izilmaydi | allergiya | 4 |
 | antiseptik | антисептик | toza ko'rinadigan qo'lni mikroblardan tozalaydigan suyuqlik; spirtlisi yonuvchi | sanitayzer | 2 |
 | aplikator | аппликатор | vositani surtadigan kichik tayoqcha; bizda faqat bir martalik | — | 3 |
 | aralashtirish | растушёвка | rang chegarasini ko'rinmaydigan qilib yumshatish | rastushovka | 14 |
@@ -53,7 +53,7 @@ Dasturning yagona atamalar ro'yxati, 94 ta. Rasmiy hujjatdagi atama ustun: dezin
 | lateks | латекс | kauchukdan olinadigan modda; sponj va yelimda bo'ladi, allergiya berishi mumkin | — | 4 |
 | layner | подводка для глаз | ko'z atrofida aniq chiziq tortadigan suyuq yoki gel vosita | podvodka | 21 |
 | makiyaj | макияж | kun oxirida yuviladigan kosmetika bilan yuzga ko'rinish berish | bo'yanish, grim | 1 |
-| makiyajni yechish | снятие макияжа, демакияж | kosmetikani teridan ishqalamasdan tozalab olish | demakiyaj | 36 |
+| makiyajni yechish | снятие макияжа, демакияж | kosmetikani teridan ishqalamasdan tozalab olish | demakiyaj | 22 |
 | mat yakun | матовый финиш | tayyor makiyajning yaltiramaydigan ko'rinishi | mat finish | 33 |
 | mijoz kartasi | карта клиента | mijozning terisi, allergiyasi, istagi va roziligi yozilgan varaq | anketa | 8 |
 | mustahkamlovchi sprey | фиксирующий спрей | makiyajni uzoqroq ushlab turadigan, yuzga sepiladigan vosita | fiksator | 14 |
@@ -113,7 +113,7 @@ Dasturning yagona atamalar ro'yxati, 94 ta. Rasmiy hujjatdagi atama ustun: dezin
 | Qisqartma | To'liq shakli | Izoh |
 |---|---|---|
 | 101 | yong'in-qutqaruv xizmati raqami | yong'inda chaqiriladi |
-| 103 | tez tibbiy yordam raqami | lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki odam hushidan ketsa, darhol chaqiriladi |
+| 103 | tez tibbiy yordam raqami | lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa, xirillasa, odam chalkashsa yoki hushidan ketsa, darhol chaqiriladi |
 | BHM | bazaviy hisoblash miqdori | soliq va boj shu miqdorga bog'langan |
 | FDA | Food and Drug Administration | AQSHning kosmetika xavfsizligi bo'yicha idorasi, manba sifatida keladi |
 | MHRA | Medicines and Healthcare products Regulatory Agency | Buyuk Britaniya dori vositalari idorasi, manba sifatida keladi |

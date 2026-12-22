@@ -1,106 +1,57 @@
 {
-  "hukm": "otmadi",
-  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": false, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "hukm": "otdi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
     {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Har amaliy darsning tartibi», 1-band; «Vaqt hisobi», «Teri» va «Almashish» bandlari",
+      "ogirlik": "mayda",
+      "muammo": "6-band: yangi vaqt jadvalida qo'l gigiyenasi oxirigacha aytilmagan. Birinchi navbat qo'lini dars boshida yuvadi, keyin 30-, 32–35-, 37-darslarda o'z yuziga krem surtadi, 30 va 37 da yana 10 daqiqa test yozadi va shu qo'l bilan sherigining yuziga o'tadi. «Toza qo'lga antiseptik yetadi» gapi bunga javob bermaydi: krem tekkan qo'l toza emas. Ish tugagandan keyingi yuvish ham yo'q. Shu faylning kirish yo'l-yo'rig'i (5-band) va 04 («Qo'l gigiyenasi», 0306-12, 10.8-band) esa mijozdan oldin va keyin sovun bilan yuvishni so'raydi.",
+      "tuzatish": "1-bandga qo'shing: birinchi navbat sherigining yuziga tegishdan oldin qo'lini salfetkaga artib, antiseptik suradi, krem qolsa — yuvadi; ishini tugatgan o'quvchi ham shunday qiladi va dars tugagach, sovun bilan yuvadi. Salonda har mijozdan oldin va keyin sovun bilan yuvish shartligi ham aytilsin. Vaqt jadvali o'zgarmaydi."
+    },
+    {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md",
-      "joy": "06: «Har amaliy darsning tartibi», 3-band; «Obraz vaqti» jadvali; «Har modul bo'yicha eslatma», ikkinchi xatboshi; 18-, 30-, 32-, 35-, 37-dars eslatmalari; 02: «Nazorat vaqti» izohi; 01: 2.5-, 3.6-, 4.2-, 4.5-mavzular",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: juftlikda navbat almashinuvi va ko'rik vaqti hisobga olinmagan, shuning uchun 18-, 30- va 37-mashg'ulotdagi nazorat 80 daqiqaga sig'maydi. Nazorat bloki 60 daqiqa: 10 daqiqa test va 2 × 25 daqiqa ish, almashishga 0 daqiqa qolgan. 06 esa almashganda qo'lni sovun bilan yuvishni so'raydi: 7–8 kishiga 2 ta yuvish joyi, har biriga 40–60 soniya; to'plam va yoqalikni almashtirish bilan kamida 4 daqiqa ketadi. Oxirida har yuz 1 daqiqadan ko'riladi: 15 kishida ikki baholovchi bilan ham 8 daqiqa. Hisob: 5 + 5 + 64 + 8 + 5 + 5 = 92 daqiqa. 30-darsda «Takrorlash» ning 5 daqiqasiga teri tayyorlash ham qo'shilgan. 3-band almashishni 22–25 daqiqaning ichiga kiritadi, lekin «Obraz vaqti» jadvali va 30-dars taqsimoti rosa 25 daqiqani ishning o'ziga bergan. Shu sabab 32- va 33-darslarda ham 2 × 25 = 50 daqiqaga almashish sig'maydi. 35-darsda teri 4, asos 6, qosh 3, ko'z 5 — jami 18 daqiqa kerak, aralash darsda esa navbat 15–17 daqiqa. Natijada ikkinchi bo'lib ishlagan o'quvchi kam vaqt oladi, baho esa «25 daqiqada bajaradi» mezoni bilan qo'yiladi.",
-      "tuzatish": "Almashish uchun alohida 4 daqiqa yozing. Teri tayyorlashni (4 daqiqa) hamma bir vaqtda, o'z yuzida qilsin: kundalik obrazda navbatga 21 daqiqa qoladi. Shunda 32 va 33: 4 + 21 + 4 + 21 = 50; 37: 10 + 4 + 21 + 4 + 21 = 60. 35 da teri «Takrorlash» vaqtida tayyorlanadi, keyin 14 + 4 + 14 = 32. 18 da navbat 17-darsdagidek 20 daqiqa bo'lsin (10 + 20 + 4 + 20 = 54), 30 da 22 daqiqa (10 + 22 + 4 + 22 = 58), 30-dars taqsimoti 22 daqiqaga qayta tuzilsin. Birinchi navbatdagi yuzlar ikkinchi navbat paytida, ikkinchi navbatdagisi «Mustahkamlash» da baholansin. 01, 02 va 06 dagi raqamlarni birga almashtiring."
+      "joy": "06: 7-modul, «Oraliq nazorat» bandi (59), «Darslar o'rtasidagi bog'liqlik» 8-qatori, «Obraz vaqti» ostidagi gap; 02: «Imtihon kartasi» izohi; 01: 7.4-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "6-band: yangi qoidada 59-imtihon uchun cheklov kartadan olinadi, sherigining o'zidan faqat teri turi, yuz va ko'z shakli aniqlanadi. Sherigining haqiqiy cheklovi (sinovda qizartirgan vosita, allergiya, linza) aytilmagan: kartada yozilmagani uchun unga to'g'ri kelmaydigan vosita surtilishi mumkin. Yana bir noaniqlik: «Darsda teri navbatdan oldin tayyorlanadi (4), navbat — 21 daqiqa» gapi 59 ga to'g'ri kelmaydi, u yerda teri 25 daqiqaning ichida.",
+      "tuzatish": "Uch hujjatga ham yozing: sherigining mijoz kartasi va sinov jadvalidagi cheklov har doim amal qiladi, imtihon kartasidagisi uning ustiga qo'shiladi. 06 dagi 8-qator ro'yxatiga 59 ni kiriting. «Obraz vaqti» dagi gapni «32-, 33-, 37-darslarda teri navbatdan oldin tayyorlanadi; 59 da navbat ichida» deb aniqlang."
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: «Vaziyatlar jadvali», 12-qator; «Tayyor ogohlantirishlar», X5; «Xavfsizlik chegaralari», «reaksiyada to'xtatish, yuvish, yordam chaqirish» qatori; «Umumiy varaqlar», 2-band; 7-dars eslatmasi; 01: 1.6-band, oxirgi gap; 1.5-mavzu",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: og'ir allergik reaksiyada yagona ko'rsatma — ishni to'xtatish, vositani yuvish va 103. Tez yordam kelguncha nima qilinishi hech bir faylda yo'q. Hujjatning o'z manbasida (21, NHS, anafilaksiya sahifasi) tartib bor: odamning o'ziga berilgan adrenalin shprits-ruchkasi bo'lsa, u birinchi bo'lib ishlatiladi; tez yordamga anafilaksiya deb aytiladi; odam yotqiziladi, nafasi qiynalsa, yelkasi ko'tariladi yoki sekin o'tqaziladi; o'zini yaxshi his qilsa ham, turg'izilmaydi va yurgizilmaydi. X5 esa «Qizarish, qichishish yoki shish chiqsa, vositani darhol yuving» deb boshlanadi: shuni o'qigan o'quvchi labi shishgan odamni yuvish joyiga yetaklaydi. «O'rgatilmaydi» ustunidagi «dori, malham, tomchi tavsiya qilish» yozuvi odamning o'z shprits-ruchkasini ham taqiqlagandek o'qiladi. Belgilar chala: xirillash, hushdan ketish, to'satdan chalkashish, lab yoki til ko'karishi yo'q. X5 matni 20 ta darsga so'zma-so'z ko'chadi.",
-      "tuzatish": "X5 ni ikkiga ajrating. Yengil reaksiya (faqat teri qizargan yoki qichigan): vosita yuviladi, bir sutkada o'tmasa, dermatolog. Og'ir reaksiya (lab, til yoki tomoq shishi, nafas qiyinligi, xirillash, hushdan ketish, chalkashish, ko'karish): ish to'xtaydi; odam o'z shprits-ruchkasini ishlatadi; 103 ga «anafilaksiya» deb aytiladi; odam shu joyning o'zida yotqiziladi yoki suyab o'tqaziladi, turg'izilmaydi va yurgizilmaydi. Shu tartibni 12-vaziyatga, 7-dars eslatmasiga va 01 ning 1.6-bandiga ham yozing. Shunday qator A8 da bor (dasturlar/A8-sartaroshlik/06-yozuvchi-yoriqnomasi.md, «Birinchi yordam» jadvali): ikki kursda matn bir xil bo'lsin. «Mijoz kartasi» ning allergiya bandiga «shprits-ruchkangiz bormi?» savolini qo'shing. Matnni tibbiyot xodimi tasdiqlaydi."
+      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md; qoshimcha/glossariy.md",
+      "joy": "01: 1.6-band, oxirgi xatboshi; 06: 53-dars eslatmasi; glossariy: «Qisqartmalar», 103",
+      "ogirlik": "mayda",
+      "muammo": "6-band: X5 va «Allergik reaksiya tartibi» NHS va MHRA sahifalariga mos, qadamlar ketma-ketligi hamma joyda bir xil. Faqat qisqa nusxalarda ayrim bandlar tushib qolgan: a) 01 da lab ko'karishi va odam yuvishga olib borilmasligi yo'q (ikkinchisi A8 ning 01 faylida bor); b) 53 da mijozga «yoting» deyiladi, «turmang» yo'q, yengil reaksiyada esa darrov «shifokor» turibdi, jadvalda — bir sutkada o'tmasa, dermatolog; c) glossariydagi 103 izohida xirillash, chalkashish va ko'karish yo'q.",
+      "tuzatish": "a) «lab ko'karsa» va «odamni yuvishga olib bormaydi» ni qo'shing. b) «… yoting va turmang»; «yengil reaksiyada — yuvish, kuzatish, bir sutkada o'tmasa, dermatolog, vosita yorlig'ini berish». c) Belgilarni X5 dagidek to'ldiring."
     },
     {
-      "fayl": "04-manbalar.md; 01-oquv-dasturi.md; 00-pasport.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "04: 4-bo'lim jadvali va «Manbalar jadvali»; 01: 1.3-band; 1.1-mavzu; 5-bo'lim, «O'quv ustaxonasi» va «Ish o'rni» qatorlari; 00: «Xona» bandi; 06: «Xavfsizlik chegaralari» va 1-dars eslatmasi",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: shu kasbning mehnat xavfsizligi bo'yicha asosiy hujjati yo'q, topilmagani ham yozilmagan. Bu — «Maishiy xizmat ko'rsatish xodimlari uchun mehnatni muhofaza qilish qoidalari», ro'yxat raqami 2458, oxirgi tahriri 2026-yil 14-yanvar (https://lex.uz/uz/docs/-2173212). Sartaroshxona va go'zallik salonlariga alohida paragraf ajratilgan, 260–284-bandlar: yengil alangalanadigan suyuqlik va aerozolni saqlash (261–263, 268, 269), kosmetikaning muvofiqlik sertifikati va muddati (266), idish yorlig'ida mahsulot nomi va muddati (270), yoritgichdan moddagacha kamida 0,5 m (271), nuqsonli elektr jihoz taqiqi (281). Kursda mustahkamlovchi sprey, qo'l antiseptigi, yoritgichli ko'zgu va lampalar bor, lekin yong'in, aerozol va elektr xavfi hech bir faylda tilga olinmagan. 283-band qator bo'ylab joylashgan ish joylari orasini kamida 3 m deydi, 01 da esa 1,8 m turibdi (7-manba, 4.7-band): ikki hujjat farqi aytilmagan, rahbar xonani shu raqam bilan jihozlaydi. 1-darsdagi yo'l-yo'riqda nima aytilishi ham yozilmagan, holbuki 15-manbada uning namunaviy dasturi bor (819-son qaror, 2-ilovaga 1-ilova): elektr toki, shamollatish va yong'in xavfsizligi o'sha yerda alohida bandlar.",
-      "tuzatish": "2458 ni 04 ning 4-bo'limiga va manbalar jadvaliga, 01 ning 1.3-bandiga qo'shing. Masofadagi farqni A8 dagidek oching (dasturlar/A8-sartaroshlik/04-manbalar.md, «Ish o'rinlari oralig'i»): ikkala raqam, «TEKSHIRILSIN» belgisi va xona hozircha qaysi biri bo'yicha hisoblangani. 06 ga 1-dars yo'l-yo'rig'ining 6–8 bandini yozing: chiqish yo'li, shikastlangan sim va lampa, sprey va antiseptikni issiq lampadan uzoqda saqlash, shamollatish, qo'l va asbob gigiyenasi, aptechka joyi, 103."
+      "fayl": "qoshimcha/glossariy.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "glossariy: «Birinchi dars» ustuni — «adrenalin shprits-ruchkasi», «anafilaksiya», «makiyajni yechish»; 06: 1- va 4-dars eslatmasi",
+      "ogirlik": "mayda",
+      "muammo": "2-band: tuzatishda qo'shilgan matnlar atamani glossariyda ko'rsatilgan darsdan oldin ishlatadi. Shprits-ruchka 1-darsdagi yo'l-yo'riqda, anafilaksiya 4-darsning X5 ogohlantirishida uchraydi, glossariyda ikkalasi ham 7. Ko'z makiyajini yechish 22-darsda ko'rsatiladi, «makiyajni yechish» esa 36 deb yozilgan. Dars yozuvchi atamani izohsiz qoldiradi.",
+      "tuzatish": "Glossariyda shprits-ruchka — 1, anafilaksiya — 4, makiyajni yechish — 22 deb yozing. 1- va 4-dars eslatmasiga «atama bir gapda izohlanadi, to'liq tartib 7-darsda» deb qo'shing."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Yangi vosita jadvali», 1- va 4-qatorlar; 4-dars eslatmasi",
+      "joy": "«Dastur va jihozlar», «Santimetrli yumshoq lenta» qatori; 3-modul, «Oraliq nazorat» bandi",
       "ogirlik": "mayda",
-      "muammo": "6-band: bilakdagi sinov tartibi manbadagidan chala. 20-manbada (Amerika dermatologiya akademiyasi) yuviladigan vosita terida 5 daqiqa yoki yo'riqnomadagi vaqtcha turadi, keyin yuviladi; sinov joyi ishqalanmaydigan bo'lishi, vosita odatdagi qalinlikda surtilishi ham aytilgan. 06 da tozalovchi namlovchi va ton krem bilan bitta qatorda, «7 kun kuniga 2 marta», yuvish haqida gap yo'q. Yuvilmagan tozalovchi sog'lom terini ham qizartirishi mumkin, sinov noto'g'ri chiqadi.",
-      "tuzatish": "Tozalovchi va ko'z uchun tozalovchini alohida qatorga ajrating: surtish, 5 daqiqa yoki yorliqdagi vaqt, suv bilan yuvish. 4-dars eslatmasiga sinov joyi va miqdorini, uyga beriladigan idish yorlig'i namunasiga yuvish vaqtini qo'shing."
+      "muammo": "12-band: N7 «yuz shaklini o'lchab aniqlaydi» 30- va 59-mashg'ulotlarda o'lchov bilan baholanadi (01, 4-bo'lim), 30-navbatda bunga 2 daqiqa ajratilgan. Lenta esa faqat 19- va 22-darslarga yozilgan, «ro'yxatda yo'q narsa darsda talab qilinmaydi». 18-nazoratda kartadagi javob yopiladi, 30 da 19-darsdagi tayyor o'lchov ochiq qoladimi — aytilmagan.",
+      "tuzatish": "Lenta qatoriga 30 va 59 ni qo'shing. 3-modul nazoratiga yozing: 19-darsdagi o'lchov yopib qo'yiladi, yuz qayta o'lchanadi."
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: «Har amaliy darsning tartibi», 4-band; 22-, 24- va 36-dars eslatmalari; 02: 36-qator",
+      "fayl": "01-oquv-dasturi.md",
+      "joy": "5-bo'lim, «Yong'in va elektr xavfsizligi» qatori",
       "ogirlik": "mayda",
-      "muammo": "8-band: ko'z makiyajini yechish 36-darsda o'rgatiladi, lekin u 22–35-darslarning oxirida ham bajariladi («ko'zga ko'z uchun tozalovchi»). Shuncha vaqt o'quvchi buni yo'riqsiz qiladi, ishqalash esa ko'z atrofiga zarar.",
-      "tuzatish": "22- yoki 24-darsga 2 daqiqalik ko'rsatish qo'shing: diskni yumiq ko'zga 10–15 soniya bosib turish, ishqalamasdan pastga artish, har ko'zga yangi disk. 36-darsda to'liq tartib va uy parvarishi qoladi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
-      "joy": "06: «Umumiy varaqlar», 2- va 3-band; 00: «Tinglovchilar va kirish talablari», ikkinchi xatboshi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 17 yoshli o'quvchi uchun ota-ona imzosi faqat surat roziligida so'ralgan. Sog'liq haqidagi yozuv — maxsus shaxsiy ma'lumot, voyaga yetmagan odam uchun yozma rozilikni ota-onasi beradi (13-manba, 21- va 25-moddalar), 04 da ham shunday yozilgan. Bilakdagi sinov va sherigiga model bo'lish uchun rozilik ham aytilmagan, 16 yoshli mijozdan esa u so'raladi (9-vaziyat).",
-      "tuzatish": "18 yoshga to'lmagan o'quvchi uchun bitta ota-ona roziligi varag'ini ariza kuniga qo'ying: mijoz kartasi, bilakdagi sinov, model bo'lish, surat. 00 ga va 06 ning 2-bandiga yozing."
-    },
-    {
-      "fayl": "00-pasport.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "00: «O'qituvchiga talablar», 3-band; 06: «Har amaliy darsning tartibi», 4-band; 5- va 7-dars eslatmalari",
-      "ogirlik": "mayda",
-      "muammo": "2-band: 00 da 5- va 7-mashg'ulotlarga tibbiyot xodimi taklif etiladi, 06 va 01 da bu yo'q: dars yozuvchi uni bilmaydi. Teskarisi ham bor: 06 da har amaliy darsdan keyin asbobni yuvib, dezinfeksiya qiladigan yordamchi xodim turibdi, 00 va 01 da u tilga olinmagan, rahbar bunday xodimni rejalamaydi.",
-      "tuzatish": "06 ning 5- va 7-dars eslatmasiga tibbiyot xodimi nimani ko'rsatishini yozing. 00 ga 18 yoshdan katta, yo'riqdan o'tgan yordamchi xodimni va uning ishini qo'shing."
+      "muammo": "5-band: 2458-son qoidalarning to'plamda keltirilgan hamma bandi matni bilan solishtirildi, mazmuni to'g'ri. Faqat shu qatorda o't o'chirgich va uning yo'li haqidagi 107- va 109-bandlar ko'rsatilmagan, 270 (yorliq) va 281 (nosoz asbob) esa bor, lekin qatorda ular haqida gap yo'q.",
+      "tuzatish": "Bandlarni «107-, 109-, 263-, 268-, 269-, 271-, 280-, 281-bandlar» deb yozing va qatorga «nosoz asbob ishlatilmaydi» ni qo'shing."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Tayyor ogohlantirishlar» jadvalidan keyingi «mutaxassis_tekshiruvi: shart» ro'yxati",
+      "joy": "1-modul, 4-dars eslatmasi: uyga beriladigan mini-idish yorlig'i",
       "ogirlik": "mayda",
-      "muammo": "6-band: ro'yxat o'z mezoniga mos emas. Ko'z infeksiyasi qoidasi (X2) turadigan 29-, 30-, 32-, 35-, 37-, 39-, 59-darslar va yangi vosita bilakda sinaladigan 14-, 19-, 32-, 38-, 49-darslar «tavsiya» bo'lib qolgan. TZ 5.4-bandi va shablonlar README ning 3-bo'limi kimyoviy vosita yoki sanitariya bor darsga «shart» so'raydi.",
-      "tuzatish": "Ro'yxatga 11 ta darsni qo'shing: 14, 19, 29, 30, 32, 35, 37–39, 49, 59."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: 7-modul, 59-dars; 02: 59-qator",
-      "ogirlik": "mayda",
-      "muammo": "12-band: imtihonda o'quvchi tortib olgan mijoz kartasi bo'yicha ishlaydi, yuz esa sherigining yuzi. Kartada boshqa teri turi yoki yuz shakli yozilgan bo'lsa, qaysi biriga qarab ishlash va baholash aytilmagan, N7 va N8 esa aynan shaklga bog'liq.",
-      "tuzatish": "Qoida yozing: kartadan tadbir, kiyim, istak va cheklov olinadi; teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 41-qator; 01: 5.2-mavzu; 06: 41-, 42-dars eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: kuzatuv varag'ini model bo'lib o'tirgan sherigi to'ldiradi. Uning ko'zi yumiq, boshi qimirlamaydi: asosdagi chegarani, ikki ko'zning bir xilligini va vosita palitradan olinganini ish paytida ko'ra olmaydi.",
-      "tuzatish": "Model qulaylik, gigiyena va vaqt bandlarini belgilasin, qolganini ish tugagach, oynaga qarab to'ldirsin; bunga «Mustahkamlash» da 3 daqiqa ajrating."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 03-kompetensiya-matritsasi.md",
-      "joy": "01: 4-bo'lim, N4 qatori; 03: «O'qitish natijalari qamrovi», N4",
-      "ogirlik": "mayda",
-      "muammo": "3-band: N4 dagi «makiyajni yechadi» qismi hech bir nazoratda bajarilmaydi: 18-mashg'ulotda teri turi va asos, 37-mashg'ulotda kundalik obraz baholanadi.",
-      "tuzatish": "Yechish 36-darsda kuzatuv varag'i bilan qabul qilinishini yozing (qo'l yuvish 2-, asbob tozalash 5-darsda shunday qilingan) yoki 37-nazorat topshirig'iga qo'shing."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 5-bo'lim, «Aptechka» qatori; 06: «Dastur va jihozlar», «Ko'zoynak gardishi» qatori",
-      "ogirlik": "mayda",
-      "muammo": "6-band: a) aptechka tarkibi 7-manbaning 10.7-bandidagi ro'yxatdan farq qiladi: u yerda 70 darajali spirt, 5 foizli yod eritmasi, leykoplastir, bog'lov materiali va qonni to'xtatishga vodorod peroksid eritmasi aytilgan. b) 33-darsda 3 ta gardish hamma yuzga navbat bilan taqiladi, har odamdan keyin artilishi yozilmagan, o'lchov lentasi uchun esa yozilgan.",
-      "tuzatish": "a) Ro'yxatni 10.7-bandga keltiring, qo'lqop qo'shimcha bo'lib qolsin. b) Gardish yoniga «har odamdan keyin artiladi» deb yozing."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: 26-dars eslatmasi; 02: 26-qator, uy vazifasi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: tushni almashtirish muddati (2–4 oy) ochilgan kundan sanalgan. 19-manbadagi ikki FDA sahifasida (ko'z kosmetikasi xavfsizligi, yaroqlilik muddati) esa u sotib olingan kundan sanaladi.",
-      "tuzatish": "Avval yorliqdagi «ochilgandan keyingi muddat» olinsin; u bo'lmasa, manbadagidek sotib olingan kundan 2–4 oy deb yozing."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; qoshimcha/glossariy.md",
-      "joy": "02: 20-, 23-, 24-qatorlar; 06: «Shakllar kaliti» jadvallari; glossariy: «Adashtiradigan juftliklar»",
-      "ogirlik": "mayda",
-      "muammo": "7-band: «soya» so'zi ikki narsani bildiradi: yuz korreksiyasidagi to'q tus (20-dars, yuz shakli jadvali) va ko'z soyasi (23-, 24-, 39-, 40-darslar, ko'z shakli jadvali, «soya 12 tus»). Glossariyda faqat «ko'z soyasi» bor, farqi aytilmagan. To'plamdagi «korreksiya kremi» ham glossariyda yo'q.",
-      "tuzatish": "Ko'z vositasini har joyda «ko'z soyasi», korreksiyadagisini «korreksiya soyasi» deb yozing. Ikkalasini va «korreksiya kremi» ni glossariyga, farqini juftliklar jadvaliga qo'shing."
+      "muammo": "6-band: yorliqda «nomi, sanasi» deyilgan, ishlatish muddati yo'q. 6-darsda esa boshqa idishga olingan vositaga nomi va muddati yozilishi o'rgatiladi (27-manba, 270-band).",
+      "tuzatish": "Yorliqni «nomi, quyilgan sanasi, muddati, «kuniga 2 marta»…» deb to'ldiring, chop etiladigan namunaga ham qo'shing."
     }
   ],
-  "tekshiruvchi_izohi": "Soatlar (36 + 84 = 120), modul nomlari, natija kodlari, matritsa va 06 dagi hisoblar qayta sanaldi, farq topilmadi; TZ dagi majburiy mazmun to'liq, MMK kodi, standart rekvizitlari va manbalar jadvalidagi hamma havola ochib solishtirildi. Faqat SanQvaM 0306-12 hozir amaldami, aniqlanmadi: gov.uz reyestri ochilmadi (403), bu 04 da ham belgilangan. Eslatma: holat/klassifikator-ozgarishlari.md, «A7» dagi uch «Shart» band (01: 1.5-band va 7.2-mavzu; 06: 56-dars) hali kiritilmagan, tuzatishda birga qo'shilsin.",
+  "tekshiruvchi_izohi": "Avvalgi 14 kamchilikning hammasi yopilgan, klassifikatordagi uchta «Shart» band kiritilgan. Vaqt jadvalining 12 qatori (18, 30, 32, 33, 35, 37, 59 ham) qayta hisoblandi: har biri 80 daqiqa, navbat, almashish va ko'rik 15 kishiga yetadi; og'ir reaksiya tartibi NHS va MHRA sahifalari bilan, 2458-son qoidalar bandlari lex.uz matni bilan solishtirildi.",
   "tekshirildi": "2026-12-22"
 }

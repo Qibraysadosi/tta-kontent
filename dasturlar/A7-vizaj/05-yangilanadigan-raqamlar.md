@@ -1,7 +1,7 @@
 ---
 dastur: A7-vizaj
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

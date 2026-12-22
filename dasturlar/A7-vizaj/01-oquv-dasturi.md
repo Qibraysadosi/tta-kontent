@@ -3,7 +3,7 @@ dastur: A7-vizaj
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -78,7 +78,7 @@ U yuz tozalash muolajasi, niqob, massaj, piling, qosh terish, qosh-kiprikni kimy
 
 Bitiruvchi teri kasalligini aniqlamaydi va davolamaydi, dori tavsiya qilmaydi. Ko'z yoki terida kasallik belgisi ko'rinsa, ishni boshlamaydi va mijozga shifokorga borishni tavsiya qiladi.
 
-Lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki xirillasa, odam birdan chalkashsa yoki hushidan ketsa, bu — og'ir allergik reaksiya. Bitiruvchi ishni to'xtatadi. Shifokor odamning o'ziga adrenalin shprits-ruchkasi yozib bergan bo'lsa, uni olib beradi, odam o'zi ishlatadi. Bitiruvchi 103 raqamiga qo'ng'iroq qilib, anafilaksiya bo'lishi mumkinligini aytadi. Odamni shu joyda yotqizadi, nafasi qiynalsa, suyab o'tqazadi va tez yordam kelguncha turg'izmaydi (NHS va MHRA tartibi). Boshqa dori bermaydi.
+Lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa yoki xirillasa, odam birdan chalkashsa yoki hushidan ketsa, bu — og'ir allergik reaksiya. Bitiruvchi ishni to'xtatadi va odamni yuvishga olib bormaydi. Shifokor odamning o'ziga adrenalin shprits-ruchkasi yozib bergan bo'lsa, uni olib beradi, odam o'zi ishlatadi. Bitiruvchi 103 raqamiga qo'ng'iroq qilib, anafilaksiya bo'lishi mumkinligini aytadi. Odamni shu joyda yotqizadi, nafasi qiynalsa, suyab o'tqazadi va tez yordam kelguncha turg'izmaydi (NHS va MHRA tartibi). Boshqa dori bermaydi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -233,7 +233,7 @@ Oraliq nazorat — 54-mashg'ulotda: 10 daqiqa test, 50 daqiqa amaliy topshiriq.
 
 **7.3. Yakuniy test va himoyaga tayyorgarlik** (2 soat, 58-mashg'ulot). 40 savollik yakuniy test 40 daqiqada o'tkaziladi. Qolgan vaqtda tinglovchi himoya nutqining rejasini tuzadi.
 
-**7.4. Yakuniy amaliy imtihon** (4 soat, 59- va 60-mashg'ulotlar). 59-mashg'ulotda tinglovchi tortib olgan mijoz kartasi bo'yicha 5 daqiqada reja tuzadi va 25 daqiqada kundalik obrazni bajaradi. Kartadan tadbir, kiyim, istak va cheklov olinadi; teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi. 60-mashg'ulotda uchta obrazini komissiyaga 3 daqiqada taqdim etadi va savolga javob beradi.
+**7.4. Yakuniy amaliy imtihon** (4 soat, 59- va 60-mashg'ulotlar). 59-mashg'ulotda tinglovchi tortib olgan mijoz kartasi bo'yicha 5 daqiqada reja tuzadi va 25 daqiqada kundalik obrazni bajaradi. Kartadan tadbir, kiyim, istak va cheklov olinadi; teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi. Sherigining o'z mijoz kartasi va sinov jadvalidagi cheklov (allergiya, qizartirgan vosita, linza) har doim amal qiladi, imtihon kartasidagisi uning ustiga qo'shiladi. 60-mashg'ulotda uchta obrazini komissiyaga 3 daqiqada taqdim etadi va savolga javob beradi.
 
 Yakuniy nazorat — 58-mashg'ulotda test, 59- va 60-mashg'ulotlarda amaliy imtihon.
 
@@ -263,7 +263,7 @@ Yakuniy nazorat — 58-mashg'ulotda test, 59- va 60-mashg'ulotlarda amaliy imtih
 | O'quv ustaxonasi | rasmiy eng kichik talab — 30 m², 8 ish o'rni uchun taxminan 45 m² (o'rinlar orasi 1,8 m bo'lganda); doska, proyektor, shamollatish, umumiy yorug'lik; to'silmagan chiqish yo'li; darsning ovozli video yozuvi kamida bir oy saqlanadi | 1 xona |
 | Ish o'rni | neytral oq yoritgichli ko'zgu, ish yuzasida 500 lyuks; har ko'zguga alohida rozetka; balandligi sozlanadigan stul; yuvsa bo'ladigan stol | 8 ta |
 | Ish o'rinlari orasi | ikki hujjatda ikki xil: sanitariya qoidasida 1,8 m (0306-12, 4.7-band), mehnatni muhofaza qilish qoidasida kamida 3 m (ro'yxat raqami 2458, 283-band). Xona hozircha 1,8 m bo'yicha hisoblangan, joy yetsa, 3 m qoldiriladi | to'rt o'rinli qatorda uchta oraliq: 5,4 m yoki 9 m |
-| Yong'in va elektr xavfsizligi | o't o'chirgich, yo'li ochiq; spirtli antiseptik zaxirasi uchun zich yopiladigan metall quti; aerozol spirt va vodorod peroksiddan alohida javonda, lampadan kamida 0,5 m narida; elektr jihozni elektrik oyiga kamida bir marta ko'radi (2458, 263-, 268–271-, 280-, 281-bandlar) | 1 ta o't o'chirgich, 1 ta quti |
+| Yong'in va elektr xavfsizligi | o't o'chirgich, yo'li ochiq; spirtli antiseptik zaxirasi uchun zich yopiladigan metall quti, isitgichdan uzoqda; aerozol spirt va vodorod peroksiddan alohida javonda, lampadan kamida 0,5 m narida; elektr jihozni elektrik oyiga kamida bir marta ko'radi, nosoz asbob ishlatilmaydi (2458, 107-, 109-, 263-, 268-, 269-, 271-, 280-, 281-bandlar) | 1 ta o't o'chirgich, 1 ta quti |
 | Qo'l yuvish joyi | oqar suv, suyuq sovun, qog'oz sochiq, qo'l antiseptigi | 2 ta |
 | Shaxsiy asbob to'plami | 8 cho'tka, kiprik qisqichi, uchi to'mtoq pinset, spatula, palitra; yopiq idishi bilan | 24 ta: 15 shaxsiy, 9 zaxira |
 | Umumiy kosmetika to'plami | yuz va ko'z uchun tozalovchi, namlovchi, primer, ton krem 5 tus, korrektor 4 rang, konsiler, pudra, korreksiya kremi, yorituvchi, rumyana 4 tus, ko'z soyasi 12 tus, qalam, layner, tush, lab balzami, lab konturi, lab bo'yog'i 5 tus, mustahkamlovchi sprey; yorlig'i to'liq | 4 ta |

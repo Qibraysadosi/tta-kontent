@@ -1,7 +1,7 @@
 ---
 dastur: A7-vizaj
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -101,7 +101,7 @@ Natija chegaraga yaqin chiqsa, o'quvchi ikkala shaklni yozadi va ko'proq ko'zga 
 | tekshiruv va surat | 2 | 3 | 3 |
 | Jami, daqiqa | 25 | 50 | 50 |
 
-Darsda teri navbatdan oldin tayyorlanadi (4), navbat — 21 daqiqa: 6 + 3 + 3 + 5 + 2 + 2. Hayotda Kamola shoshmaydi: 30, 60 va 90 daqiqa ishlaydi.
+32-, 33- va 37-darslarda teri navbatdan oldin tayyorlanadi (4), navbat — 21 daqiqa: 6 + 3 + 3 + 5 + 2 + 2. 59-darsda teri navbat ichida: 4 + 21 = 25 daqiqa. Hayotda Kamola shoshmaydi: 30, 60 va 90 daqiqa ishlaydi.
 
 ### Narx hisobi
 
@@ -140,12 +140,12 @@ Ro'yxatda yo'q narsa darsda talab qilinmaydi. Brend nomi aytilmaydi.
 | Kosmetika to'plami, 4 ta (ikki o'ringa bitta) | tozalovchi, ko'z uchun tozalovchi, namlovchi, primer, ton krem 5 tus, korrektor 4 rang, konsiler, tiniq pudra, korreksiya kremi, yorituvchi, rumyana 4 tus, ko'z soyasi 12 tus, qalam, layner, tush, lab balzami, lab konturi, lab bo'yog'i 5 tus, sprey | — | 3, 4, 6, 9–11, 13–22, 24–30, 32–45, 47–50, 59 |
 | Alohida darslar uchun kosmetika, 4 tadan | yaltiroq ko'z soyasi — 38, 40–42; suvga chidamli ton krem va tush — 43–45, 47, 48; rangli layner — 49, 50; yangilash to'plamchasi namunasi, 1 ta — 44 | — | 38, 40–45, 47–50 |
 | Bir martalik buyumlar | tush cho'tkasi, lab aplikatori, latekssiz sponj, paxta tayoqcha va disk, salfetka, yoqalik | — | 3, 4, 6, 9–11, 13–22, 24–30, 32–45, 47–50, 59 |
-| Sinov mini-idishi, 45 ta | 3 ml, yorlig'i bilan, har kishiga 3 ta; yorliq namunasi chop etiladi | — | 4 |
+| Sinov mini-idishi, 45 ta | 3 ml, yorlig'i bilan, har kishiga 3 ta; yorliq namunasi chop etiladi: nomi, quyilgan sanasi, muddati, qo'llash tartibi | — | 4 |
 | Soxta kiprik | tasma: 27, 41, 42; tutam 8–12 mm: 27, 45, 47, 48; latekssiz yelim va yechuvchi vosita | — | 25 (sinov), 27, 41, 42, 45, 47, 48 |
 | Dezinfeksiya burchagi | IV xavf sinfi, tayyor eritma; 2 qopqoqli idish, qo'lqop, quritish to'ri | — | 5, 9; har amaliy darsdan keyin yordamchi xodim |
 | Taymer, 2 ta | hammaga ko'rinadigan | telefon taymeri | 2, 5, 9, 17, 18, 30, 32–37, 41, 42, 47, 48, 54, 59, 60; ikki navbatli hamma dars |
 | Rangi almashadigan lampa, 2 ta | sariq va oq | uydagi ikki xil lampa | 2, 13, 38, 49, 51 |
-| Santimetrli yumshoq lenta, 8 ta | har odamdan keyin artiladi | ip va chizg'ich | 19, 22 |
+| Santimetrli yumshoq lenta, 8 ta | har odamdan keyin artiladi | ip va chizg'ich | 19, 22, 30, 59 |
 | Ko'zoynak gardishi, 3 xil | linzasiz; har odamdan keyin antiseptikli salfetka bilan artiladi | — | 33 |
 | Smartfon | kamera, kalkulyator, brauzer; yo'q o'quvchiga guruh telefoni | — | 17–19, 37, 41, 42, 47–56, 60 |
 | Yuz sxemasi, 12 rangli qalam | chop etilgan varaq; 12 qismli rang doirasi — 12, 15, 24, 28 | qo'lda chizilgan sxema | hamma darsda |
@@ -157,7 +157,7 @@ Telefoni yoki interneti yo'q o'quvchi 49-, 51- va 56-darslar uy vazifasini marka
 
 ### Har amaliy darsning tartibi
 
-1. Amaliy darsga makiyajsiz yuz bilan kelinadi, uzuk yechiladi, soch yig'iladi. Qo'lni sovun bilan dars boshida birinchi navbat (7–8 kishi, 4 daqiqa), almashish paytida ikkinchi navbat yuvadi. Orada va o'z yuziga tegishdan oldin toza qo'lga antiseptik yetadi (manba: 22).
+1. Amaliy darsga makiyajsiz yuz bilan kelinadi, uzuk yechiladi, soch yig'iladi. Qo'lni sovun bilan dars boshida birinchi navbat (7–8 kishi, 4 daqiqa), almashish paytida ikkinchi navbat yuvadi. Orada va o'z yuziga tegishdan oldin toza qo'lga antiseptik yetadi (manba: 22). Krem yoki bo'yoq tekkan qo'l toza emas. Birinchi navbat sherigining yuziga tegishdan oldin qo'lini salfetkaga artib, antiseptikni quriguncha surtadi, krem qolsa — sovun bilan yuvadi. Ishini tugatgan o'quvchi ham shunday qiladi, dars tugagach esa hamma qo'lini sovun bilan yuvadi. Bu — sinf uchun qisqa tartib. Salonda har mijozdan oldin va keyin qo'l sovun bilan yuviladi (manba: 7, 10.8-band), bu farq 2-darsda aytiladi.
 2. Ish o'rnida toza to'plam, bir martalik buyum, «ishlatilgan» qutisi va chiqindi idishi turadi.
 3. Yakunda har kim o'z cho'tkasini artib, «ishlatilgan» qutisiga soladi. Model xohlasa, makiyajni yechadi (3 daqiqa), ko'z atrofini 22-darsdagi usulda. Yuvish va dezinfeksiyani darsdan keyin yordamchi xodim qiladi, to'plam ertasigacha quriydi. Bir kunda ikki guruh o'qisa, to'plam ikki barobar kerak.
 
@@ -183,7 +183,8 @@ Hisob: 15 kishi, 8 ish o'rni, 2 ta yuvish joyi. Har qator — 80 daqiqa.
 | 59, imtihon | 5 | — | — | 65: 30 + 5 + 30 | — | 10: ko'rik, natija |
 
 - **Teri.** 30-, 32–35- va 37-darslarda hamma terisini bir vaqtda, o'z yuzida tayyorlaydi. Boshqa darslarda — navbat ichida.
-- **Almashish, 4 daqiqa.** 7–8 kishi 2 ta joyda 40–60 soniyadan qo'l yuvadi, sherigi shu payt toza to'plam va yoqalikni qo'yadi.
+- **Qo'l.** 30- va 32–37-darslarda hamma avval o'z yuziga krem yoki bo'yoq surtadi. Birinchi navbat sherigining yuziga tegishdan oldin qo'lini tozalaydi: salfetka, antiseptik, krem qolsa — sovun. Jadvalga daqiqa qo'shilmaydi: qo'l krem singguncha artiladi, antiseptik ish boshida suriladi, 30 va 37 da — testdan keyin.
+- **Almashish, 4 daqiqa.** 7–8 kishi 2 ta joyda 40–60 soniyadan qo'l yuvadi. Ishini tugatgan sherigi shu payt qo'lini salfetkaga artib, antiseptik suradi, keyin toza to'plam va yoqalikni qo'yadi.
 - **Ko'rik.** Nazoratda almashish 5 daqiqa: yuvishga navbat kutayotganlarning yuzi shu payt ko'riladi, har biri 1 daqiqadan. Ikkinchi navbatniki — oxirida, 30 va 37 da ulgurmagani «Mustahkamlash» boshida. Guruh 10 kishidan katta bo'lsa, yuzlarni o'qituvchi va yordamchi o'qituvchi bo'lib oladi, ko'pi bilan 5 tadan.
 - **Navbat ichida, daqiqa.** 17: ish 20, surat 3. 18: teri turi 2, ton 2, teri tayyorlash 4, ton krem 5, korrektor va konsiler 4, pudra 2, tekshiruv 1. 30: shakl 2, korreksiya va rumyana 3, qosh 4, ko'z 7, kiprik va tush 3, lab 2. 35: asos 6, qosh 3, ko'z 5. 32, 33, 37: «Obraz vaqti» da.
 
@@ -223,11 +224,11 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 | Mashg'ulot | Nima yaratiladi | Keyin qayerda ishlatiladi | Kelmagan o'quvchiga nima beriladi |
 |---|---|---|---|
 | 1 | yo'l-yo'riq varag'idagi imzo | 2–60, amaliyotga ruxsat | darsdan oldin 10 daqiqalik yo'l-yo'riq |
-| 4 | bilakdagi uch namuna, «Sinov jadvali» | 9–11, 13 | sinovni kelgan kuni boshlaydi; 7 kun model bo'lmaydi, sherigida ishlaydi |
-| 8 | sherigining «Mijoz kartasi» va «Surat roziligi» | 17, 31, 37, 41, 42, 47, 48, 51, 55 | dars boshida 5 daqiqada to'ldiradi |
+| 4 | bilakdagi uch namuna, «Sinov jadvali» | 9–11, 13, 59 | sinovni kelgan kuni boshlaydi; 7 kun model bo'lmaydi, sherigida ishlaydi |
+| 8 | sherigining «Mijoz kartasi» va «Surat roziligi» | 17, 31, 37, 41, 42, 47, 48, 51, 55, 59 | dars boshida 5 daqiqada to'ldiradi |
 | 10, 13 | kartaga teri turi va ton raqami yoziladi | 11, 14–18, hamma obraz | o'qituvchi bilan 5 daqiqada aniqlaydi |
 | 17 | birinchi oldin–keyin surat | 51 | 18-darsdagi suratini oladi |
-| 19, 22, 23 | yuz o'lchovi, qosh va ko'z sxemasi | 20, 21, 24–30, 37, 42 | konspektdagi namuna bilan 5 daqiqada chizadi |
+| 19, 22, 23 | yuz o'lchovi, qosh va ko'z sxemasi | 20, 21, 24–30 (30 da o'lchov yopiq), 37, 42 | konspektdagi namuna bilan 5 daqiqada chizadi |
 | 31 | sherigining «Uslub kartasi» | 33, 37, 38, 46 | uyda telefon orqali suhbatlashadi |
 | 36 | «Uyga borgach» eslatmasi | 37, 43, 48 | tayyor namunani ko'chiradi |
 | 37 | 1-obraz sahifasi | 52, 55, 60 | qayta topshirish kunida bajaradi |
@@ -361,10 +362,10 @@ Nazoratda vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim; daqiqalar 
 ### 1-modul. Kirish, gigiyena va xavfsizlik (1–9-mashg'ulotlar)
 
 - **Albatta kiradi:**
-  - 1 — boshlang'ich so'rov (5 savol, bahosiz), «Kirish yo'l-yo'rig'i» va imzo, bitiruvchining vakolati. Namunadagi besh xato: ochiq iflos sponj, umumiy tush, stoldagi choy, yorliqsiz idish, yig'ilmagan soch.
-  - 2 — chapda toza, o'rtada ish, o'ngda ishlatilgan zona (chapaqayda teskari). Qo'l yuvish plakati (manba: 22), uzuk yechiladi, tirnoq kalta. Stul balandligi sozlanadi, vizajist egilib ishlamaydi. Ko'zgu chirog'idan tashqari umumiy yorug'lik ham yoqiladi (manba: 27, 86-band). O'rinlar orasi sanitariya qoidasida 1,8 m, mehnat muhofazasi qoidasida kamida 3 m: ikkalasi ham aytiladi, masala ochiq (`04`, 4-bo'lim).
+  - 1 — boshlang'ich so'rov (5 savol, bahosiz), «Kirish yo'l-yo'rig'i» va imzo, bitiruvchining vakolati. Yo'l-yo'riqdagi «shprits-ruchka» atamasi bir gapda izohlanadi, to'liq tartib 7-darsda. Namunadagi besh xato: ochiq iflos sponj, umumiy tush, stoldagi choy, yorliqsiz idish, yig'ilmagan soch.
+  - 2 — chapda toza, o'rtada ish, o'ngda ishlatilgan zona (chapaqayda teskari). Qo'l yuvish plakati (manba: 22), uzuk yechiladi, tirnoq kalta. Qo'l yuvishning sinf va salondagi farqi aytiladi («Har amaliy darsning tartibi», 1-band). Stul balandligi sozlanadi, vizajist egilib ishlamaydi. Ko'zgu chirog'idan tashqari umumiy yorug'lik ham yoqiladi (manba: 27, 86-band). O'rinlar orasi sanitariya qoidasida 1,8 m, mehnat muhofazasi qoidasida kamida 3 m: ikkalasi ham aytiladi, masala ochiq (`04`, 4-bo'lim).
   - 3 — jadvaldagi 8 cho'tka va 10 vosita: tozalovchi, namlovchi, ton krem, korrektor, konsiler, pudra, rumyana, ko'z soyasi, tush, lab bo'yog'i.
-  - 4 — yorliqdan yetti narsa: nomi, vazifasi, tarkibi, ishlab chiqarilgan sanasi, yaroqlilik muddati, foydalanish qoidasi, ishlab chiqaruvchi (manba: 12, 19). Besh allergen guruhi: tabiiy kauchuk, atir, konservant, bo'yoq, metall. Uyga faqat uch vosita beriladi, 3 ml dan. Yorlig'i: nomi, sanasi, «kuniga 2 marta», tozalovchida yana «5 daqiqadan keyin yuving». Sinov joyi ishqalanmasin: bilakning ichki tomoni yoki tirsak bukilishi, eni 2–3 sm; vosita odatdagi qalinlikda surtiladi (manba: 20). Ilgari kuchli reaksiya bergan o'quvchi sinov qilmaydi.
+  - 4 — yorliqdan yetti narsa: nomi, vazifasi, tarkibi, ishlab chiqarilgan sanasi, yaroqlilik muddati, foydalanish qoidasi, ishlab chiqaruvchi (manba: 12, 19). Besh allergen guruhi: tabiiy kauchuk, atir, konservant, bo'yoq, metall. Uyga faqat uch vosita beriladi, 3 ml dan. Yorlig'i: nomi, quyilgan sanasi, asl idishidagi muddati (manba: 27, 270-band), «kuniga 2 marta», tozalovchida yana «5 daqiqadan keyin yuving». Sinov joyi ishqalanmasin: bilakning ichki tomoni yoki tirsak bukilishi, eni 2–3 sm; vosita odatdagi qalinlikda surtiladi (manba: 20). Ilgari kuchli reaksiya bergan o'quvchi sinov qilmaydi. X5 dagi «anafilaksiya» atamasi bir gapda izohlanadi, to'liq tartib 7-darsda.
   - 5 — ikki tartib. Cho'tka: «ishlatilgan» qutisi → salfetkaga artish → tuki pastga, iliq oqar suv va sovun → tiniq suvgacha chayish → eritma, taymer (yo'riqnomadagi muddat) → chayish va siqish → yotqizib quritish → yopiq idish, sana. Metall: yuvmasdan eritmaga → taymer → oqar suvda chayish → quritish → yopiq idish (manba: 7, 9.17-band). Eritmani o'qituvchi quyadi; idish yorlig'ida nomi, konsentratsiyasi, sanasi. Sponj, tush cho'tkasi, lab aplikatori yuvilmaydi — tashlanadi. Tibbiyot xodimi 10 daqiqada ko'zni yuvish va kesilganda qonni to'xtatishni ko'rsatadi.
   - 6 — krem spatula bilan, pudra to'kib, lab bo'yog'i qirib olinadi; tush cho'tkasi idishga qayta botirilmaydi; qalam yo'nilib, rangi palitraga chiqariladi. Boshqa idishga olingan vositaga nomi va muddati yoziladi, qo'lda tayyorlangani ishlatilmaydi (manba: 27, 267-, 270-bandlar).
   - 7 — vaziyatlar jadvali, muloyim rad namunasi. Kasallik nomi bilan tashxis qo'yilmaydi. «Allergik reaksiya tartibi» to'liq: o'z shprits-ruchkasi, 103, shu joyda yotqizish, turg'izmaslik. Uch kishilik mashq: mijoz, yordam beruvchi, 103 ga qo'ng'iroq qiluvchi. Tibbiyot xodimi xavfli belgilarni suratda ko'rsatadi, mashqni tuzatadi.
@@ -406,7 +407,7 @@ Nazoratda vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim; daqiqalar 
   - 29 — juftlikda biri ko'zga, biri labga urg'u beradi; bitta yuzda bitta diqqat nuqtasi (manba: 5, B2.03.3).
 - **Boshqa modulga qoldiriladi:** tutunli ko'z — 39 ga; yaltiroq — 40 ga; to'liq tutam kiprik — 45 ga.
 - **Ko'p qiynaladigan joy:** ikki ko'zni bir xil qilish. Har bosqich ikki ko'zda birdan bajariladi, vizajist bir qadam orqaga chekinib qaraydi.
-- **Oraliq nazorat:** 30-mashg'ulot: test, keyin navbat bilan korreksiya, qosh, ko'z va lab. Yuz asosi baholanmaydi: «Takrorlash» da hamma o'z terisini namlaydi va pudra bosadi. Soxta kiprik testda so'raladi.
+- **Oraliq nazorat:** 30-mashg'ulot: test, keyin navbat bilan korreksiya, qosh, ko'z va lab. 19-darsdagi o'lchov yopib qo'yiladi, yuz lentada qayta o'lchanadi. Yuz asosi baholanmaydi: «Takrorlash» da hamma o'z terisini namlaydi va pudra bosadi. Soxta kiprik testda so'raladi.
 
 ### 4-modul. Kundalik makiyaj va yoshga xos yondashuv (31–37-mashg'ulotlar)
 
@@ -444,7 +445,7 @@ Nazoratda vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim; daqiqalar 
   - 50 — eskiz, keyin ko'zda grafik chiziq; atlas naqshidan g'oya; podiumda uzoqdan ko'rinishi. Faqat ko'z uchun mo'ljallangan rangli layner.
   - 51 — yorug'lik yondan-old, fon bir xil, taqqoslanadigan kadr. Raqamli ishlov teri va yuz shaklini o'zgartirmaydi (manba: 14, 12-band). Mijoz so'rasa, surat o'chiriladi.
   - 52 — narx jadvali Kamola raqamlarida, qadam-baqadam; bozor narxi haqida raqam aytilmaydi.
-  - 53 — yozilish xabari: sana, joy, narx, davomiylik, bekor qilish sharti. Shikoyat: eshitish, uzr, yechim; yengil reaksiyada — yuvish, shifokor, vosita yorlig'ini berish; lab yoki til shishgan, nafas qiyin bo'lsa, birinchi javob: «Shprits-ruchkangiz bo'lsa, ishlating. Hozir 103 ga qo'ng'iroq qiling va yoting».
+  - 53 — yozilish xabari: sana, joy, narx, davomiylik, bekor qilish sharti. Shikoyat: eshitish, uzr, yechim; yengil reaksiyada — vositani yuvish, kuzatish va yorlig'ini berish, bir sutkada o'tmasa, dermatolog; lab yoki til shishgan, nafas qiyin bo'lsa, birinchi javob: «Shprits-ruchkangiz bo'lsa, ishlating. Hozir 103 ga qo'ng'iroq qiling, yoting va o'rningizdan turmang».
 - **Boshqa modulga qoldiriladi:** rezyume — 56 ga; soliq maqomi — 57 ga.
 - **Ko'p qiynaladigan joy:** o'z vaqtini narxga qo'shmaslik. Tayyorgarlik va yakun daqiqalari alohida yozdiriladi.
 - **Oraliq nazorat:** 54-mashg'ulot, 60 daqiqa: 10 daqiqa test, 30 daqiqa yangi karta bo'yicha reja, narx va taklif xati, 20 daqiqa juftlikda suhbat va portfolio sahifasi. Juftliklar bir vaqtda gaplashadi, har kishi 1,5 daqiqa tinglanadi; 12 kishidan katta guruhda yarmini yordamchi oladi.
@@ -458,4 +459,4 @@ Nazoratda vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim; daqiqalar 
   - 58 — 40 savol, 40 daqiqa; 20 daqiqa nutq rejasi: kim, nima istadi, nima qildim, qancha vaqt, narx, nimani o'zgartirardim.
 - **Boshqa modulga qoldiriladi:** yangi texnika kiritilmaydi, faqat takrorlash.
 - **Ko'p qiynaladigan joy:** himoyada hamma narsani aytishga urinish. Bitta obrazga bir daqiqa ajratiladi.
-- **Oraliq nazorat:** yo'q. 59: 30 daqiqalik navbat — 5 reja, 25 obraz. 8 xil karta: unda faqat tadbir, kiyim, istak va cheklov yoziladi. Teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi, baho ham shunga qarab qo'yiladi. `amaliy.md` ga boshqa, sinov kartasi yoziladi. Komissiya — o'qituvchi, yordamchi va salon vakili, har biri 2–3 ish o'rnini kuzatadi. 60: 15 kishi × 4 daqiqa = 60 daqiqa, 10 daqiqa natija va xulosa.
+- **Oraliq nazorat:** yo'q. 59: 30 daqiqalik navbat — 5 reja, 25 obraz (teri shu ichida). 8 xil karta: unda faqat tadbir, kiyim, istak va cheklov yoziladi. Teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi, yuz lentada o'lchanadi. Sherigining yoki modelning haqiqiy cheklovi (allergiya, sinovda qizartirgan vosita, linza) har doim amal qiladi: reja paytida uning «Mijoz kartasi» (teri turi va ton raqami 18-darsdagidek yopiq) va «Sinov jadvali» ko'riladi. Imtihon kartasidagi cheklov haqiqiysining ustiga qo'shiladi, zid kelsa, haqiqiysi ustun. Baho ham shularga qarab qo'yiladi. `amaliy.md` ga boshqa, sinov kartasi yoziladi. Komissiya — o'qituvchi, yordamchi va salon vakili, har biri 2–3 ish o'rnini kuzatadi. 60: 15 kishi × 4 daqiqa = 60 daqiqa, 10 daqiqa natija va xulosa.

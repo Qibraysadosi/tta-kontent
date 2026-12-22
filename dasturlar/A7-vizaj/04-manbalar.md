@@ -1,7 +1,7 @@
 ---
 dastur: A7-vizaj
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -168,7 +168,7 @@ WorldSkills bilan qisqa solishtirish. U yerda ish butun go'zallik xizmatini qamr
 | 24 | kasbegasi.uz: Toshkent bo'yicha vakansiyalar bazasi | https://kasbegasi.uz/vakansiyalar?q=grim | 2026-12-22 | mehnat bozori: 56-mashg'ulot |
 | 25 | Sanepidqo'm nizomi, Vazirlar Mahkamasining 2025-yil 29-yanvardagi 48-son qarori | https://lex.uz/uz/docs/-7350831 | 2026-12-22 | salonni kim tekshirishi: 5-, 57-mashg'ulotlar |
 | 26 | Spot yangiliklar sayti: vaucher bilan o'qitiladigan kasblar ro'yxati, 2025-yil 27-yanvar | https://www.spot.uz/oz/2025/01/27/free-courses/ | 2026-12-22 | kurs nomi va kasb vaucher ro'yxatida borligi |
-| 27 | Maishiy xizmat ko'rsatish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2458, 2013-yil 24-may; amalda, oxirgi tahriri 2026-yil 14-yanvar | https://lex.uz/uz/docs/-2173212 | 2026-12-22 | yong'in, aerozol va spirt, elektr asbob, ish o'rinlari orasi (86-, 129-, 260–284-bandlar): 1-, 2-, 6-, 16-mashg'ulotlar |
+| 27 | Maishiy xizmat ko'rsatish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2458, 2013-yil 24-may; amalda, oxirgi tahriri 2026-yil 14-yanvar | https://lex.uz/uz/docs/-2173212 | 2026-12-22 | yong'in, aerozol va spirt, elektr asbob, idish yorlig'i, ish o'rinlari orasi (66-, 86-, 107-, 109-, 129-, 260–284-bandlar): 1-, 2-, 4-, 6-, 16-mashg'ulotlar |
 | 28 | MHRA, Buyuk Britaniya dori vositalari idorasi: anafilaksiyada qadamlar, 2023-yil 2-avgust | https://www.gov.uk/government/news/mhra-reinforces-anaphylaxis-emergency-guidance-as-hospital-admissions-rise | 2026-12-22 | NHS tartibini ikkinchi rasmiy manba bilan solishtirish: 7-mashg'ulot |
 
 ## Topilmagan ma'lumotlar

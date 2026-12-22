@@ -3,7 +3,7 @@ dastur: A7-vizaj
 tur: kalendar-reja
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -93,7 +93,7 @@ Soat hisobi: nazariy mashg'ulot — 2 + 0, aralash — 1 + 1, amaliy — 0 + 2 a
 - **Nazorat vaqti.** Har oraliq nazorat 10 daqiqalik testdan boshlanadi, qolgani amaliy topshiriq. 18-, 30- va 37-mashg'ulotlarda juftlik a'zolari navbat bilan ishlaydi: o'rin almashish, qo'l yuvish va tayyor yuzlarni ko'rish alohida hisoblangan. 18-mashg'ulot: test 10 + ish 20 + almashish va ko'rik 5 + ish 20 + ko'rik 5 = 60 daqiqa. 30- va 37-mashg'ulotlar: 10 + 21 + 5 + 21 + 3 = 60 daqiqa. Bu ikkisida teri nazorat oldidan, «Takrorlash» daqiqasida tayyorlanadi: hamma bir vaqtda, o'z yuzida. 9- va 54-mashg'ulotlarda topshiriqni hamma bir vaqtda bajaradi. Boshqa darslar hisobi — `06-yozuvchi-yoriqnomasi.md`, «Vaqt hisobi».
 - **Makiyajni yechish.** Ko'z atrofini ishqalamasdan yechish 22-mashg'ulotda 2 daqiqada ko'rsatiladi: 24-mashg'ulotdan boshlab dars oxirida kerak bo'ladi. To'liq tartib 36-mashg'ulotda o'rgatiladi va shu yerda kuzatuv bilan qabul qilinadi (N4).
 - **Kuzatuv varag'i.** 41- va 42-mashg'ulotlarda model ish paytida qulaylik, tozalik va vaqtni belgilaydi. Asos, ko'z va lab bandlarini ish tugagach, oynaga qarab to'ldiradi: bunga 3 daqiqa ajratilgan.
-- **Imtihon kartasi.** 59-mashg'ulotda kartadan tadbir, kiyim, istak va cheklov olinadi. Teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi.
+- **Imtihon kartasi.** 59-mashg'ulotda kartadan tadbir, kiyim, istak va cheklov olinadi. Teri turi, yuz va ko'z shakli sherigining o'zidan aniqlanadi. Sherigining o'z mijoz kartasi va sinov jadvalidagi cheklov (allergiya, qizartirgan vosita, linza) har doim amal qiladi. Imtihon kartasidagi cheklov uning ustiga qo'shiladi.
 - **5-modul nazorati ikki kunga bo'lingan.** Juftlikning birinchi a'zosi amaliy qismni 47-mashg'ulotda, ikkinchisi 48-mashg'ulotda topshiradi: vaqti ham, varag'i ham bir xil. Test hammaga 48-mashg'ulotda beriladi.
 - **Juftlik.** Uni o'quvchilar o'zlari, o'zaro rozilik bilan tanlaydi. Guruhda son toq bo'lsa, bir o'quvchi o'z yuzida, ko'zgu oldida ishlaydi. Kimdir model bo'lishni istamasa, uning sherigi taklif qilingan modelda yoki o'z yuzida ishlaydi. 18 yoshga to'lmagan o'quvchi faqat ota-onasining yozma roziligi bilan model bo'ladi.
 - **Sezuvchanlik sinovi.** Yangi vosita yuzga birinchi marta tegishidan kamida bir kun oldin bilakda sinaladi. Qaysi vosita qaysi darsda sinalishi `06-yozuvchi-yoriqnomasi.md` jadvalida.

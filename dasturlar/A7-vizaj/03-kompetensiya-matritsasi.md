@@ -1,7 +1,7 @@
 ---
 dastur: A7-vizaj
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
