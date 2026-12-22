@@ -6,13 +6,13 @@ modul: 1
 mavzu: "Kurs bilan tanishuv va birinchi kadr"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 2-ilova, 8-, 16- va 17-bandlar: yo'l-yo'riq tartibi (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 raqami (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7901164 — Oliy sud Plenumining 21-son qarori, 12-band: odam faqat roziligi bilan suratga olinadi (tekshirilgan: 2026-12-22)"
-  - "https://lex.uz/uz/docs/-7694451 — 527-son qaror, nizom, 25- va 29-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7694451 — 527-son qaror, nizom, 25-, 29- va 30-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-5877863 — 88-son qaror, 6-ilova, 9-band, «l»: guvohnoma (tekshirilgan: 2026-12-22)"
   - "https://support.apple.com/guide/iphone/record-a-video-iph61f49e4bb/ios — iPhone'da video yozish, pauza va surat tugmalari (tekshirilgan: 2026-12-22)"
   - "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios — ekranga bosib fokuslash (tekshirilgan: 2026-12-22)"
@@ -34,7 +34,7 @@ Dars oxirida o'quvchi:
 
 - **Jihoz:** o'quvchilarning o'z telefoni, 2 ta zaxira telefon, o'qituvchi telefoni, proyektor, doska, uzaytirgich, aptechka.
 - **Material:** har kishiga bittadan `amaliy.md`, so'rov varag'i, ruchka va ikki varaq A4 qog'oz (biri kartochkaga, ikkinchisi daftari yo'qqa). Guruhga bitta imzo varag'i. Uyga — konspekt va test, qog'ozda yoki telefonda.
-- **Bir kun oldin:** ikki namuna kadr tayyorlang, 10 soniyadan. Birinchisida kartochkani juda yaqindan, telefonni ataylab qimirlatib oling, ikkinchisida pastdagi sakkiz qadam bilan. Telefon ekranini proyektorga chiqarib ko'ring. Zaxira telefonlarni zaryadlang, kamerasini oching: ruxsat so'rasa, javob bering. Android va iPhone'da **Video** (Видео) yozuvi, yozish tugmasi va kichik rasmcha qayerda ekanini ko'rib qo'ying.
+- **Bir kun oldin:** narx kartochkasini yozing (matni — `amaliy.md`, 1-bosqich), u ko'rsatib berishda ham kerak. Keyin ikki namuna kadr tayyorlang, 10 soniyadan. Birinchisida kartochkani juda yaqindan, telefonni ataylab qimirlatib oling, ikkinchisida pastdagi sakkiz qadam bilan. Telefon ekranini proyektorga chiqarib ko'ring. Zaxira telefonlarni zaryadlang, kamerasini oching: ruxsat so'rasa, javob bering. Android va iPhone'da **Video** (Видео) yozuvi, yozish tugmasi va kichik rasmcha qayerda ekanini ko'rib qo'ying.
 - **Darsdan oldin, 15 daqiqa:** yo'lakni bo'shating, simlarni devor bo'ylab yig'ing, telefon zaryadlanadigan bitta joyni belgilang. Chiqish eshigi, umumiy o'chirgich va aptechka joyini aniqlang. Imzo varag'iga F.I.Sh. va sanani, doskaga dars kunlari va soatini yozing.
 - **Biror narsa yetmasa:** telefon ekrani proyektorga chiqmasa, o'quvchilar ikki qator bo'lib atrofingizda turadi, ikkinchi ko'rsatishda qatorlar almashadi. Telefoni ishlamasa, zaxirasini bering; u ham yetmasa, sherigining telefonida oladi: egasi rozi bo'lib, kamerani o'zi ochib beradi. Tok o'chsa, dars deraza yorug'ida, slaydsiz davom etadi.
 
@@ -119,7 +119,7 @@ O'tish: «Rahmat. Telefonni qo'lga olishdan oldin bitta jiddiy gap bor».
 
 **Yo'l-yo'riq.** (4-slayd.) «Videoga olayotib, biror narsaga qoqilganmisiz?» Kutilgan javob: ha, ekranga qarab yurib. Jim qolishsa: «Ekranga qaraganda oyog'ingiz ostini ko'rasizmi?»
 
-(Har narsani o'z joyida ko'rsatadi.) «Bu — kirish yo'l-yo'rig'i (вводный инструктаж), qoidamiz beshta. Bir: o'z joyimizda o'tirib olamiz, ekranga qarab yurmaymiz, stulga chiqmaymiz. Ikki: yo'lak bo'sh turadi, sumkalar stol ostida. Uch: sim, vilka va rozetkaga tegmaymiz, telefon faqat mana shu yerda zaryadlanadi. Kuyindi hidi yoki uchqun sezsangiz, hech narsani ushlamay, meni chaqirasiz. To'rt: telefon qattiq qizisa, yozishni to'xtatib, stolga qo'yamiz. Besh: bugun kadrga odam olmaymiz. Kimdir tushib qolsa, kadrni uning ko'zi oldida o'chirasiz. Olov yoki tutun ko'rinsa, hammamiz shu eshikdan chiqamiz va 112 ga qo'ng'iroq qilamiz. Aptechka mana bu yerda».
+(Har narsani o'z joyida ko'rsatadi.) «Bu — kirish yo'l-yo'rig'i (вводный инструктаж), qoidamiz beshta. Bir: o'z joyimizda o'tirib olamiz, ekranga qarab yurmaymiz, stulga chiqmaymiz. Ikki: yo'lak bo'sh turadi, sumkalar stol ostida. Uch: sim, vilka va rozetkaga tegmaymiz, telefon faqat mana shu yerda zaryadlanadi. Kuyindi hidi yoki uchqun sezsangiz, hech narsani ushlamay, meni chaqirasiz. To'rt: telefon qattiq qizisa, yozishni to'xtatib, stolga qo'yamiz. Besh: bugun kadrga odam olmaymiz. Kimdir tushib qolsa, kadrni uning ko'zi oldida o'chirasiz. Olov yoki tutunni kim ko'rsa, hammani ogohlantiradi, shu eshikdan chiqamiz va 112 ga qo'ng'iroq qilamiz. Aptechka mana bu yerda».
 
 - «Sherigingiz telefonini ulab, simini yo'lakdan o'tkazdi. Nima deysiz?» Kutilgan javob: simni oling, zaryadlash joyi boshqa yerda. Jim qolishsa: «Shu yerdan kimdir o'tsa-chi?»
 - «Kadringizga orqadagi o'quvchining yuzi tushib qoldi. Endi-chi?» Kutilgan javob: ko'zi oldida o'chiraman, qayta olaman. Jim qolishsa: «U bunga rozi bo'lganmidi?»
@@ -130,11 +130,11 @@ O'tish: «Rahmat. Telefonni qo'lga olishdan oldin bitta jiddiy gap bor».
 
 (6-slayd.) «Mijoz bizga faqat “chiroyli” degan edi, qolganini savol berib bildik. Narxlar o'quv misoli uchun. Daftarga uch gap yozing: mijoz kim, unga nima kerak, biz nima tayyorlaymiz». Kutilgan javob: mijoz — «Iliq non» egasi Sevara; «Nonushta to'plami» uyga yetkazilishini mahalla bilsin; uchta qisqa video va bir daqiqalik reklama roligi.
 
-(7-slayd.) «Misolimizda bu buyurtmani Dilnoza oladi, yonida sherigi Jasur. Kurs davomida siz Dilnozaning o'rnida ishlaysiz. Yo'limiz 60 dars, yetti qism: kamera, kadr va ovoz, telefonda montaj, ya'ni kadrlarni kesib ulash, ssenariy, kompyuterda montaj, mijoz bilan ishlash, himoya. Kunlar va soat doskada. Birinchi olti qism nazorat bilan tugaydi. 59-darsda 40 savolli test bor. 71 ball, ya'ni kamida 29 ta to'g'ri javob bo'lsa, hujjat beriladi: vaucher guruhida sertifikat, pullik guruhda guvohnoma. Yana bir shart — davomat: soatlarning yarmidan ko'pini uzrsiz qoldirgan odam chetlashtiriladi».
+(7-slayd.) «Misolimizda bu buyurtmani Dilnoza oladi, yonida sherigi Jasur. Kurs davomida siz Dilnozaning o'rnida ishlaysiz. Yo'limiz 60 dars, yetti qism: kamera, kadr va ovoz, telefonda montaj, ya'ni kadrlarni kesib ulash, ssenariy, kompyuterda montaj, mijoz bilan ishlash, himoya. Kunlar va soat doskada. Birinchi olti qism nazorat bilan tugaydi. 59-darsda 40 savolli test bor. 71 ball, ya'ni kamida 29 ta to'g'ri javob bo'lsa, hujjat beriladi: vaucher guruhida sertifikat, pullik guruhda guvohnoma. Davomat qoidasi alohida: soatlarning yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi. Og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini keltirasiz».
 
 **Ko'rsatib berish.** (8-slayd; ikki namuna kadrni qo'yadi.) «Ikkalasi bitta telefonda olingan. Qaysi birini Sevaraga ko'rsatasiz, nega?» Kutilgan javob: ikkinchisini, narxi o'qiladi, tasvir titramaydi. «Yozish boshlanganidan to'xtaguncha olingan bo'lak kadr (кадр) deyiladi. Undagi eng muhim narsa — obyekt (объект), bugun u narx kartochkasi. Uch belgini tekshiramiz: tiniq, qimirlamagan, kamida 10 soniya».
 
-(9-slayd; sakkiz qadamni ko'rsatadi, 4-qadamda to'xtaydi.) «Ekranga nega bosdim?» Kutilgan javob: kamera yozuvni tiniq ko'rsatsin deb. Jim qolishsa: «Kamera devor emas, yozuv kerakligini qayerdan biladi?» «To'g'ri, tiniq joyni o'zimiz tanladik. Bu — fokus (фокус)».
+(9-slayd; sakkiz qadamni ko'rsatadi. 2-qadamda hamma o'z telefonida **Video** ni ochguncha kutadi, 4-qadamda to'xtab so'raydi.) «Ekranga nega bosdim?» Kutilgan javob: kamera yozuvni tiniq ko'rsatsin deb. Jim qolishsa: «Kamera devor emas, yozuv kerakligini qayerdan biladi?» «To'g'ri, tiniq joyni o'zimiz tanladik. Bu — fokus (фокус)».
 
 (10-slayd; ikkinchi marta, imkon bo'lsa, boshqa turdagi telefonda.) «Endi siz aytasiz, men bajaraman. Nimadan boshlay?» (Faqat aytilganini qiladi. 5-qadamda tugmaga barmog'ini yaqin olib boradi, lekin bosmaydi.) «Mana, ancha turdim. Kadr tayyormi?» Kutilgan javob: yo'q, vaqt yurmadi. Jim qolishsa: «Ekranda qizil belgi bormi?» «To'g'ri. Qo'limizga emas, vaqtga ishonamiz». (Bosadi va oxirigacha bajaradi.)
 
@@ -149,6 +149,7 @@ Aylanib yurganda so'raladi:
 - «Yozilayotganini nimadan bilyapsiz?» — vaqt yuryapti.
 - «Tirsakni stoldan uzsangiz, kadrda nima o'zgaradi?» — tasvir titraydi.
 - «Birinchi kadrdan keyin nimani o'zgartirdingiz?» — faqat bitta narsani aytsin.
+- «Kadringiz nega tiniq va tinch chiqdi?» — yozuvga bosdim, tirsagimni tiradim. Varag'ida «e» yo'q odamdan so'rang: bu javobsiz «A'lo» qo'yilmaydi.
 
 (12-slayd, oxirgi 10 daqiqa.) «To'rt-besh kishi bitta stolga yig'iling. Kadr ovozsiz ko'riladi. Chap tomondagi odam bitta tavsiya beradi: “Kadringizda … yaxshi chiqibdi. Keyingi safar … qiling”». (Guruhma-guruh o'tadi, har kadrni ko'rib, darajani varaqqa yozadi.)
 

@@ -1,0 +1,181 @@
+{
+  "hukm": "otdi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "dars-ishlanma.md; konspekt.md",
+      "joy": "dars-ishlanma: «Tayanch matn», «Buyurtma va kurs», 7-slayd gapi; konspekt: «Kurs qanday o'tadi», oxirgi gap; ikkala faylning «manbalar» ro'yxati",
+      "ogirlik": "mayda",
+      "muammo": "5-band: davomat qoidasi ikki joyda noaniq. 1) O'qituvchi «71 ball bo'lsa, hujjat beriladi. Yana bir shart — davomat» deydi. Hujjat sharti bitta — test (527-son nizom, 25-band), davomat esa o'qishdan chetlashtirish qoidasi (29-band). 2) Konspektda «kela olmasangiz, oldindan ayting» deyilgan: o'quvchi ogohlantirsam yetadi deb o'ylaydi. Nizomda uzrli sabab — baxtsiz hodisa va og'ir kasallik, u hujjat bilan tasdiqlanadi (30-band). Chetlashtirilgan odamga bir yil vaucher qayta berilmaydi (29-band), shuning uchun bu gap aniq bo'lishi kerak.",
+      "tuzatish": "Davomat alohida qoida deb aytilsin, og'ir kasallik yoki baxtsiz hodisada hujjat kerakligi qo'shilsin, manbaga 30-band yozilsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Yana bir shart — davomat: soatlarning yarmidan ko'pini uzrsiz qoldirgan odam chetlashtiriladi».",
+          "yangi": "Davomat qoidasi alohida: soatlarning yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi. Og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini keltirasiz»."
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "527-son qaror, nizom, 25- va 29-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)",
+          "yangi": "527-son qaror, nizom, 25-, 29- va 30-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "Dars soatlarining yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi: kela olmasangiz, oldindan ayting.",
+          "yangi": "Dars soatlarining yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi. Kela olmasangiz, oldindan ayting; og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini ham keltiring."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "527-son qaror, nizom, 25- va 29-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)",
+          "yangi": "527-son qaror, nizom, 25-, 29- va 30-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md; dars-ishlanma.md; slaydlar.md; test.json",
+      "joy": "konspekt: «Suratga olishdan oldin», beshta qoidadan keyingi gap; dars-ishlanma: «Tayanch matn», «Yo'l-yo'riq»; slaydlar: Slayd 4 izohi; test: A2-M01-Q03",
+      "ogirlik": "mayda",
+      "muammo": "6-band: olov yoki tutunni ko'rgan o'quvchi xonadan chiqadi va 112 ga qo'ng'iroq qiladi, lekin boshqalarni ogohlantirishi hech qayerda aytilmagan. Uni birinchi bo'lib o'quvchi ko'rishi, o'qituvchi esa sezmay qolishi mumkin. 819-son qarorning namunaviy yo'riqnomasida odamlarni olib chiqish va rahbarga xabar berish ham bor (3-ilovadagi nizomning 8-ilovasi, 24- va 25-bandlar). A1 kursining 1-darsida shu kamchilik tuzatilgan.",
+      "tuzatish": "To'rt joyda ham birinchi harakat — hammani ogohlantirish bo'lsin. Testda javob kaliti o'zgarmaydi, faqat savoldagi «birinchi ishingiz» va izoh shunga moslanadi.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "Olov yoki tutun ko'rinsa, xonadan chiqing va 112 ga qo'ng'iroq qiling.",
+          "yangi": "Olov yoki tutun ko'rsangiz, hammani ogohlantiring, xonadan chiqing va 112 ga qo'ng'iroq qiling."
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Olov yoki tutun ko'rinsa, hammamiz shu eshikdan chiqamiz va 112 ga qo'ng'iroq qilamiz.",
+          "yangi": "Olov yoki tutunni kim ko'rsa, hammani ogohlantiradi, shu eshikdan chiqamiz va 112 ga qo'ng'iroq qilamiz."
+        },
+        {
+          "fayl": "slaydlar.md",
+          "eski": "Olov yoki tutunda hamma chiqadi, 112 ga qo'ng'iroq qilinadi.",
+          "yangi": "Olov yoki tutunni ko'rgan odam hammani ogohlantiradi, hamma chiqadi, 112 ga qo'ng'iroq qilinadi."
+        },
+        {
+          "fayl": "test.json",
+          "eski": "Dars paytida xonaga tutun kirdi. Birinchi ishingiz nima bo'ladi?",
+          "yangi": "Dars paytida xonaga tutun kirdi. Nima qilasiz?"
+        },
+        {
+          "fayl": "test.json",
+          "eski": "Olov yoki tutunda avval xonadan chiqiladi, keyin 112 ga qo'ng'iroq qilinadi.",
+          "yangi": "Olov yoki tutunda hamma ogohlantiriladi, xonadan chiqiladi va 112 ga qo'ng'iroq qilinadi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Kerakli jihoz va tayyorgarlik», «Bir kun oldin» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: o'qituvchi bir kun oldin «kartochkani juda yaqindan» suratga olishi kerak, «Ko'rsatib berish qadamlari» esa «Kartochka oldindan yozilgan» deb boshlanadi. Bu qanday kartochka va unga nima yozilishi ishlanmaning hech bir joyida aytilmagan: matni faqat `amaliy.md` ning 1-bosqichida turibdi, unga havola yo'q.",
+      "tuzatish": "Tayyorgarlik bandining boshiga kartochkani yozish va matni qayerda ekani qo'shilsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "- **Bir kun oldin:** ikki namuna kadr tayyorlang, 10 soniyadan.",
+          "yangi": "- **Bir kun oldin:** narx kartochkasini yozing (matni — `amaliy.md`, 1-bosqich), u ko'rsatib berishda ham kerak. Keyin ikki namuna kadr tayyorlang, 10 soniyadan."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn», «Ko'rsatib berish», 9-slayd oldidagi qavs ichidagi gap",
+      "ogirlik": "mayda",
+      "muammo": "12-band: tayanch matnda o'qituvchi faqat 4-qadamda to'xtaydi. «Ko'rsatib berish qadamlari» va 9-slayd izohida esa 2-qadamda ham to'xtaladi: hamma o'z telefonida Video rejimini ochadi. Matnga qarab dars o'tgan o'qituvchi buni o'tkazib yuborsa, rejimni topolmagan o'quvchi amaliy ishning 5 daqiqalik navbatida qiynaladi.",
+      "tuzatish": "Tayanch matnga 2-qadamdagi to'xtash ham yozilsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "(9-slayd; sakkiz qadamni ko'rsatadi, 4-qadamda to'xtaydi.)",
+          "yangi": "(9-slayd; sakkiz qadamni ko'rsatadi. 2-qadamda hamma o'z telefonida **Video** ni ochguncha kutadi, 4-qadamda to'xtab so'raydi.)"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn», «Amaliy ish», «Aylanib yurganda so'raladi» ro'yxati",
+      "ogirlik": "mayda",
+      "muammo": "9-band: `amaliy.md` da «A'lo» uchun o'quvchi kadr nega tiniq va tinch chiqqanini aytishi shart. Ishlanmada esa o'qituvchi buni hech qayerda so'ramaydi: oxirgi 10 daqiqada faqat kadrni ko'rib, darajani yozadi. Bir o'qituvchi so'ramasdan «A'lo» qo'yadi, boshqasi «Yaxshi» — baho bir xil chiqmaydi.",
+      "tuzatish": "Aylanib yurgandagi savollarga shu savol, kutilgan javobi va kimdan so'ralishi qo'shilsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "- «Birinchi kadrdan keyin nimani o'zgartirdingiz?» — faqat bitta narsani aytsin.",
+          "yangi": "- «Birinchi kadrdan keyin nimani o'zgartirdingiz?» — faqat bitta narsani aytsin.\n- «Kadringiz nega tiniq va tinch chiqdi?» — yozuvga bosdim, tirsagimni tiradim. Varag'ida «e» yo'q odamdan so'rang: bu javobsiz «A'lo» qo'yilmaydi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "amaliy.md",
+      "joy": "«Murakkabroq variant», 4-gap",
+      "ogirlik": "mayda",
+      "muammo": "9-band: o'quvchi burchak «nechanchi soniyada joyidan siljishini» yozadi, lekin tirsagi stolda bo'lsa, burchak 22 soniyada ham siljimasligi mumkin — dars aynan shunga o'rgatadi. Unda birinchi son yo'q, farqni aytib bo'lmaydi. «Siljidi» deb nimani hisoblash ham aytilmagan, asosiy topshiriqda esa chegara bor: bir barmoq eni.",
+      "tuzatish": "O'lchov asosiy topshiriqdagidek bo'lsin, siljimagan holatga ham son berilsin.",
+      "yamoq": [
+        {
+          "fayl": "amaliy.md",
+          "eski": "Ruchka bilan tekshiring: burchak nechanchi soniyada joyidan siljiydi?",
+          "yangi": "Ruchka bilan tekshiring: burchak nechanchi soniyada bir barmoq enidan uzoqqa ketadi? Ketmasa, 22 deb yozing."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "video-ssenariy.md",
+      "joy": "«Reja», 3-band",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «ikki ko'p xato» — noto'g'ri birikma, «ko'p» so'zi xatoning soniga tegishlidek o'qiladi. Ma'nosi — ko'p uchraydigan ikki xato.",
+      "tuzatish": "Birikma to'g'rilansin.",
+      "yamoq": [
+        {
+          "fayl": "video-ssenariy.md",
+          "eski": "3. Uch belgini tekshirish, ikki ko'p xato.",
+          "yangi": "3. Uch belgini tekshirish, ko'p uchraydigan ikki xato."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md",
+      "joy": "«Mobilograf nima ish qiladi», 1-abzas; «Yaxshi kadrning uch belgisi», 1-abzas",
+      "ogirlik": "mayda",
+      "muammo": "7-band: ikki abzasda ikkitadan qalin atama bor (mobilograf va mijoz; kadr va obyekt). Uslub qo'llanmasining 9-bo'limida abzasda bittadan oshmasin deyilgan, A1, A3 va A4 ning 1-darslarida shunday.",
+      "tuzatish": "Har abzasda asosiy atama qalin qolsin, ikkinchisi oddiy yozilsin.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "Buyurtma bergan odam **mijoz** (заказчик) deyiladi.",
+          "yangi": "Buyurtma bergan odam mijoz (заказчик) deyiladi."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "Undagi eng muhim odam yoki narsa — **obyekt** (объект).",
+          "yangi": "Undagi eng muhim odam yoki narsa — obyekt (объект)."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Olti faylda qadamlar, vaqt (80 daqiqa, amaliy ish 30), narx hisobi va modullar bir xil; test kalitsiz yechildi — 10/10; me'yorlar lex.uz dan, iPhone tugmalari va fokuslash Apple yordam sahifalaridan tasdiqlandi. So'rov, imzo varag'i va 13–15 kishilik tartib namuna dars qolipida yozilgan: bu markazning o'z matni, ko'chirma emas.",
+  "tekshirildi": "2026-12-22"
+}

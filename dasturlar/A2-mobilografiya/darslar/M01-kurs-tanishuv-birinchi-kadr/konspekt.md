@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kurs bilan tanishuv va birinchi kadr"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://support.apple.com/guide/iphone/record-a-video-iph61f49e4bb/ios — iPhone'da video yozish, yozish paytidagi pauza va surat tugmalari (tekshirilgan: 2026-12-22)"
@@ -14,7 +14,7 @@ manbalar:
   - "https://lex.uz/uz/docs/-7901164 — Oliy sud Plenumining 21-son qarori, 12-band: odam faqat roziligi bilan suratga olinadi (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 2-ilova, 8-band: kirish yo'l-yo'rig'i (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 raqami (tekshirilgan: 2026-12-22)"
-  - "https://lex.uz/uz/docs/-7694451 — 527-son qaror, nizom, 25- va 29-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7694451 — 527-son qaror, nizom, 25-, 29- va 30-bandlar: 71 ball va davomat (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-5877863 — 88-son qaror, 6-ilova, 9-band, «l»: guvohnoma (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7577924 — 369-son qaror, 3-ilova, 8-band: malaka sertifikatini malakani baholash markazi beradi (tekshirilgan: 2026-12-22)"
 ---
@@ -33,7 +33,7 @@ Mijozga topshiriladigan har qanday video shunday kichik bo'laklardan yig'iladi.
 
 ## Mobilograf nima ish qiladi
 
-To'yni, nabirangizni yoki o'zingiz pishirgan tortni telefonda videoga olgan bo'lsangiz kerak. **Mobilograf** (мобилограф) ham telefon bilan ishlaydi, faqat boshqa odamning buyurtmasi uchun. Buyurtma bergan odam **mijoz** (заказчик) deyiladi.
+To'yni, nabirangizni yoki o'zingiz pishirgan tortni telefonda videoga olgan bo'lsangiz kerak. **Mobilograf** (мобилограф) ham telefon bilan ishlaydi, faqat boshqa odamning buyurtmasi uchun. Buyurtma bergan odam mijoz (заказчик) deyiladi.
 
 Kursda bitta mijozimiz bor: Sevara, «Iliq non» novvoyxonasining egasi (o'quv misoli). U nonushtani uylarga yetkazib bera boshladi, mahalla esa buni bilmaydi. Suhbatni u «chiroyli qilib bering» deb boshladi. Qolgani savol berilgandan keyin ochildi:
 
@@ -62,7 +62,7 @@ Sevaraning buyurtmasini kurs oxirigacha o'zingiz bajarasiz. Yo'limiz 60 dars, ye
 
 Birinchi olti qismning har biri nazorat bilan tugaydi. 59-darsda 40 savolli test bor. Hujjat uchun 71 ball kerak, ya'ni kamida 29 ta to'g'ri javob. Vaucher guruhida sertifikat, pullik guruhda guvohnoma beriladi. U kursni tugatganingizni bildiradi, malaka darajasini esa bermaydi: darajani malakani baholash markazi alohida imtihondan keyin tasdiqlaydi.
 
-Dars soatlarining yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi: kela olmasangiz, oldindan ayting.
+Dars soatlarining yarmidan ko'pini uzrsiz qoldirgan odam o'qishdan chetlashtiriladi. Kela olmasangiz, oldindan ayting; og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini ham keltiring.
 
 ## Suratga olishdan oldin
 
@@ -74,7 +74,7 @@ Ekranga qaragan odam oyog'i ostini ko'rmaydi. Shuning uchun sinfda beshta qoida 
 4. Telefon qattiq qizisa, yozishni to'xtatib, stolga qo'yasiz.
 5. Kadrga odam olmaysiz: odam faqat roziligi bilan suratga olinadi. Kimdir tushib qolsa, kadrni uning ko'zi oldida o'chirasiz.
 
-Olov yoki tutun ko'rinsa, xonadan chiqing va 112 ga qo'ng'iroq qiling.
+Olov yoki tutun ko'rsangiz, hammani ogohlantiring, xonadan chiqing va 112 ga qo'ng'iroq qiling.
 
 Darsga kelmagan bo'lsangiz, keyingi mashg'ulotdan oldin o'qituvchidan yo'l-yo'riq (инструктаж) olib, imzo chekasiz. Usiz suratga olishga chiqilmaydi. Uydagi mashqni esa stolda, buyum bilan bajarsangiz bo'ladi.
 
@@ -82,7 +82,7 @@ Darsga kelmagan bo'lsangiz, keyingi mashg'ulotdan oldin o'qituvchidan yo'l-yo'ri
 
 ## Yaxshi kadrning uch belgisi
 
-Yozish boshlanganidan to'xtaguncha olingan bitta bo'lak **kadr** (кадр) deyiladi. Undagi eng muhim odam yoki narsa — **obyekt** (объект). Bugungi obyekt — qog'ozga yozilgan narx: yozuv o'qilsa, kadr tiniq, o'qilmasa, darhol bilinadi.
+Yozish boshlanganidan to'xtaguncha olingan bitta bo'lak **kadr** (кадр) deyiladi. Undagi eng muhim odam yoki narsa — obyekt (объект). Bugungi obyekt — qog'ozga yozilgan narx: yozuv o'qilsa, kadr tiniq, o'qilmasa, darhol bilinadi.
 
 Kadr uch belgiga qarab tekshiriladi:
 

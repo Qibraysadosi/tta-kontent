@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kurs bilan tanishuv va birinchi kadr"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 2-ilova, 8-band: kirish yo'l-yo'rig'i (tekshirilgan: 2026-12-22)"
@@ -72,7 +72,7 @@ Slaydlar proyektorda, telefon ekrani ham shu yerda ko'rsatiladi. 8-slaydda ikki 
 
 **Tasvir:** besh kichik rasm: ekranga qarab yurgan odam va yerdagi sumka, yo'lakdagi sim, rozetka, qizigan telefon, kadrga tushib qolgan yuz; har birining ustida qizil chiziq
 
-**O'qituvchi izohi:** Yo'l-yo'riq, 8 daqiqa: 4 qoidalar, 1 ikki savol, 3 imzo. Qoidalar slayddan o'qilmaydi, xonaning o'zida ko'rsatiladi. Zaryadlash joyi, chiqish eshigi va aptechkani ham ko'rsating. Olov yoki tutunda hamma chiqadi, 112 ga qo'ng'iroq qilinadi. Imzodan oldin har kim bitta qoidani o'z so'zi bilan aytadi.
+**O'qituvchi izohi:** Yo'l-yo'riq, 8 daqiqa: 4 qoidalar, 1 ikki savol, 3 imzo. Qoidalar slayddan o'qilmaydi, xonaning o'zida ko'rsatiladi. Zaryadlash joyi, chiqish eshigi va aptechkani ham ko'rsating. Olov yoki tutunni ko'rgan odam hammani ogohlantiradi, hamma chiqadi, 112 ga qo'ng'iroq qilinadi. Imzodan oldin har kim bitta qoidani o'z so'zi bilan aytadi.
 
 ## Slayd 5
 

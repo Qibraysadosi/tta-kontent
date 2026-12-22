@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kurs bilan tanishuv va birinchi kadr"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://support.apple.com/guide/iphone/record-a-video-iph61f49e4bb/ios — iPhone'da video yozish, pauza va surat tugmalari (tekshirilgan: 2026-12-22)"
@@ -34,7 +34,7 @@ Bitta telefonda olingan ikki kadr yonma-yon turadi: birida narxni o'qib bo'lmayd
 
 1. Joy va telefonni tayyorlash.
 2. Yozuvga bosish va yozish.
-3. Uch belgini tekshirish, ikki ko'p xato.
+3. Uch belgini tekshirish, ko'p uchraydigan ikki xato.
 
 ## Kadrlar jadvali
 

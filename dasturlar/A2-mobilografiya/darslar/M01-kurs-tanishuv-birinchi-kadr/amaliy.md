@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kurs bilan tanishuv va birinchi kadr"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://support.apple.com/guide/iphone/record-a-video-iph61f49e4bb/ios — iPhone'da video yozish (tekshirilgan: 2026-12-22)"
@@ -101,4 +101,4 @@ Eng yaxshi kadringiz baholanadi, nechanchi urinish ekani ahamiyatsiz. Jadval yuq
 
 ## Murakkabroq variant
 
-Vaqtingiz ortsa, 5 daqiqada qo'lingizni sinang. Shu kadrni yana oling, endi vaqt 22 ga yetguncha. Ruchka bilan tekshiring: burchak nechanchi soniyada joyidan siljiydi? Keyin tirsaklarni stoldan uzib, bir marta shunday oling. Ikki sonni daftarga yozing va farqini sherigingizga ayting.
+Vaqtingiz ortsa, 5 daqiqada qo'lingizni sinang. Shu kadrni yana oling, endi vaqt 22 ga yetguncha. Ruchka bilan tekshiring: burchak nechanchi soniyada bir barmoq enidan uzoqqa ketadi? Ketmasa, 22 deb yozing. Keyin tirsaklarni stoldan uzib, bir marta shunday oling. Ikki sonni daftarga yozing va farqini sherigingizga ayting.

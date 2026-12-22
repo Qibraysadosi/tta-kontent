@@ -23,10 +23,10 @@
     },
     {
       "id": "A2-M01-Q03",
-      "savol": "Dars paytida xonaga tutun kirdi. Birinchi ishingiz nima bo'ladi?",
+      "savol": "Dars paytida xonaga tutun kirdi. Nima qilasiz?",
       "variantlar": ["Xonadan chiqib, 112 ga qo'ng'iroq qilaman", "Tutun qayerdan chiqayotganini videoga olaman", "Rozetkadagi hamma vilkalarni sug'uraman", "Derazani ochib, joyimda kutib turaman"],
       "togri": 0,
-      "izoh": "Olov yoki tutunda avval xonadan chiqiladi, keyin 112 ga qo'ng'iroq qilinadi. Simga tegish ham, videoga olish ham vaqtni oladi va xavfli.",
+      "izoh": "Olov yoki tutunda hamma ogohlantiriladi, xonadan chiqiladi va 112 ga qo'ng'iroq qilinadi. Simga tegish ham, videoga olish ham vaqtni oladi va xavfli.",
       "daraja": "oson",
       "natija": "N1"
     },

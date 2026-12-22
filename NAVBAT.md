@@ -43,7 +43,7 @@ T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulo
 - [ ] T2-A1-M08 — Excel'da operatsiyalar jurnalini yuritish: dars to'plami
 - [ ] T2-A1-M09 — Jurnaldan aylanma-saldo qaydnomasini tuzish: dars to'plami
 - [ ] T2-A1-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
-- [ ] T2-A2-M01 — Kurs bilan tanishuv va birinchi kadr: dars to'plami
+- [x] T2-A2-M01 — Kurs bilan tanishuv va birinchi kadr: dars to'plami
 - [ ] T2-A2-M02 — Suratga olishda xavfsizlik: dars to'plami
 - [ ] T2-A2-M03 — Suratga olishdan oldin rozilik: dars to'plami
 - [ ] T2-A2-M04 — Telefonni suratga olishga tayyorlash: dars to'plami
