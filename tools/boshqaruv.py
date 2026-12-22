@@ -192,6 +192,10 @@ def navbat_toldir(bosqich: str) -> None:
                 bid = f"{bosqich}-{k}-{r['belgi']}"
                 if r["modul"] == modul and bid not in mavjud:
                     qatorlar.append(f"- [ ] {bid} — {r['mavzu']}: dars to'plami")
+            oxirgi = max((r["modul"] for r in rejalar.get(k, [])), default=0)
+            bid = f"{bosqich}-{k}-OR{modul}"
+            if modul < oxirgi and bid not in mavjud:
+                qatorlar.append(f"- [ ] {bid} — {modul}-modul: oraliq nazorat" + (" va xavfsizlik qo'llanmasi" if modul == 1 else ""))
         if bosqich == "T2":
             for b in ("B1", "B2", "B3"):
                 bid = f"T2-{b}-{modul:02d}"

@@ -74,3 +74,23 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: hujjatlarda markaz nomi `[EGASI TO'LDIRADI]`.
 - Javob:
 
+### 16. Nogironligi bor yoshlar kurslari oxirida qaysi hujjat beriladi?
+- Nega kerak: TZ 2.6 da «sertifikat» deyilgan, 88-son qaror (6-ilova, 9-band, «l») esa qo'shimcha ta'limdan keyin guvohnoma berilishini belgilaydi.
+- Hozirgi taxmin: guvohnoma; A-dasturlarning pullik guruhida ham shunday.
+- Javob:
+
+### 17. Sinflardagi haqiqiy jihoz qanday?
+- Nega kerak: dars ishlanmalari aniq jihozga yoziladi. Kerakli ma'lumot: kompyuterlar soni, Windows va Office versiyasi, printer-skaner (A3); 1C relizi (A1); videomontaj uchun kompyuter quvvati (A2); beshta o'quv stendi va kamida III guruhli o'qituvchi (A5); massaj kushetkalari (A6).
+- Hozirgi taxmin: 10–15 kishilik guruh, har kishiga bitta kompyuter, Windows 11 va Microsoft 365 (menyusi ruscha), bepul muqobillari ham ko'rsatiladi; A5 da 5 ta stend.
+- Javob:
+
+### 18. Har bir kasb bo'yicha hamkor ish beruvchi bormi?
+- Nega kerak: pasportda «Ish beruvchi ishtiroki» qatori bor; PQ-418 bo'yicha dasturlarning yarmi ish beruvchi ishtirokida tuzilishi davlat maqsadi. Ish beruvchi dastur va yakuniy topshiriqni ko'rib chiqadi, imtihon komissiyasida qatnashadi.
+- Hozirgi taxmin: `[EGASI TO'LDIRADI]`.
+- Javob:
+
+### 19. Elektromontyorlarga razryad (malaka) imtihonini qaysi baholash markazi oladi?
+- Nega kerak: kurs elektr xavfsizligi guruhini ham, razryadni ham bermaydi; razryad malakani baholash markazida beriladi. Hozircha bunday markaz bilan shartnoma bormi yoki o'z markazingiz ochilishini kutamizmi?
+- Hozirgi taxmin: dasturda «bitiruvchi baholash markazida imtihon topshiradi» deb yoziladi, markaz nomi ko'rsatilmaydi.
+- Javob:
+

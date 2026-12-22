@@ -89,7 +89,7 @@ Qaror markaz qanday ishlashini (3-ilova, namunaviy nizom) va qanday akkreditatsi
 | Mehnat muhofazasi, sanoat, texnika va yong'in xavfsizligi, sanitariya, gigiyena | yo'q | `02`, 7-bo'lim |
 | Foydalanilgan materiallar ro'yxati | qisman: `00-meyoriy-asos.md`, faqat me'yoriy hujjatlar | `02`, 8-bo'lim |
 
-Bo'lim raqamlari `umumiy/shablonlar/baholash-markazi/` shablonlaridan. `07-talabgor-qollanmasi.md` va `08-ekspert-qollanmasi.md` rasmiy tarkibda yo'q, ular foydali qo'shimcha. `06-jarayon-hujjatlari/` da sertifikat, pasport, imtihon sxemasi va bayonnoma nizomning 1–4-ilovalari shaklida olinadi. Ariza va baholash varag'iga rasmiy shakl berilmagan, ularni o'zimiz tuzamiz.
+Bo'lim raqamlari `umumiy/shablonlar/baholash-markazi/` shablonlaridan. `07-talabgor-qollanmasi.md` va `08-ekspert-qollanmasi.md` rasmiy tarkibda yo'q, ular foydali qo'shimcha. `06-jarayon-hujjatlari/` da to'rt shakl bor: ariza, bayonnoma (nizomning 4-ilovasi bo'yicha), baholash varag'i, ekspert yo'riqnomasi; ariza va baholash varag'iga rasmiy shakl berilmagan, ularni o'zimiz tuzamiz. Sertifikat, pasport va imtihon sxemasi nizomning 1–3-ilovalarida tasdiqlangan: ular qayta tuzilmaydi, `00-meyoriy-asos.md` da havola beriladi.
 
 ### Dasturlarga ta'siri
 
