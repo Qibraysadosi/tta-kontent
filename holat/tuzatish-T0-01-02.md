@@ -70,7 +70,8 @@ Topshiriqdagi ikki yangi qoida `umumiy/ishchi-yoriqnoma.md` ga kirdi: skript bil
 
 - **XATO:** A5, A6, A9 konspektida «Xavfsizlik» bloki; A5, A6, A9, B3 ning hamma fayli va A7, A8 hujjatlarida `shart` belgisi; pasportda 8–15 natija kodi; test savolidagi kod shakli; C hujjatlarida «Moslashtirish»; ingliz tilida «Darslar xaritasi»; eksport maydonlari; B da `00`–`02`, «LOYIHA» belgisi, `06-…` papkasidagi qolgan ko'rsatma; olti blokdan keyin 300 savol, 15 topshiriq va qolgan fayllar; blok va T4 hukmlarining shakli.
 - **OGOH:** blok qadamlardan keyin tursa; A6, A9 darsida vakolat chegarasi va xavfli belgilar; C darsida tanaffus qatori; ovoz matni 600–900 so'z; darsdagi va imtihondagi kodlar soni; oraliq nazorat 30–60 daqiqa; pasport hajmi; yakuniy bank 200 savol; eskirgan yig'ma bank.
-- Sinov (`/tmp`): shablonlardan yig'ilgan 11 to'plamda soxta xabar chiqmadi, 40 ta ataylab buzilgan holatning hammasi to'g'ri aniqlandi. Eski skript bergan har xabar yangisida ham bor, N95 dan tashqari. A1–A5 da 0 xato; yangi ogohlantirish faqat A2 da, ikkita.
+- Sinov (`/tmp`): shablonlardan yig'ilgan 11 to'plamda soxta xabar chiqmadi (yarim tayyor ikki B to'plamida ikkitadan o'rinli ogohlantirish), 40 ta ataylab buzilgan holatning hammasi to'g'ri aniqlandi. Eski skript bergan har xabar yangisida ham bor, N95 dan tashqari. A1–A5 da 0 xato; yangi ogohlantirish faqat A2 da, ikkita.
+- Shablon fayllarining o'zi tekshirilsa, 3 xato chiqadi: konspekt (422 so'z), video ssenariy (393) va o'quvchi varag'i (382) hajm chegarasidan kam. Bu o'rinli: ular to'ldirilmagan qolip, shu uch xabar tuzatishdan oldin ham bor edi.
 
 ## Boshqaruvchi qiladigan ishlar
 
@@ -96,7 +97,7 @@ Topshiriqdagi ikki yangi qoida `umumiy/ishchi-yoriqnoma.md` ga kirdi: skript bil
 
 ## A1–A6 hujjatlarida ham o'zgarishi kerak bo'lgan narsalar
 
-Holat: 2026-12-22, 09:05. **A6 da o'zgartirish kerak emas:** `00`–`06` fayllari yangi shablon bilan yozilgan, quyidagi hamma band bo'yicha ko'rib chiqildi, skript 0 xato beradi (faqat glossariy hali yo'q edi). Quyidagi ro'yxat A1–A5 uchun. Avval 1–5-bandlar: ular rahbar imzolaydigan matn va rasmiy talabga tegishli.
+Holat: 2026-12-22, 09:10. **A6 da o'zgartirish kerak emas:** `00`–`06` fayllari yangi shablon bilan yozilgan, quyidagi hamma band bo'yicha ko'rib chiqildi, skript 0 xato, 0 ogohlantirish beradi. Quyidagi ro'yxat A1–A5 uchun. Avval 1–5-bandlar: ular rahbar imzolaydigan matn va rasmiy talabga tegishli.
 
 **1. `00-pasport.md`, «Baholash tizimi», jadvaldan keyingi matn — A1–A5.** Hozir besh xil shart yozilgan. Olib tashlanadi: A1 — «Oraliq nazorat va amaliy imtihonda ham chegara 71 ball…»; A2 — «Umumiy yakuniy ball ham 71 dan kam bo'lmaydi»; A3 — «Umumiy yakuniy ball kamida 56…»; A4 — «Yakuniy amaliy imtihonda ham chegara 71 ball, oraliq nazoratda — 56 ball»; A5 — «Amaliy imtihonda ham chegara 71 ball». Hammasida o'rniga bitta matn:
 
