@@ -1,0 +1,97 @@
+{
+  "dastur": "A3-kompyuter-savodxonligi",
+  "mashgulot": 2,
+  "mavzu": "Windows oynalari va sichqoncha mashqi",
+  "savollar": [
+    {
+      "id": "A3-M02-Q01",
+      "savol": "Oynani yopmasdan, pastdagi tasmaga tushirib qo'ymoqchisiz. Uning tepasida nimani bosasiz?",
+      "variantlar": ["Chiziqcha belgisini", "To'rtburchak belgisini", "«×» belgisini", "Yonidagi bo'sh joyni"],
+      "togri": 0,
+      "izoh": "Chiziqcha — Yig'ish (Свернуть): oyna ko'zdan ketadi, dastur esa ishlab turaveradi. To'rtburchak oynani kattalashtiradi, «×» yopadi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q02",
+      "savol": "Narxlar ro'yxati uzun, oxirgi qatorlari oynaga sig'mayapti. Ularni ko'rish uchun nima qilasiz?",
+      "variantlar": ["O'ng tugmani ro'yxat ustida bosaman", "Chap tugmani ikki marta tez bosaman", "G'ildirakni o'zimga qarab aylantiraman", "Oynani tepasidan ushlab, pastga suraman"],
+      "togri": 2,
+      "izoh": "G'ildirak uzun yozuvni yurgizadi: o'zingizga qarab aylantirsangiz, pasti chiqadi, teskarisiga — boshi. Sudrash yozuvni emas, butun oynani ko'chiradi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q03",
+      "savol": "Kalkulyator oynasini ekranda boshqa joyga sudramoqchisiz. Uni qayeridan ushlaysiz?",
+      "variantlar": ["Raqamli tugmalari ustidan", "Burchagidagi «×» belgisidan", "Pastdagi tasma rasmchasidan", "Tepasidagi bo'sh joyidan"],
+      "togri": 3,
+      "izoh": "Oyna tepasidagi bo'sh joydan, dastur nomi bilan uch tugma orasidan sudraladi. Raqamlar ustidan ushlansa, oyna joyidan qimirlamaydi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q04",
+      "savol": "Ish tugadi, ekranda ikkita oyna ochiq turibdi. Kompyuterni o'chirish nimadan boshlanadi?",
+      "variantlar": ["Ikkala oynani yopishdan", "Monitor tugmasini bosishdan", "Ikkala oynani yig'ib qo'yishdan", "Blokdagi tugmani bosib turishdan"],
+      "togri": 0,
+      "izoh": "Avval oynalar yopiladi, keyin kompyuter menyudan o'chiriladi. Yig'ilgan dastur yopilmagan, u ishlab turaveradi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M02-Q05",
+      "savol": "Malika Kalkulyatorni ekranning chap chetigacha surdi, chap yarmida xira iz paydo bo'ldi. Endi nima qilsa, oyna shu yarmiga joylashadi?",
+      "variantlar": ["Chap tugmani qo'yib yuborsa", "Chap tugmani yana ikki marta bossa", "Oynani ekranning tepasiga sursa", "O'rtadagi to'rtburchakni bossa"],
+      "togri": 0,
+      "izoh": "Xira iz oyna qayerga tushishini ko'rsatadi. Shu payt barmoq ko'tarilsa, oyna chap yarmini egallaydi.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q06",
+      "savol": "Kalkulyator chap yarmiga joylashdi. O'ng yarmida narxlar yozuvining kichik oynasi chiqdi. Ikkalasi yonma-yon tursin desangiz, nima qilasiz?",
+      "variantlar": ["Narxlarni ish stolidagi yorlig'idan qayta ochaman", "Kichik oynani bir marta bosaman", "Kalkulyatorni ekranning o'ng chetiga sudrayman", "Kalkulyatorning chiziqchasini bosaman"],
+      "togri": 1,
+      "izoh": "Windows ikkinchi oynani o'zi taklif qiladi: kichik oyna bosilsa, narxlar o'ng yarmini egallaydi. Yorliqni qayta ochish shart emas, yozuv allaqachon ochiq.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q07",
+      "savol": "Sardor «Kalkulyator o'chib ketdi» deyapti. Pastdagi tasmada uning rasmchasi turibdi, tagida kalta chiziq bor. Unga nima deysiz?",
+      "variantlar": ["Kompyuterni menyudan o'chirib, qayta yoqing", "Dastur buzilibdi, o'qituvchini chaqiring", "Yorlig'ini ikki marta bosib, yangisini oching", "Rasmchasini bir marta bosing, oyna qaytadi"],
+      "togri": 3,
+      "izoh": "Rasmcha tagidagi chiziq dastur ochiqligini bildiradi: oyna yig'ilgan yoki orqada qolgan. Bir marta bosish uni qaytaradi, yangisini ochish kerak emas.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q08",
+      "savol": "Ish paytida ko'rsatkich qotib qoldi. Sichqonchani ko'tarib, qaytadan qo'ydingiz, baribir qimirlamayapti. Endi nima qilasiz?",
+      "variantlar": ["Simini sug'urib, qaytadan ulab ko'raman", "Simiga tegmay, o'qituvchini chaqiraman", "Blokdagi quvvat tugmasini bosib turaman", "Sichqonchani stolga urib-urib qo'yaman"],
+      "togri": 1,
+      "izoh": "Yoniq kompyuterda sim ulab-uzilmaydi, tugmani bosib turish esa ishni chala qoldiradi. Nosozlikni topdingiz, uni o'qituvchi, ishda mutaxassis tuzatadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A3-M02-Q09",
+      "savol": "Kalkulyator yig'ilgan edi. Shoshib, pastdagi tasmada uning rasmchasini ketma-ket ikki marta bosdingiz. Nima bo'ladi?",
+      "variantlar": ["Kalkulyator yopiladi, rasmchasi ham ketadi", "Ikkita Kalkulyator oynasi yonma-yon ochiladi", "Oyna chiqadi va shu zahoti yana yig'iladi", "Kalkulyator butun ekranga yoyilib oladi"],
+      "togri": 2,
+      "izoh": "Birinchi bosishda yig'ilgan oyna qaytadi. Endi u oldinda turibdi, ikkinchi bosish uni yana yig'adi. Shuning uchun rasmcha faqat bir marta bosiladi.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    },
+    {
+      "id": "A3-M02-Q10",
+      "savol": "Kalkulyatorni chiziqcha bilan yig'dingiz, narxlar yozuvini esa «×» bilan yopdingiz. Endi ikkalasi yana kerak. Ortiqcha oyna ochmay, ularni qanday qaytarasiz?",
+      "variantlar": ["Ikkalasini ham pastdagi tasmadan qaytaraman", "Kalkulyatorni tasmadan qaytaraman, narxlarni yorlig'idan ochaman", "Narxlarni tasmadan qaytaraman, Kalkulyatorni yorlig'idan ochaman", "Ikkalasini ham ish stolidagi yorlig'idan ochaman"],
+      "togri": 1,
+      "izoh": "Yig'ilgan Kalkulyator ochiq turibdi: tasmadagi rasmchasini bosish yetadi, yorlig'i bosilsa, ortiqcha oyna ochiladi. Yopilgan yozuv tasmada qolmaydi, u faqat yorlig'idan ochiladi.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    }
+  ]
+}
