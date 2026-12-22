@@ -1,0 +1,286 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "2-bo'lim, 16-qator; 6-bo'lim jadvali. `02` da: «Savollar rejasi», B2.01.5, B2.03.5 va B2.05.5 qatorlari; «Savollarga qo'shimcha talablar», 4-punkt; 8-bo'lim, 19-band",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: Prezidentning 2026-yil 26-maydagi PF-100-son farmoni (https://lex.uz/uz/docs/-8236831) uchala faylda ham yo'q. Undagi qoidalar 2027-yilgi soliq savollariga bevosita tegishli: umumiy rejimga o'tish chegarasi bazaviy hisoblash miqdorining 12 000 baravari (2-band, 2026-yil 1-iyundan); savdo, umumiy ovqatlanish va xizmat korxonasi 6 foizlik soddalashtirilgan qo'shilgan qiymat solig'ini tanlashi mumkin (5–7-bandlar, 2030-yil 1-yanvargacha); kichik biznesda xavf summasi 500 million so'mgacha bo'lsa soliq auditi, 100 million so'mgacha bo'lsa sayyor tekshiruv o'tkazilmaydi (11-band, 2028-yil 1-yanvargacha). B2.05.5 ga manba qilib ko'rsatilgan Soliq kodeksining 461-moddasida esa 2027-yil 1-yanvar tahririda ham eski chegara, bir milliard so'm turibdi. Shu manba bo'yicha yozilgan savolda noto'g'ri chegara chiqadi.",
+      "tuzatish": "Farmonni `00` ning 2- va 6-bo'limlariga, `02` dagi uch vazifaning manbasiga va 8-bo'limga qo'shish, savol shartida soliq rejimini ham aytish. Papkadan tashqarida: `umumiy/meyoriy-baza.md` ning 25-qatorida PF-100 «A, C» uchun deb belgilangan, unga «B» ham qo'shilsin.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| 16 | Soliq kodeksi, 2027-yil 1-yanvar holatidagi tahrir | soliq bazasi, hisobot, tekshiruv, e'tiroz va shikoyat | https://lex.uz/uz/docs/-4674902 | 2026-12-22 |",
+          "yangi": "| 16 | Soliq kodeksi, 2027-yil 1-yanvar holatidagi tahrir; Prezidentning 2026-yil 26-maydagi PF-100-son farmoni; soliq hisoboti shakllari, ro'yxat raqami 3221, oxirgi o'zgarishi 2026-yil 6-noyabrdan | soliq bazasi, hisobot, tekshiruv, e'tiroz va shikoyat; farmonda — rejim chegarasi, qo'shilgan qiymat solig'ining soddalashtirilgan tartibi, kichik biznesda tekshiruv cheklovi | https://lex.uz/uz/docs/-4674902; https://lex.uz/uz/docs/-8236831; https://lex.uz/uz/docs/-4745555 | 2026-12-22 |"
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| 2027-yil uchun soliq stavkalari, bazaviy hisoblash miqdori va eng kam ish haqi bo'yicha yangi hujjat topilmadi | lex.uz, 2026-12-22 holatiga | savol va topshiriqda hamma stavka shartda beriladi: [TEKSHIRILSIN: 2027-yil stavka va miqdorlari] |",
+          "yangi": "| 2027-yil uchun soliq stavkalari, bazaviy hisoblash miqdori va eng kam ish haqi bo'yicha yangi hujjat topilmadi | lex.uz, 2026-12-22 holatiga | savol va topshiriqda hamma stavka shartda beriladi: [TEKSHIRILSIN: 2027-yil stavka va miqdorlari] |\n| Umumiy soliq rejimiga o'tish chegarasi ikki xil: Soliq kodeksida yillik daromad bir milliard so'm, PF-100-son farmonda bazaviy hisoblash miqdorining 12 000 baravari, 2026-yil 1-iyundan | Soliq kodeksi, 461- va 462-moddalar; PF-100, 2-band | farmondagi yangi chegara olinadi, Kodeksni unga moslash 14-bandda topshirilgan. Savol va topshiriqda chegara so'mda beriladi: [TEKSHIRILSIN: Soliq kodeksining 461-moddasi PF-100 ga moslandimi] |\n| Savdo, umumiy ovqatlanish va xizmat korxonasi 2030-yil 1-yanvargacha uchinchi rejimni ham tanlashi mumkin: hamma aylanmadan 6 foiz qo'shilgan qiymat solig'i, foyda solig'i 0 foiz, xaridlar solig'i hisobga olinmaydi. Davlat ulushi 50 foiz va undan ko'p korxona hamda yirik soliq to'lovchi bunga kirmaydi | PF-100, 5–7-bandlar | soliqqa bog'liq savol va topshiriq shartida korxonaning rejimi yoziladi; rejim tanlanadigan topshiriqda uchalasi solishtiriladi |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "SK, 75-, 461-, 467-moddalar. Rejim chegarasi va imtiyoz sharti savolda beriladi",
+          "yangi": "SK, 75-, 461–462-, 467-moddalar; PF-100, 2- va 5–7-bandlar. Chegara PF-100 dan olinadi: SK da hali eski summa turibdi. Rejim chegarasi va imtiyoz sharti savolda beriladi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "SK, 76–80-, 266–269-, 297–317-moddalar; 830-son nizom, 11-, 14-bandlar; 249-son qaror",
+          "yangi": "SK, 76–80-, 266–269-, 297–317-moddalar; 830-son nizom, 11-, 14-bandlar; 249-son qaror; PF-100, 5–7-bandlar"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "SK, 137–140-, 146-, 156-, 158-, 230-, 232-moddalar; 1-son qaror",
+          "yangi": "SK, 137–140-, 146-, 156-, 158-, 230-, 232-moddalar; 1-son qaror; PF-100, 11-band: 2028-yil 1-yanvargacha kichik biznesda xavf summasi 500 million so'mgacha bo'lsa soliq auditi, 100 million so'mgacha bo'lsa sayyor tekshiruv o'tkazilmaydi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Ular har yil o'zgaradi: [TEKSHIRILSIN: 2027-yil stavka va miqdorlari].",
+          "yangi": "Ular har yil o'zgaradi: [TEKSHIRILSIN: 2027-yil stavka va miqdorlari]. Javob soliq rejimiga bog'liq bo'lsa, korxona qaysi rejimda ishlashi ham yoziladi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "19. Soliq kodeksi, 2027-yil 1-yanvar holatidagi tahrir — https://lex.uz/uz/docs/-4674902",
+          "yangi": "19. Soliq kodeksi, 2027-yil 1-yanvar holatidagi tahrir — https://lex.uz/uz/docs/-4674902; Prezidentning 2026-yil 26-maydagi PF-100-son farmoni — https://lex.uz/uz/docs/-8236831; soliq hisoboti shakllari, ro'yxat raqami 3221 — https://lex.uz/uz/docs/-4745555"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Topshiriqlar mazmuni», B1-AT-13 va B1-AT-15 qatorlari; «Hamma topshiriqqa umumiy shartlar», birinchi punkt",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: yechim korxonaning soliq rejimiga bog'liq, rejim esa hech qayerda aytilmagan. «G'ildirak savdo» — savdo korxonasi, unga 2026-yil 1-iyundan uchta rejim ochiq (PF-100, 2- va 5–7-bandlar). AT-15 da faqat ikkitasi solishtiriladi: uchinchisini, 6 foizlik soddalashtirilgan soliqni taklif qilgan talabgor ham haq bo'ladi, ikki to'g'ri yechim chiqadi. AT-13 dagi to'siqlar (yuqori xavfli hisobvaraq-faktura, chegirilmaydigan xarajat) faqat umumiy rejimda ma'noga ega, shartda esa bu yozilmagan. AT-04 va AT-05 da ham xarid solig'i tannarxga kirish-kirmasligi rejimga qarab o'zgaradi (4-sonli BHMS, 23-band; 5-sonli BHMS, 13-band).",
+      "tuzatish": "AT-13 shartiga umumiy rejimni yozish, AT-15 da uchala rejimni solishtirish, umumiy shartlarga «korxonaning soliq rejimi shartda aytiladi» qoidasini qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| B1-AT-13 | bir oydagi 10 operatsiya, stavkalar shartda |",
+          "yangi": "| B1-AT-13 | umumiy soliq rejimida ishlaydigan korxonaning bir oydagi 10 operatsiyasi, stavkalar shartda |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| B1-AT-15 | rahbar yangi do'kon ochmoqchi va soliq rejimini almashtirishni so'raydi | yil o'rtasida tushum rejim chegarasidan oshadi; imtiyozning besh shartidan biri bajarilmagan | ikki rejimning qiyosiy hisobi, soliq yuki, imtiyoz shartlari varag'i, rahbarga bir betlik ma'lumotnoma |",
+          "yangi": "| B1-AT-15 | rahbar yangi do'kon ochmoqchi va soliq rejimini almashtirishni so'raydi; uch rejimning stavkasi, chegarasi va sharti berilgan | yil o'rtasida tushum aylanmadan olinadigan soliq chegarasidan oshadi; imtiyozning besh shartidan biri bajarilmagan | uch rejimning qiyosiy hisobi: aylanmadan olinadigan soliq, umumiy rejim, qo'shilgan qiymat solig'ining soddalashtirilgan tartibi; soliq yuki, imtiyoz shartlari varag'i, rahbarga bir betlik ma'lumotnoma |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "- Har yil o'zgaradigan yoki rasmiy uslubi yo'q raqam shartda beriladi: stavka, rejim chegarasi, koeffitsiyent, formula, me'yor.",
+          "yangi": "- Har yil o'zgaradigan yoki rasmiy uslubi yo'q raqam shartda beriladi: stavka, rejim chegarasi, koeffitsiyent, formula, me'yor. Yechim soliq rejimiga bog'liq bo'lsa, korxona qaysi rejimda ishlashi ham shartda aytiladi: masalan, xarid solig'i tannarxga kiradimi (AT-04, 05), hisobga olinadimi (AT-13, 14)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Ball qanday bo'linadi», M9 qatori; «Topshiriq qolipi»; «Topshiriqlar mazmuni», «Topshiriladigan natija» ustuni; 6-bo'lim, o'quv shakllari jadvali",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: M9 mezoni (3 ball) «rahbarga yozuvda asosli taklif yoki xulosa bor» deb so'raydi, qolipda ham hamma topshiriqqa «Solishtirish va rahbarga yozuv» uchun 10 daqiqa ajratilgan. Lekin 15 topshiriqdan 8 tasining natijalarida rahbarga yozuv yo'q: AT-01, 04, 05, 07, 08, 10, 13, 14. Xabar blankasi ham faqat AT-02, 03 va 11 da bor. Blok yozuvchi qaysi biriga amal qilishini bilmaydi, talabgor esa undan so'ralmagan yozuv uchun ball yo'qotadi.",
+      "tuzatish": "Rahbarga 2–3 gaplik yozuv har topshiriqda bo'lishini jadval oldida bir marta aytish, blankani hamma topshiriqqa qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "To'siq — M8 mezonining sinov nuqtasi, u faqat ekspert nusxasida ochiladi.",
+          "yangi": "To'siq — M8 mezonining sinov nuqtasi, u faqat ekspert nusxasida ochiladi. Natija ustunida aytilmagan bo'lsa ham, har topshiriqda rahbarga 2–3 gaplik yozuv bo'ladi: nima aniqlandi va nima taklif qilinadi. U talabgor varag'idagi natijalar ro'yxatiga kiritiladi, M9 shu yozuvga qarab baholanadi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| Topshiriq | Bo'sh o'quv shakllari (hammasida provodkalar jurnali ham bor) |",
+          "yangi": "| Topshiriq | Bo'sh o'quv shakllari (hammasida provodkalar jurnali va rahbarga xabar blankasi ham bor) |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| B1-AT-02 | hujjat tekshiruvi varag'i, rahbarga xabar blankasi |",
+          "yangi": "| B1-AT-02 | hujjat tekshiruvi varag'i |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| B1-AT-03 | solishtirma dalolatnoma, qarz yoshi jadvali, rahbarga xabar blankasi |",
+          "yangi": "| B1-AT-03 | solishtirma dalolatnoma, qarz yoshi jadvali |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| B1-AT-11 | balans, foyda yoki zarar hisoboti, nazorat nisbatlari varag'i, rahbarga xabar blankasi |",
+          "yangi": "| B1-AT-11 | balans, foyda yoki zarar hisoboti, nazorat nisbatlari varag'i |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Savollar rejasi», «Asosiy manba» ustuni: B1.01.5, B1.04.5, B1.05.5, B3.01.5, B2.02.5, B5.01.5, B5.02.5 qatorlari; 8-bo'lim, 27-band. `00` da: 2-bo'lim, 16- va 22-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "5-band: yetti vazifada mavzularning bir qismiga asos bo'ladigan hujjat yoki band ko'rsatilmagan. Uch hujjat ro'yxatda umuman yo'q: statistika hisobotini elektron taqdim etish nizomi (ro'yxat raqami 3312: qabul holati, tuzatish, tasdiqnoma — B5.02.5), statistika hisoboti shakllari (3723, mehnat hisoboti — 23-ilova: B5.01.5, AT-08), soliq hisoboti shakllari (3221, qo'shilgan qiymat solig'i shakli 2026-yil 6-noyabrdan yangi: B2.02.5, AT-13, AT-14). Bandlar yetishmaydi: «tannarxga nima kiradi» — 4-sonli BHMS, 14–23-bandlar (ko'rsatilgani 10–13); boshlang'ich qiymat, kapital qo'yilma, chiqib ketish — 5-sonli BHMS, 13–15-, 24–26-, 52–58-bandlar; me'yoriy, buyurtmali va bosqichli usul — 4-sonli BHMS, 39–41-bandlar; mahsulot kodi va elektron yuk xati — 249-son qaror.",
+      "tuzatish": "Hujjatlarni raqami va havolasi bilan, bandlarni o'z qatoriga qo'shish. Soliq hisoboti shakllari `00` ning 16-qatoriga va `02` ning 8-bo'limiga birinchi kamchilikning yamog'ida qo'shilgan.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| 22 | 2021-yil 11-avgustdagi O'RQ-707-son «Rasmiy statistika to'g'risida»gi Qonun; Prezidentning 2024-yil 9-yanvardagi PQ-8-son qarori | statistik hisobot majburiyati, Yagona hisobotlar tizimi | https://lex.uz/uz/docs/-5569619; https://lex.uz/uz/docs/-6749914 | 2026-12-22 |",
+          "yangi": "| 22 | 2021-yil 11-avgustdagi O'RQ-707-son «Rasmiy statistika to'g'risida»gi Qonun; Prezidentning 2024-yil 9-yanvardagi PQ-8-son qarori; statistika hisoboti shakllari, ro'yxat raqami 3723; statistika hisobotini elektron taqdim etish nizomi, ro'yxat raqami 3312 | statistik hisobot majburiyati, Yagona hisobotlar tizimi, hisobot shakllari, qabul qilish va tuzatish tartibi | https://lex.uz/uz/docs/-5569619; https://lex.uz/uz/docs/-6749914; https://lex.uz/uz/docs/-7901188; https://lex.uz/uz/docs/-5516681 | 2026-12-22 |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "2-sonli MHMS, 14–15-bandlar; 489-son nizom, 63-band",
+          "yangi": "2-sonli MHMS, 14–15-bandlar; 489-son nizom, 63-band; 249-son qaror"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "4-sonli BHMS, 10–13-, 49–56-, 62–67-bandlar",
+          "yangi": "4-sonli BHMS, 10–23-, 49–56-, 62–67-bandlar"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "5-sonli BHMS, 30–31-, 33-, 39–50-bandlar",
+          "yangi": "5-sonli BHMS, 13–15-, 24–26-, 28–33-, 39–58-bandlar"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "54-son nizom; 4-sonli BHMS, 37–38-bandlar; 21-sonli BHMS",
+          "yangi": "54-son nizom; 4-sonli BHMS, 34–41-bandlar; 21-sonli BHMS"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "SK, 81–84-, 220-moddalar; PQ-8, 6-band; O'RQ-793, 3-modda",
+          "yangi": "SK, 81–84-, 220-moddalar; soliq hisoboti shakllari (3221), 1- va 3-ilovalar; PQ-8, 6-band; O'RQ-793, 3-modda"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "O'RQ-707, 16-modda; PQ-8, 2-ilova; Ma'muriy javobgarlik to'g'risidagi kodeks, 215-modda",
+          "yangi": "O'RQ-707, 16-modda; PQ-8, 2-ilova; statistika hisoboti shakllari (3723), mehnat hisoboti — 23-ilova; elektron taqdim etish nizomi (3312), 9–10-bandlar; Ma'muriy javobgarlik to'g'risidagi kodeks, 215-modda"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "O'RQ-707, 16-modda; PQ-8, 6-band; O'RQ-793, 3-modda",
+          "yangi": "elektron taqdim etish nizomi (3312), 4-, 8–10-, 13–16-, 20–24-bandlar; O'RQ-707, 16-modda; PQ-8, 6-band; O'RQ-793, 3-modda"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "27. O'RQ-707-son «Rasmiy statistika to'g'risida»gi Qonun — https://lex.uz/uz/docs/-5569619",
+          "yangi": "27. O'RQ-707-son «Rasmiy statistika to'g'risida»gi Qonun — https://lex.uz/uz/docs/-5569619; statistika hisoboti shakllari, ro'yxat raqami 3723 — https://lex.uz/uz/docs/-7901188; statistika hisobotini elektron taqdim etish nizomi, ro'yxat raqami 3312 — https://lex.uz/uz/docs/-5516681"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "01-kasbiy-standart-tahlili.md",
+      "joy": "2-bo'lim, «Hamma vazifaga umumiy talablar», «Mustaqillik chegarasi» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «hujjat va hisobotni mustaqil tayyorlaydi» hamma vazifaga to'g'ri emas. Standart loyihasida moliyaviy hisob (B1.5) vazifalari yuqori rahbar nazorati ostida va reglament bo'yicha bajariladi (35-bet), mustaqillik faqat qolgan to'rt funksiyada yozilgan (40-, 43-, 44-, 46-betlar). Shu qatordagi «yozma xabar — AT-02, 11, 14» ham `02` ga mos emas: u yerda rahbarga xabar AT-02, 03 va 11 da, AT-14 da esa soliq organiga asosnoma.",
+      "tuzatish": "Qatorni loyihadagi ikki xil talab bo'yicha yozish, topshiriq raqamlarini `02` ga moslash.",
+      "yamoq": [
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "| Mustaqillik chegarasi | hujjat va hisobotni mustaqil tayyorlaydi; xatoni o'z vakolatida tuzatadi, undan ortig'ini rahbarga aytadi | «kim hal qiladi» vaziyatlari; yozma xabar — AT-02, 11, 14 |",
+          "yangi": "| Mustaqillik chegarasi | moliyaviy hisob vazifalarini (B1.5) rahbar nazorati ostida, reglament bo'yicha bajaradi (35-bet); soliq, boshqaruv, kadrlar va statistika hujjatlarini mustaqil tayyorlaydi (40-, 43-, 44-, 46-betlar); xatoni o'z vakolatida tuzatadi, undan ortig'ini rahbarga aytadi | «kim hal qiladi» vaziyatlari; rahbarga yozma xabar — AT-02, 03, 11, qisqa yozuv — hamma topshiriqda |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "01-kasbiy-standart-tahlili.md",
+      "joy": "2-bo'lim, B1.02.5 qatori, «Mehnat harakatlari». `02` da: «Savollar rejasi», B1.02.5 qatori; «Yaqin vazifalar chegarasi», uchinchi punkt",
+      "ogirlik": "mayda",
+      "muammo": "3-band: standart loyihasida (27-bet) bu vazifaga kassani inventarizatsiya qilish, natijasini rasmiylashtirish va kamomadni hisobda aks ettirish kiradi, `01` da esa «kassa sanog'ida qatnashadi» deyilgan. `02` da kassa sanog'i qaysi vazifada so'ralishi aytilmagan. Naqd pul cheklovlari mavzular ichida yo'q, holbuki manbasi (PF-246, 2-band) ko'rsatilgan.",
+      "tuzatish": "Harakatni to'liq yozish, `02` da mavzuni nomlash va kassa sanog'ini B1.11.5 ga biriktirish. Savollar soni o'zgarmaydi.",
+      "yamoq": [
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "hisobdor summa va korporativ karta hisobini yuritadi; kassa sanog'ida qatnashadi",
+          "yangi": "hisobdor summa va korporativ karta hisobini yuritadi; kassani sanaydi, natijani rasmiylashtiradi, kamomadni hisobda ko'rsatadi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "naqd pulsiz to'lov va bank hisobvaraqlari — 3",
+          "yangi": "naqd pulsiz to'lov, bank hisobvaraqlari, naqd pul cheklovlari — 3"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "- Zaxira bahosi va harakati — B1.04.5; sanash va farqni hisobda aks ettirish — B1.11.5.",
+          "yangi": "- Zaxira bahosi va harakati — B1.04.5; zaxira va kassani sanash, farqni hisobda aks ettirish — B1.11.5."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "01-kasbiy-standart-tahlili.md",
+      "joy": "2-bo'lim, B1.07.5 qatori, «Ko'nikmalar» va «Bilimlar». `02` da: «Savollar rejasi», B1.07.5 qatori",
+      "ogirlik": "mayda",
+      "muammo": "3-band: standart loyihasida bu vazifaning ko'nikmasida ham, bilimida ham kelgusi xarajatlar va to'lovlar rezervi bor (32-bet). `01` va `02` da u yo'q, faqat kelgusi davr xarajatlari qolgan. Shu qatorda xizmatdan va foizdan olinadigan daromadning bandlari ham yozilmagan (2-sonli BHMS, 18-, 23–24-bandlar).",
+      "tuzatish": "Rezervni ikkala faylga qo'shish, manbasi — 21-sonli BHMS, 375–376-bandlar (8910-hisobvaraq). Yetishmagan bandlar shu yamoqda. Savollar soni o'zgarmaydi.",
+      "yamoq": [
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "kelgusi davr xarajatini taqsimlash; shubhali yozuvni topish",
+          "yangi": "kelgusi davr xarajatini taqsimlash, kelgusi to'lovlarga rezerv yaratish; shubhali yozuvni topish"
+        },
+        {
+          "fayl": "01-kasbiy-standart-tahlili.md",
+          "eski": "ularning tasnifi va hisobvaraqlari; moliyaviy natija qanday yig'ilishi",
+          "yangi": "ularning tasnifi va hisobvaraqlari; kelgusi davr xarajatlari va kelgusi to'lovlar rezervi; moliyaviy natija qanday yig'ilishi"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "kelgusi davr xarajatlari — 2;",
+          "yangi": "kelgusi davr xarajatlari, kelgusi to'lovlar rezervi — 2;"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "2-sonli BHMS, 5-, 11-, 16-bandlar; 54-son nizom; O'RQ-404, 18-modda",
+          "yangi": "2-sonli BHMS, 5-, 11-, 16-, 18-, 23–24-bandlar; 54-son nizom; O'RQ-404, 18-modda; 21-sonli BHMS, 375–376-bandlar"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "2-bo'lim, «Imtihon kuni» jadvali, birinchi qator, va undan keyingi abzas",
+      "ogirlik": "mayda",
+      "muammo": "4-band: jihoz va dasturni sinab ko'rish ham kompyuterda o'tadi, 3 soat 20 daqiqalik hisobga esa kirmagan. Butun 30 daqiqa sinovga ketsa, 30 + 200 = 230 daqiqa chiqadi. 4 soatlik chegara buzilmaydi, lekin bu aytilmagan.",
+      "tuzatish": "Hisobni to'liq yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Kompyuterdagi jami vaqt 3 soat 20 daqiqa, bu 4 soatlik chegaradan kam (0224-07-son qoidalar, 7.5-band, 2027-yil 14-martgacha amalda).",
+          "yangi": "Ikki qismda kompyuterda jami 3 soat 20 daqiqa ishlanadi. Dasturni sinab ko'rish ham qo'shilsa, ko'pi bilan 3 soat 50 daqiqa chiqadi, bu 4 soatlik chegaradan kam (0224-07-son qoidalar, 7.5-band, 2027-yil 14-martgacha amalda)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Topshiriqlar mazmuni», «Ataylab qo'yilgan to'siq» ustuni. `00` da: 6-bo'lim, «Savollar banki va kalit maxfiy…» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Qo'llanma imtihon topshiriqlarini ham maxfiy ma'lumotga kiritadi (31-bet), `02` ning o'zi ham to'siq «faqat ekspert nusxasida ochiladi» deydi. Jadvalda esa 15 topshiriqning to'sig'i va yechim yo'li ochiq omborda turibdi. `00` va QARORLAR.md ning 31-qarori faqat bank, kalit va tayyor topshiriqlarni hisobga olgan.",
+      "tuzatish": "Jadval ombor ochiq paytda yozilgan, shuning uchun topshiriq yozilganda aniq to'siqni shu turdagi boshqasiga almashtirish kerak. Boshqaruvchi boshqa yo'l tanlasa, ikki yamoqni ham shunga moslaydi.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati va to'sig'i oldindan ajratildi.",
+          "yangi": "Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati va to'sig'i oldindan ajratildi. Jadvalda to'siqning turi va namunasi berilgan: imtihon topshiriqlari maxfiy (Qo'llanma, 31-bet), shuning uchun haqiqiy topshiriqqa shu turdagi boshqa to'siq qo'yiladi."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Savollar banki va kalit maxfiy bo'lishi kerak, to'plam esa hozir ochiq omborda (repozitoriyda) yozilmoqda | Qo'llanma, 31–32-betlar | bank yozilguncha ombor yopiladi yoki bank yopiq joyda yuritiladi: [EGASI TO'LDIRADI] |",
+          "yangi": "| Savollar banki, topshiriqlar va kalit maxfiy bo'lishi kerak, to'plam esa hozir ochiq omborda (repozitoriyda) yozilmoqda. Topshiriqlarning to'sig'i `02-test-spetsifikatsiyasi.md` ning 4-bo'limida ko'rinib turibdi | Qo'llanma, 31–32-betlar | bank yozilguncha ombor yopiladi yoki bank yopiq joyda yuritiladi: [EGASI TO'LDIRADI]; topshiriq yozilganda to'siq shu turdagi boshqasiga almashtiriladi |"
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Nizom bandlari, standart loyihasidagi 5 funksiya va 25 vazifa nomi, Institut qo'llanmasidagi ball va talablar (ikkala PDF bulut brauzerida ochildi), savol, ball va vaqt yig'indilari (python bilan) mos; hisob standartlari, soliq, mehnat va kassa qoidalari lex.uz matni bilan solishtirildi. 8, 9 — T1 da qo'llanmaydi; yozuvchining topshirig'i (b-hujjatlar-yozish.md) adashib ochilgan, hukm faqat shu ro'yxat mezonlari bo'yicha; hamma yamoq nusxada birga qo'llab sinalgan.",
+  "tekshirildi": "2026-12-22"
+}

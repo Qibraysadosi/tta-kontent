@@ -43,7 +43,7 @@ Standart bu kasb egasiga malakani baholashni tavsiya qiladi (8-bet). Shu hujjatd
 | 3 | Prezidentning 2024-yil 30-sentabrdagi PQ-345-son qarori | milliy malakalar ramkasi, respublika va tarmoq kengashlari, Milliy malaka tizimini rivojlantirish instituti (keyingi o'rinlarda — Institut) | https://lex.uz/uz/docs/-7132752 | 2026-12-22 |
 | 4 | 2020-yil 20-oktabrdagi O'RQ-642-son «Aholi bandligi to'g'risida»gi Qonun, 81–84-moddalar | markazga qo'yilgan talablar, akkreditatsiya, natijani baholash | https://lex.uz/uz/docs/-5055690 | 2026-12-22 |
 | 5 | «Parvarish xizmatlarini ko'rsatish bo'yicha mutaxassis va xodimlar» kasbiy standarti, UZ-KS-2026-T1.0-0158; ishlab chiqishga mas'ul — Prezident huzuridagi Ijtimoiy himoya milliy agentligi | mehnat funksiyalari, harakatlar, bilim va ko'nikmalar | https://mmtri.uz/uz/pdf-opke/336/ | 2026-12-22 |
-| 6 | Mashg'ulotlarning milliy klassifikatori (MMK-2025), O'zMSt 641:2025; O'zbekiston standartlar institutining 2025-yil 18-iyuldagi N 94/MSt-sonli buyrug'i | kasb kodi; kasblar ro'yxati pullik, kod standartdan olindi | https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom (davlat sayti emas; `umumiy/kasblar-klassifikatori.md` tuzilganda ochilgan) | 2026-12-22 |
+| 6 | Mashg'ulotlarning milliy klassifikatori (MMK-2025), O'zMSt 641:2025; O'zbekiston standartlar institutining 2025-yil 18-iyuldagi N 94/MSt-sonli buyrug'i | kasb kodi; kasblar ro'yxati ochiq (https://uznqf.uz/reestr/kasb), unda 53220 — mashg'ulotlar guruhi; kod standartdan olindi | https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom (davlat sayti emas; `umumiy/kasblar-klassifikatori.md` tuzilganda ochilgan) | 2026-12-22 |
 | 7 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi; Institut Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi | test savoliga talab, amaliy qismning o'nta mezoni, yakuniy ball hisobi, maxfiylik | https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf | 2026-12-22 |
 | 8 | 2026-yil 23-iyuldagi O'RQ-1159-son «Ijtimoiy ish to'g'risida»gi Qonun | rozilik, xizmat oluvchining huquqlari, xizmat ko'rsatuvchilar reyestri | https://lex.uz/uz/docs/-8346774 | 2026-12-22 |
 | 9 | 1996-yil 29-avgustdagi 265-I-son «Fuqarolar sog'lig'ini saqlash to'g'risida»gi Qonun | tibbiy faoliyat kimga ruxsat etilgani, shifokor siri | https://lex.uz/uz/docs/-26013 | 2026-12-22 |
@@ -65,7 +65,7 @@ Birinchi yordam, qo'l gigiyenasi va o'lchash bo'yicha xalqaro manbalar me'yoriy 
 
 - Har kasb uchun yagona baholash vositalari kasbiy standart va malaka talablari asosida tuziladi va platformaga joylanadi; ular besh yil amal qiladi (Nizom, 16-band).
 - Vositalarni markaz ishlab chiqadi, tarmoq kengashi ekspertizadan o'tkazadi, Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar).
-- Institut baholash vositalarini ishlab chiqish bo'yicha uslubiy qo'llanma tasdiqlaydi (Nizom, 18-band). U topildi: 2-bo'lim, 7-qator. Undagi qo'shimcha talablar pastdagi birinchi jadvalda.
+- Institut baholash vositalarini ishlab chiqish bo'yicha uslubiy qo'llanma tasdiqlaydi (Nizom, 18-band). Shu nomdagi alohida qo'llanma ochiq ro'yxatda hali yo'q (https://uznqf.uz/uslubiyqollanma, 2026-12-22). Baholash mezonlari qo'llanmasi bor: 2-bo'lim, 7-qator. Undagi talablar pastdagi birinchi jadvalda.
 - Ishlab chiqishga mahalliy va xorijiy mutaxassislar shartnoma asosida jalb qilinishi mumkin (Nizom, 19-band). Bu kasbda tibbiyot xodimi shu yo'l bilan taklif qilinadi.
 
 | Qo'llanma talabi | Beti | Bizda qayerda |

@@ -84,7 +84,7 @@ Imtihon kuni:
 | 2-guruh topshirig'i | 60 daqiqa | 60 daqiqa |
 | Jami | 290 daqiqa | 230 daqiqa |
 
-Uzluksiz ish 2 soatga yetmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 19-band). Amaliy topshiriq oldidan tushuntirishni komissiya a'zosi beradi (Qo'llanma, 14-bet). Kompyuterdagi jami vaqt — sinov bilan birga 3 soat 50 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam (0224-07, 7.5-band; 2027-yil 14-martgacha amalda). Bir kunda o'tkazib bo'lmasa, amaliy qism ko'pi bilan ikki ish kuni ichida o'tadi (Nizom, 29-band).
+Uzluksiz ish 2 soatga yetmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 19-band). Tushlikdan keyin tanaffus har soatda kerak (20-band), 100 daqiqalik topshiriq bunga sig'maydi: imtihon ertalab boshlanadi, tushlik undan keyin bo'ladi. Amaliy topshiriq oldidan tushuntirishni komissiya a'zosi beradi (Qo'llanma, 14-bet). Kompyuterdagi jami vaqt — sinov bilan birga 3 soat 50 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam (0224-07, 7.5-band; 2027-yil 14-martgacha amalda). Bir kunda o'tkazib bo'lmasa, amaliy qism ko'pi bilan ikki ish kuni ichida o'tadi (Nizom, 29-band).
 
 ## 3. Nazariy qism: savollar taqsimoti
 
@@ -158,12 +158,14 @@ Har blok ichida, yuqoridagi sonlar hisobida:
 
 1. Kamida 30 savol vaziyatli yoki hisob-kitobli. Yod olingan ta'rifni so'raydigan savol 10 tadan oshmaydi.
 2. Blokning oxirgi 5 savoli (046–050, 096–100 va hokazo) yordamchi montajchi yoki stajyor ishini tekshirish vaziyatidan tuziladi. Asosi — 5-daraja tavsifi: xodim biriktirilgan odamlar ishiga ham javob beradi (PQ-345, 1-ilova, 3-bob).
-3. Kamida 3 savol ruxsat, maxfiylik, vakolat yoki xatoni aytish haqida; kamida 2 savol mehnat muhofazasi va xavfsizlik haqida: ish joyi, jihoz, ekran oldidagi vaqt, quloqchin ovozi. Bunday savollarni Qo'llanma ham so'raydi (14-bet, 2-jadval, 8- va 9-bandlar), soni — taklif. Ularning izohi «Ruxsat:» yoki «Xavfsizlik:» so'zi bilan boshlanadi: variant tuzuvchi shundan topadi.
+3. Kamida 3 savol ruxsat, maxfiylik, vakolat yoki xatoni aytish haqida; kamida 2 savol mehnat muhofazasi va xavfsizlik haqida: ish joyi, jihoz, ekran oldidagi vaqt, quloqchin ovozi. Bunday savollarni Qo'llanma ham so'raydi (14-bet, 2-jadval, 8- va 9-bandlar), soni — taklif. Ularning izohi «Ruxsat:» yoki «Xavfsizlik:» so'zi bilan boshlanadi: variant tuzuvchi shundan topadi. Xavfsizlik savollarining mavzusi bloklarga bo'lindi: 1-blok — sim va uzaytirgichni ko'zdan kechirish, nosoz jihoz; 2-blok — tanaffus, quloqchinni past ovozdan ochish; 3-blok — ekran masofasi, ko'z yoki barmoq og'rig'i; 4-blok — ekranda aks etgan yorug'lik, to'silgan havo teshigi; 5-blok — kuyindi hidi yoki tutun, to'silgan chiqish yo'li; 6-blok — qarovsiz qoldirilgan eksport, ish oxirida jihozni o'chirish. Asosi 7-bo'limda. Ular mavzular rejasidagi eng yaqin mavzu hisobiga yoziladi.
 4. Savol hamma montaj dasturiga to'g'ri keladi. Bitta dasturning menyusi, tugma nomi yoki tugmalar birikmasi so'ralmaydi.
 5. Raqamli chegara savol shartida beriladi: subtitr belgilari soni, ovoz balandligi, bit tezligi. Buyurtmachi talabi har xil bo'ladi, yagona milliy me'yor topilmadi.
 6. Qonun moddasining raqami so'ralmaydi, faqat vaziyatdagi to'g'ri qaror so'raladi.
 7. Hisobli savolda ortiqcha arifmetika yo'q: kalkulyatorsiz, qog'ozda ikki-uch amal bilan yechiladi.
 8. Savol amaliy topshiriq yechimini aytib qo'ymaydi. TTA kurslaridagi o'quv misollari ham ishlatilmaydi: shu kursda o'qigan talabgor ustunlik olmasin.
+9. Har savolda aniq to'rt javob bor, bittasi to'g'ri; savol ham, javob ham sodda va bir ma'noli. Qo'llanma kamida to'rtta javob so'raydi (13-bet, 2-jadval, 5-band).
+10. Savolda odamni kamsitadigan so'z yoki vaziyat bo'lmaydi (Qo'llanma, 14-bet, 2-jadval, 10-band).
 
 ### Atamalar
 
@@ -239,22 +241,28 @@ Qo'llanma amaliy qism uchun o'nta mezon va ularning balini belgilagan (20–21-b
 | Mezon | Rasmiy mezon, qisqacha | 100 balldan | 60 balldan | 1-guruh | 2-guruh | Montajda nimaga qaraladi |
 |---|---|---|---|---|---|---|
 | M1 | ish joyini tayyorlash | 5 | 3 | 2 | 1 | papka va dastur tayyor, fayllar ro'yxat bilan solishtirilgan |
-| M2 | mehnat muhofazasi, yong'in va sanitariya qoidalari | 5 | 3 | 2 | 1 | ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, yo'lak bo'sh |
+| M2 | mehnat muhofazasi, yong'in va sanitariya qoidalari | 5 | 3 | 2 | 1 | ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, stollar orasidagi yo'l bo'sh, ish joyi tartibli topshirilgan |
 | M3 | texnika va elektr xavfsizligi | 5 | 3 | 2 | 1 | sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan |
 | M4 | to'g'ri vosita tanlash va undan foydalanish | 10 | 6 | 4 | 2 | ishga mos dastur vositasi tanlangan, manba faylning asli o'zgarmagan |
 | M5 | ish ketma-ketligi | 10 | 6 | 4 | 2 | bosqichlar tartibi saqlangan, ish muntazam saqlab borilgan |
 | M6 | vaqtni boshqarish | 5 | 3 | 2 | 1 | tayyor fayl va to'liq to'ldirilgan topshirish varaqasi vaqtida topshirilgan |
 | M7 | hujjatdan foydalanish | 10 | 6 | 2 | 4 | 1-guruhda ssenariy, montaj varag'i yoki jurnal to'g'ri o'qilgan; 2-guruhda natija texnik topshiriq yoki manbalar varag'i bilan solishtirilgan |
 | M8 | muammoni topish va bartaraf etish | 10 | 6 | 2 | 4 | ataylab qo'yilgan to'siq, nuqson yoki zid izoh topilgan, yechimi to'g'ri ko'rsatilgan |
-| M9 | mustaqillik va tashabbus | 10 | 6 | 3 | 3 | ish yordamsiz bajarilgan, qarorlar sababi topshirish varaqasida yozilgan |
+| M9 | mustaqillik va tashabbus | 10 | 6 | 3 | 3 | ish yordamsiz bajarilgan; topshirish varaqasida qarorlar sababi va ochiq savol kimga aytilishi yozilgan |
 | M10 | ish sifati va yakuniy natija | 30 | 18 | 12 | 6 | topshiriladigan natija texnik topshiriq va uslub varag'iga mos |
 | Jami | | 100 | 60 | 35 | 25 | |
 
 Kuzatuv varag'ida ball 60 ballik o'lchovda qo'yiladi. Rasmiy qayd varaqasi 100 ballik, unga ball × 100 / 60 yoziladi: 48 ball — 80 (Qo'llanma, 26–27-betlar).
 
+Yarim ball hamma blokda bir xil beriladi (markaz taklifi):
+
+- M2 va M3 da, shuningdek 1 ballik qatorda yarim ball yo'q: yo to'liq ball, yo nol.
+- Qolgan qatorlarda yarim ball bor: 2 dan 1, 3 dan 1,5, 4 dan 2, 6 dan 3. Nima uchun berilishini blok yozuvchisi har qatorda aytadi.
+- 2-guruhdagi 6 ta sinov nuqtasi: 5–6 tasi to'g'ri — to'liq ball, 3–4 tasi — yarim ball, kamrog'i — nol. M8 da nuqta topilib, yechimi yozilgani, tuzatish bosqichidagi M10 da esa ish to'g'ri bajarilgani sanaladi.
+
 ### Topshiriq qolipi
 
-Vaqt va ball shu qolipdan olinadi, oxirgi ustunda bosqich bali qaysi mezonlardan yig'ilishi ko'rsatilgan. M10 har bosqichning o'z natijasiga beriladi, shuning uchun kuzatuv varag'ida 1-guruhda 12, 2-guruhda 11 qator bo'ladi.
+Vaqt va ball shu qolipdan olinadi, oxirgi ustunda bosqich bali qaysi mezonlardan yig'ilishi ko'rsatilgan. M10 natija ko'rinadigan bosqichlarga bo'lindi: 1-guruhda birinchi uchtasiga, 2-guruhda tuzatish va eksportga. Shuning uchun kuzatuv varag'ida 1-guruhda 12, 2-guruhda 11 qator bo'ladi.
 
 | Guruh | Bosqich | Funksiya | Vaqt | Ball | Mezonlar va bali |
 |---|---|---|---|---|---|
@@ -263,9 +271,9 @@ Vaqt va ball shu qolipdan olinadi, oxirgi ustunda bosqich bali qaysi mezonlardan
 | 1 | Titul, yozuv yoki subtitr | E3.5 | 20 daqiqa | 7 | M9 — 3, M10 — 4 |
 | 1 | Qayta ko'rish, eksport, topshirish varaqasi — 2 ball; xavfsizlik va ish tartibi — 4 ball | umumiy | 15 daqiqa | 6 | M6 — 2, M2 — 2, M3 — 2 |
 | 1 | Jami | | 100 daqiqa | 35 | |
-| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 | M1 — 1, M8 — 4, M10 — 2 |
-| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 | M4 — 2, M9 — 3 |
-| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 | M5 — 2, M7 — 4, M10 — 4 |
+| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 | M1 — 1, M5 — 2, M8 — 4 |
+| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 | M4 — 2, M10 — 3 |
+| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 | M7 — 4, M9 — 3, M10 — 3 |
 | 2 | Topshirish varaqasi — 1 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 5 daqiqa | 3 | M6 — 1, M2 — 1, M3 — 1 |
 | 2 | Jami | | 60 daqiqa | 25 | |
 
@@ -273,7 +281,7 @@ Topshirish varaqasi hamma topshiriqda bir xil: qaysi fayllar topshirildi, versiy
 
 ### Topshiriqlar mazmuni
 
-Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati va sinov nuqtasi oldindan ajratildi. Korxona, joy va ismlar o'ylab topiladi, birinchi marta «(o'quv misoli)» deb belgilanadi.
+Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati va sinov nuqtasi oldindan ajratildi. Korxona, joy va ismlar o'ylab topiladi, birinchi marta «(o'quv misoli)» deb belgilanadi. Topshiriqlar maxfiy (Qo'llanma, 31–32-betlar), shuning uchun jadvalda to'siqning faqat turi va soni bor. Qaysi faylda yoki soniyada turgani va to'g'ri yechimi ekspert nusxasida, yopiq joyda yoziladi.
 
 | Raqami | Vaziyat | Materialga ataylab qo'yilgan to'siq | Topshiriladigan natija |
 |---|---|---|---|
@@ -375,7 +383,7 @@ Jonli translyatsiya savollarni oshkor qilmasin: kamera umumiy planda turadi, ekr
 | yong'in xavfsizligi | Chiqish yo'li ochiq va belgilangan, eshik ichkaridan oson ochiladi. Xonada elektr jihoziga yaraydigan uglekislotali yoki xladonli o't o'chirgich turadi, chekilmaydi. Kuyindi hidi yoki tutun chiqsa, ish to'xtaydi, tok uziladi, hamma chiqadi, 101 yoki 112 ga qo'ng'iroq qilinadi. Kechasi qarovsiz eksport qoldirilmaydi, ish tugagach jihozlar o'chiriladi | 649-son qaror, 43-, 45-, 111-bandlar va 6-ilova, 12-band, https://lex.uz/uz/docs/-5056473; 2248-son qoidalar, 158–161-bandlar; 819-son qaror, o'sha yo'riqnoma, 24- va 25-bandlar; raqamlar — 304-son qaror, https://lex.uz/uz/docs/-6945899 |
 | sanitariya va gigiyena | Har ish joyiga kamida 6 m² maydon. Yorug'lik ekranda aks etmaydi, xona tanaffusda shamollatiladi. Quloqchin har talabgordan keyin tozalanadi, qoplamasi almashtiriladi. Tinglash past ovozdan boshlanadi: keskin baland tovush quloqqa zarar qiladi | 0224-07, 4.2-band, https://lex.uz/docs/1886332 (2027-yil 14-martgacha); 0113-26, 2-band, https://lex.uz/uz/docs/-8667602 (2027-yil 15-martdan); 819-son qaror, o'sha yo'riqnoma, 7-band. Quloqchin haqidagi gaplar — markaz qoidasi |
 
-Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor: u M2 va M3 dan iborat, 1-guruhda 4 ball, 2-guruhda 2 ball. Unda ko'rinadigan narsalar baholanadi: ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan, ish joyi tartibli topshirilgan. Manba faylning asli o'zgarmagani M4 ga, ish muntazam saqlangani M5 ga kiradi.
+Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor: u M2 va M3 dan iborat, 1-guruhda 4 ball, 2-guruhda 2 ball. Unda ko'rinadigan narsalar baholanadi: ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, stollar orasidagi yo'l bo'sh, ish joyi tartibli topshirilgan, sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan. Manba faylning asli o'zgarmagani M4 ga, ish muntazam saqlangani M5 ga kiradi.
 
 > **Xavfsizlik.** Tok urish xavfi, tutun yoki talabgorning ahvoli yomonlashgani ko'rilsa, ekspert imtihonni darhol to'xtatadi. Tez tibbiy yordam — 103. Bunday to'xtash talabgorning balini kamaytirmaydi: vaqt qaytariladi yoki boshqa kun beriladi.
 
@@ -398,5 +406,6 @@ Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor: u M2 va M3 dan 
 15. Yevropa eshittirish ittifoqi (EBU). R 128 s1: qisqa lavhalar uchun ovoz balandligi, 2020-yil — https://tech.ebu.ch/docs/r/r128s1.pdf (tekshirilgan: 2026-12-22)
 16. Shotcut dasturining rasmiy sayti: 24.08-versiya, subtitr imkoniyatlari, 2024-yil — https://shotcut.org/blog/new-release-240829/ (tekshirilgan: 2026-12-22)
 17. «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi, Milliy malaka tizimini rivojlantirish instituti, 2025-yil — https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)
+18. Blackmagic Design: DaVinci Resolve mahsulot sahifasi va Studio 21.2.2 nashrining o'rnatish talablari, 2026-yil — https://www.blackmagicdesign.com/ae/products/davinciresolve/studio, https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964 (tekshirilgan: 2026-12-22)
 
-DaVinci Resolve bepul nashri haqidagi ma'lumot A2 dasturining tekshirilgan manbalaridan olindi (`dasturlar/A2-mobilografiya/04-manbalar.md`, 20-qator). Dastur kompyuterlarga o'rnatilgach, hamma topshiriq unda sinab ko'riladi (4-bo'lim).
+DaVinci Resolve uchun kompyuter talabi Studio nashriniki: bepul nashrniki alohida topilmadi. Shuning uchun dastur kompyuterlarga o'rnatilgach, hamma topshiriq bepul nashrda sinab ko'riladi (4-bo'lim).

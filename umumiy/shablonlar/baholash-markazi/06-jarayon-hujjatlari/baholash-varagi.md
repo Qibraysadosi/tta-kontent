@@ -11,7 +11,7 @@ manbalar:
 
 **LOYIHA**
 
-<Har ekspert har talabgorga bitta varaq to'ldiradi, mustaqil va imtihon paytining o'zida. Rasmiy shakli yo'q, bu — markaz taklifi. Varaq bayonnomaga ilova qilinadi va apellyatsiyada asos bo'ladi.>
+<Har ekspert har talabgorga bitta varaq to'ldiradi, mustaqil va imtihon paytining o'zida. Rasmiy shakl — Institut qo'llanmasidagi «Qayd varaqasi»: o'nta mezon, jami 100 ball, ekspert imzosi va sana (6-ilova, 42-bet, https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf). Mezonlar jadvali o'sha yerdan olinadi, qolgan bo'limlar — markaz qo'shimchasi. Varaq bayonnomaga ilova qilinadi va apellyatsiyada asos bo'ladi.>
 
 # Ekspertning baholash varag'i
 

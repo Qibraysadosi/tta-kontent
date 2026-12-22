@@ -17,150 +17,175 @@
   "kamchiliklar": [
     {
       "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "1-bo'lim, «Biz uchun muhim talablar», 2-band; «Rasmiy tarkib va bizning fayllar» jadvali, 3-qator; «Topilmagan yoki noaniq narsalar» jadvali, 2- va 4-qatorlar",
+      "joy": "1-bo'lim, «Rasmiy tarkib va bizning fayllar» jadvali ostidagi abzas: «baholash varag'iga rasmiy shakl berilmagan»",
       "ogirlik": "jiddiy",
-      "muammo": "5-band: B yo'nalishi uchun uch rasmiy talab yo'q, baza esa ularning manbasini «topilmadi» deydi. 1) Institutning «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» qo'llanmasi (2025-yil 26-avgust) ochiq turibdi: test savoliga o'nta talab, amaliy qismning o'nta mezoni va balli. 2) Milliy platforma ishlayapti (uznqf.uz): vosita yagona shablonda, yetti bobda topshiriladi, kasbiy standart reyestrdan tanlanadi. 3) Savol, topshiriq va javob kaliti sir saqlanadi. Faqat bazani o'qigan ishchi mezonni o'zi o'ylab topadi va savolni ochiq repoga yozadi. B1–B3 hujjatlari, SAVOLLAR 32 va QARORLAR 31 qo'llanmaga allaqachon tayangan, baza ularga zid; platforma shablonini esa repodagi hech bir hujjat bilmaydi.",
-      "tuzatish": "Yamoqni qo'llang: hujjatlar ro'yxatiga 37-qator, 1-bo'limga uch band, ikki jadvalga tuzatish. Betlar — qo'llanmada bosilgan raqam (PDF betidan bittaga katta). Keyin B1–B3 ning `00` va `02` fayllarini platforma shabloni bilan solishtiring: har savolga javob manbasi, razryadli kasbda razryad bobi, o'zgarishlar varag'i.",
+      "muammo": "5-band: bu gap yangi 37-qatorga zid. Institut qo'llanmasida baholash varag'ining rasmiy shakli bor: «Qayd varaqasi» (24–27-betlar; 4-, 5- va 6-ilovalar, 40–42-betlar). Unda o'nta mezon, ballar, «Jami ball», ekspertning F.I.O., imzosi va sanasi turadi, uni har ekspert mustaqil to'ldiradi (27-bet). B2 va B3 ning `02` fayli shu shaklga tayangan. Baza va `baholash-varagi.md` shabloni esa «rasmiy shakli yo'q» deydi: 6-blok yozuvchisi varaqni o'zi o'ylab topadi, komissiya norasmiy shakl bilan ishlaydi.",
+      "tuzatish": "Ikkala yamoqni qo'llang. Keyin shu shablonning 2-bo'limi qo'llanmaning 6-ilovasi bo'yicha qayta tuzilsin: o'nta mezon, jami 100 ball (hozir u yerda kuzatuv varag'i mezonlari va 60 ball). `05-baholash-mezonlari.md` va `bayonnoma.md` shablonlarida hisoblash tartibi «taklif» deb turibdi, bu ham eskirgan: qoida va yaxlitlash 27–31-betlarda bor.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "ariza va baholash varag'iga rasmiy shakl berilmagan, ularni o'zimiz tuzamiz.",
+          "yangi": "arizaga rasmiy shakl berilmagan, uni o'zimiz tuzamiz. Baholash varag'ining rasmiy shakli bor: Institut qo'llanmasidagi «Qayd varaqasi» (24–27-betlar; 4–6-ilovalar, 40–42-betlar). Uni har ekspert mustaqil to'ldiradi, jami 100 ball. Varaqdagi ball qism ulushiga ko'paytirilib, 100 ga bo'linadi. Yakuniy natija — ekspertlar ballarining o'rtachasi (27–31-betlar). Testga alohida varaq yo'q: test bali nazariy qismning yakuniy bali bo'ladi (29-bet). Kuzatuv varag'i — bizning qo'shimchamiz."
+        },
+        {
+          "fayl": "umumiy/shablonlar/baholash-markazi/06-jarayon-hujjatlari/baholash-varagi.md",
+          "eski": "Rasmiy shakli yo'q, bu — markaz taklifi.",
+          "yangi": "Rasmiy shakl — Institut qo'llanmasidagi «Qayd varaqasi»: o'nta mezon, jami 100 ball, ekspert imzosi va sana (6-ilova, 42-bet, https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf). Mezonlar jadvali o'sha yerdan olinadi, qolgan bo'limlar — markaz qo'shimchasi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "1-bo'lim, «Platforma shabloni» bandi",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: yozilgani sahifaga mos (muqova, yetti bob, o'zgarishlar varag'i; 18 va 18 ish kuni), lekin vositani to'xtatib qo'yadigan qoidalar tushib qolgan. Shu sahifaning o'zida har topshiriqqa teng ball berilishi aytilgan. https://uznqf.uz/xizmat/bv-eksp da tizim yuborishdan oldin tekshiradigan shartlar bor: har topshiriq mezonlarining yig'indisi amaliy qism baliga teng; to'g'ri javoblarning 40 foizidan ko'pi bitta harfda emas; har savolda to'rt javob. Bajarilmasa, vosita yuborilmaydi. Hozir B2 da topshiriqlar 35 va 25 ball, B1 va B3 da topshiriq mezonlari 30 ball, amaliy qism esa 60. Vositadan oldin olinadigan tarmoq kengashi xulosasi ham aytilmagan.",
+      "tuzatish": "Yamoqni qo'llang. Savol va topshiriqlar yozilmasdan oldin uch `02` fayli moslansin: B2 da ikki topshiriqqa teng ball; uchalasida har topshiriq amaliy qismning to'liq bali bo'yicha baholanib, o'rtachasi olinsin. B1 dagi misol shu natijani beradi: (80 + 70) ÷ 2 = 75, 75 × 60 ÷ 100 = 45. «Amaliy qism bali» bitta topshiriqqami yoki hammasigami, sahifada aytilmagan; bu yo'l ikkalasiga ham mos. Har savol izohida javob manbasi bo'lsin. `tekshir.py` ga B banki uchun `togri` taqsimoti tekshiruvi (bitta harfga 40 foizgacha) qo'shilsin. Platforma kabinetidagi Word shablonni egasidan so'rash foydali.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "B1 va B2 standarti hali loyiha, demak vosita standart tasdiqlangach topshiriladi (bizning xulosa). Ekspertiza muddati: kengashda 18, Institutda 18 ish kuni.",
+          "yangi": "B1 va B2 standarti hali loyiha, tasdiqlangan sanasi yo'q: vosita standart tasdiqlangach topshiriladi. Bo'limlar muharrirda yoki Word shablonda to'ldiriladi, savollarni jadvaldan yuklash ham mumkin. Ekspertiza muddati: kengashda 18, Institutda 18 ish kuni; hozir bepul. Undan oldin har kasb uchun tarmoq kengashining ijobiy xulosasi olinadi, ko'rib chiqish — 15 ish kuni ([tartibi](https://uznqf.uz/xizmat/tarmoq-xulosa)).\n- **Platforma tekshiruvi** ([uznqf.uz](https://uznqf.uz/xizmat/bv-eksp)). Tizim vositani yuborishdan oldin o'zi tekshiradi, jiddiy kamchilik qolsa, yubormaydi. Kasb nomi va kodi, daraja, standart nomi va sanasi to'liq yoziladi. Savollar kamida bitta variantga yetadi, har birida to'rt javob bor. To'g'ri javoblarning 40 foizidan ko'pi bitta harfga tushmaydi. Topshiriqlarga teng ball beriladi (shablon sahifasi). Har topshiriq mezonlarining yig'indisi amaliy qism baliga teng bo'ladi. Amaliy qism mezonlari jami 100 ball, ikki qism ulushi jami 100 foiz, o'tish bali ko'rsatiladi. Jihozlar ro'yxatida ovoz va video yozish vositasi bo'ladi. Tavsiya: savollar bir variantdagidan kamida 3 barobar, topshiriqlar 2 barobar ko'p; har topshiriqda etalon javob; kamida 8 ta atama va 3 ta manba."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "1-bo'lim, «Institut qo'llanmasi» bandi, test savollariga talablar",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «o'nta talab bor» deyilib, oltitasi sanalgan. Tushib qolganlari: atama, birlik va formulalar to'g'riligi (2), ortiqcha yoki chalg'ituvchi so'z yo'qligi (4), javoblarning aralash tartibi (6), kamsitmaslik (10). Banddagi qolgan gaplar va bet raqamlari PDF bilan mos. O'nta mezon — 5, 5, 5, 10, 10, 5, 10, 10, 10 va 30 ball, jami 100.",
+      "tuzatish": "To'rt talabni qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Test savoliga o'nta talab bor: savol darajaga mos, sodda va kamida to'rt javobli; mehnat xavfsizligi va me'yoriy hujjat haqida savol ham kiradi; faqat yodlangani emas, tahlil ham tekshiriladi (13–14-betlar).",
+          "yangi": "Test savoliga o'nta talab bor (13–14-betlar). Savol darajaga mos, sodda va bir ma'noli, ortiqcha so'zsiz; atama, birlik va formula to'g'ri. Javob kamida to'rtta, tartibi aralash. Mehnat xavfsizligi va me'yoriy hujjat haqida savol ham kiradi. Faqat yodlangani emas, tahlil ham tekshiriladi. Savol hech kimni millati, irqi, jinsi, dini, siyosiy yoki ijtimoiy mansubligi bo'yicha kamsitmaydi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "1-bo'lim, «Maxfiylik» bandi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: qo'llanmaning maxfiylar ro'yxatida baholash mezonlari ham bor (31-bet), undan oldingi band esa mezonlar internetda e'lon qilinadi deydi (23-bet). Ziddiyat qo'llanmaning o'zida. B1 va B2 ning `00` fayli uni ochiq aytib, yechim bergan, bazada bu yo'q. Bayonnoma va qayd varaqalari besh yil saqlanishi (31-bet) ham aytilmagan, uch `00` da bor. Shifrlash, parol, shkaf yoki arxiv haqidagi gaplar PDF bilan mos.",
+      "tuzatish": "B1 va B2 dagi yechimni va saqlash muddatini qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Ularni ochiq repoga yozmang (`SAVOLLAR.md`, 32-savol).",
+          "yangi": "Ularni ochiq repoga yozmang (`SAVOLLAR.md`, 32-savol). Qo'llanma baholash mezonlarini ham maxfiylar qatoriga qo'shadi (31-bet), lekin ularni e'lon qilishni ham so'raydi (23-bet). Bizning talqin: o'nta rasmiy mezon va ularning bali ochiq, kuzatuv varag'i maxfiy. Bayonnoma va qayd varaqalari besh yil saqlanadi (31-bet)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "11-bo'lim, «Biz uchun muhim talablar», Wi-Fi bandi; «Dasturlarga ta'siri», D2 bandi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: yangi gap «interfaol doska ishlatilmaydi (35-band)» deb o'qiladi, pastroqda esa D2 ga «interfaol doska 30 daqiqagacha (62-band)» deyilgan. SanQvaN faol Wi-Fi li doskani taqiqlaydi: 34-band xonani doska bilan jihozlash talablarini, 62-band uning vaqtini belgilaydi. 36- va 38-bandlar to'g'ri keltirilgan.",
+      "tuzatish": "Taqiq faqat Wi-Fi yoqilgan doskaga tegishli ekanini yozing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band).",
+          "yangi": "Kompyuter xonasida Wi-Fi yoqilgan «aqlli» televizor ham, Wi-Fi yoqilgan interfaol doska ham ishlatilmaydi (35-band). Wi-Fi o'chirilgan doska mumkin (34-, 62-bandlar)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "2-bo'lim, «Kasb nomi va kodi» bandi; B1, B2 va B3 ning `00-meyoriy-asos.md` fayli: 2-bo'lim, 6-qator; B1 da yana 1-bo'lim, «MMK-2025 kodi» va 6-bo'lim, «MMK-2025 dagi rasmiy nom» qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "2-band: baza endi MMK ro'yxati ochiq deydi, uch `00` da esa «kasblar ro'yxati pullik» turibdi, B1 da 33130001 ning nomi hali [TEKSHIRILSIN]. Reyestrni ochib ko'rdim: 33130001 — «Buxgalter (o'rta ma'lumotli)», 35213003 — «Montajchi (o'rta malakali)»; ikkalasi 5-daraja, xizmatchi, razryadsiz; 53220 — kasb emas, mashg'ulotlar guruhi. Kodni MMK dan olish B vositasi uchun «bizning qoida» ham emas: platformada kasb va kod shu ro'yxatdan tanlanadi.",
+      "tuzatish": "Yamoqlarni qo'llang. Platformada kasb 8 xonali kod bilan tanlansa, B3 uchun qaysi kod olinishini Institutdan so'rash kerak.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi.",
+          "yangi": "B vositasi uchun bu — platforma talabi: kasb va kod shu ro'yxatdan tanlanadi (https://uznqf.uz/mbm/bv). Qolgan dasturlar uchun — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi."
+        },
+        {
+          "fayl": "baholash-markazi/B1-buxgalter/00-meyoriy-asos.md",
+          "eski": "| MMK-2025 kodi | 33130001. [TEKSHIRILSIN: shu kodning rasmiy MMK-2025 matnidagi nomi] | o'sha betlar |",
+          "yangi": "| MMK-2025 kodi | 33130001 — rasmiy reyestrda ham «Buxgalter (o'rta ma'lumotli)», 5-daraja | o'sha betlar; kasblar reyestri, https://uznqf.uz/reestr/kasb (2026-12-22) |"
+        },
+        {
+          "fayl": "baholash-markazi/B1-buxgalter/00-meyoriy-asos.md",
+          "eski": "kasblar ro'yxati pullik, kod standart loyihasidan olindi",
+          "yangi": "kasblar ro'yxati ochiq (https://uznqf.uz/reestr/kasb), kod va nom shu ro'yxat bilan solishtirildi"
+        },
+        {
+          "fayl": "baholash-markazi/B1-buxgalter/00-meyoriy-asos.md",
+          "eski": "| MMK-2025 dagi rasmiy nom ko'rilmadi: kasblar ro'yxati pullik | 2-bo'lim, 6-qator | kod va nom standart loyihasidan olindi |",
+          "yangi": ""
+        },
+        {
+          "fayl": "baholash-markazi/B2-videomontaj/00-meyoriy-asos.md",
+          "eski": "kasblar ro'yxati pullik, kod standart loyihasidan olindi",
+          "yangi": "kasblar ro'yxati ochiq (https://uznqf.uz/reestr/kasb), kod va nom shu ro'yxat bilan solishtirildi"
+        },
+        {
+          "fayl": "baholash-markazi/B3-parvarishlash-xodimi/00-meyoriy-asos.md",
+          "eski": "kasblar ro'yxati pullik, kod standartdan olindi",
+          "yangi": "kasblar ro'yxati ochiq (https://uznqf.uz/reestr/kasb), unda 53220 — mashg'ulotlar guruhi; kod standartdan olindi"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "1-bo'lim, «Biz uchun muhim talablar», 2-band (18-band haqidagi gap); «Topilmagan yoki noaniq narsalar» jadvali, 2-qator; B1, B2 va B3 ning `00-meyoriy-asos.md` fayli, 3-bo'lim, uchinchi band",
+      "ogirlik": "mayda",
+      "muammo": "2-band: jadvalda vosita tuzish bo'yicha alohida qo'llanma (18-band) yo'qligi yozilgan, uch `00` da esa «U topildi» deb mezonlar qo'llanmasi ko'rsatilgan. Ro'yxatni ikki saytda ochib ko'rdim (uznqf.uz va mmtri.uz): to'qqizta hujjat, bunday nomlisi yo'q. Mezonlar qo'llanmasi o'ziga asos qilib PQ-345 ni aytadi (6-bet), Nizomning 18-bandini emas. Bazaning 1-bo'limida ham ikki gap yonma-yon turib, bitta hujjatdek o'qiladi.",
+      "tuzatish": "Hamma joyda bir xil yozing: alohida qo'llanma ochiq ro'yxatda hali yo'q, mezonlar qo'llanmasi bor.",
       "yamoq": [
         {
           "fayl": "umumiy/meyoriy-baza.md",
           "eski": "Institut bu ish uchun uslubiy qo'llanma chiqaradi (18-band), chetdan mutaxassis jalb qilish mumkin (19-band).",
-          "yangi": "Institut bu ish uchun uslubiy qo'llanma chiqaradi (18-band), chetdan mutaxassis jalb qilish mumkin (19-band).\n- **Institut qo'llanmasi** (ro'yxatda 37-qator). Test savoliga o'nta talab bor: savol darajaga mos, sodda va kamida to'rt javobli; mehnat xavfsizligi va me'yoriy hujjat haqida savol ham kiradi; faqat yodlangani emas, tahlil ham tekshiriladi (13–14-betlar). Amaliy qism o'nta mezon bilan, 100 ballda baholanadi (20–21-betlar). Kasbga qarab mezonlarning 30 foizigacha o'zgartirish mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Nazariy qism birinchi o'tadi (13-bet). Imtihon shakli va mezonlari internetda oldindan e'lon qilinadi (23-bet).\n- **Platforma shabloni** ([uznqf.uz](https://uznqf.uz/mbm/bv)). Vosita yagona shablonda tuziladi: muqova, yetti bob (umumiy ma'lumotlar, nazariy shakl, amaliy shakl, baholash mezonlari, malaka razryadlari, xavfsizlik va sanitariya, foydalanilgan materiallar) va o'zgarishlar varag'i. Har savolga javob va uning manbasi yoziladi. Kasbiy standart reyestrdan tanlanadi. B1 va B2 standarti hali loyiha, demak vosita standart tasdiqlangach topshiriladi (bizning xulosa). Ekspertiza muddati: kengashda 18, Institutda 18 ish kuni.\n- **Maxfiylik.** Test savoli, topshiriq va javob kaliti sir saqlanadi: elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa maxsus shkaf yoki arxivda turadi (qo'llanma, 31–32-betlar). Ularni ochiq repoga yozmang (`SAVOLLAR.md`, 32-savol)."
+          "yangi": "Institut bu ish uchun alohida uslubiy qo'llanma chiqarishi kerak (18-band), u ochiq ro'yxatda hali yo'q. Chetdan mutaxassis jalb qilish mumkin (19-band)."
         },
         {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "| Baholash mezonlari | `05-baholash-mezonlari.md` | o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |",
-          "yangi": "| Baholash mezonlari | `05-baholash-mezonlari.md` | amaliy qism mezonlari va ballari — Institut qo'llanmasidan (20–22-betlar); o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |"
+          "fayl": "baholash-markazi/B1-buxgalter/00-meyoriy-asos.md",
+          "eski": "U topildi: 2-bo'lim, 7-qator. Undagi qo'shimcha talablar pastdagi jadvalda.",
+          "yangi": "Shu nomdagi alohida qo'llanma ochiq ro'yxatda hali yo'q (https://uznqf.uz/uslubiyqollanma, 2026-12-22). Baholash mezonlari qo'llanmasi bor: 2-bo'lim, 7-qator. Undagi talablar pastdagi jadvalda."
         },
         {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "| Baholash vositalari bo'yicha Institut qo'llanmasi va narx metodikasi [TEKSHIRILSIN] | lex.uz, veb-qidiruv | 17-banddagi besh qism |",
-          "yangi": "| Baholash vositasini ishlab chiqish bo'yicha alohida qo'llanma (18-band) va narx metodikasi [TEKSHIRILSIN] | lex.uz; Institut qo'llanmalarining ochiq ro'yxati, to'qqizta hujjat (https://uznqf.uz/uslubiyqollanma): ikkalasi ham yo'q | 17-banddagi besh qism, 37-qatordagi qo'llanma va platforma shabloni; narx hujjatlarda yozilmaydi |"
+          "fayl": "baholash-markazi/B2-videomontaj/00-meyoriy-asos.md",
+          "eski": "U topildi: 2-bo'lim, 15-qator. Undagi qo'shimcha talablar pastdagi birinchi jadvalda.",
+          "yangi": "Shu nomdagi alohida qo'llanma ochiq ro'yxatda hali yo'q (https://uznqf.uz/uslubiyqollanma, 2026-12-22). Baholash mezonlari qo'llanmasi bor: 2-bo'lim, 15-qator. Undagi talablar pastdagi birinchi jadvalda."
         },
         {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "| Milliy malaka platformasi ishga tushganmi [TEKSHIRILSIN] | veb-qidiruv | hujjatlar qog'ozda ham tayyorlanadi |",
-          "yangi": "| B1 va B2 kasbiy standarti qachon tasdiqlanadi [TEKSHIRILSIN] | kasbiy standartlar reyestri (https://mmtri.uz/uz/pub-table/): ikkalasi ham «Jarayonda» | vosita loyiha bo'yicha yoziladi, platformaga topshirishdan oldin tasdiqlangan matn bilan solishtiriladi |"
-        },
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "[6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda | A, B, C, D |",
-          "yangi": "[6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda, o'zgartirilgan (12.09.2026) | A, B, C, D |\n| 37 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi: Milliy malaka tizimini rivojlantirish instituti Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi | [mmtri.uz](https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf) | 22.12.2026 | amalda; uslubiy hujjat, lex.uz da yo'q | B |"
+          "fayl": "baholash-markazi/B3-parvarishlash-xodimi/00-meyoriy-asos.md",
+          "eski": "U topildi: 2-bo'lim, 7-qator. Undagi qo'shimcha talablar pastdagi birinchi jadvalda.",
+          "yangi": "Shu nomdagi alohida qo'llanma ochiq ro'yxatda hali yo'q (https://uznqf.uz/uslubiyqollanma, 2026-12-22). Baholash mezonlari qo'llanmasi bor: 2-bo'lim, 7-qator. Undagi talablar pastdagi birinchi jadvalda."
         }
       ],
       "yamaldi": true
     },
     {
       "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "«Hujjatlar ro'yxati», 24-, 25- va 26-qatorlar",
+      "joy": "«Hujjatlar ro'yxati», 16- va 25-qatorlar, «Yo'nalish» ustuni",
       "ogirlik": "mayda",
-      "muammo": "5-band: PF-213 va PF-100 ning sanasi yozilmagan, PF-100 va 376-son qarorning rasmiy nomi yo'q. PF-100 «amalda» deb turibdi, lex.uz da esa 28.08.2026 tahriri bor. 376-son qarorning tahriri 18.09.2026: 17-sentabr — o'zgartirgan qarorning sanasi. O'RQ-901 ham 12.09.2026 da o'zgargan, uning yamog'i 1-kamchilikda.",
-      "tuzatish": "Uch qatorga sana, rasmiy nom va lex.uz dagi tahrir sanasini yozing.",
+      "muammo": "2-band: Soliq kodeksi va PF-100 «A, C» uchun deb belgilangan. B1 ning 25 vazifasidan 6 tasi soliq hisobi, `00` va `02` Kodeksga tayanadi, 2027-yil savollariga PF-100 ham kerak (B1 hukmida shunday kamchilik bor). B yozuvchisi ro'yxatdan o'z hujjatini ko'rmaydi. PF-213, PF-100, 376-son qaror va O'RQ-901 ning nomi, sanasi va tahriri lex.uz ga mos.",
+      "tuzatish": "Ikki qatorga B ni qo'shing.",
       "yamoq": [
         {
           "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan)",
-          "yangi": "Prezidentning 2026-yil 3-oktabrdagi PF-213-son farmoni — Ta'lim va ilm-fan vazirligini tashkil etish haqida (ikki vazirlik birlashtirildi, 2026-yil 5-oktabrdan kuchda)"
+          "eski": "[4674902](https://lex.uz/uz/docs/-4674902) | 22.12.2026 | amalda, o'zgartirilgan (14.12.2026) | A, C |",
+          "yangi": "[4674902](https://lex.uz/uz/docs/-4674902) | 22.12.2026 | amalda, o'zgartirilgan (14.12.2026) | A, B, C |"
         },
         {
           "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda |",
-          "yangi": "Prezidentning 2026-yil 26-maydagi PF-100-son farmoni «Kichik biznes subyektlarining o'sishi uchun yanada qulay iqtisodiy va ma'muriy shart-sharoitlar yaratish to'g'risida» (umumiy soliq rejimiga o'tish chegarasi) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda, o'zgartirilgan (28.08.2026) |"
-        },
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "VM 2025-yil 18-iyundagi 376-son qarori («Faol hayotga qadam» davlat dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (17.09.2026)",
-          "yangi": "VM 2025-yil 18-iyundagi 376-son qarori «O'zgalar parvarishiga muhtoj shaxslarga vaucher asosida yangi ijtimoiy xizmatlardan foydalanish tartibini joriy etish chora-tadbirlari to'g'risida» («Faol hayotga qadam» dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (18.09.2026)"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "10-bo'lim, PQ-4742 ilovasidagi faoliyat raqamlari (C1); 2-bo'lim, «Kasb nomi va kodi» bandi",
-      "ogirlik": "mayda",
-      "muammo": "2-band: C1 uchun o'zini o'zi band qilish raqamlari uch hujjatda uch xil: bazada 62, 63; klassifikatorda 61, 62, 63; C1 pasportida (hali qoralama) 61, 62, 63, 65, 66. Ilovada 61 — matn, 65 — ijtimoiy tarmoq, 66 — shaxsiy assistent ishi, kurs shularga ham tayyorlaydi. 2-bo'limda kodni MMK dan olish so'ralgan, lekin rasmiy ro'yxat havolasi yo'q.",
-      "tuzatish": "Raqamlarni pasportga moslang (klassifikatordagi yamoq — tekshiruv-T0-03b.json da), MMK reyestri havolasini qo'shing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "C1 — 62, 63; ingliz tili — 1, 64",
-          "yangi": "C1 — 61, 62, 63, 65, 66; ingliz tili — 1, 64"
-        },
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling.",
-          "yangi": "- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Rasmiy ro'yxat ochiq: https://uznqf.uz/reestr/kasb."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "3-bo'lim, «Dasturlarga ta'siri», ikkinchi kurs uchun uch yo'l («kasb vaucheri»)",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «kasb vaucheri» C da ikkinchi kurs uchun manba qilib ko'rsatilgan, asosiy sharti esa aytilmagan. PF-126, 8-band «a»: u malaka oshirish va kasbga qayta tayyorlash uchun beriladi, xorijiy til kursi tilga olinmagan. Egasi C2–C5 uchun bu yo'lga bekorga umid qilishi mumkin.",
-      "tuzatish": "Shu gapdan keyin shartni yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»).",
-          "yangi": "Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»). U malaka oshirish va kasbga qayta tayyorlash uchun beriladi, xorijiy til kursi aytilmagan (8-band «a»)."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "3-bo'lim, «Biz uchun muhim talablar», shartnoma va vakolat bandi (16-band)",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 341-son reglamentning 16-bandidagi bir shart tushib qolgan: ariza beruvchi ruhiy kasalliklar ro'yxatida va narkologiya dispanseri hisobida turmasligi kerak. Qabulda bu aytilmasa, tinglovchi kutilmaganda rad javobini oladi.",
-      "tuzatish": "Shartni yozing va uni markaz emas, Agentlik tekshirishini ayting: markaz tashxis so'ramaydi.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band).",
-          "yangi": "Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band). Ariza beruvchi ruhiy kasalliklarga chalinganlar ro'yxatida va narkologiya dispanseri hisobida turmasligi kerak (16-band «a»). Buni Yoshlar ishlari agentligi tekshiradi: markaz shartni hammaga bir xil aytadi, tashxis so'ramaydi."
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "8-bo'lim, «Dasturning o'ziga doir ikki shart» bandi; «Topilmagan yoki noaniq narsalar» jadvali, «Yangi dastur qo'shilganda xabarnoma yangilanadimi» qatori",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 88-son qarorning «a» sharti (dastur davlat talabiga mos bo'lsin) berilgan, Qonundagi istisno esa yo'q. 34-moddaning to'rtinchi va beshinchi qismlari bo'yicha xabarnoma bilan ishlaydigan nodavlat tashkilot o'zi tuzgan, xabarnomada ko'rsatilgan dastur asosida o'qitishi mumkin, davlat talabini bajarish bu holda majburiy emas. «Kattalar uchun talab topilmadi» va «xabarnoma yangilanadimi» degan savollarga javob shu yerda.",
-      "tuzatish": "Istisnoni shart yoniga yozing, jadvaldagi qatorga 34-moddani qo'shing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»).",
-          "yangi": "tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»). Birinchi shartdan Qonunda istisno bor: xabarnoma bilan ishlaydigan nodavlat tashkilot o'zi tuzgan va xabarnomada ko'rsatilgan dastur asosida o'qitishi mumkin, davlat talabi bu holda majburiy emas (34-modda, to'rtinchi va beshinchi qismlar). Shuning uchun har dastur xabarnomaga ilova qilinsin."
-        },
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan | yangi dastur vazirlikka yuboriladi |",
-          "yangi": "| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan; Qonunning 34-moddasida esa dastur xabarnomada ko'rsatilgan bo'lishi aytilgan | yangi dastur vazirlikka yuboriladi |"
-        }
-      ],
-      "yamaldi": true
-    },
-    {
-      "fayl": "umumiy/meyoriy-baza.md",
-      "joy": "11-bo'lim, «Biz uchun muhim talablar», Wi-Fi va quloqchin bandi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 0063-24-son SanQvaN dagi ikki taqiq tushib qolgan: kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band), mashg'ulotda o'quvchi bir vaqtda ikki xildan ortiq vosita bilan ishlamaydi (38-band). D1 va D2 da xona jihozi va dars rejasi shunga bog'liq.",
-      "tuzatish": "Wi-Fi haqidagi gapdan keyin ikkala taqiqni yozing.",
-      "yamoq": [
-        {
-          "fayl": "umumiy/meyoriy-baza.md",
-          "eski": "- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band).",
-          "yangi": "- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band). Mashg'ulotda o'quvchi bir vaqtda ikki xildan ortiq vosita bilan ishlamaydi (38-band)."
+          "eski": "[8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda, o'zgartirilgan (28.08.2026) | A, C |",
+          "yangi": "[8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda, o'zgartirilgan (28.08.2026) | A, B, C |"
         }
       ],
       "yamaldi": true
     }
   ],
-  "tekshiruvchi_izohi": "Avvalgi 24 kamchilikning hammasi yopilgan; 11-bo'lim, 25–27-hujjatlar va kengashlar bo'yicha 15 dan ortiq fakt lex.uz bilan, hujjatning o'zi pasportlar bilan solishtirildi (`tekshir.py` `umumiy/` papkasini tekshirmaydi: 1-band va qo'llanmaydigan boshqa bandlar `true`). Yagona jiddiysi yamoq bilan yopiladi, lekin u B ga yangi rasmiy talab qo'shadi, shuning uchun qayta tekshiruv kerak.",
+  "tekshiruvchi_izohi": "Avvalgi 7 kamchilikning yamoqlari rasmiy matnga mos: qo'llanmaning shu talablarga oid betlari va platforma sahifalari brauzerda, qolgan oltitasi lex.uz bilan solishtirildi (1-band va qo'llanmaydigan boshqa bandlar `true`). Ikki jiddiysi — yangi manba bazaning eski gapiga zid chiqqani va platformaning to'xtatuvchi qoidalari yetishmagani; B2 hukmida ochiq qolgan savolga javob: test natijasi haqidagi gap 18-betda ham, 21-betda ham bor, ikkala havola to'g'ri.",
   "tekshirildi": "2026-12-22"
 }
