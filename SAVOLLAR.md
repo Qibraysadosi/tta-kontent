@@ -15,6 +15,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Nega kerak: 120 soatlik kurs tibbiy ma'lumot o'rnini bosmaydi; nom va vakolat chegarasi aniq bo'lishi kerak.
 - Hozirgi taxmin: «Hamshiralik ishi asoslari (bemor parvarishi)» — parvarish ko'nikmalari; tibbiy muolajalar o'rgatilmaydi.
 - Taklif (2026-12-22): kurs nomini kasbiy standartdagi nomga moslash — «Parvarishlash xizmatlarini ko'rsatuvchi xodim» (MMK kodi 53220, 3-daraja, standart UZ-KS-2026-T1.0-0158). «Hamshira» so'zi 5-darajali, tibbiy ma'lumot talab qiladigan boshqa kasbga tegishli. Rozi bo'lsangiz, hamma hujjatda almashtiriladi.
+- Qo'shimcha: bitiruvchi «Faol hayotga qadam» davlat dasturida ishlamoqchi bo'lsa, Ijtimoiy himoya milliy agentligi markazining kamida 36 soatlik kurs sertifikati ham kerak (376-son qaror, 3-band «a»). Bizning kurs uning o'rnini bosmaydi.
 - Javob:
 
 ### 4. Sun'iy intellekt va ingliz tili kurslari (10 oylik): haftasiga necha marta va necha soatdan?
@@ -117,5 +118,10 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 ### 24. Elektromontyor kursida ikkinchi elektrotexnik xodim topiladimi?
 - Nega kerak: 44- va 55-darslarda izolyatsiya qarshiligini megaommetr bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi (texnik xavfsizlik qoidalari, 10-ilova, 113-band). O'qituvchining o'zi yetmaydi.
 - Hozirgi taxmin: shu ikki darsga ikkinchi xodim chaqiriladi; topilmasa, o'lchov videoda ko'rsatiladi.
+- Javob:
+
+### 25. Ijtimoiy himoya milliy agentligi bilan aloqangiz bormi?
+- Nega kerak: parvarishlash standartida 62 va 144 soatlik parvarishlovchi sertifikatlari aytilgan, ularni kim berishi hujjatlarda topilmadi. 120 soatlik kursimiz birinchisiga tenglashtiriladimi — agentlikdan so'rash kerak.
+- Hozirgi taxmin: hech qaysisi va'da qilinmaydi.
 - Javob:
 

@@ -11,7 +11,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 Matritsa «Buxgalterlar» kasbiy standartining 2026-yilgi yakuniy loyihasiga tayanadi (manba: 4). Standart 2026-yil 22-dekabr holatiga tasdiqlanmagan: reyestr raqami yo'q. Tasdiqlangan matn chiqsa, kod va nomlar qayta solishtiriladi.
 
-A harfli vazifalar «Buxgalter yordamchisi» kasbiga (33130002, 3-daraja) tegishli: kursda 17 vazifaning hammasi bor. B harflilari — keyingi bosqich, «Buxgalter (o'rta malakali)» (33130001, 5-daraja). Undan kichik korxona hisobi uchun kerak bo'lgan 17 vazifa olindi, 8 tasi kursga kirmadi.
+A harfli vazifalar «Buxgalter yordamchisi» kasbiga (33130002, 3-daraja) tegishli: kursda 17 vazifaning hammasi bor. B harflilari — keyingi bosqich, «Buxgalter (o'rta ma'lumotli)» (33130001, 5-daraja). Undan kichik korxona hisobi uchun kerak bo'lgan 17 vazifa olindi, 8 tasi kursga kirmadi.
 
 ## Talablar va mashg'ulotlar
 

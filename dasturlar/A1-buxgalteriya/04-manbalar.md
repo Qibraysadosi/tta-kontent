@@ -10,14 +10,14 @@ mutaxassis_tekshiruvi: tavsiya
 ## 1. Kasbning MMK-2025 dagi o'rni
 
 - **Asosiy kasb:** 33130002 «Buxgalter yordamchisi», malaka darajasi — 3 (manba: 3, 4). Bu ishga staj so'ralmaydi, umumiy o'rta ta'lim va qisqa kurs yetadi.
-- **Keyingi bosqich:** 33130001 «Buxgalter (o'rta malakali)», 5-daraja. Standart loyihasi unga kamida bir yil staj talab qiladi: yordamchidan past bo'lmagan lavozimda (manba: 4).
+- **Keyingi bosqich:** 33130001 «Buxgalter (o'rta ma'lumotli)», 5-daraja; tarmoq ramkasida nomi «o'rta malakali» (manba: 3, 4). Loyiha o'rta maxsus professional ta'limni yoki umumiy o'rta ta'lim bilan buxgalteriya bo'yicha qisqa kursni so'raydi. Boshlang'ich yoki o'rta professional ta'limi bor odam norasmiy ta'lim yoki amaliy tajriba bilan keladi. Hammadan yordamchidan past bo'lmagan lavozimda kamida bir yil staj talab qilinadi (manba: 4, 25-bet).
 - **Yaqin kasblar:** 33130004 «Buxgalter-kassir» — 5-daraja; 42119007 «Tashkilotlar kassiri» — 4; 43111005 «Hisob yurituvchi» — 3; 24112002 «Buxgalter» — 6 (manba: 3).
 
 Asosiy kasb sifatida 33130002 tanlandi, chunki bitiruvchida hali staj bo'lmaydi. Kurs mazmuni esa 5-daraja funksiyalarining asosiy qismini ham qamraydi: `TZ.md` bitiruvchidan kichik korxona hisobini mustaqil yuritishni talab qiladi.
 
 Kursning o'zi malaka darajasini bermaydi. Uni malakani baholash markazi mustaqil imtihon bilan tasdiqlaydi (manba: 1).
 
-Kod va darajalar tarmoq malaka ramkasidan olindi. Klassifikatorning o'z matni ochilmadi: [TEKSHIRILSIN: 33130002 va 33130001 kodlari MMK-2025 ning rasmiy matnidan].
+Kod va darajalar tarmoq ramkasi va standart loyihasida bir xil (manba: 3, 4). MMK-2025 — O'zMSt 641:2025 milliy standarti. Uni O'zbekiston standartlar instituti 2025-yil 18-iyuldagi N 94/MSt-sonli buyruq bilan tasdiqlagan. So'z boshi va guruhlar tavsifi ochiq, kasblar ro'yxati pullik (manba: 48). `[TEKSHIRILSIN: 33130001 ning rasmiy MMK matnidagi nomi]`
 
 ## 2. Kasbiy standart
 
@@ -188,6 +188,7 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 45 | Vazirlar Mahkamasining 2025-yil 26-dekabrdagi 830-son qarori, hisobvaraq-fakturaning xavf darajasi nizomi | https://lex.uz/uz/docs/-7962143 | 2026-12-22 | yuqori xavfli hisobvaraq-faktura bo'yicha QQS (14-band): 41-mashg'ulot |
 | 46 | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: 0113-26-son sanitariya qoidasi; 2027-yil 15-martdan amalda | https://lex.uz/uz/docs/-8667602 | 2026-12-22 | ekran masofasi, yorug'lik, ish joyi maydoni: 1-, 4-mashg'ulotlar |
 | 47 | Markaziy bankning 2026-yil 16-dekabrdagi press-relizi: asosiy stavka 14 foiz | https://cbu.uz/uz/monetary-policy/publications/press-releases/5204267/ | 2026-12-22 | penya hisobi: 46-mashg'ulot |
+| 48 | Mashg'ulotlar milliy klassifikatori (MMK-2025), O'zMSt 641:2025, ochiq qismi | https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom | 2026-12-22 | tasdiqlangan sana, kasb guruhlari |
 
 lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — havola oxiridagi son. 30-manba faqat ruscha: `python3 tools/lexmatn.py 1886332 --kirill`. 46-manbaning matni alohida faylda: https://lex.uz/pdffile/-8667602. Hisobvaraqlar rejasining eski matni (ro'yxat raqami 1181, 2002-yil) 2025-yil 1-yanvardan kuchini yo'qotgan, internetdagi eski darsliklar o'shanga tayanadi.
 
@@ -197,7 +198,7 @@ lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — h
 |---|---|---|---|
 | Vazirlikning buxgalteriya bo'yicha namunaviy dasturi | veb-qidiruv, 527-son qaror matni | 2026-12-22 | dastur `TZ.md` va kasbiy standart loyihasi bo'yicha tuzildi; namunaviy dastur olingach solishtiriladi |
 | «Buxgalterlar» standartining tasdiqlangan matni | mmtri.uz, kasbiy standartlar reyestri | 2026-12-22 | yakuniy loyihadagi funksiyalar olindi, matritsada shunday belgilandi |
-| MMK-2025 ning rasmiy matni | veb-qidiruv, lex.uz | 2026-12-22 | kodlar tarmoq malaka ramkasidan |
+| MMK-2025 dagi kasblar ro'yxatining rasmiy matni | lex.uz va mmtri.uz da yo'q, nrm.uz da pullik | 2026-12-22 | kod tarmoq ramkasi va standart loyihasidan olindi |
 | 2027-yil uchun yangi stavka, eng kam ish haqi va bazaviy hisoblash miqdori | Soliq kodeksining 2027-yil 1-yanvardagi tahriri, lex.uz | 2026-12-22 | asosiy stavkalar o'zgarmagan; `05-yangilanadigan-raqamlar.md` da alohida jadval |
 | Sinfdagi 1C relizi | markazdan so'raladi | 2026-12-22 | 7-modul umumiy tamoyil bilan yoziladi, menyu nomi taxminiy deb belgilanadi |
 | Buxgalterlar daromadi bo'yicha rasmiy statistika | qidirilmadi | 2026-12-22 | raqam yozilmaydi |

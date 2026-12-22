@@ -57,7 +57,7 @@ Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yoz
 
 ## A8 — Ayollar sartaroshligi
 
-- Papka: `dasturlar/A8-sartaroshlik`. Klassifikator: «A8 — Ayollar sartaroshi» (51410001, 3-daraja, standart 0143).
+- Papka: `dasturlar/A8-sartaroshlik`. Klassifikator: «A8 — Ayollar sartaroshi» (51410001, 3-daraja, standart 0143). Maktab ma'lumoti bor nomzoddan standart 1 yillik amaliy tajriba ham so'raydi. Tayyor matnlar: `holat/klassifikator-ozgarishlari.md`, «A8».
 - Hujjatlar va kimyo, sanitariya darslarida `mutaxassis_tekshiruvi: shart`. Bo'yoq va oksidant bilan ishlash: ishlab chiqaruvchi yo'riqnomasi, allergiya sinovi, qo'lqop, shamollatish, ko'zga tushganda nima qilinadi; bosh terisi shikastlangan yoki kasal bo'lsa — ish qilinmaydi, shifokorga. Issiq asbob kuyishi, qaychi va ustara xavfsizligi.
 - Amaliyot avval o'quv manekenida, keyin rozi bo'lgan modelda, o'qituvchi nazoratida.
 - Mantiq: soch va bosh terisi → yuvish va parvarish → qirqimning 4 asosiy shakli → turmaklash → bo'yash → kimyoviy vositalar → to'y va kechki turmak → salon ishi.
@@ -66,7 +66,7 @@ Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yoz
 
 ## A9 — Bemor parvarishi
 
-- Papka: `dasturlar/A9-hamshiralik`. TZ nomi: «Hamshiralik ishi asoslari (bemor parvarishi)». Klassifikator: «A9, B3 — Parvarishlash xodimi» (53220, 3-daraja, standart 0158). Hujjatlarda TZ dagi nom yoziladi, yonida standartdagi nomga o'tish taklifi (SAVOLLAR 3-savol).
+- Papka: `dasturlar/A9-hamshiralik`. TZ nomi: «Hamshiralik ishi asoslari (bemor parvarishi)». Klassifikator: «A9, B3 — Parvarishlash xodimi» (53220, 3-daraja, standart 0158). Hujjatlarda TZ dagi nom yoziladi, yonida standartdagi nomga o'tish taklifi (SAVOLLAR 3-savol). 62, 144 va 36 soatlik parvarishlovchi sertifikatlari farqi — klassifikatorning A9 bo'limida; kurs ularning hech birini bermaydi. Tayyor matnlar: `holat/klassifikator-ozgarishlari.md`, «A9».
 - 5.4-band to'liq, hamma faylda `mutaxassis_tekshiruvi: shart`. «Vakolat chegarasi» dastur boshida va har tegishli darsda: inyeksiya, tomchi dori, dori tanlash va doza, tashxis, jarohatni davolash — **o'rgatilmaydi**; bitiruvchi hamshira emas. Nimaga haqli — standart va rasmiy manbadan.
 - Tibbiy faktlar JSST, Qizil Xoch/Qizil Yarim Oy federatsiyasi yoki Sog'liqni saqlash vazirligi manbasidan: qo'l gigiyenasi, bosim va harorat o'lchash tartibi, bemorni ko'chirish, yotoq yarasining oldini olish, ovqatlantirishda tiqilib qolish xavfi, birinchi yordam.
 - Har darsda «Xavfli belgilar: darhol 103» bloki, shu mavzuga oid.
@@ -77,17 +77,18 @@ Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yoz
 ## B1 — Buxgalter (o'rta malakali), 5-daraja
 
 - Papka: `baholash-markazi/B1-buxgalter`. Kod 33130001. Standart hozir loyiha («Buxgalterlar»): loyiha matni asosida ishlanadi, shu haqda har hujjatda yoziladi; tasdiqlangach qayta solishtiriladi. Tarmoq kengashi: PQ-345, 4-ilova, №14.
-- 5-darajaga talabgor uchun ta'lim talabi (professional ta'lim) ochiq yoziladi: 120 soatlik kursning o'zi yetarli emas.
+- Ta'lim va staj talabi ochiq yoziladi: standart loyihasida maktab ma'lumoti va qisqa kurs yo'li ham bor, lekin har holda kamida bir yillik staj kerak; malakalar ramkasi 5-darajada professional ta'lim so'raydi. 120 soatlik kursning o'zi yetarli emas. Kasb nomi — standart loyihasidagidek «Buxgalter (o'rta ma'lumotli)», ramkadagi nomi «o'rta malakali». Tayyor matnlar: `holat/klassifikator-ozgarishlari.md`, «B1».
+- 2027-yil 1-yanvardan moliyaviy hisobotning milliy standartlari (MHMS) kuchga kiradi: 1-, 2-sonli MHMS va PQ-282. A1 ning `04-manbalar.md` va `06-yozuvchi-yoriqnomasi.md` («Qaysi yilning qoidasi») yondashuvini oling: talabgor 2027-yilda imtihon topshiradi.
 - A1 kursining o'quv misolidagi raqamlar takrorlanmaydi: alohida korxona ma'lumoti.
 
 ## B2 — Montajchi (o'rta malakali), 5-daraja
 
-- Papka: `baholash-markazi/B2-videomontaj`. Kod 35213003. Standart loyiha holatida («Kino postprodakshn, subtitrlash va prokat ishlari»). Tarmoq kengashi: №15.
+- Papka: `baholash-markazi/B2-videomontaj`. Kod 35213003. Standart loyiha holatida («Kino postprodakshn, subtitrlash va prokat ishlari»). Tarmoq kengashi: №15. Tayyor matnlar: `holat/klassifikator-ozgarishlari.md`, «B2».
 - Amaliy topshiriqlar uchun bepul dastur ham yetadigan bo'lsin; boshlang'ich fayllar tavsif bilan beriladi (repoga video qo'yilmaydi): kadrlar ro'yxati, davomiyligi, texnik talab.
 
 ## B3 — Parvarishlash xodimi, 3-daraja
 
-- Papka: `baholash-markazi/B3-parvarishlash-xodimi`. Kod 53220, standart 0158 (tasdiqlangan). 5.4-band to'liq, `mutaxassis_tekshiruvi: shart`. Tarmoq kengashi noaniq: №17 yoki №2 — `[TEKSHIRILSIN]`.
+- Papka: `baholash-markazi/B3-parvarishlash-xodimi`. Kod 53220, standart 0158 (tasdiqlangan). 5.4-band to'liq, `mutaxassis_tekshiruvi: shart`. Tarmoq kengashi: №17, ijtimoiy himoya (reyestr bilan tekshirildi). Tayyor matnlar: `holat/klassifikator-ozgarishlari.md`, «B3».
 - Amaliy topshiriqlar manekenda yoki roldagi yordamchida; tashxis, dori, inyeksiya va boshqa muolaja baholanmaydi; «darhol shifokorga yoki 103» qarori baholanadi.
 
 ## C1 — Axborot texnologiyalari va sun'iy intellekt

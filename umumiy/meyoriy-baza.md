@@ -44,6 +44,8 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 23 | VM 2024-yil 27-martdagi 157-son qarori «Davlat ta'lim standartlari va davlat ta'lim talablarini ishlab chiqish hamda joriy etish tartibini takomillashtirish chora-tadbirlari to'g'risida» | [6854214](https://lex.uz/uz/docs/-6854214) | 22.12.2026 | amalda, o'zgartirilgan (11.12.2025) | A, C, D |
 | 24 | Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan) | [8519178](https://lex.uz/ru/docs/8519178) | 22.12.2026 | amalda | A, B, C, D |
 | 25 | Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda | A, C |
+| 26 | VM 2025-yil 18-iyundagi 376-son qarori («Faol hayotga qadam» davlat dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (17.09.2026) | A9, B3: 3-band «a», xizmat ko'rsatuvchidan kamida 36 soatlik kurs sertifikati so'raladi |
+| 27 | Prezidentning 2025-yil 15-sentabrdagi PQ-282-son qarori, 2-ilova (moliyaviy hisobotning milliy standartlariga 2027-yil 1-yanvardan bosqichma-bosqich o'tish) | [7728924](https://lex.uz/uz/docs/-7728924) | 22.12.2026 | amalda | A1, B1 |
 
 ## Bir qarashda
 
@@ -109,7 +111,7 @@ Qaror sakkiz darajali milliy malakalar ramkasini (1-ilova) va har soha uchun mas
 
 - 3-daraja (B3) — umumiy amaliy va kasbiy bilim; o'z ishi va boshqalarning harakatlari uchun javobgarlik; muammo chiqqanda, kerak bo'lsa, mustaqil qaror qabul qilish. Maktabni bitirgan odam bunga kurs yoki amaliy tajriba bilan chiqa oladi (1-ilova, jadval).
 - 5-daraja (B1, B2) — ixtisoslashgan nazariy va amaliy bilim, biriktirilgan xodimlar ishini boshqarish va tekshirish. Yo'llari professional ta'limdan boshlanadi; «maktab va kurs» yo'li ko'rsatilmagan (1-ilova, jadval).
-- Kengashlar (4-ilova; kasbga bog'lash — bizning xulosa): B1 — №14 (iqtisodiyot, moliya), B2 — №15 (ommaviy axborot vositalari, video), B3 — №17 (ijtimoiy himoya) yoki №2 (sog'liqni saqlash).
+- Kengashlar (4-ilova; kasbiy standartlar reyestri bilan tekshirildi): B1 — №14 (iqtisodiyot, moliya), B2 — №15 (ommaviy axborot vositalari, video), B3 — №17 (ijtimoiy himoya).
 - Kengash baholash vositalarini ekspertiza qiladi va o'quv dasturlarining standartga mosligini baholaydi (5-ilova, «g» va «e»).
 - Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi.
 
@@ -322,7 +324,6 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 | Vaucher namunaviy dasturlari, soatlari, narxlari va markazga talablar [TEKSHIRILSIN] | 527-son matni, veb-qidiruv; gov.uz va sertifikat.mehnat.uz ochilmadi | 120 soat, 60 × 2; 88-son shartlari |
 | Baholash vositalari bo'yicha Institut qo'llanmasi va narx metodikasi [TEKSHIRILSIN] | lex.uz, veb-qidiruv | 17-banddagi besh qism |
 | B1–B3 uchun o'tish bali va ulushlar [TEKSHIRILSIN] | 369-son, PQ-345 | o'tish 56; nazariy 40, amaliy 60 — taklif |
-| B3 qaysi kengashga tegishli [TEKSHIRILSIN] | PQ-345, 4-ilova | avval №17 |
 | Milliy malaka platformasi ishga tushganmi [TEKSHIRILSIN] | veb-qidiruv | hujjatlar qog'ozda ham tayyorlanadi |
 | Kattalar qo'shimcha ta'limi uchun davlat talabi | 157-son, 1-ilova: 21-band faqat maktab o'quvchilari haqida | 88-son, 6-ilova shartlari |
 | Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan | yangi dastur vazirlikka yuboriladi |

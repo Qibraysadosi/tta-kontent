@@ -15,7 +15,7 @@ mutaxassis_tekshiruvi: tavsiya
 |---|---|
 | Dastur nomi va kodi | Buxgalteriya hisobi (0 dan), A1 |
 | Tashkilot | «Toshkent ta'lim akademiyasi» nodavlat ta'lim muassasasi |
-| MMK-2025 bo'yicha kasb kodi va nomi | 33130002 «Buxgalter yordamchisi» (manba: 3, 4) [TEKSHIRILSIN: kod MMK-2025 ning rasmiy matnidan]. Keyingi bosqich — 33130001 «Buxgalter (o'rta malakali)» |
+| MMK-2025 bo'yicha kasb kodi va nomi | 33130002 «Buxgalter yordamchisi» (manba: 3, 4). Keyingi bosqich — 33130001 «Buxgalter (o'rta ma'lumotli)», tarmoq ramkasida «o'rta malakali» (manba: 3, 4) |
 | Malaka darajasi | 33130002 uchun — 3, 33130001 uchun — 5 (manba: 3). Kursning o'zi daraja bermaydi: uni malakani baholash markazi tasdiqlaydi (manba: 1) |
 | Kasbiy standart | «Buxgalterlar», Iqtisodiyot va moliya vazirligi, 2026-yil. Hali loyiha: reyestr raqami va tasdiqlash rekvizitlari yo'q (manba: 4) |
 | Hajmi | 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa) |

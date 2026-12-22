@@ -25,7 +25,7 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 Kursga 17 yoshdan katta, ishlamaydigan va o'qimaydigan fuqarolar qabul qilinadi. Buxgalteriya bo'yicha oldindan bilim talab qilinmaydi. Tinglovchi o'zbek tilida erkin o'qib-yozishi, to'rt amal va foizni kalkulyatorda hisoblay olishi kerak. Kompyuterda birinchi marta ishlaydigan odam ham o'qiy oladi: elektron jadval dastlabki darslardan qadam-baqadam o'rgatiladi.
 
-Kurs buxgalter yordamchisi ishiga tayyorlaydi (Mashg'ulotlar milliy klassifikatori bo'yicha 33130002, 3-malaka darajasi). Keyingi bosqich — o'rta malakali buxgalter (33130001, 5-daraja): unga ish staji va alohida malaka imtihoni kerak.
+Kurs buxgalter yordamchisi ishiga tayyorlaydi (Mashg'ulotlar milliy klassifikatori bo'yicha 33130002, 3-malaka darajasi). Keyingi bosqich — «Buxgalter (o'rta ma'lumotli)» (33130001, 5-daraja): unga kamida bir yillik staj va alohida malaka imtihoni kerak.
 
 ### 1.2. Maqsad va vazifalar
 
