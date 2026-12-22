@@ -27,7 +27,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 Kursda 18–30 yoshli, nogironligi bo'lgan yoshlar o'qiydi: tarjimon, tahlilchi, muharrir, tadqiqotchi bo'lmoqchi yoki o'z kasbida ingliz tilini ishlatmoqchi bo'lganlar. Subsidiya qarori 14 yoshdan ruxsat beradi (manba: 10), 18 yosh — markaz qoidasi.
 
-Kirish darajasi — B2. Ariza kuni 40 savollik joylashtirish testi (30 daqiqa) va 5 daqiqalik suhbat o'tkaziladi. Yigirma B2 savolidan kamida 12 tasi to'g'ri bo'lsa, tinglovchi qabul qilinadi; kam bo'lsa, «Ingliz tili, B2 darajasi» dasturi tavsiya etiladi. C1 savollaridan ham kamida 12 tasiga javob bergan odamga bu kurs shart emasligi aytiladi. Hammasi — markaz qoidasi.
+Kirish darajasi — B2. Ariza kuni 40 savollik joylashtirish testi (30 daqiqa) va 5 daqiqalik suhbat o'tkaziladi. Yigirma B2 savolidan kamida 12 tasi to'g'ri bo'lsa, tinglovchi qabul qilinadi; kam bo'lsa, «Ingliz tili, B2 darajasi» dasturi tavsiya etiladi. C1 savollaridan ham kamida 12 tasiga to'g'ri javob bergan odamga bu kurs shart emasligi aytiladi. Hammasi — markaz qoidasi.
 
 ## Maqsad
 
@@ -66,15 +66,17 @@ Dasturni tugatgan tinglovchi:
 |---|---|---|---|
 | Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q |
 | Bo'lim testlari va 24-hafta nazorati | 14, 28, 42, 56, 72, 88, 104-mashg'ulotlar, 80 daqiqadan | tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan | 30 %, o'rtachasi |
-| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish | 20 % |
+| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish, har biri 20 ball; o'rtachasi 5 ga ko'paytiriladi | 20 % |
 | Yakuniy imtihon | 118 — yozma qism; 119, 120 — himoya va gapirish | o'sha besh qism, loyiha bilan | 50 % |
+
+Yakuniy imtihon bali: tinglash 20 (savollar 15, tinglovchi varag'i 5), o'qish 20, grammatika va leksika 20, yozish 20 (imtihondagi matn va loyihaga qo'shilgan xat o'rtachasi), gapirish 20 (chiqish va juftlik suhbati bitta mezon bilan). Topshirilmagan portfolio ishi — 0.
 
 Har nazorat 100 ballik. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan tinglovchi beshta portfolio ishi bilan ketadi, shu hafta nazorati kamida 71 ball bo'lsa, guvohnoma ham oladi. Imtihonga soatlarning kamida yarmida qatnashgan tinglovchi qo'yiladi. Bular — markazning ichki qoidasi, rasmiy talab emas.
 
 ## Xona, jihoz va sarf materiallari
 
-- **Xona:** kamida 15 m², doska, proyektor, 400 lyuks yorug'lik, ovozli videoyozuv (manba: 11, 9-band); aravacha erkin o'tadigan yo'lak, balandligi sozlanadigan ikki stol.
-- **Jihoz:** 6 noutbuk (yozish va ovoz bilan kiritish uchun), 6 mikrofonli quloqchin, printer, 12 kartochka tagligi, 4 taymer, 4 izohli lug'at.
+- **Xona:** 13 o'rin; rasmiy eng kam maydon 15 m² (manba: 11, 9-band, «z»), aravacha yo'li bilan kamida 30 m² (markaz mo'ljali). Doska, proyektor, 400 lyuks yorug'lik, ovozli videoyozuv (manba: 11, 9-band, «i», «i1»); balandligi sozlanadigan ikki stol.
+- **Jihoz:** 7 noutbuk (6 tasi tinglovchiga, 1 tasi o'qituvchiga), 6 mikrofonli quloqchin, printer, 12 kartochka tagligi, 4 taymer, 4 izohli lug'at.
 - **Dasturlar:** Windows 11, Word yoki bepul LibreOffice Writer.
 - **Sarf materiallari:** bir tinglovchiga taxminan 360 varaq A4 (darsiga 3 varaq) va portfolio papkasi.
 
@@ -91,7 +93,7 @@ Birinchi mashg'ulotda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tash
 
 ## O'qituvchiga talablar
 
-- Rasmiy talab: kamida B2 darajasidagi amaldagi sertifikat, har uch yilda malaka oshirish (manba: 11, 9-band, «m», «n»).
+- Rasmiy talab: kamida B2 darajasidagi amaldagi sertifikat, har uch yilda malaka oshirish (manba: 11, 9-band, «m», «n»); pedagogik oliy ma'lumot yoki qayta tayyorlash kursi (manba: 21, 3-modda).
 - Markaz talabi: til darajasi C1 dan kam emas; akademik va ish yozuvini tahrir qila oladi.
 - Kattalar bilan ishlagan, muhokamani betaraf boshqaradi (markaz talabi).
 - Moslashtirish usullarini biladi va ularni achinishsiz qo'llaydi (markaz talabi).
@@ -101,6 +103,6 @@ Birinchi mashg'ulotda bitta savol beriladi: «Sizga qanday ishlash qulay?» Tash
 Til asosiy kasbga qo'shimcha bo'ladi.
 
 - Tarjima, matn tahriri, gid-tarjimonlik, repetitorlik — o'zini o'zi band qilib (manba: 18).
-- Til markazida o'qituvchi: B2 yoki undan yuqori sertifikat va pedagogik ma'lumot bilan (manba: 11).
+- Til markazida o'qituvchi: B2 yoki undan yuqori sertifikat bilan (manba: 11, 9-band, «m»); pedagogik oliy ma'lumoti bo'lmasa, qayta tayyorlash kursidan keyin (manba: 21, 3-modda).
 - Xalqaro loyiha, tadqiqot markazi, axborot xizmati — yozishma va hisobot (markaz mo'ljali).
 - Masofaviy ish — hujjat, taqdimot va mijoz bilan muloqot (markaz mo'ljali).
