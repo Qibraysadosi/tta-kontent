@@ -1,0 +1,15 @@
+# Hujjatlardagi tasdiqlash bloki va rekvizitlar shu yerdan olinadi (TZ.md 10-bo'lim A-ilova).
+# Bu faylda yo'q rekvizit hujjatlarga yozilmaydi — o'rniga [EGASI TO'LDIRADI] qoldiriladi.
+tta:
+  nomi: "«Toshkent ta'lim akademiyasi» nodavlat ta'lim muassasasi"
+  qisqa: "TTA"
+  direktor: "Karimbekova Mastura Komilovna"
+  direktor_qisqa: "M. K. Karimbekova"
+  manzil: "Azamat mahallasi, Yuzrabot ko'chasi, 47-uy"
+  yonalishlar: [A, B, D]
+xbba:
+  nomi: "«Xalqaro biznes boshqaruv akademiyasi» nodavlat ta'lim muassasasi"
+  qisqa: "XBBA"
+  direktor_qisqa: "B. M. Ubaydullayeva"
+  dars_manzili: "Toshkent shahri, Mirobod tumani, Shahrisabz ko'chasi, 16A-uy"
+  yonalishlar: [C]
