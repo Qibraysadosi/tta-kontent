@@ -23,11 +23,11 @@ Matritsa «Vizajist-stilist» kasbiy standartiga tayanadi: UZ-KS-2026-T1.0-0145,
 | B2.02.3 | Yuzning geometriyasini va nisbatlarini korreksiya qiluvchi makiyaj texnikasini qo'llash | 3, 7 | 19–23, 28, 30, 59 | N7, N8 | o'lchov jadvali, 3-oraliq nazorat, yakuniy amaliy imtihon |
 | B2.03.3 | Maksimal tabiiy ko'rinishdan to yorqin ijodiy qarorlargacha bo'lgan uslublarni yaratish | 3–6 | 24, 25, 29, 32, 34, 39, 40, 42, 50 | N8, N11, N12 | amaliy ish, obraz sahifalari |
 | B3.01.3 | Teri holatini tahlil qilish va uning sog'lom va chiroyli ko'rinishi uchun parvarish dasturini ishlab chiqish | 1, 2, 4 | 4, 7, 10, 18, 36 | N2, N3, N4 | sinov jadvali, vaziyat kartochkalari, 2-oraliq nazorat |
-| B3.02.3 | Makiyaj ostidagi va makiyajdan keyingi parvarish bo'yicha maslahatlar berish | 2, 4, 5 | 11, 16, 17, 36, 37, 44 | N4, N6 | amaliy ish, mijozga eslatma, 4-oraliq nazorat |
+| B3.02.3 | Makiyaj ostidagi va makiyajdan keyingi parvarish bo'yicha maslahatlar berish | 2, 4, 5 | 11, 16, 17, 36, 37, 44 | N4, N6 | amaliy ish, 36-mashg'ulotdagi kuzatuv varag'i, mijozga eslatma, 4-oraliq nazorat |
 | B4.01.3 | Mijozning tana tuzilishi, bo'yi va uslubiga mos kiyimlar tanlash — faqat rang va uslub uyg'unligi | 4, 5 | 31, 46 | N10 | obraz kollaji |
 | B4.02.3 | Aksessuarlar (zargarlik buyumlari, sumka, poyabzal) moslashtirish — faqat taqinchoq va ko'zoynak | 4, 5 | 33, 46 | N10 | obraz kollaji |
 | Q1 | kosmetika yorlig'ini o'qish, sezuvchanlik sinovi, vositani ifloslantirmasdan olish (manba: 12, 19, 20) | 1–3, 5, 7 | 3, 4, 6, 9, 16, 27, 40, 43, 58 | N2 | sinov jadvali, 1-oraliq nazorat, yakuniy test |
-| Q2 | makiyaj qilinmaydigan holat, mijoz kartasi va rozilik (manba: 13, 14, 21) | 1, 4, 6, 7 | 7–9, 31, 34, 51, 53, 58 | N3 | vaziyat kartochkalari, 1-oraliq nazorat, yakuniy test |
+| Q2 | makiyaj qilinmaydigan holat, og'ir reaksiyada yordam tartibi, mijoz kartasi va rozilik (manba: 13, 14, 21, 28) | 1, 4, 6, 7 | 7–9, 31, 34, 51, 53, 58 | N3 | vaziyat kartochkalari, 1-oraliq nazorat, yakuniy test |
 | Q3 | rang doirasi bo'yicha ton, korrektor va bo'yoq tusini tanlash (manba: 5, B1.01.3 bilimlari) | 2, 3, 7 | 12, 13, 15, 18, 21, 24, 28, 58 | N5 | 2-oraliq nazorat, yakuniy test |
 | Q4 | kiprik makiyaji va bir kunlik soxta kiprik (manba: 19) | 3, 5 | 26, 27, 30, 41, 45, 47, 48 | N9 | kuzatuv varag'i, 3- va 5-oraliq nazorat |
 | Q5 | oldin–keyin surat va portfolio (manba: 14) | 1, 2, 6, 7 | 8, 17, 49–51, 54, 55, 60 | N13 | suratlar, 6-oraliq nazorat, loyiha himoyasi |
@@ -42,7 +42,7 @@ Funksiyalar nomi: B1.3 — Uslubiy yechimlar va konsepsiyalarni ishlab chiqish; 
 | N1 | 1–3, 5, 6, 11 | 9-mashg'ulot (1-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
 | N2 | 3, 4, 6, 16, 27, 40, 43 | 9-mashg'ulot (1-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
 | N3 | 7, 8, 31, 34, 51, 53 | 9-mashg'ulot (1-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
-| N4 | 10, 11, 17, 35, 36 | 18-mashg'ulot (2-oraliq nazorat); 37-mashg'ulot (4-oraliq nazorat) |
+| N4 | 10, 11, 17, 35, 36 | 18-mashg'ulot (2-oraliq nazorat); 36-mashg'ulot (makiyajni yechish, kuzatuv varag'i bilan); 37-mashg'ulot (4-oraliq nazorat) |
 | N5 | 12, 13, 15, 21, 24, 28 | 18-mashg'ulot (2-oraliq nazorat); 58-mashg'ulot (yakuniy test) |
 | N6 | 14–17, 44 | 18-mashg'ulot (2-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |
 | N7 | 19–21 | 30-mashg'ulot (3-oraliq nazorat); 59-mashg'ulot (yakuniy amaliy imtihon) |

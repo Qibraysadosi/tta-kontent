@@ -31,11 +31,13 @@ Juftlikda ishlaysiz, lekin har kim o'z kompyuterida. Biringiz bajarasiz, sherigi
 ## Bosqichlar
 
 1. Ish joyingizni tayyorlang: bu varaqdagi 1-qadam. Tekshiring: qo'lingizni uzatsangiz, barmoq uchi ekranga sal yetmaydi.
-2. Kim birinchi boshlashini kelishing. U varag'ini sherigiga beradi va 2–10-qadamlarni o'z kompyuterida bajaradi. Sherik har qadamni ovoz chiqarib o'qiydi, natijani ko'rgach, «1-marta» ustuniga belgi qo'yadi.
+2. Kim birinchi boshlashini kelishing. U varag'ini sherigiga beradi va 2–10-qadamlarni o'z kompyuterida bajaradi. Ish stoli ochilgach, avval yarim daqiqa ko'rsatkichni ekranning to'rt burchagiga yurgizadi, keyin 4-qadamga o'tadi. Sherik har qadamni ovoz chiqarib o'qiydi, natijani ko'rgach, «1-marta» ustuniga belgi qo'yadi. Sherigingizga lotincha o'qish qiyin bo'lsa, qadamni raqami bilan o'zingiz o'qing, u shu raqam qatoriga belgi qo'yadi. Yoddan ishlaganda ham raqamni aytib turing.
 3. Almashing: endi ikkinchi odam ishlaydi, birinchisi o'qib turadi.
 4. Birinchi odam o'n qadamni yoddan bajaradi. Sherik indamay kuzatadi va «2-marta» ustunini to'ldiradi. Ishlayotgan odam 20 soniyadan ko'p o'ylanib qolsa, sherik aytib yuboradi va o'sha qatorni bo'sh qoldiradi.
 5. Yana almashing.
-6. Varag'ingizni qaytarib oling. «2-marta» ustunida bo'sh qator qolgan bo'lsa, shu qadamni qaytaring. Tekshiring: blokdagi chiroq o'chganmi? Varaqni o'qituvchiga ko'rsating.
+6. Varag'ingizni qaytarib oling. «2-marta» ustunida bo'sh qator qolgan bo'lsa, shu qadamni qaytaring va qatorga «q» harfini yozing. Tekshiring: blokdagi chiroq o'chganmi? Varaqni o'qituvchiga ko'rsating.
+
+O'qituvchi «2 daqiqa qoldi» desa va siz hali Kalkulyatorga yetmagan bo'lsangiz, ochiq oynani yoping va 7-qadamga o'ting.
 
 ### Qadam varag'i
 
@@ -44,12 +46,12 @@ Ism: ____________________
 | № | Qadam | Nima ko'rinadi | 1-marta | 2-marta |
 |---|---|---|---|---|
 | 1 | sim, vilka va stolga qarayman, to'g'ri o'tiraman | sim butun, stol quruq | | |
-| 2 | monitor tugmasini bosaman | monitor chirog'i yonadi | | |
-| 3 | blokdagi quvvat tugmasini bir marta bosaman va kutaman | ish stoli ochiladi | | |
-| 4 | Savat yorlig'ini ikki marta bosaman | oyna ochiladi | | |
+| 2 | monitor tugmasini bosaman | monitor chirog'i yonadi; «Нет сигнала» yozuvi chiqsa ham to'g'ri | | |
+| 3 | blokdagi quvvat tugmasini bir marta bosaman va kutaman; soat va rasm chiqsa, chap tugmani bir marta bosaman, keyin **Kirish** (Войти) | ish stoli ochiladi | | |
+| 4 | ko'rsatkichni Savat ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman | oyna ochiladi | | |
 | 5 | «×» ni bosaman | oyna yopiladi | | |
 | 6 | Kalkulyatorni ochaman va yopaman | faqat ish stoli qoladi | | |
-| 7 | **Boshlash** (Пуск) tugmasini bosaman | menyu ochiladi | | |
+| 7 | oynalar yopiqmi, qarayman, keyin **Boshlash** (Пуск) tugmasini bosaman | menyu ochiladi | | |
 | 8 | menyuning o'ng pastidagi quvvat belgisini bosaman | ro'yxat chiqadi | | |
 | 9 | **Ishni tugatish** (Завершение работы) ni bosaman | ekran qorayadi | | |
 | 10 | blok chirog'i o'chgach, monitor tugmasini bosaman | ikkala chiroq o'chadi | | |
@@ -66,15 +68,17 @@ Ism: ____________________
 
 ## Tayyor natija
 
-Varag'ingizda «1-marta» ustuni to'la, «2-marta» ustunida kamida 8 ta belgi bor. Kompyuter menyudan o'chirilgan: blokda ham, monitorda ham chiroq yonmayapti. Stol bo'sh, stul joyiga surilgan. So'rashsa, nega vilkani sug'urib o'chirmaganingizni bir gapda aytasiz.
+Varag'ingizda «1-marta» ustuni to'la, «2-marta» ustunida kamida 8 ta belgi bor, qolgan qatorda «q» turibdi. Kompyuter menyudan o'chirilgan: blokda ham, monitorda ham chiroq yonmayapti. Stol bo'sh, stul joyiga surilgan. So'rashsa, nega vilkani sug'urib o'chirmaganingizni bir gapda aytasiz.
 
 ## Baholash mezoni
 
+Daraja «2-marta» ustunidagi belgilar soniga qarab qo'yiladi, «q» sanalmaydi.
+
 | Daraja | Nimaga qarab qo'yiladi |
 |---|---|
-| A'lo | «2-marta» ustunida 10 ta belgi bor; o'quvchi nega menyudan o'chirishini aytib beradi |
-| Yaxshi | «2-marta» ustunida 8–9 ta belgi bor, qolgan joyida og'zaki eslatma yetdi |
-| Qoniqarli | belgi 8 tadan kam, lekin 3-, 4-, 5- va 9-qadamlar bajarildi: kompyuterni o'zi yoqdi, oynani ochib-yopdi, menyudan o'chirdi, varaqqa qarab bo'lsa ham |
+| A'lo | 10 ta belgi bor; o'quvchi nega menyudan o'chirishini aytib beradi |
+| Yaxshi | kamida 8 ta belgi bor, 3-, 4-, 5- va 9-qadamlar shular ichida; qolgan joyida og'zaki eslatma yetdi |
+| Qoniqarli | «Yaxshi»ga yetmadi, lekin 3-, 4-, 5- va 9-qadamlar varaqqa qarab yoki qaytarib bo'lsa ham bajarildi: kompyuterni o'zi yoqdi, oynani ochib-yopdi, menyudan o'chirdi |
 | Qayta ishlash kerak | shu to'rt qadamdan birortasi chiqmadi yoki xavfsizlik qoidasi buzildi; o'sha qadam o'qituvchi bilan qaytariladi |
 
 ## Xavfsizlik

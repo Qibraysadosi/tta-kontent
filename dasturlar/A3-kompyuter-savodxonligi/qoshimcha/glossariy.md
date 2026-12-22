@@ -56,6 +56,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | ko'rish huquqi | доступ на чтение | faylni ochib o'qish mumkin, o'zgartirish mumkin emas | — | 45 |
 | ko'rsatkich | указатель | sichqoncha surilganda ekranda yuradigan belgi, odatda oq strelka | strelka, kursor | 1 |
 | manzil satri | адресная строка | brauzer tepasidagi, sayt manzili yoziladigan joy | poisk | 38 |
+| menyu | меню | tugma bosilganda ochiladigan tanlovlar ro'yxati | — | 1 |
 | monitor | монитор | kompyuter tasvirini ko'rsatadigan qurilma | — | 1 |
 | murojaat xati | сопроводительное письмо | rezyume bilan yuboriladigan, nega mosligingizni aytadigan bir betlik xat | soprovoditelniy xat | 19 |
 | nusxa ko'chirish | копирование документа | qog'oz hujjatning yana bir qog'oz nusxasini chiqarish | kseroks qilish | 25 |

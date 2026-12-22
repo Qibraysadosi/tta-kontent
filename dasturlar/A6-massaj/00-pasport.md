@@ -9,7 +9,7 @@ mutaxassis_tekshiruvi: shart
 
 # Dastur pasporti: Massaj
 
-(manba: 5) yozuvi `04-manbalar.md` jadvalining 5-qatorini bildiradi. SSV — Sog'liqni saqlash vazirligi.
+(manba: 5) yozuvi `04-manbalar.md` jadvalining 5-qatorini bildiradi.
 
 ## Umumiy ma'lumot
 
@@ -32,9 +32,13 @@ Vaucher guruhida vazirlik bilan kelishilgan dastur majburiy (manba: 2, 3- va 18-
 
 ## Tinglovchilar va kirish talablari
 
-Kurs 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. Oldindan bilim so'ralmaydi. Yosh chegarasi — markaz qoidasi, chunki tinglovchilar bir-birida mashq qiladi. 17 yoshli odam vaucher bilan kelsa, ota-onasining yozma roziligi bilan o'qiydi, lekin model bo'lmaydi.
+Kurs 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. Oldindan bilim so'ralmaydi. Yosh chegarasi — markaz qoidasi, chunki tinglovchilar bir-birida mashq qiladi. 17 yoshli odam vaucher bilan kelsa, ota-onasining yozma roziligi bilan o'qiydi. U model bo'lmaydi, mashq va imtihonda faqat katta yoshli modelda ishlaydi; sherigiga ham qo'shimcha model beriladi.
 
-Kasb jismoniy chidamlilik, qo'l kuchi va barmoq sezgisini talab qiladi (manba: 5). Qo'lida yiringli yara yoki yuqumli teri kasalligi bor tinglovchi tuzalguncha amaliyotga kirmaydi (asosi — manba: 10, 2387-son nizom ilovasi, 12-qator). Model bo'lish majburiy emas: mulyajda yoki faqat qo'l-oyoq mashqida ishlash mumkin. Qabulda ochiq aytiladi: rasmiy bazadagi massajchi e'lonlari o'rta maxsus ma'lumot so'raydi (manba: 25).
+Kasb jismoniy chidamlilik, qo'l kuchi va barmoq sezgisini talab qiladi (manba: 5). Qo'lida yiringli yara yoki yuqumli teri kasalligi bor tinglovchi tuzalguncha amaliyotga kirmaydi (asosi — manba: 10, 2387-son nizom ilovasi, 12-qator). Isitmasi, yo'tali yoki qo'lida toshmasi bor tinglovchi shu kuni kuzatuvchi bo'ladi. Qabulda ochiq aytiladi: rasmiy bazadagi massajchi e'lonlari o'rta maxsus ma'lumot so'raydi (manba: 25).
+
+**Model bo'lish majburiy emas.** Rad etgan tinglovchining sherigi mulyajda (19–46-mashg'ulotlar), uch kishilik guruhda yoki zaxira modelda ishlaydi. Modellikka ruxsatni o'qituvchi 11-mashg'ulotgacha, so'rovnomani yakka ko'rib beradi. Keyin har amaliy ish kundalik varaqdan boshlanadi: isitma, yo'tal yoki teri belgisi; so'rovnomadan keyingi o'zgarish; hozirgi shikoyat; modellikka rozilik; tegilmaydigan joy.
+
+**Qo'shimcha va zaxira model.** Guruh soni toq bo'lsa, 28, 34, 35, 37, 41, 45, 46, 49, 50, 52, 57, 59 va 60-mashg'ulotlarga bitta qo'shimcha model kerak. 28, 37, 46, 49, 50, 52, 57, 59 va 60-mashg'ulotlarga bitta zaxira model ham tayyorlanadi. Ikkalasi 18 yoshga to'lgan, sog'lom, rozi odam.
 
 ## Maqsad
 
@@ -49,7 +53,7 @@ Dasturni tugatgan tinglovchi:
 | N1 | ish o'rnini tayyorlaydi: xona, massaj stoli, tayanch va toza choyshabni nazorat varag'i bo'yicha tekshiradi | 1–3 | nazorat varag'i, 1-oraliq nazorat |
 | N2 | qo'lini massajdan oldin va keyin qoida bo'yicha yuvadi, ishlatilgan choyshab va yuzalarni tozalaydi | 1, 5 | kuzatuv, 5-oraliq nazorat |
 | N3 | mijozdan rozilik so'raydi, tanani yopib, faqat ishlanadigan sohani ochadi va kasbiy chegarani saqlaydi | 1–7 | rolli mashq, 4-oraliq nazorat, yakuniy amaliy imtihon |
-| N4 | so'rovnoma, ko'rik va o'z vakolati asosida qaror qiladi: seans mumkin, cheklov bilan mumkin, avval shifokor yoki darhol 103 | 1, 2, 4, 6, 7 | mijoz kartalari, 1-, 4- va 6-oraliq nazorat, yakuniy test, yakuniy amaliy imtihon |
+| N4 | so'rovnoma, ko'rik va o'z vakolati asosida qaror qiladi: seans mumkin, cheklov bilan mumkin, bugun mumkin emas, biz qilmaymiz yoki darhol 103 | 1, 2, 4, 6, 7 | mijoz vaziyatlari, 1-, 4- va 6-oraliq nazorat, yakuniy test, yakuniy amaliy imtihon |
 | N5 | xavfli belgi chiqsa, seansni to'xtatadi, birinchi yordam tartibini bajaradi va tez yordam chaqiradi | 1, 4, 5, 7 | vaziyat mashqi, 1- va 5-oraliq nazorat, yakuniy test |
 | N6 | tana xaritasida suyak mo'ljali, mushak, massaj yo'nalishi va bosilmaydigan sohani ko'rsatadi | 2–5, 7 | tana xaritasi, 2-oraliq nazorat, yakuniy test |
 | N7 | stolni bo'yiga moslaydi, kuchni tana og'irligi bilan uzatadi va qo'lini asrash mashqlarini bajaradi | 2–6 | kuzatuv varag'i, 2-oraliq nazorat |
@@ -77,7 +81,7 @@ Dasturni tugatgan tinglovchi:
 | Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
 | Oraliq | 9-, 17-, 28-, 37-, 46-, 52-mashg'ulotlarda | qisqa test va amaliy topshiriq, 35–60 daqiqa | 30 % |
 | Yakuniy test | 58-mashg'ulotda | 40 savol; vaucher guruhida ecosys.mehnat.uz da | 20 % |
-| Yakuniy amaliy imtihon | 59- va 60-mashg'ulotlarda | 45 daqiqalik umumiy massaj seansi, mijoz kartasi, loyiha papkasi | 50 % |
+| Yakuniy amaliy imtihon | 59- va 60-mashg'ulotlarda | 45 daqiqalik umumiy massaj seansi; undan oldin tayyorgarlik va qaror (15 daqiqa), keyin mijoz kartasi va papka savollari (10 daqiqa) | 50 % |
 
 Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
 
@@ -86,8 +90,8 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 ## Xona, jihoz va sarf materiallari
 
 - **Xona:** ikki xona, har biri kamida 30 m² va 4 stolga, yoki bitta 60 m² li xona; yorug'lik 400 lyuks (manba: 4, 9-band), harorat 20–22 °C, shamollatish, issiq va sovuq suvli qo'l yuvish joyi (manba: 5).
-- **Dars videosi:** dars jarayoni ovozli videoga yoziladi, yozuv kamida bir oy saqlanadi (manba: 4, 9-band). Kamera faqat o'qituvchi stolini oladi: `[TEKSHIRILSIN: amaliy darsni yozish va tinglovchi maxfiyligi tartibi]`.
-- **Jihoz:** massaj stoli, g'ildirakli stul, valik, uchburchak tayanch, shirma — 8 tadan; avtomat tonometr — 4; massaj mulyaji, birinchi yordam qutisi — 2 tadan; anatomiya plakatlari.
+- **Dars videosi:** dars jarayoni ovozli videoga yoziladi, yozuv kamida bir oy saqlanadi (manba: 4, 9-band). Kamera faqat o'qituvchi stolini oladi. Ko'rsatish modeli oldindan yozma rozilik beradi, kadrda faqat ishlanayotgan soha turadi. Sog'liq savollariga javob varaqda, ovoz chiqarmasdan belgilanadi. Yozuvni kim ko'rishi: `[TEKSHIRILSIN: amaliy darsni yozish va tinglovchi maxfiyligi tartibi — egasi va yurist javobi]`.
+- **Jihoz:** massaj stoli, g'ildirakli stul, valik, uchburchak tayanch, shirma, avtomat tonometr — 8 tadan; massaj mulyaji, birinchi yordam qutisi — 2 tadan; anatomiya plakatlari.
 - **Dasturlar:** pullik dastur kerak emas; telefon sekundomeri, kalkulyatori va brauzeri yetarli.
 - **Sarf materiallari (bir tinglovchiga):** hidsiz moy — 350 ml, talk — 50 g, antiseptik — 500 ml, suyuq sovun — 250 ml, qog'oz sochiq — 250 dona, 2 ta choyshab va 1 ta sochiq.
 
@@ -96,7 +100,7 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 - Tibbiyot ma'lumoti va massajchi sifatida kamida 3 yil tajriba (markaz talabi; kasbning ta'lim talabi — manba: 5).
 - Birinchi yordamni o'qigan; 7- va 36-mashg'ulotlar tibbiyot xodimi ishtirokida o'tadi (markaz talabi).
 - Rozilik va maxfiylik tartibini yuritadi: tinglovchining sog'liq haqidagi javobini guruhda aytmaydi (markaz talabi; asosi — manba: 11).
-- Kattalarni o'qitgan (markaz talabi). Guruh 12 kishidan katta bo'lsa yoki ikki xonada ishlansa, yordamchi o'qituvchi shart; aralash guruhda biri ayol, biri erkak bo'lgani ma'qul.
+- Kattalarni o'qitgan (markaz talabi). Guruh 12 kishidan katta bo'lsa yoki ikki xonada ishlansa, yordamchi o'qituvchi shart; aralash guruhda biri ayol, biri erkak bo'lgani ma'qul. Nazorat va imtihonda har to'rt massaj stoliga bitta baholovchi kerak.
 
 ## Bitiruvchi qayerda ishlay oladi
 
@@ -114,7 +118,7 @@ Kurs tibbiyot ma'lumoti, malaka darajasi yoki litsenziya o'rnini bosmaydi. To'li
 
 | Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
 |---|---|---|---|
-| sog'lom katta odamga dam beruvchi klassik massaj qiladi | kasallikni davolamaydi, tashxis qo'ymaydi, insult yoki jarohatdan keyingi massajni qilmaydi | shifokor; uning yo'llanmasi bilan tibbiy massajchi | 7: 11-, 41-moddalar; 5: G2.5 |
+| sog'lom katta odamga dam beruvchi klassik massaj qiladi | kasallikni davolamaydi, tashxis qo'ymaydi; insult, jarohat, operatsiyadan keyin, saraton va umurtqa kasalligida yozma ruxsat bilan ham massaj qilmaydi | shifokor; uning yo'llanmasi bilan tibbiy massajchi | 7: 11-, 41-moddalar; 5: G2.5 |
 | so'rovnoma va ko'rikdan keyin qaror qiladi | qarshi ko'rsatma yoki xavfli belgi bo'lsa, massaj boshlamaydi | shifokor; xavfli belgida 103 | 5: G1.5; 16; 21 |
 | orqa, bo'yinning orqa tomoni, qo'l, oyoq va ko'krakning yuqori qismida ishlaydi | umurtqaga va xavfli sohalarga bosmaydi; homilador va bolaga massaj qilmaydi | shifokor va shu yo'nalishda o'qigan mutaxassis | 5: G1.03.5, G3.5; 22; 23 |
-| massaj xonasida ish beruvchi rahbarligida ishlaydi | litsenziya savoli aniqlanmaguncha o'z xonasini ochmaydi | SSV litsenziyalash markazi — `[TEKSHIRILSIN: yozma javob]` | 8; 12: O'RQ-776, 12-modda |
+| massaj xonasida ish beruvchi rahbarligida ishlaydi | litsenziya savoli aniqlanmaguncha o'z xonasini ochmaydi | Sog'liqni saqlash vazirligi — `[TEKSHIRILSIN: yozma javob]` | 8; 12: O'RQ-776, 12-modda |

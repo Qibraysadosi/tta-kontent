@@ -23,7 +23,7 @@ mutaxassis_tekshiruvi: shart
 | Hajmi | 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa) |
 | Davomiyligi | 20 hafta, haftasiga 3 mashg'ulot |
 | O'qitish shakli va tili | kunduzgi, o'quv xonasida; o'zbek tili. Video darslar uyda ko'riladi, sinf soatiga kirmaydi |
-| Guruh | 10–15 kishi, amaliyot juftlikda. Erkak va ayol birga o'qiydi (manba: 4, 9-band), juftlik o'zaro rozilik bilan tanlanadi. 12 kishidan katta guruh xavfsizlik yo'l-yo'rig'ida ikkiga bo'linadi, amaliyotga yordamchi o'qituvchi qo'shiladi (markaz qoidasi, namunasi — manba: 15) |
+| Guruh | 10–15 kishi, amaliyot juftlikda. Erkak va ayol birga o'qiydi (manba: 4, 9-band), juftlik o'zaro rozilik bilan tanlanadi. 12 kishidan katta guruh xavfsizlik yo'l-yo'rig'ida ikkiga bo'linadi, amaliyotga yordamchi o'qituvchi qo'shiladi (markaz qoidasi, namunasi — manba: 15). Yuzda bajariladigan nazorat kunlari (18, 30, 37, 47, 48) yordamchi o'qituvchi 11 kishidan boshlab kerak: yuzlarni ikki kishi ko'radi |
 | Ish beruvchi ishtiroki | salon rahbari dasturni va imtihon mezonlarini ko'rib chiqadi, himoya komissiyasida qatnashadi. Tashkilot nomi — `[EGASI TO'LDIRADI]` |
 | Yakuniy hujjat | vaucher guruhida — sertifikat, vaucher nizomining 1-ilovasidagi namunada (manba: 2); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 4, 9-band, «l»). Bu davlat namunasidagi hujjat emas |
 
@@ -33,7 +33,7 @@ Vaucher guruhida vazirlik bilan kelishilgan dastur majburiy (manba: 2, 3- va 18-
 
 Kurs 17 yoshga to'lgan, ishlamaydigan va o'qimaydigan fuqarolarga mo'ljallangan (yosh chegarasi — markaz qoidasi). Oldingi bilim so'ralmaydi: o'qish, yozish va telefonda surat olish yetarli.
 
-Vizajist bo'lib ishlash 18 yoshdan boshlanadi (manba: 5). 17 yoshli tinglovchi buni ariza kuni biladi. U dezinfeksiya eritmasi bilan ishlamaydi (manba: 7, 10.6.5-band), suratga tushishiga ota-onasi yozma rozilik beradi (manba: 13).
+Vizajist bo'lib ishlash 18 yoshdan boshlanadi (manba: 5). 17 yoshli tinglovchi buni ariza kuni biladi. U dezinfeksiya eritmasi bilan ishlamaydi (manba: 7, 10.6.5-band). Ota-onasi yoki vasiysi ariza kuni bitta rozilik varag'ini imzolaydi. Unda to'rt band bor: kartadagi sog'liq ma'lumoti, bilakdagi sinov, mashqda model bo'lish, suratga olish (manba: 13, 21- va 25-moddalar; sinov va model bandi — markaz qoidasi).
 
 Kosmetikadan kuchli reaksiya ko'rgan odam avval dermatologga boradi. U model bo'lmasdan ham o'qiy oladi, sababini guruhda aytishi shart emas (markaz qoidasi).
 
@@ -50,10 +50,10 @@ Dasturni tugatgan tinglovchi:
 | N1 | ish joyini toza, ish va ishlatilgan zonaga ajratib tayyorlaydi, qo'lini yuvadi, asbobni tozalab dezinfeksiya qiladi | 1, 2, 7 | kuzatuv varag'i, 1-oraliq nazorat, yakuniy amaliy imtihon |
 | N2 | kosmetika yorlig'ini o'qiydi, sezuvchanlik sinovini o'tkazadi, vositani ifloslantirmasdan palitraga oladi | 1–3, 5, 7 | sinov jadvali, 1-oraliq nazorat, yakuniy test |
 | N3 | mijoz kartasi va rozilikni to'ldiradi, makiyaj qilinmaydigan holatni aniqlab, mijozni shifokorga yo'llaydi | 1, 4, 6, 7 | vaziyat kartochkalari, 1-oraliq nazorat, yakuniy test |
-| N4 | teri turini aniqlaydi, terini makiyajga tayyorlaydi va makiyajni yechadi | 2, 4 | yuz sxemasi, 2- va 4-oraliq nazorat |
+| N4 | teri turini aniqlaydi, terini makiyajga tayyorlaydi va makiyajni yechadi | 2, 4 | yuz sxemasi, 2- va 4-oraliq nazorat; yechish — 36-mashg'ulotda kuzatuv bilan |
 | N5 | rang doirasi bo'yicha ton, korrektor va bo'yoq tusini tanlaydi | 2, 3, 7 | tus tanlash mashqi, 2-oraliq nazorat, yakuniy test |
 | N6 | teri turiga mos yuz asosini surtadi va mustahkamlaydi | 2, 5, 7 | amaliy ish, 2-oraliq nazorat, yakuniy amaliy imtihon |
-| N7 | yuz shaklini o'lchab aniqlaydi, soya, yorug'lik va rumyana bilan to'g'rilaydi | 3, 7 | o'lchov jadvali, 3-oraliq nazorat, yakuniy amaliy imtihon |
+| N7 | yuz shaklini o'lchab aniqlaydi, korreksiya soyasi, yorug'lik va rumyana bilan to'g'rilaydi | 3, 7 | o'lchov jadvali, 3-oraliq nazorat, yakuniy amaliy imtihon |
 | N8 | qosh, ko'z va labni shakliga moslab chizadi va bo'yaydi | 3, 5–7 | amaliy ish, 3-oraliq nazorat, yakuniy amaliy imtihon |
 | N9 | kiprikni bukadi, tush surtadi, soxta kiprikni xavfsiz yopishtiradi va yechadi | 3, 5 | kuzatuv varag'i, 3- va 5-oraliq nazorat |
 | N10 | uslub kartasi va obraz rejasini tuzadi, makiyajni soch, kiyim va taqinchoq bilan uyg'unlashtiradi | 3–7 | uslub kartasi, 4–6-oraliq nazorat, yakuniy amaliy imtihon |
@@ -87,8 +87,8 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 
 ## Xona, jihoz va sarf materiallari
 
-- **Xona:** o'quv ustaxonasi uchun rasmiy eng kichik talab — 30 m², doska, proyektor, 400 lyuks (manba: 4, 9-band). 8 ish o'rniga taxminan 45 m² kerak (markaz hisobi). Qo'l yuvish joyi va shamollatish bo'ladi, ish yuzasi 500 lyuks yoritiladi (manba: 7). Dars ovozli videoga olinib, kamida bir oy saqlanadi (manba: 4); mijoz kartalari kadrga tushmaydi. 58-mashg'ulotga kompyuter xonasi kerak.
-- **Jihoz:** yoritgichli ko'zgu va baland stul — 8 tadan; shaxsiy asbob to'plami — 24 ta; umumiy kosmetika to'plami — 4 ta; qopqoqli dezinfeksiya idishi — 2 ta; aptechka. To'liq ro'yxat — o'quv dasturining 5-bo'limida.
+- **Xona:** o'quv ustaxonasi uchun rasmiy eng kichik talab — 30 m², doska, proyektor, 400 lyuks (manba: 4, 9-band). 8 ish o'rniga taxminan 45 m² kerak (markaz hisobi). Hisobda o'rinlar orasi 1,8 m (manba: 7, 4.7-band). Mehnatni muhofaza qilish qoidasi kamida 3 m so'raydi (manba: 27, 283-band): joy yetsa, 3 m qoldiriladi, qaysi biri majburiyligi `04-manbalar.md` da ochiq savol. Qo'l yuvish joyi va shamollatish bo'ladi, ish yuzasi 500 lyuks yoritiladi (manba: 7). Chiqish yo'li to'silmaydi, o't o'chirgich ko'rinib turadi, har ko'zgu alohida rozetkaga ulanadi (manba: 27). Dars ovozli videoga olinib, kamida bir oy saqlanadi (manba: 4); mijoz kartalari kadrga tushmaydi. 58-mashg'ulotga kompyuter xonasi kerak.
+- **Jihoz:** yoritgichli ko'zgu va baland stul — 8 tadan; shaxsiy asbob to'plami — 24 ta; umumiy kosmetika to'plami — 4 ta; qopqoqli dezinfeksiya idishi — 2 ta; aptechka; o't o'chirgich; spirtli antiseptik uchun yopiladigan metall quti. To'liq ro'yxat — o'quv dasturining 5-bo'limida.
 - **Dasturlar:** pullik dastur kerak emas; telefon kamerasi, kalkulyatori va brauzeri yetarli.
 - **Sarf materiallari (bir tinglovchiga):** sponj — 20 ta, tush cho'tkasi va lab aplikatori — 30 tadan, tasma kiprik — 2 juft, tutam kiprik — 2 to'plam, salfetka va paxta disk.
 
@@ -96,8 +96,9 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 
 - Vizajist sifatida kamida 3 yillik tajriba va portfolio (markaz qoidasi).
 - Amaldagi shaxsiy tibbiy daftarcha (manba: 7, 10.2-band; 10).
-- 5- va 7-mashg'ulotlarga tibbiyot xodimi taklif etiladi (markaz qoidasi).
+- 5- va 7-mashg'ulotlarga tibbiyot xodimi taklif etiladi: 5 da eritma tekkanda yuvish va kesilganda yordamni, 7 da xavfli belgilar va og'ir reaksiya tartibini ko'rsatadi (markaz qoidasi).
 - Kattalarni o'qitish tajribasi (markaz qoidasi).
+- Yordamchi xodim: 18 yoshdan katta, dezinfeksiya eritmasi bo'yicha yo'riqdan o'tgan, tibbiy daftarchasi bor. Har amaliy darsdan keyin cho'tka va metall asbobni yuvadi, dezinfeksiya qiladi, quritishga qo'yadi. Homilador va emizikli ayol bu ishga qo'yilmaydi (manba: 7, 10.2-, 10.6.5-bandlar; lavozimning o'zi — markaz qoidasi).
 - Markaz bo'yicha o'qituvchilar tarkibi 88-son qarorga mos: 50 foizi oliy, 40 foizi o'rta maxsus yoki kasbiy, 10 foizi o'rta ma'lumotli (manba: 4, 9-band).
 
 ## Bitiruvchi qayerda ishlay oladi

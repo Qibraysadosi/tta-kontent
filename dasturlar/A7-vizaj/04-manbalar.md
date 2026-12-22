@@ -65,7 +65,12 @@ Solishtirish uchun bitta rasmiy raqam topildi: davlat kasbiy ta'limidagi sarf me
 | Mavzu | Rasmiy talab, qisqacha | Manba |
 |---|---|---|
 | Qaysi qoida | makiyaj xizmati sartaroshxona sanitariya qoidalari ichida turadi; ular kosmetika xonasiga ham tegishli | 7: 1.3-, 2.1-bandlar |
-| Ish o'rni | o'rinlar orasi 1,8 m, chetdagisidan devorgacha 0,7 m, ikki qator orasi 4 m; pardoz xonasida ish yuzasi yorug'ligi 500 lyuks | 7: 4.7-band, 3-ilova |
+| Mehnat muhofazasi qoidasi | maishiy xizmat ko'rsatadigan tashkilotlarga yozilgan, salonlarga alohida paragraf ajratilgan; sanitariya qoidasi talablarini bekor qilmaydi. Bitiruvchi ishlaydigan salonga to'g'ridan-to'g'ri tegishli, o'quv ustaxonasiga namuna qilib olindi | 27: 1-, 3-, 260–284-bandlar |
+| Ish o'rni | o'rinlar orasi 1,8 m (boshqa hujjatda 3 m, pastdagi izohga qarang), chetdagisidan devorgacha 0,7 m, ikki qator orasi 4 m; pardoz xonasida ish yuzasi yorug'ligi 500 lyuks | 7: 4.7-band, 3-ilova |
+| Yong'in | dastlabki o't o'chirish vositasi bo'ladi; unga va chiqish eshigiga boradigan yo'l to'silmaydi; xona elektr plita bilan isitilmaydi | 27: 66-, 107-, 109-, 264-bandlar |
+| Spirtli antiseptik va aerozol | yonuvchi suyuqlik zich yopiladigan metall quti yoki shkafda, isitish asbobidan uzoqda; aerozol unga ham, vodorod peroksidga ham qo'shib saqlanmaydi; yoritgichdan saqlanayotgan moddagacha kamida 0,5 m | 27: 263-, 268-, 269-, 271-bandlar |
+| Elektr asbob va yoritgich | kuchlanishi 220 V dan oshmaydi; elektrik oyiga kamida bir marta ko'radi; nosozi ishlatilmaydi; bitta rozetkaga bir nechta asbob ulanmaydi; ko'zgu chirog'ining o'zi yetmaydi, umumiy yorug'lik ham kerak | 27: 86-, 129-, 278-, 280-, 281-bandlar |
+| Vosita idishi | zich yopiladi, yorlig'ida nomi va muddati; muvofiqlik sertifikati talab qilinadigan kosmetika shu hujjat bilan olinadi; yakka retsept bilan tayyorlangan, gigiyenik xulosasi yo'q vosita ishlatilmaydi | 27: 266-, 267-, 270-bandlar |
 | Mato | har mijozga alohida toza sochiq va salfetka; toza va ishlatilgani alohida saqlanadi | 7: 4.12-, 9.5-bandlar |
 | Asbob to'plami | har ish o'rniga kamida 3 to'plam; tozasi yopiq idishda turadi | 7: 9.15-, 9.16-bandlar |
 | Cho'tka va taroq | oqar suvda yuviladi, keyin nurlatgich yoki eritma bilan zararsizlantiriladi | 7: 9.17-band |
@@ -76,13 +81,16 @@ Solishtirish uchun bitta rasmiy raqam topildi: davlat kasbiy ta'limidagi sarf me
 | O'quv xonasidagi vosita | ta'lim tashkilotida faqat IV xavf sinfidagi dezinfeksiya vositasi ishlatiladi | 8: 2-band |
 | Vositani saqlash | o'z idishida, yorlig'i va yo'riqnomasi bilan, quyoshdan yiroqda; muddati o'tgani ishlatilmaydi | 8: 79–82-bandlar |
 | Eritma teriga yoki ko'zga tegsa | 15–20 daqiqa ko'p suv bilan yuviladi. Bizda bundan keyin shifokorga boriladi, dori tomizish o'rgatilmaydi | 8: 7-ilova |
-| Qon | qon tegishi mumkin bo'lgan ish qo'lqopda; jarohat yopiladi; aptechka tayyor turadi | 7: 10.7-band |
+| Qon va aptechka | qon tegishi mumkin bo'lgan ish qo'lqopda; jarohat yopiladi. Aptechkada 70 darajali spirt, 5 foizli yod eritmasi, leykoplastir va bog'lov materiali turadi, qon vodorod peroksid eritmasi bilan to'xtatiladi | 7: 10.7-band; 27: 265-band |
+| Og'ir allergik reaksiya | tartib: odamning o'ziga yozib berilgan adrenalin shprits-ruchkasi; tez yordam; yotqizish, nafasi qiynalsa, suyab o'tqazish; yaxshilansa ham turg'izmaslik; 5 daqiqada yengillashmasa, ikkinchi ruchka | 21, 28 |
 | Qo'l gigiyenasi | mijozdan oldin va keyin qo'l sovun bilan yuviladi; ish joyida ovqat yeyilmaydi | 7: 10.8-band; 22 |
 | Ko'z atrofi vositasi | mikrobiologik me'yori boshqa kosmetikanikidan qattiqroq | 9: 2-ilova |
 | Tibbiy ko'rik | kosmetolog-vizajist yiliga 2 marta ko'rikdan o'tadi, shaxsiy tibbiy daftarcha yuritadi | 10: 3-ilova, 13-qator; 7: 10.1-, 10.2-bandlar |
 | Mijozga ma'lumot | narx, xizmat sharti va xavfsiz foydalanish qoidasi oldindan aytiladi; xizmat sog'liq uchun xavfsiz bo'lishi shart | 12: 6-, 12-moddalar |
 | Surat va mijoz kartasi | suratga olish va chiqarish faqat rozilik bilan; sog'liq haqidagi yozuvga yozma rozilik; voyaga yetmaganga ota-onasi ruxsat beradi | 13: 21-, 25-moddalar; 14: 12-band |
-| Yo'l-yo'riq | kirish yo'l-yo'rig'ida guruh 12 kishidan oshmaydi. Bu xodimlar va korxona amaliyoti uchun; oddiy sinf darsida bizning taklif | 15: 2-ilova, 8-band |
+| Yo'l-yo'riq | kirish yo'l-yo'rig'ida guruh 12 kishidan oshmaydi. Namunaviy dasturida ish joyi, elektr toki, shamollatish, shaxsiy gigiyena va yong'in xavfsizligi bor. Bu xodimlar va korxona amaliyoti uchun; oddiy sinf darsida bizning taklif | 15: 2-ilova, 8-band va 1-ilova |
+
+**Ish o'rinlari oralig'i: ikki hujjat, ikki raqam.** Sanitariya qoidasi ish joylari orasini 1,8 m deb belgilaydi (manba: 7, 4.7-band). Mehnatni muhofaza qilish qoidasi qator bo'ylab joylashgan o'rinlar orasida kamida 3 m qoldirishni talab qiladi (manba: 27, 283-band). Ikkalasida ham lex.uz da bekor qilingan belgisi yo'q. Ikkinchisining 3-bandi sanitariya qoidalari ham bajarilishi shartligini aytadi. Qaysi raqam ustun ekani hech birida yozilmagan. Farqi sezilarli: to'rt o'rinli qatorda uchta oraliq 1,8 m da 5,4 m, 3 m da 9 m joy oladi. Bizning xona hisobi (8 o'ringa taxminan 45 m²) hozircha 1,8 m bo'yicha. Joy yetsa, 3 m qoldiriladi: shunda qattiqroq talab ham bajariladi. `[TEKSHIRILSIN: o'quv ustaxonasi va salonda qaysi oraliq majburiy, 1,8 m yoki 3 m — Sanepidqo'm va mehnat inspeksiyasidan so'raladi]`
 
 **Kosmetologiya bilan chegara.** Yuz tozalash muolajasi, kosmetik massaj, niqob, qosh-kiprikni kimyoviy bo'yash va doimiy pardoz — kosmetolog funksiyalari (manba: 5). Tibbiy kosmetologiya esa shifokorlik ixtisosligi, u dermatovenerologiya ichida turadi; tibbiy faoliyatga litsenziya kerak (manba: 11). Inyeksiya, piling va apparat muolajalari shu sababli kursga umuman kirmaydi. 2026-yil 5-maydagi PQ-170-son qarorda kosmetologiya yo'nalishidagi tibbiy xizmatlarni tartibga solish taklifini tayyorlash topshirilgan, ya'ni chegara yangilanishi mumkin: `[TEKSHIRILSIN: PQ-170 bo'yicha kosmetologiya xizmatlari tartibi chiqdimi]`.
 
@@ -101,7 +109,7 @@ Solishtirish uchun bitta rasmiy raqam topildi: davlat kasbiy ta'limidagi sarf me
 | Bir martalik buyumlar | tush cho'tkasi, lab aplikatori, sponj, paxta tayoqcha, salfetka, yoqalik | — | 7, 19 |
 | Dezinfeksiya vositasi | IV xavf sinfi, suyultirish kerak emas, yorlig'i va yo'riqnomasi bilan | — | 8 |
 | Kosmetika to'plami | arzon va oddiy; yorlig'ida tarkibi, muddati va qayerga mo'ljallangani yozilgan | — | 9, 12, 19 |
-| Yorug'lik | neytral oq chiroqli ko'zgu, ish yuzasida 500 lyuks | deraza yonidagi kunduzgi yorug'lik | 7 |
+| Yorug'lik | neytral oq chiroqli ko'zgu, ish yuzasida 500 lyuks; har biri alohida rozetkada | deraza yonidagi kunduzgi yorug'lik | 7, 27 |
 | Surat va portfolio | har qanday smartfon kamerasi va galereyadagi albom | bepul | markaz tanlovi |
 | Narx hisobi | telefon kalkulyatori | bepul | markaz tanlovi |
 | Vakansiya qidirish | telefon brauzeri, kasbegasi.uz | bepul | 24 |
@@ -126,6 +134,7 @@ Daromad raqami yozilmadi: kasb bo'yicha rasmiy statistika topa olmadik.
 - **WorldSkills, «Beauty Therapy», 2024** (manba: 23). Undan olingan g'oya: ish joyi, kasbiy ko'rinish va mijoz bilan muomala natijadan alohida baholanadi.
 - **Jahon sog'liqni saqlash tashkilotining qo'l yuvish plakati** (manba: 22). Qo'l yuvish tartibi va 40–60 soniya vaqti shundan.
 - **FDA, NHS va Amerika dermatologiya akademiyasi sahifalari** (manba: 19–21). Ko'z kosmetikasi, allergenlar, teri sinovi va kimga makiyaj qilinmasligi shularga tayanadi.
+- **NHS va MHRA ning anafilaksiya tartibi** (manba: 21, 28). Ikki rasmiy sahifa solishtirildi, qadamlar ketma-ketligi bir xil. Nafasi qiynalgan odamning yelkasini ko'tarish yoki sekin o'tqazish NHS sahifasidan olindi.
 
 WorldSkills bilan qisqa solishtirish. U yerda ish butun go'zallik xizmatini qamraydi: tana, qo'l-oyoq va tuk olishga ballning 50 foizi ketadi, bizda bu bo'limlar yo'q. Makiyaj u yerda «yuz» bo'limining (30 foiz) bir qismi, bizda esa kursning o'zagi. Ish joyini tashkil etish, kasbiy ko'rinish va mijoz bilan ishlash u yerda 20 foiz baholanadi, bizda 1-, 4- va 6-modullarda. Tasma va tutam soxta kiprik ikkalasida bor. Yakka kiprik bizda yo'q, ijodiy makiyajdan faqat grafik chiziq o'tiladi.
 
@@ -153,12 +162,14 @@ WorldSkills bilan qisqa solishtirish. U yerda ish butun go'zallik xizmatini qamr
 | 18 | Davlat kasbiy ta'limida sarf materiallari me'yori nizomi, ro'yxat raqami 2427, 2013-yil 14-fevral | https://lex.uz/uz/docs/-2132595 | 2026-12-22 | sarf ro'yxatini solishtirish; bizga majburiy emas |
 | 19 | FDA: ko'z kosmetikasi xavfsizligi; yaroqlilik muddati; kosmetikadagi allergenlar | https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety; https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics; https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics | 2026-12-22 | bir martalik aplikator, muddat, allergen guruhlari: 4-, 6-, 25–27-mashg'ulotlar |
 | 20 | Amerika dermatologiya akademiyasi: teri vositasini sinab ko'rish | https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products | 2026-12-22 | 7 kunlik sezuvchanlik sinovi: 4-, 9-mashg'ulotlar |
-| 21 | NHS: kon'yunktivit; uchuq; anafilaksiya | https://www.nhs.uk/conditions/conjunctivitis/; https://www.nhs.uk/conditions/cold-sores/; https://www.nhs.uk/conditions/anaphylaxis/ | 2026-12-22 | kimga makiyaj qilinmaydi, qachon tez yordam chaqiriladi: 7-mashg'ulot |
+| 21 | NHS: kon'yunktivit; uchuq; anafilaksiya | https://www.nhs.uk/conditions/conjunctivitis/; https://www.nhs.uk/conditions/cold-sores/; https://www.nhs.uk/conditions/anaphylaxis/ | 2026-12-22 | kimga makiyaj qilinmaydi, og'ir allergik reaksiyada nima qilinadi: 7-mashg'ulot |
 | 22 | Jahon sog'liqni saqlash tashkiloti: qo'lni qanday yuvish, plakat | https://cdn.who.int/media/docs/default-source/patient-safety/how-to-handwash-poster.pdf?sfvrsn=7004a09d_7 | 2026-12-22 | qo'l yuvish tartibi: 2-mashg'ulot |
 | 23 | WorldSkills, «Beauty Therapy» kasbiy talablari, 2024 | https://worldskills.org/what/projects/wsos/2024/events/579/skills/1712 | 2026-12-22 | xorijiy dastur bilan solishtirish |
 | 24 | kasbegasi.uz: Toshkent bo'yicha vakansiyalar bazasi | https://kasbegasi.uz/vakansiyalar?q=grim | 2026-12-22 | mehnat bozori: 56-mashg'ulot |
 | 25 | Sanepidqo'm nizomi, Vazirlar Mahkamasining 2025-yil 29-yanvardagi 48-son qarori | https://lex.uz/uz/docs/-7350831 | 2026-12-22 | salonni kim tekshirishi: 5-, 57-mashg'ulotlar |
 | 26 | Spot yangiliklar sayti: vaucher bilan o'qitiladigan kasblar ro'yxati, 2025-yil 27-yanvar | https://www.spot.uz/oz/2025/01/27/free-courses/ | 2026-12-22 | kurs nomi va kasb vaucher ro'yxatida borligi |
+| 27 | Maishiy xizmat ko'rsatish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2458, 2013-yil 24-may; amalda, oxirgi tahriri 2026-yil 14-yanvar | https://lex.uz/uz/docs/-2173212 | 2026-12-22 | yong'in, aerozol va spirt, elektr asbob, ish o'rinlari orasi (86-, 129-, 260–284-bandlar): 1-, 2-, 6-, 16-mashg'ulotlar |
+| 28 | MHRA, Buyuk Britaniya dori vositalari idorasi: anafilaksiyada qadamlar, 2023-yil 2-avgust | https://www.gov.uk/government/news/mhra-reinforces-anaphylaxis-emergency-guidance-as-hospital-admissions-rise | 2026-12-22 | NHS tartibini ikkinchi rasmiy manba bilan solishtirish: 7-mashg'ulot |
 
 ## Topilmagan ma'lumotlar
 
@@ -167,6 +178,8 @@ WorldSkills bilan qisqa solishtirish. U yerda ish butun go'zallik xizmatini qamr
 | Vizajist kursining namunaviy dasturi | lex.uz, veb-qidiruv; ecosys.mehnat.uz kabineti yopiq | 2026-12-22 | dastur kasbiy standart asosida tuzildi; belgi — 3-bo'limda va pasportda |
 | Salonlar uchun 0306-12 dan yangiroq qoida | lex.uz texnik hujjatlar qidiruvi, «сартарошхона», «гўзаллик», «СанҚваН»; gov.uz dagi reyestr sahifasi ochilmadi (403) | 2026-12-22 | 0306-12 amalda deb olindi: lex.uz da bekor qilingan belgisi yo'q, mehmonxonalar uchun 2023-yilgi 0045-23-son SanQvaN ham salonlarni shu qoidaga yuboradi (34-band, https://lex.uz/uz/docs/-6423204). `[TEKSHIRILSIN: Sanepidqo'm reyestrida 0306-12 amaldami]` |
 | Makiyaj o'rni va kosmetika kabineti farqi | 0306-12 matni | 2026-12-22 | 4-bo'limdagi talqin va belgi |
+| Ish o'rinlari oralig'i bo'yicha yagona talab | 0306-12 va 2458 raqamli qoidalar | 2026-12-22 | 4-bo'limdagi izoh va belgi: ikkala raqam yozildi, xona 1,8 m bo'yicha hisoblandi |
+| Og'ir allergik reaksiyada yordam bo'yicha o'zbekcha rasmiy yo'riqnoma | veb-qidiruv; Sog'liqni saqlash vazirligi sahifasi (gov.uz) ochilmadi, 403 | 2026-12-22 | NHS va MHRA tartibi olindi, matnni tibbiyot xodimi tasdiqlaydi |
 | Kosmetika yorlig'i standartlari (GOST 27429-87, 28303-89) | 0340-16 da faqat nomi bor | 2026-12-22 | yorliq bandlari 12-manbaning 6-moddasidan olindi |
 | Kontakt linza makiyajdan oldin yoki keyin taqilishi | FDA va NHS sahifalari | 2026-12-22 | linzaga mijozning o'zi tegadi, tartibini ko'z shifokoridan so'raydi |
 | Daromad statistikasi | kasbegasi.uz da faqat alohida e'lonlar bor | 2026-12-22 | raqam yozilmadi |

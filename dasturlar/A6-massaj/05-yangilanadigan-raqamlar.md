@@ -34,11 +34,11 @@ Hisob namunasi (o'quv misoli, daromad va'dasi emas): o'zini o'zi band qilgan mas
 
 ## 2027-yil 1-yanvardan o'zgaradigan raqamlar
 
-2026-yil 22-dekabr holatiga e'lon qilingan o'zgarish topilmadi. Soliq kodeksining 2027-yil 1-yanvardagi tahriri solishtirildi: 408-, 461-, 465- va 467-moddalar matni bir xil. Farmondagi yangi chegara kodeksning shu tahririga ham hali kiritilmagan. BHM ning 2027-yilgi miqdori hali e'lon qilinmagan. 80-son qaror va litsenziyalash haqidagi qonunning kelgusi tahrirlari ochilmadi, ular birinchi guruhdan oldin tekshiriladi.
+2026-yil 22-dekabr holatiga e'lon qilingan o'zgarish topilmadi. Soliq kodeksining 2027-yil 1-yanvardagi tahriri solishtirildi: 408-, 461-, 465- va 467-moddalar matni bir xil. Farmondagi yangi chegara kodeksning shu tahririga ham hali kiritilmagan. BHM ning 2027-yilgi miqdori hali e'lon qilinmagan. Litsenziya hujjatlarining kelgusi tahrirlari ham solishtirildi: litsenziyalash haqidagi qonunning (O'RQ-701) 2026-yil 30-dekabr va 80-son qarorning 2027-yil 1-yanvar tahririda tibbiy faoliyat litsenziyasi bo'yicha o'zgarish yo'q.
 
 ## Qanday yangilanadi
 
 1. Har yil yanvar va iyulda jadvaldagi har manba qayta ochiladi.
 2. Raqam o'zgargan bo'lsa, avval shu jadval, keyin «Qayerda ishlatilgan» dagi fayllar tuzatiladi.
 3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi.
-4. Har yangi guruhdan oldin `04-manbalar.md` dagi 5-, 8-, 10- va 20–23-manbalar qayta ochiladi: kasbiy standart, litsenziya, sanitariya, qarshi ko'rsatma va xavfli belgilar.
+4. Har yangi guruhdan oldin `04-manbalar.md` dagi 5-, 8-, 10-, 20–23-, 28- va 29-manbalar qayta ochiladi: kasbiy standart, litsenziya, sanitariya, qarshi ko'rsatma, xavfli belgilar va birinchi yordam.

@@ -26,6 +26,7 @@ BHM — bazaviy hisoblash miqdori, YaTT — yakka tartibdagi tadbirkor, YIDXP �
 | 11 | Vizajistning davriy tibbiy ko'rigi | yiliga 2 marta, flyuorografiya 1 marta | nizomning oxirgi tahriri — 2026-yil dekabr | 2387-raqamli nizom, 3-ilova, 13-qator: https://lex.uz/uz/docs/-2046010 | 2026-12-22 | 1-, 56-mashg'ulotlar |
 | 12 | Pardoz xonasida ish yuzasi yorug'ligi | 500 lyuks | hujjat sanasi — 2012-yil 7-iyun | SanQvaM 0306-12, 3-ilova: https://lex.uz/uz/docs/-8502433 | 2026-12-22 | 2-mashg'ulot, `00-pasport.md`, `01-oquv-dasturi.md` |
 | 13 | O'quv xonasida ruxsat etilgan dezinfeksiya vositasi | faqat IV xavf sinfi | qaror sanasi — 2025-yil 5-may | SanQvaN 0090-25, 2-band: https://lex.uz/uz/docs/-7556121 | 2026-12-22 | 5-mashg'ulot |
+| 14 | Ish o'rinlari oralig'i | sanitariya qoidasida 1,8 m, mehnatni muhofaza qilish qoidasida kamida 3 m; qaysi biri majburiyligi aniqlanmagan, xona 1,8 m bo'yicha hisoblangan | hujjat sanalari — 2012-yil 7-iyun va 2013-yil 24-may | SanQvaM 0306-12, 4.7-band: https://lex.uz/uz/docs/-8502433; 2458 raqamli qoidalar, 283-band: https://lex.uz/uz/docs/-2173212 | 2026-12-22 | `00-pasport.md`, `01-oquv-dasturi.md`, `04-manbalar.md`, `06-yozuvchi-yoriqnomasi.md`, 2-mashg'ulot |
 
 ## 2027-yil 1-yanvardan o'zgaradigan raqamlar
 
@@ -38,3 +39,4 @@ BHM — bazaviy hisoblash miqdori, YaTT — yakka tartibdagi tadbirkor, YIDXP �
 3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi.
 4. Soliq foizi o'zgarsa, `06-yozuvchi-yoriqnomasi.md` dagi narx jadvalining oxirgi to'rt qatori va 52–54-mashg'ulotlar misoli birga qayta hisoblanadi.
 5. 3-qatordagi chegara Soliq kodeksiga kiritilganini tekshirish kerak: kiritilsa, izoh olib tashlanadi.
+6. 14-qator bo'yicha rasmiy javob kelsa, bitta raqam qoldiriladi va xona maydoni qayta hisoblanadi.

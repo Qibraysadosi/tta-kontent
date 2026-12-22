@@ -13,6 +13,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
+| adrenalin shprits-ruchkasi | автоинъектор адреналина | allergik shokda odam o'zi ishlatadigan, shifokor yozib bergan dori | — | 7 |
 | allergik shok (anafilaksiya) | анафилактический шок | butun tanani qamragan xavfli reaksiya: tomoq shishadi, nafas qiyinlashadi | — | 7 |
 | allergiya | аллергия | organizmning ayrim moddaga ortiqcha javobi: qizarish, qichish, shish | — | 6 |
 | antiseptik | антисептик | qo'l terisidagi mikroblarni kamaytiradigan spirtli vosita | spirt, xlorka | 4 |
@@ -33,6 +34,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | gigiyena | гигиена | kasallik tarqalishining oldini oladigan tozalik qoidalari | — | 4 |
 | gipertoniya | гипертония | qon bosimi doim yuqori bo'ladigan holat; tashxisini shifokor qo'yadi | davleniye | 6 |
 | hovuch kaft | ладонь лодочкой | barmoqlari yig'ilgan, ichi bo'sh kaft; yengil zarbda ishlaydi | — | 25 |
+| hushdan ketish | обморок | odam qisqa vaqt hushini yo'qotishi; avval nafasi tekshiriladi | — | 7 |
 | infeksiya | инфекция | mikrob keltirib chiqaradigan, yuqishi mumkin bo'lgan kasallik | — | 4 |
 | insult | инсульт | miyada qon aylanishining to'satdan buzilishi; belgisi chiqsa, 103 | — | 7 |
 | ish holati | рабочая поза | massajchining oyoq, bel, yelka va bilagi turadigan to'g'ri holat | poza | 16 |
@@ -40,6 +42,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | kaft asosi | основание ладони | kaftning bilakka yaqin, qattiqroq qismi | — | 22 |
 | kasbiy chegara | профессиональные границы | mijoz bilan gap, tegish va munosabatda o'tilmaydigan chiziq | — | 2 |
 | klassik massaj | классический массаж | silash, ishqalash, uqalash va titratishdan iborat qo'l massaji | shved massaji | 3 |
+| kundalik varaq | ежедневный опросный лист | dars boshida ovoz chiqarmasdan javob beriladigan besh savol | — | 11 |
 | kurak | лопатка | orqaning yuqori qismidagi yassi, uchburchak suyak | — | 11 |
 | kuzatuv varag'i | лист наблюдения | ish ijrosini bandma-band baholash uchun jadval | chek-list | 17 |
 | ko'krak qafasi | грудная клетка | qovurg'a, to'sh va umurtqadan iborat suyak qafas | — | 11 |
@@ -53,13 +56,15 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | massaj stoli | массажный стол | balandligi sozlanadigan, yuz o'rni bor yumshoq stol | kushetka, krovat | 5 |
 | maxfiylik | конфиденциальность | mijoz haqidagi ma'lumotni begonaga aytmaslik | — | 8 |
 | mijoz | клиент | massaj xizmatiga kelgan sog'lom katta odam | bemor, pasiyent | 2 |
-| mijoz kartasi | карта клиента | seans yoziladigan varaq: qaror, bajarilgan ish, tavsiya | tibbiy karta | 9 |
+| mijoz kartasi | карта клиента | seans yoziladigan varaq (H6): qaror, bajarilgan ish, tavsiya | tibbiy karta | 48 |
+| mijoz vaziyati | ситуация клиента | o'ylab topilgan mijoz holati; u bo'yicha qaror mashq qilinadi | mijoz kartasi | 9 |
 | model | модель | darsda o'z roziligi bilan massaj qilinadigan o'quvchi | — | 2 |
 | mushak | мышца | qisqarib, tanani harakatga keltiradigan to'qima | muskul | 12 |
 | mo'ljal | анатомический ориентир | teri ostidan paypaslab topiladigan suyak nuqtasi | — | 11 |
 | nazorat varag'i | контрольный лист | ish boshlashdan oldin tekshiriladigan bandlar ro'yxati | chek-list | 5 |
+| osteoporoz | остеопороз | suyak yupqalashib, tez sinadigan bo'lib qolishi; massaj qilinmaydi | — | 6 |
 | paypaslash | пальпация | barmoqni ohista bosib, suyak yoki mushakni sezish | palpatsiya | 11 |
-| qarshi ko'rsatma | противопоказание | massaj qilish mumkin bo'lmagan holat | taqiq | 6 |
+| qarshi ko'rsatma | противопоказание | massaj qilinmaydigan holat: bugun (sariq), bizda umuman (kulrang) yoki darhol 103 (qizil) | taqiq | 6 |
 | qon bosimi | артериальное давление | qonning tomir devoriga bosimi; ikki raqam bilan yoziladi | davleniye | 6 |
 | qon laxtasi (tromb) | тромб | tomir ichida ivib qolgan qon bo'lagi; uzilsa, xavfli | quyuq qon | 8 |
 | qo'l gigiyenasi | гигиена рук | qo'lni sovun yoki antiseptik bilan qoida bo'yicha tozalash | — | 4 |
@@ -78,6 +83,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | tibbiy massaj | лечебный массаж | shifokor tayinlovi bilan tibbiyot xodimi bajaradigan muolaja | — | 3 |
 | titratish (vibratsiya) | вибрация | mushakni qo'l bilan mayda va tez tebratish usuli | tebratish, silkitish | 25 |
 | tizza orqasi | подколенная ямка | tizza bukiladigan tomondagi chuqurcha; bosilmaydi | — | 15 |
+| tutqanoq | судорожный приступ | odam hushini yo'qotib, tanasi titrab tortishishi; 103 chaqiriladi | — | 7 |
 | to'piq | лодыжка | boldir bilan panja tutashgan joydagi suyak chiqig'i | — | 11 |
 | umurtqa pog'onasi | позвоночник | orqa o'rtasidagi suyak ustun; ustiga bosilmaydi | — | 11 |
 | umurtqa o'simtasi | остистый отросток | umurtqaning teri ostidan bilinadigan chiqig'i | — | 11 |
@@ -90,11 +96,13 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | yelka | плечо | yelka uchidan tirsakkacha bo'lgan qo'l qismi | — | 13 |
 | yelka kamari | надплечье | bo'yin tagidan yelka uchigacha bo'lgan soha | yelka | 12 |
 | yengil zarb | поколачивание | hovuch kaft yoki qo'l qirrasi bilan qisqa, yumshoq urish | urish | 25 |
-| yonbosh holat | устойчивое боковое положение | o'ziga kelmagan, lekin nafas olayotgan odamni yoni bilan yotqizish | — | 36 |
+| yonbosh holat | устойчивое боковое положение | o'ziga kelmagan, lekin normal nafas olayotgan odamni yoni bilan yotqizish | — | 7 |
 | yopish | укрывание | ishlanmayotgan joyni choyshab bilan berkitib turish | — | 2 |
 | yorliq | этикетка | idishdagi tarkib, muddat va ogohlantirish yozuvi | etiketka | 10 |
+| yozma ruxsat | письменное разрешение врача | shifokor imzosi va sanasi bor qog'oz; og'zaki gap yetmaydi | — | 6 |
 | yuz o'rni | отверстие для лица | massaj stolidagi yuz qo'yiladigan yumshoq halqa | — | 5 |
 | yuztuban | лёжа на животе | qorin bilan, yuzni pastga qaratib yotish | — | 19 |
+| zaxira model | запасная модель | model qatnasha olmasa, o'rniga yotadigan tayyor odam | — | 28 |
 | o'mrov | ключица | to'sh suyagi bilan kurakni bog'laydigan ingichka suyak | — | 11 |
 | o'zini o'zi band qilgan shaxs | самозанятый | ishchi yollamasdan, o'z mehnati bilan ishlaydigan, ro'yxatdan o'tgan odam | frilanser | 56 |
 | shaxsga doir ma'lumot | персональные данные | odamni tanitadigan ma'lumot; sog'liq haqidagisi alohida himoyada | — | 8 |
@@ -119,7 +127,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | YaTT | yakka tartibdagi tadbirkor | ishchi yollashi mumkin bo'lgan, ro'yxatdan o'tgan tadbirkor |
 | SPA | dam olish va parvarish xizmatlari markazi | massaj xonasi bo'lishi mumkin bo'lgan ish joyi |
 | H1–H8 | loyiha papkasidagi sakkiz hujjat | masalan, H3 — so'rovnoma va rozilik varag'i |
-| K1 | kuzatuv varag'i | 12 band, 28-darsdan boshlab ishlatiladi |
+| K1 | kuzatuv varag'i | 12 band, 28-darsdan boshlab; 59- va 60-darslarda ballli imtihon nusxasi |
 
 ## Adashtiradigan juftliklar
 
@@ -129,7 +137,9 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | ishqalash | uqalash | ishqalash terini siljitadi, uqalash mushakni ushlab ko'taradi |
 | titratish | yengil zarb | titratishda qo'l tanadan uzilmaydi, yengil zarbda har safar ko'tariladi |
 | ko'rsatma | qarshi ko'rsatma | birinchisida massaj o'rinli, ikkinchisida mumkin emas |
-| cheklov bilan mumkin | avval shifokor | birinchisida bir joy chetlanadi, ikkinchisida bugun seans umuman yo'q |
+| cheklov bilan mumkin | bugun mumkin emas | birinchisida joy, vosita yoki bosim o'zgaradi, ikkinchisida bugun seans umuman yo'q |
+| bugun mumkin emas (sariq) | biz qilmaymiz (kulrang) | sariqda seans tuzalgach yoki yozma ruxsat bilan mumkin, kulrangda ruxsat bilan ham yo'q |
+| mijoz vaziyati | mijoz kartasi | vaziyat — qaror mashqi uchun hikoya, karta — o'tgan seans yozuvi |
 | sog'lomlashtiruvchi massaj | tibbiy massaj | birinchisi sog'lom odamga dam beradi, ikkinchisini shifokor tayinlaydi |
 | yelka | yelka kamari | yelka — tirsakkacha bo'lgan qo'l qismi, yelka kamari — bo'yindan yelka uchigacha |
 | antiseptik | dezinfeksiya vositasi | antiseptik qo'l terisi uchun, dezinfeksiya vositasi stol va buyum uchun |

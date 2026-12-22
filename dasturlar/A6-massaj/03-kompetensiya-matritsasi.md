@@ -29,7 +29,7 @@ M kodlari — dastur topshirig'idagi majburiy mazmun. Standartdagi vazifa nomi q
 | Kod | Mehnat funksiyasi yoki ko'nikma | Modul | Mashg'ulotlar | Natija | Qanday baholanadi |
 |---|---|---|---|---|---|
 | G1.01.5 | qo'lni tirsakkacha yuvish, antiseptik bilan tozalash va isitish («Massaj oldidan qo'llarni antiseptik tozalash, isitish va bemor terisiga massaj moyi yoki talk surtish») | 1, 5 | 4, 5, 38, 46 | N2 | kuzatuv, 5-oraliq nazorat |
-| G1.01.5 | terini ko'rish va qarshi ko'rsatmani aniqlash (o'sha vazifa) | 1, 2, 4 | 6, 9, 10, 29, 37 | N4 | mijoz kartalari, 1- va 4-oraliq nazorat |
+| G1.01.5 | terini ko'rish va qarshi ko'rsatmani aniqlash (o'sha vazifa) | 1, 2, 4 | 6, 9, 10, 29, 37 | N4 | mijoz vaziyatlari, 1- va 4-oraliq nazorat |
 | G1.01.5 | moy, krem yoki talkni tanlash, avval o'z kaftiga olish (o'sha vazifa) | 2, 3, 6 | 10, 18, 20, 28, 51 | N8 | yorliq topshirig'i, 3-oraliq nazorat |
 | G1.02.5 | silash, ishqalash, uqalash va titratishni ketma-ket bajarish («Klassik massajning to'rtta asosiy usulini ketma-ketlikda bajarish») | 3 | 20, 22–28 | N9 | kuzatuv varag'i, 3-oraliq nazorat |
 | G1.02.5 | bosim va ritmni mushak hamda mijoz sezgisiga moslash (o'sha vazifa) | 3–6 | 21, 24, 26, 28, 30, 35, 41, 43, 49, 50 | N10 | sherik varag'i, 3-oraliq nazorat |
@@ -46,7 +46,7 @@ M kodlari — dastur topshirig'idagi majburiy mazmun. Standartdagi vazifa nomi q
 | M-3 | anatomiya va fiziologiya asoslari | 2 | 10–15, 17 | N6 | tana xaritasi, 2-oraliq nazorat |
 | M-4 | klassik massaj usullari | 3 | 20–28 | N9, N10 | 3-oraliq nazorat |
 | M-5 | tana sohalari bo'yicha texnikalar | 4, 5 | 29–35, 37–46 | N11, N12 | 4- va 5-oraliq nazorat |
-| M-6 | ko'rsatma va qarshi ko'rsatmalar, shifokorga yuborish | 1, 4–7 | 6, 7, 9, 29, 31, 36, 39, 51, 58 | N4, N5 | mijoz kartalari, vaziyat mashqi, yakuniy test |
+| M-6 | ko'rsatma va qarshi ko'rsatmalar, shifokorga yuborish | 1, 4–7 | 6, 7, 9, 29, 31, 36, 39, 51, 58 | N4, N5 | mijoz vaziyatlari, vaziyat mashqi, yakuniy test |
 | M-7 | mijoz bilan suhbat va so'rovnoma | 1, 6 | 8, 48 | N3, N4, N14 | so'rovnoma, mijoz kartasi |
 | M-8 | massajchining o'z sog'lig'i (ergonomika) | 2–6 | 16, 17, 23, 27, 35, 45, 49 | N7 | kuzatuv varag'i, 2-oraliq nazorat |
 | M-9 | moylar va allergiya | 2, 3, 6 | 10, 18, 20, 28, 51 | N8 | yorliq topshirig'i, 3-oraliq nazorat |

@@ -15,6 +15,7 @@ Matndagi (manba: 5) yozuvi oxirgi jadvalning 5-qatorini bildiradi. Hamma manba 2
 |---|---|---|---|
 | 32550006 | Massajchi | 5 | eng yaqin kasb; kurs uning G1.5 funksiyasi bo'yicha amaliy asos beradi |
 | 514-guruh ichida, alohida kodi yo'q | «oddiy massaj o'tkazish» vazifasi | ko'rsatilmagan | mazmuni kursga yaqin: hammom va go'zallik xizmatlari |
+| 51420008 | Vanna xizmati ishchisi | 2 | shu guruhdagi yaqin kasb: massajchi kasbi emas, faqat ma'lumot uchun (manba: 27) |
 
 Massajchi klassifikatorda tibbiyot guruhida turadi: 3255, «Fizioterapiya yordamchi xodimlari va mutaxassislari» (manba: 5, 6). Shu bilan birga, 514-guruh — sartaroshlar, kosmetologlar va shunga o'xshash faoliyat — vazifalari orasida hammomga kelganlarga yordam berish va oddiy massaj ham bor (manba: 6). Demak, klassifikator tibbiy muolajani va oddiy massajni ikki joyda ko'rsatadi. Lekin ikkinchisiga alohida kasb kodi bermaydi.
 
@@ -39,7 +40,7 @@ Pasportga 32550006 kodi yozildi, chunki massajchi uchun kasbiy standart faqat sh
 | G2.5 | Terapevtik massajni bajarish |
 | G3.5 | Maxsus massaj turlarini qo'llash |
 
-Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom katta odam, qorin, dumba va yuz esa massaj qilinmaydi. G2.5 va G3.5 o'rgatilmaydi: ular shifokor tashxisi, insult yoki jarohatdan keyingi holat, sport, nuqtali va bolalar massaji bilan bog'liq. Kursda faqat bular nima ekani va mijoz kimga yuborilishi aytiladi. Shu standartdagi «Fizioterapiya texnigi» kasbidan bitta talab qo'shimcha olindi: ishdan oldin tushuntirish va rozilik so'rash (F11.01.5, F11.02.5).
+Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom katta odam, qorin, dumba va yuz esa massaj qilinmaydi. Shu funksiya mutlaq va vaqtincha qarshi ko'rsatmalarni bilishni ham so'raydi (G1.01.5, 84-bet): kursdagi qaror jadvali shunga qarab bo'lingan. G2.5 va G3.5 o'rgatilmaydi: ular shifokor tashxisi, insult yoki jarohatdan keyingi holat, sport, nuqtali va bolalar massaji bilan bog'liq. Kursda faqat bular nima ekani va mijoz kimga yuborilishi aytiladi. Shu standartdagi «Fizioterapiya texnigi» kasbidan bitta talab qo'shimcha olindi: ishdan oldin tushuntirish va rozilik so'rash (F11.01.5, F11.02.5).
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
@@ -61,16 +62,16 @@ Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom k
 |---|---|---|
 | Maqsadi | kasallik yoki jarohatdan keyingi muolaja | sog'lom katta odamning dam olishi, charchagan mushakni bo'shashtirish |
 | Kim hal qiladi | shifokor: tashxis va yo'llanma (manba: 5, G2.01.5) | mijoz o'zi so'raydi, bajaruvchi qarshi ko'rsatmalarni tekshiradi (manba: 5, G1.5) |
-| Kim bajaradi | tibbiyot diplomi bor odam, litsenziyali yuridik shaxsda (manba: 7, 11- va 41-moddalar) | alohida qoida **topilmadi** |
+| Kim bajaradi | tibbiyot diplomi bor odam, litsenziyali yuridik shaxsda (manba: 7, 11- va 41-moddalar). Istisno: xalq tabobati usullari bilan tibbiy ma'lumoti yo'q odam ham shug'ullanadi, vazirlik huzuridagi maxsus komissiya xulosasi asosida (41-modda, ikkinchi qism) | alohida qoida **topilmadi**; xalq tabobati istisnosi kursga tegishli emas |
 | Litsenziya | kerak: ixtisoslik va muolaja turi bo'yicha beriladi (manba: 8) | matnda aniq javob yo'q, pastga qarang |
 | O'zini o'zi band qilish | mumkin emas: tibbiy faoliyat faqat yuridik shaxslarga ochiq (manba: 7) | ro'yxatda «massaj» so'zi yo'q (manba: 13) |
 
 **Litsenziya bo'yicha nima aniqlandi.**
 
-- Tibbiy faoliyat litsenziyasi faqat yuridik shaxsga, 5 yilga beriladi. Uni Sog'liqni saqlash vazirligining litsenziyalash va akkreditatsiyalash markazi beradi (manba: 8, 80-son qaror, 27-ilova).
+- Tibbiy faoliyat litsenziyasi faqat yuridik shaxsga, 5 yilga beriladi. Litsenziyalovchi organ — Sog'liqni saqlash vazirligi (manba: 8, 80-son qaror, 27-ilova, 4-band). Kelgusi tahrirlar ham ochildi: O'RQ-701 ning 2026-yil 30-dekabr va 80-son qarorning 2027-yil 1-yanvar tahririda bu qism o'zgarmagan.
 - Tibbiy ixtisosliklar nomenklaturasida «massaj» so'zi uchramaydi. Eng yaqin ixtisosliklar — reabilitologiya va davolash fizkulturasi (manba: 9, 3303-son).
 - Xalq tabobati nizomi manual terapiya va akupressurani qamraydi, massajni nomlamaydi (manba: 9, 3111-son, 6-band).
-- Sog'lom odamga qilinadigan oddiy massajga litsenziya kerakmi, degan savolga matnda to'g'ridan-to'g'ri javob yo'q: `[TEKSHIRILSIN: sog'lomlashtiruvchi klassik massajga tibbiy litsenziya kerakmi — SSV litsenziyalash markazidan yozma javob]`.
+- Sog'lom odamga qilinadigan oddiy massajga litsenziya kerakmi, degan savolga matnda to'g'ridan-to'g'ri javob yo'q: `[TEKSHIRILSIN: sog'lomlashtiruvchi klassik massajga tibbiy litsenziya kerakmi — Sog'liqni saqlash vazirligidan yozma javob]`.
 - Yozma javob kelguncha kursda «o'z massaj xonangizni oching» degan maslahat berilmaydi. O'quvchi 56-mashg'ulotda idoraga beradigan savollarini o'zi tuzadi.
 
 **Boshqa talablar.**
@@ -81,7 +82,7 @@ Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom k
 | Tibbiy ko'rik | maishiy xizmat, hammom va sauna xodimlari yiliga ikki marta ko'rikdan, bir marta flyuorografiyadan o'tadi; massajchi alohida yozilmagan | 10: 2387-son nizom ilovasi, 12- va 13-qatorlar |
 | Gigiyena bo'yicha o'qish | maishiy xizmat xodimi ishga qo'yilishidan oldin gigiyena bo'yicha o'qiydi | 10: O'RQ-393, 36-modda |
 | Dezinfeksiya vositasi | o'z yo'riqnomasi bo'yicha, zavod idishida va yorlig'i bilan saqlanadi | 10: 0090-25-son SanQvaN, 80- va 81-bandlar |
-| Moy va krem | yorlig'i to'liq, yaroqlilik muddati o'tmagan mahsulot ishlatiladi | 10: 0340-16-son SanQvaM, 2.22-, 3.7.6-, 3.7.7-bandlar |
+| Moy va krem | **kurs qoidasi**: yorlig'i to'liq, yaroqlilik muddati o'tmagan mahsulot ishlatiladi. Asosi — xizmat mijoz sog'lig'iga xavfsiz bo'lishi shart. «Yorliq» nima ekani 0340-16-son SanQvaM ning 2.22-bandida, u ishlab chiqaruvchilar uchun yozilgan | 10: O'RQ-393, 16-modda; 12: 221-I, 12-modda |
 | Mijozning sog'liq ma'lumoti | maxsus shaxsiy ma'lumot; yozma rozilik kerak | 11: 21- va 25-moddalar |
 | Xizmat haqida ma'lumot | nomi, narxi va shartlari oldindan, tushunarli aytiladi; yetkazilgan zararga ijrochi javob beradi | 12: 221-I, 6-, 12-, 20-moddalar |
 | Reklama | litsenziya kerak bo'lgan faoliyat reklamasida litsenziya so'raladi; ruxsat etilmagan usul bilan davolash reklamasi taqiqlangan | 12: O'RQ-776, 12- va 45-moddalar |
@@ -91,7 +92,9 @@ Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom k
 
 **Nimani va'da qilmaymiz.** AQSH milliy markazi sharhiga ko'ra, massajning bel va bo'yin og'rig'iga ta'siri asosan qisqa muddatli, dalillar kuchsiz (manba: 19). Og'ir asorat kam uchraydi, lekin bo'lgan: qon laxtasi, nerv shikasti, suyak sinishi. Shuning uchun darslarda «davolaydi» emas, «dam beradi, bo'shashtiradi» deb yoziladi.
 
-**Qarshi ko'rsatma va xavfli belgilar.** To'liq jadval `06-yozuvchi-yoriqnomasi.md` da. Asosi: Jahon sog'liqni saqlash tashkilotining tuina bo'yicha me'yorlari (manba: 16), Avstraliya kasb standarti (manba: 17), Buyuk Britaniya sog'liqni saqlash xizmatining xavfli belgilari (manba: 21), qon bosimi chegaralari (manba: 20). Bosilmaydigan sohalar — kasbiy uyushma maqolasidan (manba: 22).
+**Qarshi ko'rsatma va xavfli belgilar.** To'liq jadval `06-yozuvchi-yoriqnomasi.md` da. Asosi: Jahon sog'liqni saqlash tashkilotining tuina bo'yicha me'yorlari (manba: 16), Avstraliya va Buyuk Britaniya kasb standartlari (manba: 17, 28), Buyuk Britaniya sog'liqni saqlash xizmatining xavfli belgilari (manba: 21), qon bosimi chegaralari (manba: 20, 21). Osteoporoz va suyakni yupqalashtiradigan dori — manba: 22, 28; diabet, epilepsiya va past bosim — manba: 28. Bosilmaydigan sohalar — kasbiy uyushma maqolasidan (manba: 22). Manbalar holatni sanaydi, uni «tuzalgach», «yozma ruxsat bilan» yoki «biz qilmaymiz» guruhiga qo'yish — kurs qoidasi.
+
+**Birinchi yordam.** Hushdan ketish va allergik shok tartibi — manba: 21. Yonbosh holat, ko'krakni bosish, ko'krak og'rig'i va tutqanoq — manba: 29. Nafasni tekshirish vaqti: 21-manbada kamida 10 soniya, 29-manbada 10 soniyagacha. Kursda ikkalasiga mos qiymat — 10 soniya olindi.
 
 ## 5. Asbob, jihoz va dasturlar
 
@@ -152,9 +155,9 @@ Avstraliya birligi bilan qisqa solishtirish:
 | 7 | «Fuqarolar sog'lig'ini saqlash to'g'risida»gi Qonun, 265-I, 1996-yil 29-avgust | https://lex.uz/uz/docs/-26013 | 2026-12-22 | tibbiy faoliyat kimga ruxsat etilgani (11-, 41-moddalar) |
 | 8 | «Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to'g'risida»gi Qonun, O'RQ-701, 2021-yil 14-iyul; Vazirlar Mahkamasining 2022-yil 21-fevraldagi 80-son qarori, 27-ilova | https://lex.uz/uz/docs/-5511879; https://lex.uz/uz/docs/-5870213 | 2026-12-22 | tibbiy faoliyat litsenziyasi (1-ilova, 25-qator), uni kim beradi |
 | 9 | Tibbiy ixtisosliklar nomenklaturasi, 3303-son, 2021-yil 12-may; xalq tabobati usullari bilan tibbiy faoliyat nizomi, 3111-son, 2018-yil 29-dekabr | https://lex.uz/uz/docs/-5422572; https://lex.uz/uz/docs/-4136809 | 2026-12-22 | massaj qaysi ixtisoslikka kirishini aniqlash |
-| 10 | Sanitariya hujjatlari: O'RQ-393-son Qonun, 2015-yil 26-avgust; tibbiy ko'rik nizomi, 2387-son, 2012-yil 29-avgust; dezinfeksiya qoidalari, 0090-25-son SanQvaN; kosmetika xavfsizligi, 0340-16-son SanQvaM | https://lex.uz/uz/docs/-2732587; https://lex.uz/uz/docs/-2046010; https://lex.uz/uz/docs/-7556121; https://lex.uz/uz/docs/-8285809 | 2026-12-22 | tozalik, tibbiy ko'rik, dezinfeksiya vositasi, moy yorlig'i |
+| 10 | Sanitariya hujjatlari: O'RQ-393-son Qonun, 2015-yil 26-avgust; tibbiy ko'rik nizomi, 2387-son, 2012-yil 29-avgust; dezinfeksiya qoidalari, 0090-25-son SanQvaN; kosmetika xavfsizligi, 0340-16-son SanQvaM | https://lex.uz/uz/docs/-2732587; https://lex.uz/uz/docs/-2046010; https://lex.uz/uz/docs/-7556121; https://lex.uz/uz/docs/-8285809 | 2026-12-22 | tozalik, xizmat xavfsizligi, tibbiy ko'rik, dezinfeksiya vositasi, «yorliq» ta'rifi |
 | 11 | «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, O'RQ-547, 2019-yil 2-iyul | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | so'rovnomadagi sog'liq ma'lumoti (21-, 25-moddalar) |
-| 12 | «Iste'molchilarning huquqlarini himoya qilish to'g'risida»gi Qonun, 221-I, 1996-yil 26-aprel; «Reklama to'g'risida»gi Qonun, O'RQ-776, 2022-yil 7-iyun | https://lex.uz/uz/docs/-4704; https://lex.uz/uz/docs/-6052631 | 2026-12-22 | narx va xizmat haqida ma'lumot, zarar uchun javobgarlik, e'lon matni |
+| 12 | «Iste'molchilarning huquqlarini himoya qilish to'g'risida»gi Qonun, 221-I, 1996-yil 26-aprel; «Reklama to'g'risida»gi Qonun, O'RQ-776, 2022-yil 7-iyun | https://lex.uz/uz/docs/-4704; https://lex.uz/uz/docs/-6052631 | 2026-12-22 | narx va xizmat haqida ma'lumot, xizmat xavfsizligi, zarar uchun javobgarlik, e'lon matni |
 | 13 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori; Vazirlar Mahkamasining 2020-yil 23-dekabrdagi 806-son qarori | https://lex.uz/uz/docs/-4849607; https://lex.uz/uz/docs/-5182451 | 2026-12-22 | o'zini o'zi band qilish: faoliyat ro'yxati va tartibi |
 | 14 | Soliq kodeksi; Prezidentning 2026-yil 26-maydagi PF-100-son va 23-iyundagi PF-115-son farmonlari; «Davlat boji to'g'risida»gi Qonun, O'RQ-600; Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori | https://lex.uz/uz/docs/-4674902; https://lex.uz/uz/docs/-8236831; https://lex.uz/uz/docs/-8283656; https://lex.uz/uz/docs/-4680944; https://lex.uz/uz/docs/-3111347 | 2026-12-22 | soliq, uning yillik daromad chegarasi (PF-100, 2-band), bazaviy hisoblash miqdori, YaTT boji va ro'yxatdan o'tish |
 | 15 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori; 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova | https://lex.uz/uz/docs/-6945899; https://lex.uz/uz/docs/-7942768 | 2026-12-22 | 103 va 112 raqamlari; yo'l-yo'riq va jurnal |
@@ -163,12 +166,15 @@ Avstraliya birligi bilan qisqa solishtirish:
 | 18 | WorldSkills Occupational Standards 2024: Beauty Therapy | https://worldskills.org/what/projects/wsos/2024/events/579/skills/1712 | 2026-12-22 | baholash bo'limlari g'oyasi |
 | 19 | AQSH milliy qo'shimcha va integrativ sog'liqni saqlash markazi (NCCIH). Massage Therapy: What You Need To Know | https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know | 2026-12-22 | foydasi va xavfi haqida halol ma'lumot |
 | 20 | Jahon sog'liqni saqlash tashkiloti. Qo'l gigiyenasi risolasi, 2009; Gipertoniya, ma'lumot varag'i, 2025 | https://www.afro.who.int/sites/default/files/2017-06/Hand_Hygiene_Why_How_and_When_Brochure.pdf; https://www.who.int/news-room/fact-sheets/detail/hypertension | 2026-12-22 | qo'l yuvish vaqti va tartibi; qon bosimi chegaralari |
-| 21 | Buyuk Britaniya milliy sog'liqni saqlash xizmati (NHS) sahifalari: bel og'rig'i, chuqur vena trombozi, insult belgilari, anafilaksiya, hushdan ketish | https://www.nhs.uk/conditions/back-pain/; https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/; https://www.nhs.uk/conditions/stroke/symptoms/; https://www.nhs.uk/conditions/anaphylaxis/; https://www.nhs.uk/symptoms/fainting/ | 2026-12-22 | xavfli belgilar va birinchi harakatlar |
-| 22 | Associated Bodywork & Massage Professionals (ABMP). R. Werner. Take the Danger Out of Endangerment Sites, 2020; OpenStax. Anatomy and Physiology 2e, 5.1- va 11.5-bo'limlar (ochiq darslik) | https://www-b.abmp.com/massage-and-bodywork-magazine/issues/mayjune-2020/take-the-danger-out-of-endangerment-sites; https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin; https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs | 2026-12-22 | bosilmaydigan sohalar; teri qavatlari, yelka kamari va qo'l mushaklari |
+| 21 | Buyuk Britaniya milliy sog'liqni saqlash xizmati (NHS) sahifalari: bel og'rig'i, chuqur vena trombozi, insult belgilari, anafilaksiya, hushdan ketish, bosh og'rig'i, qorin og'rig'i, past qon bosimi; AQSH kasalliklarni nazorat qilish markazlari (CDC): qon laxtasi | https://www.nhs.uk/conditions/back-pain/; https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/; https://www.nhs.uk/conditions/stroke/symptoms/; https://www.nhs.uk/conditions/anaphylaxis/; https://www.nhs.uk/symptoms/fainting/; https://www.nhs.uk/symptoms/headaches/; https://www.nhs.uk/symptoms/stomach-ache/; https://www.nhs.uk/conditions/low-blood-pressure-hypotension/; https://www.cdc.gov/blood-clots/about/index.html | 2026-12-22 | xavfli belgilar va birinchi harakatlar; oyoqdagi issiqlik belgisi — CDC dan |
+| 22 | Associated Bodywork & Massage Professionals (ABMP). R. Werner. Take the Danger Out of Endangerment Sites, 2020; OpenStax. Anatomy and Physiology 2e, 5.1- va 11.5-bo'limlar (ochiq darslik) | https://www-b.abmp.com/massage-and-bodywork-magazine/issues/mayjune-2020/take-the-danger-out-of-endangerment-sites; https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin; https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs | 2026-12-22 | bosilmaydigan sohalar, osteoporozda xavf; teri qavatlari, yelka kamari va qo'l mushaklari |
 | 23 | Amerika dermatologlar akademiyasi (AAD). How to test skin care products; MyHealth Alberta. Homiladorlikda massaj | https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products; https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=tn10070 | 2026-12-22 | moyni terida sinash; homilador mijoz |
-| 24 | Friedman va boshqalar. JOEM, 2022, 64(5); Kanada hukumati. Ergonomika va mushak-skelet shikastlari qo'llanmasi | https://stacks.cdc.gov/view/cdc/230671; https://www.canada.ca/en/employment-social-development/services/health-safety/reports/ergonomics/module1.html | 2026-12-22 | massajchining o'z sog'lig'i, ish holati |
+| 24 | Cambron, Friedman, Madigan. Barriers and Facilitators of Implementing Injury Prevention Practices by Massage Therapists. JOEM, 2022, 64(5), 443–449; Kanada hukumati. Ergonomika va mushak-skelet shikastlari qo'llanmasi | https://stacks.cdc.gov/view/cdc/230671; https://www.canada.ca/en/employment-social-development/services/health-safety/reports/ergonomics/module1.html | 2026-12-22 | massajchining o'z sog'lig'i, ish holati |
 | 25 | Kasbegasi.uz vakansiyalar bazasi, «massaj» qidiruvi | https://kasbegasi.uz/vakansiyalar?q=massaj | 2026-12-22 | 6-bo'lim, 55-mashg'ulot |
 | 26 | Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori: 18 yoshgacha taqiqlangan ishlar ro'yxati | https://lex.uz/uz/docs/-6533020 | 2026-12-22 | massaj ro'yxatda bor-yo'qligini aniqlash |
+| 27 | «Mehnat va kasbiy faoliyatning yordamchi tarmoqlararo turlari» tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-013 | https://mmtri.uz/uz/pdf-opke-tmr/27/ | 2026-12-22 | 51420008 «Vanna xizmati ishchisi», 20-bet |
+| 28 | Buyuk Britaniya milliy kasb standarti SKABT16 Provide body massage treatments; Avstraliya Healthdirect portali. Massage therapy, 2025 | https://www.sqa.org.uk/files/aq/HF8Y04.pdf; https://www.healthdirect.gov.au/treatments-and-self-care/massage-therapy | 2026-12-22 | diabet, epilepsiya, past bosim, osteoporoz, yurak va buyrak yetishmovchiligi bo'yicha qaror |
+| 29 | Buyuk Britaniya jonlantirish kengashi, 2025-yilgi qo'llanma: kattalarni jonlantirish; birinchi yordam. Xalqaro Qizil Xoch va Qizil Yarim Oy federatsiyasi. Birinchi yordam, jonlantirish va o'qitish yo'riqnomasi, 2020 | https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines; https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines; https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf | 2026-12-22 | nafasni tekshirish, yonbosh holat, ko'krakni bosish, allergik shok, ko'krak og'rig'i, tutqanoq — 7- va 36-mashg'ulotlar |
 
 ## Topilmagan ma'lumotlar
 
@@ -182,19 +188,19 @@ Avstraliya birligi bilan qisqa solishtirish:
 | Vaucher guruhi uchun namunaviy dastur | 527-son qaror, lex.uz, veb-qidiruv | 2026-12-22 | mavzular dastur topshirig'i va standartdan olindi |
 | Massajchi uchun tibbiy ko'rik tartibi | 2387-son nizom ilovasi: massajchi nomi yo'q | 2026-12-22 | hammom xodimlari uchun yozilgan tartib tavsiya sifatida aytiladi |
 | Daromad statistikasi | stat.uz sahifasi ochilmadi (403 xatosi); kasbegasi.uz da faqat e'londagi maosh bor | 2026-12-22 | raqam yozilmadi |
-| 80-son qaror va O'RQ-701 ning kelgusi tahrirlari | lex.uz: 2026-yil 30-dekabr va 2027-yil yanvar tahrirlari ochilmadi | 2026-12-22 | kursdan oldin qayta tekshiriladi |
+| Litsenziya qoidalaridagi kelgusi o'zgarish | lex.uz: O'RQ-701 ning 2026-yil 30-dekabr, 80-son qarorning 2027-yil 1-yanvar tahriri ochildi | 2026-12-22 | tibbiy faoliyat litsenziyasi bo'yicha o'zgarish yo'q |
 
 **Mutaxassis ko'rib chiqishi kerak bo'lgan joylar:**
 
 1. Qon bosimi 140/90 va undan yuqori bo'lsa, seans shifokorning yozma ruxsatisiz qilinmaydi. Raqam manbadan (manba: 20), taqiqning o'zi — kurs qoidasi.
-2. To'rt guruhli qaror jadvali: har holat to'g'ri guruhda turganini shifokor tekshiradi (manba: 16, 17, 21).
+2. Qaror jadvali: har holat to'g'ri guruhda turganini shifokor tekshiradi (manba: 16, 17, 20–22, 28). Ayniqsa: diabet, epilepsiya va past bosim — «yozma ruxsat bilan»; osteoporoz, yurak kasalligi, qon suyultiruvchi dori, ilgari bo'lgan qon laxtasi va tug'ruqdan keyingi olti hafta — «biz qilmaymiz».
 3. O'n ikki xavfli soha ro'yxati (manba: 22) va belda ruxsat etilgan bosim.
-4. Bosim shkalasi: 3–6 ishchi oraliq, 7 va undan yuqorisi ishlatilmaydi. Bu kurs kelishuvi.
+4. Bosim shkalasi: ishchi oraliq odatda 3–6, cheklov bilan 2–3; 7 va undan yuqorisi ishlatilmaydi. Bu kurs kelishuvi.
 5. Bo'yinning orqa tomonida faqat 3–4 bosim, buyrak sohasida zarb va kuchli bosim yo'q.
 6. Moyni terida sinash muddati 7–10 kun (manba: 23) va sinov kimga mumkin emasligi.
 7. Homilador mijozga massaj qilinmaydi: bitiruvchi uni shifokorga va shu yo'nalishda o'qigan mutaxassisga yuboradi (manba: 16, 23).
 8. Stol balandligi uchun boshlang'ich belgi — tik turganda musht balandligi. Bu kurs kelishuvi, amalda bo'yga moslanadi.
-9. Hushdan ketish, allergik shok va ko'krak og'rig'ida birinchi harakatlar tartibi (manba: 21). Yonbosh holat va ko'krakni bosish qoidasi A5 dasturining 12-manbasiga tayanadi (Qizil Xoch federatsiyasi, 2020); 36-mashg'ulotda uni tibbiyot xodimi ko'rsatadi.
+9. Hushdan ketish, allergik shok, ko'krak og'rig'i va tutqanoqda birinchi harakatlar matni (manba: 21, 29): 7- va 36-mashg'ulotlarda uni tibbiyot xodimi ko'rsatadi. Alohida savol: stolda yuztuban yotgan hushsiz odamni qanday o'girish va ko'krakni stolda yoki polda bosish.
 10. Anatomiya: teri, yelka kamari va qo'l mushaklari ochiq darslikdan (manba: 22). Bel, son va boldir mushaklari uchun shu darslikning 11.3- va 11.6-bo'limlari dars yozilayotganda ochiladi.
 11. Dumba, qorin va yuz massaji kursga kiritilmadi: qisqa kursda xavf va noqulaylik foydadan ko'p, yuz esa kosmetolog ishi. Mutaxassis bu chegarani tasdiqlaydi.
-12. Amaliy darsni videoga yozish talabi va tinglovchi maxfiyligi: kamera faqat o'qituvchi ko'rsatadigan joyni oladi. Tartibni egasi va yurist tasdiqlaydi.
+12. Amaliy darsni videoga yozish talabi va tinglovchi maxfiyligi: kamera faqat o'qituvchi ko'rsatadigan joyni oladi, ko'rsatish modeli yozma rozilik beradi. Yozuvni kim ko'rishini egasi va yurist belgilaydi.

@@ -77,10 +77,10 @@
     },
     {
       "id": "NAMUNA-A3-M01-Q09",
-      "savol": "Kechqurun «Ishni tugatish» o'rniga adashib «Qayta yuklash» bosildi. Endi nima qilasiz?",
-      "variantlar": ["Qayta yonishini kutib, menyudan o'chiraman", "Quvvat tugmasini chiroq o'chguncha bosib turaman", "Monitorni o'chirib, kompyuterni qoldiraman", "Vilkani rozetkadan darrov sug'urib olaman"],
+      "savol": "Monitor tugmasini bosdingiz. Uning chirog'i yondi, ekranda «Нет сигнала» (signal yo'q) yozuvi turibdi, blok chirog'i esa o'chiq. Endi nima qilasiz?",
+      "variantlar": ["Blokdagi quvvat tugmasini bir marta bosaman", "Monitor tugmasini yana bir marta bosaman", "Monitor buzilgan deb, o'qituvchini chaqiraman", "Monitor simini sug'urib, qaytadan ulayman"],
       "togri": 0,
-      "izoh": "Qayta yuklashda kompyuter o'zi yana yonadi. Yonib bo'lgach, uni menyudan o'chirish xavfsiz; qolgan yo'llarda ishi chala qoladi yoki u tunda ham ishlab turadi.",
+      "izoh": "Monitor yoniq, lekin unga tasvir kelmayapti: blok chirog'i o'chiq, demak, blok hali yoqilmagan. Uning quvvat tugmasi bir marta bosiladi, keyin ish stoli kutiladi.",
       "daraja": "qiyin",
       "natija": "N1"
     },

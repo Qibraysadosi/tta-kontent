@@ -7,16 +7,18 @@ mutaxassis_tekshiruvi: shart
 
 # Glossariy: Vizajistlik
 
-Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezinfeksiya, sterilizatsiya va xavf sinfi — sanitariya qoidalaridagidek. Dars yozuvchi atamani shu yerdan oladi, yangisini xulosasida aytadi. «Birinchi dars» — atama birinchi marta tushuntiriladigan mashg'ulot raqami.
+Dasturning yagona atamalar ro'yxati, 94 ta. Rasmiy hujjatdagi atama ustun: dezinfeksiya, sterilizatsiya va xavf sinfi — sanitariya qoidalaridagidek. Dars yozuvchi atamani shu yerdan oladi, yangisini xulosasida aytadi. «Birinchi dars» — atama birinchi marta tushuntiriladigan mashg'ulot raqami.
 
 ## Atamalar
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
+| adrenalin shprits-ruchkasi | шприц-ручка с адреналином, автоинъектор | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi, vizajist faqat olib beradi | ukol | 7 |
+| aerozol | аэрозоль | bosim ostidagi idishdan sepiladigan vosita; olov va issiq lampadan uzoqda, spirtdan alohida saqlanadi | — | 1 |
 | allergen | аллерген | allergik reaksiya chaqiradigan modda: atir, lateks, konservant, bo'yoq, metall | — | 4 |
 | allergik reaksiya | аллергическая реакция | vositaga javoban teri qizarishi, qichishishi yoki shishishi | — | 4 |
-| anafilaksiya | анафилаксия | hayotga xavfli og'ir allergik holat: nafas qiyinlashadi, darhol 103 chaqiriladi | allergik shok | 7 |
-| antiseptik | антисептик | toza ko'rinadigan qo'lni mikroblardan tozalaydigan suyuqlik | sanitayzer | 2 |
+| anafilaksiya | анафилаксия, анафилактический шок | hayotga xavfli og'ir allergik reaksiya, «allergik shok» ham deyiladi; 103 chaqiriladi, odam shu joyda yotqiziladi va turg'izilmaydi | allergiya | 7 |
+| antiseptik | антисептик | toza ko'rinadigan qo'lni mikroblardan tozalaydigan suyuqlik; spirtlisi yonuvchi | sanitayzer | 2 |
 | aplikator | аппликатор | vositani surtadigan kichik tayoqcha; bizda faqat bir martalik | — | 3 |
 | aralashtirish | растушёвка | rang chegarasini ko'rinmaydigan qilib yumshatish | rastushovka | 14 |
 | bir martalik buyum | одноразовый расходный материал | bitta mijozga ishlatilib, keyin tashlanadigan cho'tka, aplikator yoki sponj | — | 3 |
@@ -38,11 +40,13 @@ Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezin
 | konservant | консервант | kosmetikani buzilishdan saqlaydigan modda; allergiya berishi mumkin | — | 4 |
 | konsiler | консилер | teri rangidagi, dog' va ko'z ostini yopadigan quyuq vosita | korrektor | 3 |
 | kontakt linza | контактная линза | ko'zga taqiladigan yupqa linza; unga faqat mijozning o'zi tegadi | — | 7 |
+| korreksiya kremi | кремовый корректор для контуринга | teridan to'qroq krem: korreksiya soyasi shu bilan tushiriladi | korrektor, bronzer | 19 |
+| korreksiya soyasi | тень в коррекции лица, затемнение | yuzning bir joyini kichikroq yoki ichkariroq ko'rsatadigan to'q tus | yolg'iz «soya», ko'z soyasi | 20 |
 | korrektor | цветной корректор | dog' rangini qarama-qarshi rang bilan yopadigan rangli vosita | konsiler | 3 |
 | kosmetolog | косметолог | yuz tozalash muolajasi, massaj, qosh-kiprik bo'yash bilan shug'ullanadigan mutaxassis | vizajist | 1 |
 | kundalik makiyaj | повседневный макияж | tabiiy ko'rinadigan, mijoz o'zi takrorlay oladigan yengil makiyaj | nyud | 32 |
 | kuzatuv varag'i | лист наблюдения | sherik ishi sakkiz band bo'yicha belgilanadigan varaq | chek-list | 9 |
-| ko'z soyasi | тени для век | qovoqqa surtiladigan rangli vosita | teni | 3 |
+| ko'z soyasi | тени для век | qovoqqa surtiladigan rangli vosita | yolg'iz «soya», teni | 3 |
 | ko'z chizig'i | стрелка, контур глаза | kiprik ildizi bo'ylab tortilgan chiziq | strelka | 25 |
 | lab bo'yog'i | губная помада | labga rang beradigan vosita | pomada | 3 |
 | lab konturi | контур губ | lab chetini aniqlashtiradigan qalam chizig'i | — | 28 |
@@ -84,7 +88,7 @@ Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezin
 | ton krem | тональный крем | teri rangini tekislaydigan vosita | tonalka, fond | 3 |
 | tozalovchi | очищающее средство | teridan yog', kir va makiyajni oladigan vosita | — | 3 |
 | tutam kiprik | пучковые ресницы | kiprik orasiga bittadan qo'yiladigan kichik tutamlar | — | 27 |
-| tutunli ko'z | смоки айс | to'q soya kiprik ildizidan yuqoriga yumshoq tarqalgan makiyaj | smoki | 39 |
+| tutunli ko'z | смоки айс | to'q ko'z soyasi kiprik ildizidan yuqoriga yumshoq tarqalgan makiyaj | smoki | 39 |
 | tush | тушь для ресниц | kiprikka rang va hajm beradigan vosita | maskara | 3 |
 | urg'u | акцент | yuzda birinchi ko'zga tashlanadigan bitta qism: ko'z yoki lab | aksent | 29 |
 | uslub kartasi | карта стиля | mijozning yuzi, ohangi, hayot tarzi va palitrasi yozilgan varaq | — | 31 |
@@ -92,14 +96,14 @@ Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezin
 | vakolat chegarasi | границы полномочий | vizajist nimaga haqli va nimaga haqli emasligi | — | 1 |
 | vizajist | визажист | makiyaj va obraz yaratadigan mutaxassis | kosmetolog, grimchi | 1 |
 | xavf sinfi | класс опасности | dezinfeksiya vositasining zararlilik darajasi; o'quv xonasida faqat IV | — | 5 |
-| yaltiroq soya | блестящие тени, глиттер | ko'z uchun mo'ljallangan, mayda yorqin zarrachali vosita | blyostka, glitter | 38 |
+| yaltiroq ko'z soyasi | блестящие тени, глиттер | ko'z uchun mo'ljallangan, mayda yorqin zarrachali vosita | blyostka, glitter | 38 |
 | yangilash to'plamchasi | набор для обновления макияжа | kelinga beriladigan yog' yutuvchi salfetka, pudra va lab bo'yog'i | — | 44 |
 | yaroqlilik muddati | срок годности | ishlab chiqaruvchi yozgan, vosita ishlatiladigan oxirgi sana | — | 4 |
 | yashirin qovoq | нависшее веко | ko'z ochiq turganda qovoq bukimi ko'rinmaydigan shakl | — | 23 |
 | yorituvchi | хайлайтер | yuzning bo'rtgan joyini yorug' ko'rsatadigan vosita | xaylayter | 19 |
 | yorliq | этикетка | idishdagi nom, tarkib, muddat va yo'riqnoma yozuvi | etiketka | 4 |
 | yuz asosi | основа макияжа | ton krem, korrektor va pudradan iborat birinchi qatlam | baza | 14 |
-| yuz korreksiyasi | коррекция лица | soya va yorug'lik bilan yuz shaklini yumshoqroq ko'rsatish | konturing, skulptor | 20 |
+| yuz korreksiyasi | коррекция лица | korreksiya soyasi va yorug'lik bilan yuz shaklini yumshoqroq ko'rsatish | konturing, skulptor | 20 |
 | yuz sxemasi | схема лица, фейс-чарт | yuz chizilgan varaq: reja va mashq shunda bajariladi | feys-chart | 1 |
 | chaqnoq | вспышка | kameraning bir lahzalik kuchli yorug'ligi | vspishka, flesh | 49 |
 | cho'tka | кисть | vositani surtish va aralashtirish uchun tukli asbob | kist | 3 |
@@ -108,9 +112,11 @@ Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezin
 
 | Qisqartma | To'liq shakli | Izoh |
 |---|---|---|
-| 103 | tez tibbiy yordam raqami | lab, til yoki tomoq shishsa, nafas qiyinlashsa, darhol chaqiriladi |
+| 101 | yong'in-qutqaruv xizmati raqami | yong'inda chaqiriladi |
+| 103 | tez tibbiy yordam raqami | lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki odam hushidan ketsa, darhol chaqiriladi |
 | BHM | bazaviy hisoblash miqdori | soliq va boj shu miqdorga bog'langan |
 | FDA | Food and Drug Administration | AQSHning kosmetika xavfsizligi bo'yicha idorasi, manba sifatida keladi |
+| MHRA | Medicines and Healthcare products Regulatory Agency | Buyuk Britaniya dori vositalari idorasi, manba sifatida keladi |
 | MMK | Mashg'ulotlar milliy klassifikatori | kasb kodlari ro'yxati |
 | NHS | National Health Service | Buyuk Britaniya sog'liqni saqlash xizmati, manba sifatida keladi |
 | SanQvaM, SanQvaN | sanitariya qoidalari va me'yorlari | salon va dezinfeksiya talablari yozilgan rasmiy hujjatlar |
@@ -123,6 +129,9 @@ Dasturning yagona atamalar ro'yxati, 90 ta. Rasmiy hujjatdagi atama ustun: dezin
 | Bu | Bu emas | Farqi bir gapda |
 |---|---|---|
 | korrektor | konsiler | korrektor rangli va dog' rangini so'ndiradi, konsiler teri rangida va ustidan yopadi |
+| korreksiya soyasi | ko'z soyasi | birinchisi yuz shaklini to'g'rilaydigan to'q tus, ikkinchisi qovoqqa surtiladigan rangli vosita |
+| korreksiya kremi | korrektor | birinchisi yuz shaklini, ikkinchisi dog' rangini to'g'rilaydi |
+| yengil reaksiya | anafilaksiya | birinchisi faqat vosita tekkan terida, ikkinchisi lab, til, nafas yoki hushga ta'sir qiladi: 103 |
 | dezinfeksiya | sovunli yuvish | yuvish kirni oladi, dezinfeksiya yuvilgan asbobdagi mikrobni yo'qotadi |
 | dezinfeksiya | sterilizatsiya | sterilizatsiya hamma mikrobni yo'qotadi va terini shikastlaydigan asbobga kerak |
 | soxta kiprik | kiprik ulash | soxta kiprik shu kuni yechiladi, ulangan kiprik haftalab turadi va boshqa mutaxassis ishi |
