@@ -21,10 +21,10 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 | Guruh | 10–12 kishi (markaz qoidasi: gapirish mashqi va himoya shu songa hisoblangan) | 10–15 kishi |
 
 - Hisob: 240 × 40 daqiqa = 9 600 daqiqa = 160 soat; 144 × 40 = 5 760 daqiqa = 96 soat.
-- Kembrij imtihonlari markazi bir darajadan keyingisiga o'tishga taxminan 200 soat dars kerakligini aytadi va buni faqat mo'ljal deb ataydi (manba 5). Bizda 160 soat dars va 70 soatcha uy ishi bor. Demak, uy vazifasi — kursning bir qismi, qo'shimcha emas.
+- Kembrij imtihonlari markazi bir darajadan keyingisiga o'tishga taxminan 200 soat dars kerakligini aytadi va buni faqat mo'ljal deb ataydi (manba 5). Bizda 160 soat dars va 70 soatcha uy vazifasi bor. Demak, uy vazifasi — kursning bir qismi, qo'shimcha emas.
 - Hujjatlarda shunday yoziladi: «dastur B1 darajasiga tayyorlaydi». «B1 darajasini beradi» yoki «daraja kafolatlanadi» deb yozilmaydi.
 - D2 da: «A2 ni mustahkamlaydi va B1 ni boshlaydi».
-- Darajani rasman faqat davlat imtihoni yoki tan olingan xalqaro imtihon tasdiqlaydi (5-bo'lim). Markaz guvohnomasi «dasturni tugatdi» deydi.
+- Darajani rasman faqat davlat imtihoni yoki tan olingan xalqaro imtihon tasdiqlaydi (5-bo'lim). Markaz guvohnomasi (D2 da — sertifikat) «dasturni tugatdi» deydi.
 
 ## 2. Kim qaysi dasturga kiradi
 
@@ -36,7 +36,7 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 | C5 | B2 | C1 | aniq fikr bildiradi, suhbatni uzilishsiz olib boradi | murakkab matnning yashirin ma'nosini anglaydi, uslubni vaziyatga qarab tanlaydi, yaxshi tuzilgan matn yozadi |
 | D2 | A1+ yoki A2 | A2 to'liq, B1 boshlangan | maktabda o'tilgan so'z va iboralarni eslaydi | o'zi, maktabi va rejasi haqida gaplashadi, voqea va fikr aytadi |
 
-- **Joylashtirish testi:** ariza kuni, dars soatiga kirmaydi. 40 savol (30 daqiqa) va 5 daqiqalik suhbat. Kirish darajasidagi savollarning kamida 60 foizi to'g'ri bo'lsa, o'quvchi shu guruhga qabul qilinadi. Bu markaz qoidasi.
+- **Joylashtirish testi (C2–C5):** ariza kuni, dars soatiga kirmaydi. 40 savol, 30 daqiqa: 20 tasi kirish darajasidan, 20 tasi maqsad darajasidan; keyin 5 daqiqalik suhbat. Kirish savollaridan kamida 12 tasi to'g'ri bo'lsa, o'quvchi guruhga qabul qilinadi. Maqsad savollaridan ham kamida 12 tasi to'g'ri bo'lsa, keyingi dastur tavsiya qilinadi. D2 da faqat 5 daqiqalik suhbat bo'ladi. Hammasi — markaz qoidasi.
 - **Ingliz tilini umuman bilmaydigan odam** C2 ga qiynaladi: markazda A1 kursi hali yo'q. C2 pasportida shunday yoziladi: «0 dan boshlaydiganlar uchun alohida kirish kursi kerak». Egasiga savol qilib beriladi.
 
 ## 3. Kurs taqvimi: C2–C5 da bir xil
@@ -55,6 +55,8 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 
 Nisbat — 72 nazariy va 168 amaliy soat, ya'ni 30 va 70 foiz. «Nazariy» turdagi mashg'ulot yo'q: grammatika ham vaziyat ichida o'rgatiladi.
 
+**Modul ichidagi tartib.** Mavzular tartibini T1 ishchisi belgilaydi, lekin portfolio ishiga kerak shakl undan oldin o'tiladi. Masalan, C2 da phrasal verbs va zero conditional — 57–59-, C3 da rasmiy xat — 105–107-, C4 da concession — 57–59-, D2 da much, many — 13–15-mashg'ulotlarda.
+
 **Tayanch mashg'ulotlar (C2–C5):**
 
 | Mashg'ulot | Nima bo'ladi |
@@ -69,7 +71,7 @@ Nisbat — 72 nazariy va 168 amaliy soat, ya'ni 30 va 70 foiz. «Nazariy» turda
 | 119 | yakuniy imtihon: loyiha himoyasi va gapirish, guruhning birinchi yarmi |
 | 120 | yakuniy imtihon: loyiha himoyasi va gapirish, ikkinchi yarmi; yakun |
 
-24-haftada ketadigan o'quvchi beshta portfolio ishi, nazorat natijasi va guvohnoma bilan ketadi: dastur shu nuqtada tugallangan bo'lib turadi.
+24-haftada ketadigan o'quvchi beshta portfolio ishi va nazorat natijasi bilan ketadi; nazorat kamida 71 ball bo'lsa, guvohnoma ham oladi. Dastur shu nuqtada tugallangan bo'lib turadi.
 
 ### D2 taqvimi
 
@@ -93,7 +95,7 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 | Kod | Ko'nikma | A2 namunasi | C1 namunasi |
 |---|---|---|---|
 | N1 | tinglash: umumiy ma'no | qisqa suhbat nima haqidaligini aytadi | uzun chiqishdagi nuqtai nazarni va ohangni aniqlaydi |
-| N2 | tinglash: aniq ma'lumot | vaqt, narx va joyni yozib oladi | dalil, istisno va shama qilingan fikrni ajratadi |
+| N2 | tinglash: aniq ma'lumot | vaqt, narx va joyni yozib oladi | dalil, istisno va ochiq aytilmagan fikrni ajratadi |
 | N3 | o'qish: asosiy fikr va tafsilot | qisqa matndan savolga javob topadi | murakkab maqoladagi dalillar zanjirini ko'rsatadi |
 | N4 | o'qish: ish matni | e'lon, menyu, qisqa yo'riqnomani tushunadi | shartnoma, siyosat, hisobotdagi nozik shartni topadi |
 | N5 | suhbat: kundalik va xizmat vaziyati | do'konda, yo'lda, qabulda gaplashadi | nozik vaziyatda muloyim va aniq gaplashadi |
@@ -101,12 +103,13 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 | N7 | yakka chiqish | 45–60 soniya o'zi yoki ishi haqida gapiradi | 6 daqiqalik tuzilgan ma'ruza qiladi |
 | N8 | yozish: xabar va xat | 40–60 so'zlik xabar yozadi | bir mazmunni uch xil uslubda yozadi |
 | N9 | yozish: bog'langan matn | sodda tavsif yoki voqea yozadi | 200–260 so'zlik dalilli matn yozadi |
-| N10 | grammatikani vaziyatda qo'llash | | |
-| N11 | leksika: daraja so'zlari, so'z yasash, lug'at bilan ishlash | | |
-| N12 | vositachilik va mustaqil o'rganish: eshitgan yoki o'qiganini boshqaga yetkazadi; lug'at, tarjimon va AI javobini tekshirib ishlatadi | | |
+| N10 | grammatikani vaziyatda qo'llash | o'tgan kuni haqidagi 5 gapda fe'l shaklini to'g'ri ishlatadi | inversiya va cleft bilan gapning urg'usini o'zgartiradi |
+| N11 | leksika: daraja so'zlari va so'z yasash | 10 yangi so'zdan 8 tasini o'z gapida ishlatadi | bir o'zakdan so'z yasab, uslubga mosini tanlaydi |
+| N12 | vositachilik va mustaqil o'rganish: eshitgan yoki o'qiganini boshqaga yetkazadi; lug'at, tarjimon va AI javobini tekshirib ishlatadi | inglizcha e'lonni sherigiga 2–3 gapda o'zbekcha aytadi | murakkab maqolani boshqa soha odamiga sodda inglizchada tushuntiradi |
 
 - Har mashg'ulotga 1–3 kod. Nazorat mashg'ulotlarining kodlari 5-bo'limdagi jadvaldan olinadi, o'zgartirilmaydi.
-- To'rt ko'nikma har darsda bor, lekin bittasi **asosiy**: modul ichida gapirish, tinglash, o'qish va yozish navbat bilan almashadi, har biri taxminan teng chiqadi.
+- To'rt ko'nikma har darsda bor, lekin bittasi **asosiy**: modul ichida gapirish, tinglash, o'qish va yozish navbat bilan almashadi. C2–C5 da har biri taxminan teng chiqadi. D2 da nazoratdan tashqari 65 mashg'ulot shunday bo'linadi: gapirish 21, tinglash 15, o'qish 15, yozish 14.
+- **Talaffuz** N5–N7 ichida. Har modulda kamida ikki darsning `Grammatika` katagiga bitta talaffuz nuqtasi qo'shiladi: A2 — -s va -ed, th, w va v; B1 — so'z urg'usi, kuchsiz shakllar; B2 — gap urg'usi, tovush bog'lanishi; C1 — ohang bilan ma'no berish.
 
 ### Hajmlar
 
@@ -130,19 +133,33 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 
 - Har test va imtihon besh qismdan iborat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan, jami 100.
 - Yozish mezonlari: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 0–5 ball.
+- **Portfolio:** har ish 20 ballik, yozish yoki gapirish mezoni bilan; o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0. D2 da portfolio — ota-onaga ko'rsatiladigan sakkizta ish.
+- **Yakuniy imtihon tarkibi:** tinglash — yozma qismdagi savollar 15 va tinglovchi varag'i 5 ball; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi, 20; gapirish — chiqish va juftlik suhbati bitta mezon bilan, 20.
 - Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan o'quvchiga — 24-hafta nazorati kamida 71 bo'lsa. Bu markazning ichki qoidasi.
 - Imtihonda talab hammaga bir xil, bajarish yo'li qulayiga moslanadi: yozish o'rniga klaviatura yoki ovoz bilan kiritish, ko'proq vaqt.
 
 ### Nazorat vaqti butun guruhga yetsin
 
-| Nazorat | Daqiqalar | Gapirish qanday sig'adi |
+| Nazorat | Daqiqalar | Qanday sig'adi |
 |---|---|---|
-| Bo'lim testi va 24-hafta nazorati, C2–C5 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 15, gapirish 15, yakun 5 = 80 | 12 kishi — 6 juftlik. Uchtasi testdan oldingi mashg'ulotda (13, 27, 41, 55, 71, 87, 103) erkin nutq bosqichida, uchtasi test kuni baholanadi: juftlikka 5 daqiqa |
-| Bo'lim testi, D2 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 20, gapirish 15, yakun 5 = 80 | 15 kishi — 7–8 juftlik. To'rttasi oldingi mashg'ulotda (11, 23, 35, 47, 59), qolgani test kuni: juftlikka 3–4 daqiqa |
-| Yakuniy yozma qism, 118 (D2 da 71) | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 30, yakun 5 = 80 (D2 da tanaffus o'rniga yozish 35) | gapirish yo'q |
-| Himoya, 119 va 120 (D2 da 72) | kirish 5, himoya 60, tanaffus 5, fikr-mulohaza va yakun 10 = 80 | har kuni 6 kishi, 10 daqiqagacha: C2 — chiqish 2 va savol 3; C3 — 3 va 3; C4 — 5 va 4; C5 — 6 va 4 daqiqa. D2 da 15 kishi, 3 va 1 daqiqa |
+| Bo'lim testi va 24-hafta nazorati, C2–C5 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish va gapirish 30, yakun 5 = 80 | hamma yozadi, juftliklar navbat bilan 5 daqiqaga chaqiriladi: 6 juftlik × 5 = 30. Har odamga yozish uchun 25 daqiqa qoladi |
+| Bo'lim testi, D2 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish va gapirish 35, yakun 5 = 80 | 7–8 juftlik × 4 daqiqa = 32 gacha |
+| Yakuniy yozma qism, 118 (D2 da 71) | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 30, yakun 5 = 80 (D2 da tanaffus yo'q, yozish 35) | gapirish shu kuni yo'q |
+| Himoya, 119 va 120 | kirish 5, himoya 60, tanaffus 5, fikr-mulohaza va yakun 10 = 80 | kuniga 3 juftlik × 20 daqiqa, pastdagi jadval |
+| Himoya, D2, 72 | kirish 5, himoya 68, yakun va hujjat topshirish 7 = 80 | 15 kishi × 4,5 daqiqa: chiqish 3, savol 1, almashish 0,5. Juftlik suhbati 69- va 70-mashg'ulotning erkin nutq bosqichida, kuniga 4 juftlik |
 
-D2 himoya kuni: kirish 5, himoya 15 × 4 = 60, yakun va hujjat topshirish 15 — jami 80, tanaffus yo'q. Himoyani tinglayotganlar bo'sh o'tirmaydi: tinglovchi varag'iga asosiy fikrni va bitta savolni yozadi (N1). Loyiha bilan birga qisqa xat topshiriladi (N8).
+Bir juftlikning 20 daqiqasi (119 va 120):
+
+| Dastur | Ikki chiqish va savollar | Juftlik suhbati (N5, N6) | Almashish |
+|---|---|---|---|
+| C2 | 2 × (2 + 3) = 10 | 8 | 2 |
+| C3 | 2 × (3 + 3) = 12 | 6 | 2 |
+| C4 | 2 × (5 + 2) = 14 | 5 | 1 |
+| C5 | 2 × (6 + 2) = 16 | 3 | 1 |
+
+- **Testdagi hajm** darsdagidan kichik: yozish — A2 40–60, B1 70–90, B2 90–120, C1 120–150 so'z; yakka chiqish — 45 soniya, 1, 1,5 va 2 daqiqa. 118-mashg'ulotda yozish: A2 50–60, B1 80–100, B2 120–140, C1 150–170 so'z. To'liq hajm uy vazifasi va loyihada yoziladi.
+- **Qo'shimcha vaqt** kerak bo'lgan o'quvchi yozishni darsdan keyin yana 20 daqiqagacha davom ettiradi.
+- Himoyani tinglayotganlar bo'sh o'tirmaydi: tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi (N1, N12). Loyiha bilan birga qisqa xat topshiriladi (N8).
 
 ### Nazoratda qaysi kod tekshiriladi
 
@@ -153,7 +170,7 @@ Har test beshala ko'nikmani qamraydi, lekin har birining 3 ta **asosiy** kodi bo
 | 14 | N1, N5, N10 | | 12 | N1, N5, N10 |
 | 28 | N2, N4, N11 | | 24 | N2, N4, N11 |
 | 42 | N3, N5, N8 | | 36 | N3, N7, N8 |
-| 56 | N7, N9, N10 | | 48 | N6, N9, N10 |
+| 56 | N7, N9, N12 | | 48 | N6, N9, N10 |
 | 72 | N2, N3, N6, N9, N10, N11 | | 60 | N1, N11, N12 |
 | 88 | N1, N7, N12 | | 71 | N2, N3, N4, N9, N10, N11 |
 | 104 | N4, N6, N8 | | 72 | N1, N5, N6, N7, N8, N12 |
@@ -168,19 +185,20 @@ O'zbekistonda chet tili darajasini Bilim va malakalarni baholash agentligi aniql
 |---|---|---|
 | Darajalar | A2, B1, B2, C1 alohida yoki ko'p darajali format (B1, B2, C1) | qaror, 3-band; Reglament, 4-band |
 | Bo'limlar | tinglab tushunish, o'qish, yozma ish, gapirish | 17-band |
-| Vaqti, daqiqa | A2: 40, 40, 40, 10; B1: 45, 60, 45, 15; B2: 45, 60, 60, 15; C1: 40, 60, 60, 15 (tartibi — bo'limlardagidek) | 25-band |
+| Vaqti, daqiqa | A2: 40, 40, 40, 10; B1: 45, 60, 45, 15; B2: 45, 60, 60, 15; C1: 40, 60, 60, 15; ko'p darajali format: 45, 60, 60, 15 (tartibi — bo'limlardagidek) | 25-band |
+| Savollar | tinglash va o'qishda 30 tadan, ko'p darajali formatda 35 tadan | 26-, 27-bandlar |
 | Yozma ish | ikki topshiriq: 30–150 va 50–250 so'z, darajaga qarab | 26-band |
-| Ball | har bo'lim 30, jami 120; o'tish — kamida 60 foiz, ya'ni 72 ball | 5-, 31-bandlar |
+| Ball | har bo'lim 30, jami 120; alohida daraja imtihonida o'tish — kamida 60 foiz, ya'ni 72 ball; ko'p darajali formatda daraja agentlik jadvali bo'yicha | 5-, 31-bandlar |
 | Muddati | sertifikat ikki yil amal qiladi | 2-band |
 | Nogironligi bo'lgan talabgor | I va II guruhda imtihon bir bosqichda kompyuterda o'tadi; yozish imkoni cheklangan odam uchun yozma ish bo'limi yo'q, yordamchi biriktiriladi; hujjat bir xil kuchga ega | 4¹-band |
 | Ro'yxatdan o'tish | YIDXP orqali | qaror, 1-band |
 
-- C2–C5 da davlat imtihoni shakli 3–4 mashg'ulotda (24-haftaga yaqin va 8-modulda) tanishtiriladi. Topshiriqlar o'zimizniki, imtihon varaqlari ko'chirilmaydi.
+- C2–C5 da davlat imtihoni shakli 69-, 70-, 116- va 117-mashg'ulotlarda tanishtiriladi: har birida bitta bo'lim, 15 daqiqa. Topshiriqlar o'zimizniki, imtihon varaqlari ko'chirilmaydi.
 - Eski 124-son qaror (2013-yil 8-may) 2021-yil 13-avgustdan kuchini yo'qotgan: unga havola berilmaydi.
 
 ## 6. Grammatika va mavzular taqsimoti
 
-Asos: British Council va EAQUALS «Core Inventory for General English» (manba 3, 4). «Yangi» ustunidagi shakl shu dasturda birinchi marta to'liq o'rgatiladi. Oldingi dasturda o'tilgani faqat takrorda yoki yangi vazifada uchraydi, qaytadan boshidan tushuntirilmaydi.
+Asos: British Council va EAQUALS «Core Inventory for General English» (manba 3, 4). «Yangi» ustunidagi shakl shu dasturda birinchi marta to'liq o'rgatiladi. «Takror» deb belgilangani yoki oldingi dasturda o'tilgani yangi vazifada uchraydi, boshidan tushuntirilmaydi. Bu qoida C2–C5 uchun; D2 alohida to'garak, C2 va C3 shakllari unda ham «yangi» hisoblanadi.
 
 Modul nomi hujjatlarda aynan shu jadvaldagidek, o'zbekcha yoziladi. Mashg'ulot mavzusi inglizcha.
 
@@ -188,42 +206,42 @@ Modul nomi hujjatlarda aynan shu jadvaldagidek, o'zbekcha yoziladi. Mashg'ulot m
 
 | Modul | Nomi | Yangi grammatika | Leksik sohalar | Portfolio ishi |
 |---|---|---|---|---|
-| 1 | Kirish: tanishuv va kundalik ish | A1 takrori: to be, present simple; adverbs of frequency va gapdagi o'rni; question words; possessive 's; present continuous (now); present simple va continuous farqi; object pronouns | kasb, ish joyi, kun tartibi, vaqt, ofis buyumlari, sinf tili | 12 — My profile: 50–60 so'z va 45 soniyalik gap |
-| 2 | Uy, shahar va yo'l | there is, there are; some, any; articles: a, an, the; prepositions of place and movement; imperatives (yo'l ko'rsatish); comparatives; superlatives | xona, bino, transport, yo'nalish, joylar | 24 — My area: qisqa yo'l ko'rsatkich |
-| 3 | Ovqat, xarid va pul | countable, uncountable; how much, how many; a lot of, a few, a little; would like; can, could (iltimos); have to, don't have to | mahsulot, menyu, o'lchov, narx, kiyim, to'lov | 36 — Customer order: buyurtma varag'i va suhbat |
-| 4 | O'tgan kunlar va hayotiy voqealar | past simple: be, regular, irregular; inkor va savol; wh-questions in the past; ago, last, in; past continuous; when, while | oila tarixi, his-tuyg'u, voqea, bayram, ob-havo | 48 — A story from my life |
-| 5 | Telefon, kompyuter va onlayn muloqot | present perfect: ever, never, just, already, yet; verb + -ing va verb + to; common phrasal verbs (switch on, log in); zero conditional | qurilma, ilova, xabar, parol, muammo | 60 — How-to card: ilova bo'yicha yo'riqnoma |
-| 6 | Salomatlik, sport va bo'sh vaqt | should, shouldn't; gerund ega o'rnida; adverbs of manner; because, so, but (although C3 da o'tiladi); past simple va past continuous birga | tana, o'zini his qilish, sport, ovqatlanish odati, dam olish | 84 — A healthy week: maslahat varag'i |
-| 7 | Safar, reja va xizmatlar | going to; present continuous for plans; will (va'da, tez qaror, bashorat); first conditional; time clauses: when, before, after | chipta, mehmonxona, bank, pochta, reja | 96 — Trip plan and booking e-mail |
-| 8 | Ishga joylashish, yakuniy loyiha va imtihon | zamonlar takrori; so'roq shakllari; muloyim iltimoslar | vakansiya, ko'nikma, rezyume, suhbat, mijoz | 108 — Short CV |
+| 1 | Kirish: tanishuv va kundalik ish | A1 takrori: to be, present simple; adverbs of frequency va gapdagi o'rni; prepositions of time: in, on, at; question words; possessive 's; present continuous (now); present simple va continuous farqi; object pronouns | kasb, ish joyi, kun tartibi, vaqt, ofis buyumlari, sinf tili | 12 — My profile: 50–60 so'z va 45 soniyalik gap |
+| 2 | Uy, shahar va yo'l | there is, there are; articles: a, an, the; prepositions of place and movement; imperatives (yo'l ko'rsatish); comparatives; superlatives | xona, bino, transport, yo'nalish, joylar | 24 — My area: qisqa yo'l ko'rsatkich |
+| 3 | Ovqat, xarid va pul | countable, uncountable; some, any; how much, how many; a lot of, a few, a little; would like; can, could (iltimos); have to, don't have to | mahsulot, menyu, o'lchov, narx, kiyim, to'lov | 36 — Customer order: buyurtma varag'i va suhbat |
+| 4 | O'tgan kunlar va hayotiy voqealar | past simple: be, regular, irregular; inkor va savol; wh-questions in the past; ago, last, in; because, so, but; first, then, after that; past continuous; when, while; could (o'tmishdagi qobiliyat) | oila tarixi, his-tuyg'u, voqea, bayram, ob-havo | 48 — A story from my life |
+| 5 | Telefon, kompyuter va onlayn muloqot | common phrasal verbs (switch on, log in); zero conditional; present perfect: ever, never, just, already, yet; verb + -ing va verb + to | qurilma, ilova, xabar, parol, muammo | 60 — How-to card: ilova bo'yicha yo'riqnoma |
+| 6 | Salomatlik, sport va bo'sh vaqt | should, shouldn't; gerund ega o'rnida; adverbs of manner; past simple va past continuous birga | tana, o'zini his qilish, sport, ovqatlanish odati, dam olish | 84 — A healthy week: maslahat varag'i |
+| 7 | Safar, reja va xizmatlar | going to; present continuous for plans; will (va'da, tez qaror); first conditional; time clauses: when, before, after | chipta, mehmonxona, bank, pochta, reja | 96 — Trip plan and booking e-mail |
+| 8 | Ishga joylashish, yakuniy loyiha va imtihon | yangi shakl yo'q: zamonlar, savol shakllari va muloyim iltimoslar yangi vazifada | vakansiya, ko'nikma, rezyume, suhbat, mijoz | 108 — Short CV |
 
-Yakuniy loyiha: **My professional page** — bir betlik sahifa (o'zi, ko'nikmalari, xizmati yoki maqsadi) va 2 daqiqalik chiqish.
+Yakuniy loyiha: **My professional page** — bir betlik sahifa (o'zi, ko'nikmalari, xizmati yoki maqsadi), 2 daqiqalik chiqish va juftlik suhbati.
 
 ### C3 — B1 darajasi. Mustaqil muloqot
 
 | Modul | Nomi | Yangi grammatika | Leksik sohalar | Portfolio ishi |
 |---|---|---|---|---|
 | 1 | Kirish: odamlar, jamoa va birinchi taassurot | state verbs; subject va object questions; -ed, -ing adjectives; adverbs of degree: quite, really, too, enough; so do I, neither do I | fe'l-atvor, tashqi ko'rinish, munosabat, jamoadagi rol | 12 — Team introduction |
-| 2 | Ish kuni, qoida va odatlar | must, mustn't, have to, be allowed to; used to; present perfect: for, since; present perfect va past simple farqi | smena, muddat, qoida, xavfsizlik, odat | 24 — A day at work: xat |
-| 3 | Raqamli vositalar va internetda xavfsizlik | passive: present simple, past simple; defining relative clauses: who, which, that, where; phrasal verbs (set up, back up); zero va first conditional: if, unless | dastur, hisob, firibgarlik, shaxsiy ma'lumot | 36 — Online safety guide |
+| 2 | Ish kuni, qoida va odatlar | must, mustn't, be allowed to; must va have to farqi; used to; present perfect: for, since; present perfect va past simple farqi | smena, muddat, qoida, xavfsizlik, odat | 24 — A day at work: xat |
+| 3 | Raqamli vositalar va internetda xavfsizlik | passive: present simple, past simple; defining relative clauses: who, which, that, where; phrasal verbs (set up, back up); unless (zero va first conditional — takror) | dastur, hisob, firibgarlik, shaxsiy ma'lumot | 36 — Online safety guide |
 | 4 | Tajriba va erishilgan natijalar | present perfect continuous; past perfect; linking words: although, however, because of, so that | loyiha, o'qish, xato va saboq, yutuq | 48 — My experience timeline |
 | 5 | Muammo, maslahat va yechim | second conditional; ought to, had better, if I were you; must, might, can't (taxmin); should have, might have | nosozlik, shikoyat, xizmat, his-tuyg'uni boshqarish | 60 — Problem and solution message |
-| 6 | Yangiliklar, media va fikr bildirish | reported speech: statements, questions, commands; say va tell; question tags; will, going to, might, probably (bashorat) | yangilik, reklama, sharh, fikr va fakt | 84 — News summary and opinion |
+| 6 | Yangiliklar, media va fikr bildirish | reported speech: statements, questions, commands; say va tell; question tags; may, might, probably; will va going to farqi (bashorat) | yangilik, reklama, sharh, fikr va fakt | 84 — News summary and opinion |
 | 7 | Shahar, tabiat va jamoaviy ishlar | quantifiers va articles chuqurroq; as … as, much more, by far; future continuous; first va second conditional farqi | ekologiya, mahalla, ko'ngillilik, transport, iqlim | 96 — Community project proposal |
-| 8 | Ishga joylashish, yakuniy loyiha va imtihon | third conditional; verb patterns; rasmiy va norasmiy xat; indirect questions | e'lon, ariza, suhbat, kuchli tomon, ish sharti | 108 — CV and cover letter |
+| 8 | Ishga joylashish, yakuniy loyiha va imtihon | rasmiy va norasmiy xat (105–107); indirect questions; third conditional; verb patterns | e'lon, ariza, suhbat, kuchli tomon, ish sharti | 108 — CV and cover letter |
 
-Yakuniy loyiha: **Job application pack** — tanlangan e'longa rezyume, qo'shimcha xat va sinov suhbati.
+Yakuniy loyiha: **Job application pack** — tanlangan e'longa moslangan rezyume va xat (108-ishning yangilangan varianti), 3 daqiqalik chiqish va suhbat savollariga javob.
 
 ### C4 — B2 darajasi. Dalil va aniqlik
 
 | Modul | Nomi | Yangi grammatika | Leksik sohalar | Portfolio ishi |
 |---|---|---|---|---|
-| 1 | Kirish: muloqot va turli madaniyatdagi jamoa | narrative tenses: past perfect continuous ham; would va used to (o'tmishdagi odat); suhbatni ushlab turuvchi savollar | madaniy farq, tushunmovchilik, odob, jamoa qoidasi | 12 — Cross-cultural tips |
+| 1 | Kirish: muloqot va turli madaniyatdagi jamoa | narrative tenses: past perfect continuous ham; would (o'tmishdagi odat) va used to farqi; suhbatni ushlab turuvchi savollar | madaniy farq, tushunmovchilik, odob, jamoa qoidasi | 12 — Cross-cultural tips |
 | 2 | Raqamlar, o'zgarish va tushuntirish | qiyoslash: slightly, twice as, far more; present perfect simple va continuous nozik farqi; cause and effect: result in, due to; whereas, while | grafik, ulush, o'sish, tadqiqot, sabab | 24 — Data commentary |
-| 3 | Mahsulot, foydalanuvchi va dizayn | passive: hamma asosiy zamonlar; have something done; non-defining va reduced relative clauses; so'z yasash: ot va sifat | ehtiyoj, sinov, qulaylik, sifat, xususiyat | 36 — Product review |
-| 4 | Masofaviy ish va frilans | future continuous va future perfect; future perfect continuous; be about to, be due to; time clauses | buyurtma, muddat, narx, shartnoma, bosqich | 48 — Freelance proposal |
-| 5 | Texnologiya va jamiyat: dalil va bahs | mixed conditionals; provided that, as long as; must have, can't have, might have; concession: despite, even though | maxfiylik, avtomatlashtirish, ta'sir, xavf, foyda | 60 — For-and-against essay |
-| 6 | O'rganish, diqqat va ish unumi | gerund va infinitive ma'no farqi: remember, stop, try; wish, if only; would rather; participle clauses | xotira, odat, chalg'ish, reja, charchoq | 84 — Productivity talk |
+| 3 | Mahsulot, foydalanuvchi va dizayn | passive: continuous, perfect, modal (present va past simple — takror); have something done; non-defining relative clauses; so'z yasash: ot va sifat | ehtiyoj, sinov, qulaylik, sifat, xususiyat | 36 — Product review |
+| 4 | Masofaviy ish va frilans | future perfect, future perfect continuous (future continuous — takror); be about to, be due to; by the time, until, as soon as | buyurtma, muddat, narx, shartnoma, bosqich | 48 — Freelance proposal |
+| 5 | Texnologiya va jamiyat: dalil va bahs | concession: despite, even though (57–59); provided that, as long as; mixed conditionals; must have, can't have (might have — takror) | maxfiylik, avtomatlashtirish, ta'sir, xavf, foyda | 60 — For-and-against essay |
+| 6 | O'rganish, diqqat va ish unumi | gerund va infinitive ma'no farqi: remember, stop, try; wish + past simple, wish + would; would rather; participle clauses: having finished, working late | xotira, odat, chalg'ish, reja, charchoq | 84 — Productivity talk |
 | 7 | Biznes, pul va mas'uliyat | reporting verbs: admit, deny, suggest; it is said that; needn't have, didn't need to; phrasal verbs (cut down on, carry out) | byudjet, xarid, investitsiya, ijtimoiy mas'uliyat | 96 — Business report |
 | 8 | Ishga joylashish, yakuniy loyiha va imtihon | cleft sentences: What I need is …; emphatic do; yumshatish: would, could, might, a bit | karyera, muzokara, taklif, shart, fikr-mulohaza | 108 — Cover letter and negotiation e-mails |
 
@@ -233,14 +251,16 @@ Yakuniy loyiha: **Project pitch** — xizmat yoki mahsulot g'oyasi: 5 daqiqalik 
 
 | Modul | Nomi | Yangi grammatika | Leksik sohalar | Portfolio ishi |
 |---|---|---|---|---|
-| 1 | Kirish: ohang, uslub va vaziyat | nominalisation; ellipsis va substitution; hedging: tend to, appear to; zamonlarning nozik ma'nosi | rasmiy va norasmiy juftliklar, noaniq til, muomala | 12 — One message, three registers |
-| 2 | G'oya, dalil va tanqidiy o'qish | inversion with negative adverbials; it-cleft, what-cleft; concession: albeit, much as, however + sifat | dalil, asos, nuqtai nazar, mantiqiy xato | 24 — Critical review |
-| 3 | Sun'iy intellekt va axloq | conditionals without if: should you, were it, had it; mixed conditionals; suppose, what if; could well have | algoritm, xolislik, mualliflik, javobgarlik | 36 — Position paper |
-| 4 | Yetakchilik, kelishmovchilik va diplomatiya | wish, if only (afsus); would sooner, it's high time; diplomatik masofa: I was wondering, it would appear | nizo, vositachilik, ishonch, qaror, tanqid | 48 — Diplomatic e-mail and mediation |
-| 5 | Fan, yangilik va noaniqlik | passive: continuous, perfect, infinitive, gerund; impersonal passive; participle va reduced clauses | gipoteza, tajriba, ehtimol, xulosa, cheklov | 60 — Complex idea, simple words |
+| 1 | Kirish: ohang, uslub va vaziyat | nominalisation; ellipsis va substitution; hedging: tend to, appear to; narrative tenses passivi bilan: had been told, was being discussed | rasmiy va norasmiy juftliklar, noaniq til, muomala | 12 — One message, three registers |
+| 2 | G'oya, dalil va tanqidiy o'qish | inversion with negative adverbials; it-cleft; the reason why …, all I want is …; concession: albeit, much as, however + sifat | dalil, asos, nuqtai nazar, mantiqiy xato | 24 — Critical review |
+| 3 | Sun'iy intellekt va axloq | conditionals without if: should you, were it, had it, but for; suppose, what if; could well have (mixed conditionals — takror) | algoritm, xolislik, mualliflik, javobgarlik | 36 — Position paper |
+| 4 | Yetakchilik, kelishmovchilik va diplomatiya | wish, if only + past perfect (afsus); would sooner, it's high time; diplomatik masofa: I was wondering, it would appear | nizo, vositachilik, ishonch, qaror, tanqid | 48 — Diplomatic e-mail and mediation |
+| 5 | Fan, yangilik va noaniqlik | passive infinitive va gerund: to have been done, being done; is believed to have done; reduced clauses: once completed, if needed | gipoteza, tajriba, ehtimol, xulosa, cheklov | 60 — Complex idea, simple words |
 | 6 | Madaniyat, til va o'zlik | phrasal verbs ajralishi; idiom va turg'un birikma; compound adjectives; false friends | meros, tarjima, xotira, ko'chish, hazil | 84 — Personal essay |
-| 7 | Iqtisodiyot, o'zgarish va ommaviy bahs | recommend that + be; murakkab ot birikmasi; be bound to, be to; urg'u: not only … but also | bozor, islohot, tengsizlik, siyosat, auditoriya | 96 — Public debate speech |
+| 7 | Iqtisodiyot, o'zgarish va ommaviy bahs | kelasi zamon shakllari farqi: will be doing, will have done, be bound to, be to; recommend that + be; murakkab ot birikmasi; urg'u: not only … but also | bozor, o'zgarish, narx, jamoat fikri, auditoriya | 96 — Public debate speech |
 | 8 | Ishga joylashish, yakuniy loyiha va imtihon | fronting va end-weight; matn bog'lanishi; uslubni tahrirlash | ekspertlik, tavsiya, obro', shartlar | 108 — Executive summary |
+
+Bahs mavzulari betaraf: masofaviy ish, shahar transporti, ekran vaqti. Siyosiy baho so'raladigan mavzu olinmaydi.
 
 Yakuniy loyiha: **Expert talk** — 6 daqiqalik ma'ruza, 600–800 so'zlik yozma hisobot, savol-javob.
 
@@ -248,12 +268,12 @@ Yakuniy loyiha: **Expert talk** — 6 daqiqalik ma'ruza, 600–800 so'zlik yozma
 
 | Modul | Nomi | Yangi grammatika | Leksik sohalar | Ota-onaga ko'rsatiladigan ish |
 |---|---|---|---|---|
-| 1 | Kirish: men, maktabim va do'stlarim | present simple va continuous; so'roq so'zlari; adverbs of frequency; like, love + -ing | fanlar, do'stlik, qiziqish, sinf, internet odobi | 8 — Club poster |
-| 2 | Bo'sh vaqt, sport va salomatlik | can, could; comparatives, superlatives; should; much, many, a few | sport, uyqu, ovqat, his-tuyg'u, musobaqa | 16 — Survey results; 23 — Healthy week challenge |
-| 3 | Shahrim, safar va ovqat | past simple; past continuous; going to; present continuous for plans; first conditional | transport, joy, taom, ob-havo, sarguzasht | 32 — Guide for a visitor |
-| 4 | Texnologiya, o'yinlar va media | present perfect: ever, never, just, yet, for, since; past simple bilan farqi; have to, must | ilova, o'yin, video, xavfsizlik, reklama | 40 — App or game review; 47 — Mini-podcast script |
+| 1 | Kirish: men, maktabim va do'stlarim | present simple va continuous; so'roq so'zlari; adverbs of frequency; possessive 's; prepositions: in, on, at; like, love + -ing | fanlar, do'stlik, qiziqish, sinf, internet odobi | 8 — Club poster |
+| 2 | Bo'sh vaqt, sport va salomatlik | countable, uncountable; much, many, some, any, a few (13–15); articles; comparatives, superlatives; can, could; should | sport, uyqu, ovqat, his-tuyg'u, musobaqa | 16 — Survey results; 23 — Healthy week challenge |
+| 3 | Shahrim, safar va ovqat | imperatives (yo'l ko'rsatish); past simple; past continuous; going to; present continuous for plans; will; first conditional | transport, joy, taom, ob-havo, sarguzasht | 32 — Guide for a visitor |
+| 4 | Texnologiya, o'yinlar va media | zero conditional; phrasal verbs (log in, turn off); present perfect: ever, never, just, yet, for, since; past simple bilan farqi; have to, must | ilova, o'yin, video, xavfsizlik, reklama | 40 — App or game review; 47 — Mini-podcast script |
 | 5 | Tabiat, ekologiya va jamoaviy loyiha | passive: present, past; second conditional; defining relative clauses; too, enough | chiqindi, suv, hayvonlar, ko'ngillilik | 56 — Eco-project plan |
-| 6 | Kasb tanlash, yakuniy loyiha va imtihon | will, might (bashorat); reported speech: statements; verb patterns | kasblar, ko'nikma, o'qish, orzu, reja | 64 — Interview about a job |
+| 6 | Kasb tanlash, yakuniy loyiha va imtihon | may, might, probably (bashorat); reported speech: statements; verb patterns | kasblar, ko'nikma, o'qish, orzu, reja | 64 — Interview about a job |
 
 Yakuniy loyiha: **My future project** — 3 daqiqalik taqdimot va bir betlik reja.
 
@@ -299,7 +319,7 @@ Tashxis so'ralmaydi. Birinchi darsda bitta savol beriladi: «Sizga qanday ishlas
 - Yangi grammatika bir darsda bitta. Keyingi 2–3 darsda u yangi vazifada qaytadi.
 - Test va imtihon mashg'ulotida yangi so'z yo'q: katakka «takror: 1-modul so'zlari» deb yoziladi.
 - Matn turlari almashib turadi: suhbat, xabar, e'lon, xat, yo'riqnoma, sharh, maqola, hisobot, podkast, qo'ng'iroq.
-- Mavzu nomi (`02` da) inglizcha, 3–7 so'z, har biri boshqa. «Review», «Part 2», «Revision» kabi nom ishlatilmaydi. Test nomi: «Unit 1 test: …», yakuniy imtihon: «Final exam: …».
+- Mavzu nomi (`02` da) inglizcha, 3–7 so'z, har biri boshqa. «Unit 3 review», «Revision», «Part 2» kabi mazmunsiz nom ishlatilmaydi; sharh janri bundan mustasno («Writing an honest product review»). Test nomi: «Unit 1 test: …», yakuniy imtihon: «Final exam: …».
 - Jadval sarlavhasi aynan shunday: `Mashg'ulot`, `Grammatika`, `Leksik mavzu, 8–12 so'z` (son daraja bo'yicha), `Asosiy ko'nikma`, `Matn turi va uzunligi`. Leksik katak: `mavzu nomi: so'z, so'z, …` — ikki nuqtadan keyin faqat so'zlar, vergul bilan.
 - `Asosiy ko'nikma` — faqat `gapirish`, `tinglash`, `o'qish`, `yozish` yoki `nazorat`.
 - `00` («Qanday tekshiriladi»), `01` («Qaysi nazoratda») va `03` («Qayerda tekshiriladi») da nazorat mashg'ulot raqami bilan yoziladi: `14, 42, 119, 120`.

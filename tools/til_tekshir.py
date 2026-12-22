@@ -21,7 +21,7 @@ import tekshir as T  # noqa: E402
 
 C_TAQVIM = {"soni": 120, "modul": [(1, 14, 9, 5), (15, 28, 9, 5), (29, 42, 9, 5), (43, 56, 9, 5),
                                    (57, 72, 9, 7), (73, 88, 9, 7), (89, 104, 9, 7), (105, 120, 9, 7)],
-            "nazorat": {14: "N1 N5 N10", 28: "N2 N4 N11", 42: "N3 N5 N8", 56: "N7 N9 N10", 72: "N2 N3 N6 N9 N10 N11",
+            "nazorat": {14: "N1 N5 N10", 28: "N2 N4 N11", 42: "N3 N5 N8", 56: "N7 N9 N12", 72: "N2 N3 N6 N9 N10 N11",
                         88: "N1 N7 N12", 104: "N4 N6 N8", 118: "N2 N3 N4 N9 N10 N11",
                         119: "N1 N5 N6 N7 N8 N12", 120: "N1 N5 N6 N7 N8 N12"}}
 D_TAQVIM = {"soni": 72, "modul": [(1 + 12 * i, 12 + 12 * i, 7, 5) for i in range(6)],
@@ -31,7 +31,7 @@ DASTURLAR = {"C2": C_TAQVIM, "C3": C_TAQVIM, "C4": C_TAQVIM, "C5": C_TAQVIM, "D2
 SOZ = {"C2": (8, 10), "C3": (8, 12), "C4": (10, 12), "C5": (12, 15)}
 MATN = {"C2": (40, 150), "C3": (80, 220), "C4": (140, 300), "C5": (200, 400)}
 KONIKMA = {"gapirish", "tinglash", "o'qish", "yozish", "nazorat"}
-YOMON_NOM = re.compile(r"\b(review|revision|part\s+\d|continued|practice\s+lesson)\b", re.IGNORECASE)
+YOMON_NOM = re.compile(r"(^review\b|\b(unit|module|grammar|vocabulary)\b.*\breview\b|\brevision\b|\bpart\s+\d|\bcontinued\b)", re.IGNORECASE)
 
 
 def soz_oraligi(kod: str, n: int, jadval: dict) -> tuple[int, int]:
