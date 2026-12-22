@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: uslub-qollanma
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Uslub qo'llanmasi
 
 Bu fayl — til, atama va formatlash bo'yicha yagona qoida manbasi. Yangi qoida kerak bo'lsa, shu yerga qo'shiladi; boshqa joyda takrorlanmaydi. Mazmun talablari `TZ.md` da, tekshiruv mezonlari `umumiy/tekshiruv-royxati.md` da.

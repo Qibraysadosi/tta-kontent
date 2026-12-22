@@ -7,6 +7,7 @@ Ishlatish:
     python3 tools/tekshir.py baholash-markazi/B1-buxgalter
     python3 tools/tekshir.py --hammasi
     python3 tools/tekshir.py --hammasi --readme
+    python3 tools/tekshir.py --tuzat dasturlar/A1-buxgalteriya/darslar/M07-kassa   # apostroflarni ' ga keltiradi
 
 Chiqish kodi: 0 — xato yo'q; 1 — kamida bitta XATO bor (ogohlantirishlar kodga ta'sir qilmaydi).
 Qoidalar manbasi: TZ.md 4- va 5-bo'limlar, 10-bo'lim B-ilova.
@@ -72,6 +73,44 @@ TAQIQLANGAN_VARIANTLAR = re.compile(
 # +998 dan keyin 9 raqam; "00" bilan boshlanadigan operator kodi mavjud emas — sintetik deb qabul qilinadi
 TELEFON = re.compile(r"\+?998[\s\-()]*(\d{2})[\s\-()]*\d{3}[\s\-]*\d{2}[\s\-]*\d{2}")
 TEKSHIRILSIN = re.compile(r"\[TEKSHIRILSIN")
+
+# --- Qo'shimcha tekshiruvlar (2026-12-22): shablon sarlavhalari, vaqt, kodlar, belgilar, shaxsiy ma'lumot ---
+DAQIQA_BIR_SOATDA = 40  # akademik soat
+MAJBURIY_SARLAVHALAR = {
+    "dars-ishlanma.md": [
+        "Maqsad va kutilgan natijalar", "Kerakli jihoz va tayyorgarlik", "Darsning borishi", "Tayanch matn",
+        "Ko'rsatib berish qadamlari", "Ko'p uchraydigan xatolar", "Orqada qolayotgan va ilg'or o'quvchilar",
+        "Xavfsizlik", "Baholash", "Uy vazifasi", "Keyingi darsga ko'prik",
+    ],
+    "konspekt.md": [
+        "Bu darsda nimani o'rganasiz", "Qadam-baqadam", "Hayotdan misol", "O'zingizni tekshiring",
+        "Javoblar", "Yangi atamalar",
+    ],
+    "amaliy.md": [
+        "Vazifa sharti", "Kerakli narsalar", "Bosqichlar", "Vaqt", "Tayyor natija", "Baholash mezoni",
+        "Xavfsizlik", "Murakkabroq variant",
+    ],
+    "video-ssenariy.md": ["Kirish", "Reja", "Kadrlar jadvali", "Yakun va amaliy chaqiriq"],
+}
+# 5.4-band: hamma darsida mutaxassis ko'rib chiqishi shart bo'lgan dastur va kasblar
+MUTAXASSIS_SHART = ("A5", "A6", "A9", "B3")
+MASHGULOT_TURLARI = {"nazariy", "amaliy", "aralash"}
+BOSHQA_APOSTROF = re.compile(r"[\u02bb\u02bc\u2018\u2019\u00b4]")
+LOTIN, KIRILL = re.compile(r"[A-Za-z]"), re.compile(r"[\u0400-\u04ff]")
+SHABLON_IZOHI = re.compile(r"<(?!https?:|!--|/?br\b)[A-Za-z\u0400-\u04ff«][^<>\n]{2,}>")
+NATIJA_KODI = re.compile(r"\bN\d{1,2}\b")
+KARTA = re.compile(r"(?<!\d)(?:\d{4}[ \-]){3}\d{4}(?!\d)")
+PASPORT = re.compile(r"\b[A-Z]{2} ?\d{7}\b")
+POCHTA = re.compile(r"[\w.+\-]+@([\w\-]+(?:\.[\w\-]+)+)")
+TAQIQLANGAN_IBORALAR = re.compile(
+    r"(kafolatlangan\s+(ish|daromad|natija)|100\s*(%|foiz)\s+(natija|kafolat)|daromad\w*\s+kafolat)", re.IGNORECASE
+)
+IMLO_XATOLARI = re.compile(
+    r"\b(xisob\w*|xujjat\w*|xafta\w*|xarakat\w*|muxim\w*|maxsulot\w*|baxola\w*|taxlil\w*|raxmat\w*|saxifa\w*|suxbat\w*|"
+    r"haridor\w*|harajat\w*|hizmat\w*|hodim\w*|havfsiz\w*|hulosa\w*|hatolik\w*|xech|"
+    r"\w*(?:funktsiya|aktsiya|stantsiya|spektsiya|fektsiya|struktsiya|lektsiya)\w*)\b",
+    re.IGNORECASE,
+)
 
 
 class Hisobot:
@@ -159,6 +198,268 @@ def umumiy_matn_tekshiruvi(fayl: Path, matn: str, h: Hisobot) -> None:
     for m in TELEFON.finditer(matn):
         if m.group(1) != "00":
             h.ogoh(fayl, f"real telefon raqamiga o'xshaydi: «{m.group(0)}» — misollarda +998 00 … ishlating")
+    belgi_tekshiruvi(fayl, matn, h)
+
+
+# ---------------------------------------------------------------------------
+# Qo'shimcha tekshiruvlar
+# ---------------------------------------------------------------------------
+
+def kodsiz(matn: str) -> str:
+    matn = re.sub(r"```.*?```", " ", matn, flags=re.DOTALL)
+    return re.sub(r"`[^`\n]*`", " ", matn)
+
+
+def jadvallar(matn: str) -> list[tuple[list[str], list[list[str]]]]:
+    """Matndagi Markdown jadvallar: (sarlavha kataklari, qatorlar)."""
+    natija, joriy = [], []
+    for qator in matn.split("\n") + [""]:
+        q = qator.strip()
+        if q.startswith("|"):
+            joriy.append([k.strip() for k in re.split(r"(?<!\\)\|", q.strip("|"))])
+            continue
+        if len(joriy) >= 2 and all(re.match(r"^:?-+:?$", k) for k in joriy[1] if k):
+            natija.append((joriy[0], joriy[2:]))
+        joriy = []
+    return natija
+
+
+def ustun_raqami(sarlavha: list[str], nom: str) -> int | None:
+    for i, k in enumerate(sarlavha):
+        if k.replace("*", "").strip().lower() == nom.lower():
+            return i
+    return None
+
+
+def son(katak: str) -> float | None:
+    m = re.match(r"^\**\s*(\d+(?:[.,]\d+)?)\s*\**$", katak.strip())
+    return float(m.group(1).replace(",", ".")) if m else None
+
+
+def dastur_papkasi(fayl: Path) -> Path | None:
+    """dasturlar/<X> yoki baholash-markazi/<X> papkasi (fayl shu papka ichida bo'lsa)."""
+    f = fayl.resolve()
+    for ota in [f, *f.parents]:
+        if ota.parent.name in ("dasturlar", "baholash-markazi") and re.match(r"^[A-D]\d-", ota.name):
+            return ota
+    return None
+
+
+_KOD_KESHI: dict[Path, set[str]] = {}
+
+
+def pasport_kodlari(papka: Path | None) -> set[str]:
+    if papka is None:
+        return set()
+    if papka not in _KOD_KESHI:
+        f = papka / "00-pasport.md"
+        _KOD_KESHI[papka] = set(NATIJA_KODI.findall(f.read_text(encoding="utf-8"))) if f.exists() else set()
+    return _KOD_KESHI[papka]
+
+
+def belgi_tekshiruvi(fayl: Path | str, matn: str, h: Hisobot) -> None:
+    """Apostrof, kirill-lotin aralash so'z, karta, pasport, pochta, taqiqlangan ibora, ko'p uchraydigan imlo xatosi."""
+    toza = kodsiz(matn)
+    n = len(BOSHQA_APOSTROF.findall(toza))
+    if n:
+        h.xato(fayl, f"{n} ta oddiy bo'lmagan apostrof — faqat ' ishlating (tekshir.py --tuzat <yo'l> o'zi tuzatadi)")
+    aralash = sorted({t for t in re.findall(r"[A-Za-z\u0400-\u04ff]+", toza) if LOTIN.search(t) and KIRILL.search(t)})
+    if aralash:
+        h.xato(fayl, f"lotin va kirill harflari aralash so'z: {', '.join(aralash[:5])}")
+    for m in KARTA.finditer(toza):
+        if set(re.sub(r"\D", "", m.group(0))) != {"0"}:
+            h.ogoh(fayl, f"karta raqamiga o'xshaydi: «{m.group(0)}» — 0000 0000 0000 0000 ishlating")
+    for m in PASPORT.finditer(toza):
+        if set(re.sub(r"\D", "", m.group(0))) != {"0"}:
+            h.ogoh(fayl, f"hujjat raqamiga o'xshaydi: «{m.group(0)}» — AA0000000 ishlating")
+    for m in POCHTA.finditer(toza):
+        if not re.search(r"(^|\.)example\.(com|org|net|uz)$", m.group(1).lower()):
+            h.ogoh(fayl, f"pochta manzili «{m.group(0)}» — misolda faqat @example.com ishlating")
+    for m in TAQIQLANGAN_IBORALAR.finditer(toza):
+        h.ogoh(fayl, f"va'da ohangidagi ibora: «{m.group(0)}»")
+    imlo = sorted({m.group(0) for m in IMLO_XATOLARI.finditer(toza)})
+    if imlo:
+        h.ogoh(fayl, f"imlo: {', '.join(imlo[:6])}")
+
+
+def bolim_matni(tanasi: str, nom: str) -> str:
+    m = re.search(rf"^##\s+{re.escape(nom)}[^\n]*\n(.*?)(?=^##\s|\Z)", tanasi, flags=re.MULTILINE | re.DOTALL | re.IGNORECASE)
+    return m.group(1) if m else ""
+
+
+def dars_fayli_tekshiruvi(fayl: Path, sarlavha: dict, tanasi: str, h: Hisobot) -> None:
+    """Dars to'plamidagi .md fayllar uchun qo'shimcha qoidalar (shablon sarlavhalari, daqiqalar, kodlar)."""
+    kod = dastur_kodi(fayl)
+    bolimlar = [b.strip().rstrip(":").lower() for b in re.findall(r"^##\s+(.+)$", tanasi, flags=re.MULTILINE)]
+    kerakli = list(MAJBURIY_SARLAVHALAR.get(fayl.name, []))
+    if fayl.name == "dars-ishlanma.md" and kod.startswith("C"):
+        kerakli.append("Moslashtirish")
+    yoq = [k for k in kerakli if not any(b.startswith(k.lower()) for b in bolimlar)]
+    if yoq:
+        h.xato(fayl, f"majburiy bo'lim yo'q: {'; '.join(yoq)}")
+    tur = sarlavha.get("mashgulot_turi")
+    if tur and tur not in MASHGULOT_TURLARI:
+        h.xato(fayl, f"mashgulot_turi «{tur}» — faqat {sorted(MASHGULOT_TURLARI)}")
+    if kod in MUTAXASSIS_SHART and sarlavha.get("mutaxassis_tekshiruvi") != "shart":
+        h.xato(fayl, "bu dasturda mutaxassis_tekshiruvi: shart bo'lishi kerak (5.4-band)")
+    for m in sarlavha.get("manbalar") or []:
+        if "http" in m and "tekshirilgan" not in m:
+            h.ogoh(fayl, f"manbada tekshirilgan sana yo'q: {m[:70]}")
+        elif "http" not in m and ".md" not in m:
+            h.ogoh(fayl, f"manba havolasiz: {m[:70]}")
+    if fayl.name == "dars-ishlanma.md":
+        kutilgan = int(sarlavha["soat"]) * DAQIQA_BIR_SOATDA if str(sarlavha.get("soat", "")).isdigit() else 80
+        topildi = False
+        for bosh, qatorlar in jadvallar(tanasi):
+            u = ustun_raqami(bosh, "Daqiqa")
+            if u is None:
+                continue
+            topildi = True
+            jami = amaliy = 0.0
+            for q in qatorlar:
+                if u >= len(q) or any(k.replace("*", "").strip().lower().startswith("jami") for k in q):
+                    continue
+                d = son(q[u])
+                if d is None:
+                    h.xato(fayl, f"«Daqiqa» katagida son yo'q: «{q[u][:30]}»")
+                    continue
+                jami += d
+                if re.search(r"amaliy|mashq|loyiha|qo'llash|nutq", " ".join(q[:3]), flags=re.IGNORECASE):
+                    amaliy += d
+            if abs(jami - kutilgan) > 0.01:
+                h.xato(fayl, f"dars borishi {jami:g} daqiqa — {kutilgan} bo'lishi kerak")
+            if tur in ("amaliy", "aralash") and amaliy < 30:
+                h.ogoh(fayl, f"amaliy bosqichlarga {amaliy:g} daqiqa ajratilgan — kamida 30 kerak")
+            break
+        if not topildi:
+            h.xato(fayl, "«Darsning borishi» jadvalida «Daqiqa» ustuni topilmadi")
+    elif fayl.name == "konspekt.md":
+        if len(re.findall(r"esda tuting", tanasi, flags=re.IGNORECASE)) < 2:
+            h.ogoh(fayl, "«Esda tuting» bloki ikkitadan kam")
+        savollar = re.findall(r"^\s*\d+[.)]\s", bolim_matni(tanasi, "O'zingizni tekshiring"), flags=re.MULTILINE)
+        if len(savollar) < 5:
+            h.xato(fayl, f"«O'zingizni tekshiring» bo'limida {len(savollar)} savol — 5 ta bo'lishi kerak")
+    elif fayl.name == "video-ssenariy.md":
+        if not any(ustun_raqami(b, "Ovoz matni") is not None for b, _ in jadvallar(tanasi)):
+            h.xato(fayl, "kadrlar jadvalida «Ovoz matni» ustuni topilmadi")
+    elif fayl.name == "slaydlar.md":
+        for i, slayd in enumerate(re.split(r"^##\s+Slayd\b", tanasi, flags=re.MULTILINE | re.IGNORECASE)[1:], 1):
+            if not re.search(r"tasvir", slayd, re.IGNORECASE) or not re.search(r"izoh", slayd, re.IGNORECASE):
+                h.ogoh(fayl, f"{i}-slaydda tasvir g'oyasi yoki o'qituvchi izohi yo'q")
+
+
+def reja_tekshiruvi(papka: Path, h: Hisobot) -> None:
+    """Kalendar-reja va o'quv dasturi jadvallarining ichki izchilligi."""
+    kodlar = pasport_kodlari(papka)
+    kr = papka / "02-kalendar-reja.md"
+    if kr.exists():
+        for bosh, qatorlar in jadvallar(sarlavha_va_matn(kr.read_text(encoding="utf-8"))[1]):
+            if ustun_raqami(bosh, "Soat") is None:
+                continue
+            u = {n: ustun_raqami(bosh, n) for n in ("№", "Modul", "Mavzu", "Turi", "Uy vazifasi", "Natijalar")}
+            yoq = [n for n, i in u.items() if i is None]
+            if yoq:
+                h.xato(kr, f"kalendar jadvalida ustun yo'q: {', '.join(yoq)}")
+                break
+            raqam, mavzular, uchradi = 0, {}, {}
+            for q in qatorlar:
+                if not q or q[0].replace("*", "").strip().lower().startswith("jami") or len(q) < len(bosh):
+                    continue
+                raqam += 1
+                n = son(q[u["№"]])
+                if n is None or int(n) != raqam:
+                    h.xato(kr, f"tartib raqami buzilgan: {raqam}-qatorda «{q[u['№']]}»")
+                    break
+                if q[u["Turi"]].lower() not in MASHGULOT_TURLARI:
+                    h.xato(kr, f"{raqam}-mashg'ulot turi «{q[u['Turi']]}» — faqat {sorted(MASHGULOT_TURLARI)}")
+                mz = q[u["Mavzu"]].lower()
+                if mz in mavzular:
+                    h.ogoh(kr, f"{raqam}-mashg'ulot mavzusi {mavzular[mz]}-mashg'ulot bilan bir xil")
+                mavzular.setdefault(mz, raqam)
+                if not q[u["Uy vazifasi"]].strip(" —-"):
+                    h.ogoh(kr, f"{raqam}-mashg'ulotda uy vazifasi yo'q")
+                topilgan = set(NATIJA_KODI.findall(q[u["Natijalar"]]))
+                if not topilgan:
+                    h.xato(kr, f"{raqam}-mashg'ulotda natija kodi (N…) yo'q")
+                for k in topilgan:
+                    uchradi[k] = uchradi.get(k, 0) + 1
+                    if kodlar and k not in kodlar:
+                        h.xato(kr, f"{raqam}-mashg'ulotdagi {k} kodi pasportda yo'q")
+            for k in sorted(kodlar, key=lambda x: int(x[1:])):
+                if uchradi.get(k, 0) == 0:
+                    h.xato(kr, f"pasportdagi {k} natijasi hech bir mashg'ulotda yo'q")
+                elif uchradi[k] == 1:
+                    h.ogoh(kr, f"{k} natijasi faqat bitta mashg'ulotda uchraydi")
+            break
+    od = papka / "01-oquv-dasturi.md"
+    ps = papka / "00-pasport.md"
+    if od.exists():
+        jami_soat = None
+        if ps.exists():
+            jami_soat = (sarlavha_va_matn(ps.read_text(encoding="utf-8"))[0] or {}).get("jami_soat")
+        for bosh, qatorlar in jadvallar(sarlavha_va_matn(od.read_text(encoding="utf-8"))[1]):
+            uj, un, ua = (ustun_raqami(bosh, x) for x in ("Jami soat", "Nazariy", "Amaliy"))
+            if None in (uj, un, ua):
+                continue
+            for q in qatorlar:
+                if len(q) < len(bosh):
+                    continue
+                j, n, a = son(q[uj]), son(q[un]) or 0.0, son(q[ua]) or 0.0
+                if j is None:
+                    continue
+                if abs(j - n - a) > 0.01:
+                    h.xato(od, f"«{' '.join(q[:2])[:60]}»: jami {j:g} ≠ nazariy {n:g} + amaliy {a:g}")
+                if any(k.replace("*", "").strip().lower().startswith("jami") for k in q[:2]) and str(jami_soat or "").isdigit():
+                    if abs(j - int(jami_soat)) > 0.01:
+                        h.xato(od, f"jami qatorida {j:g} soat — pasportdagi jami_soat={jami_soat} ga teng bo'lishi kerak")
+            break
+
+
+def hukm_tekshiruvi(fayl: Path, h: Hisobot) -> str | None:
+    if not fayl.exists():
+        return None
+    try:
+        d = json.loads(fayl.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        h.xato(fayl, f"JSON o'qilmadi: {e}")
+        return None
+    hukm, bandlar = d.get("hukm"), d.get("bandlar")
+    if hukm not in ("otdi", "otmadi"):
+        h.xato(fayl, f"hukm «{hukm}» — faqat otdi yoki otmadi")
+    if not isinstance(bandlar, dict) or set(bandlar) != {str(i) for i in range(1, 13)}:
+        h.xato(fayl, "bandlar da 1 dan 12 gacha hamma band bo'lishi kerak")
+    elif hukm == "otdi" and not all(v is True for v in bandlar.values()):
+        h.xato(fayl, "hukm «otdi», lekin false band bor")
+    return hukm
+
+
+def takror_tekshiruvi(papka: Path, h: Hisobot) -> None:
+    """Darslar orasida so'zma-so'z takrorlangan uzun abzaslar."""
+    korilgan: dict[str, Path] = {}
+    topildi = 0
+    for f in sorted((papka / "darslar").rglob("*.md")) if (papka / "darslar").is_dir() else []:
+        for abzas in re.split(r"\n\s*\n", sarlavha_va_matn(f.read_text(encoding="utf-8"))[1]):
+            a = re.sub(r"\s+", " ", abzas).strip()
+            if len(a) < 220 or a.startswith("|"):
+                continue
+            if a in korilgan and korilgan[a].parent != f.parent:
+                topildi += 1
+                if topildi <= 10:
+                    h.ogoh(f, f"abzas {korilgan[a].parent.name}/{korilgan[a].name} dagi bilan bir xil: «{a[:60]}…»")
+            korilgan.setdefault(a, f)
+
+
+def tuzat(yol: Path) -> int:
+    """Apostroflarni oddiy ' ga keltiradi (kod bloklaridan tashqarida ham, ichida ham — mazmun o'zgarmaydi)."""
+    fayllar = [yol] if yol.is_file() else [f for f in yol.rglob("*") if f.suffix in (".md", ".json")]
+    n = 0
+    for f in fayllar:
+        eski = f.read_text(encoding="utf-8")
+        yangi = BOSHQA_APOSTROF.sub("'", eski)
+        if yangi != eski:
+            f.write_text(yangi, encoding="utf-8")
+            n += 1
+    return n
 
 
 def md_tekshir(fayl: Path, kerakli: list[str], h: Hisobot) -> dict:
@@ -195,6 +496,14 @@ def md_tekshir(fayl: Path, kerakli: list[str], h: Hisobot) -> dict:
         h.xato(fayl, "baholash mezoni bo'limi topilmadi")
     if fayl.name == "dars-ishlanma.md" and not re.search(r"xavfsizlik", tanasi, flags=re.IGNORECASE):
         h.ogoh(fayl, "xavfsizlik eslatmalari bo'limi topilmadi")
+    izohlar = SHABLON_IZOHI.findall(kodsiz(tanasi))
+    if izohlar and "shablonlar" not in fayl.parts:
+        h.xato(fayl, f"shablon izohi qolib ketgan ({len(izohlar)} ta): {izohlar[0][:60]}")
+    dp = dastur_papkasi(fayl)
+    if dp is not None and sarlavha.get("dastur") and sarlavha["dastur"] != dp.name:
+        h.xato(fayl, f"sarlavhada dastur «{sarlavha['dastur']}» — papka nomi «{dp.name}»")
+    if re.match(r"^M\d{2,3}-", fayl.parent.name):
+        dars_fayli_tekshiruvi(fayl, sarlavha, tanasi, h)
     umumiy_matn_tekshiruvi(fayl, matn, h)
     return sarlavha
 
@@ -214,6 +523,14 @@ def test_tekshir(fayl: Path, h: Hisobot, dars_testi: bool) -> int:
             h.xato(fayl, f"«{k}» maydoni yo'q")
     if dars_testi and len(savollar) != 10:
         h.xato(fayl, f"{len(savollar)} ta savol — dars testida aniq 10 ta bo'lishi kerak")
+    dp = dastur_papkasi(fayl)
+    kodlar = pasport_kodlari(dp)
+    kod = dastur_kodi(fayl)
+    if dp is not None and isinstance(d.get("dastur"), str) and d["dastur"] != dp.name:
+        h.xato(fayl, f"dastur «{d['dastur']}» — papka nomi «{dp.name}»")
+    mp = re.match(r"^M(\d{2,3})-", fayl.parent.name)
+    if dars_testi and mp and str(d.get("mashgulot")) != str(int(mp.group(1))):
+        h.xato(fayl, f"mashgulot={d.get('mashgulot')} papka raqamiga ({int(mp.group(1))}) mos emas")
     indekslar = [0, 0, 0, 0]
     darajalar = {"oson": 0, "orta": 0, "qiyin": 0}
     eng_uzun_togri = 0
@@ -229,6 +546,10 @@ def test_tekshir(fayl: Path, h: Hisobot, dars_testi: bool) -> int:
             h.xato(joy, f"id «{sid}» takrorlangan (birinchi marta: {h.savol_idlari[sid]})")
         else:
             h.savol_idlari[sid] = _nisbiy(fayl)
+        if dars_testi and mp and dp is not None and sid and not re.match(rf"^{kod}-M{mp.group(1)}-Q\d{{2}}$", str(sid)):
+            h.xato(joy, f"id «{sid}» — «{kod}-M{mp.group(1)}-Q01» ko'rinishida bo'lishi kerak")
+        if kodlar and s.get("natija") and not set(NATIJA_KODI.findall(str(s["natija"]))) <= kodlar:
+            h.xato(joy, f"natija «{s['natija']}» pasportdagi kodlarda yo'q")
         if not str(s.get("savol", "")).strip():
             h.xato(joy, "savol matni bo'sh")
         v = s.get("variantlar")
@@ -291,13 +612,7 @@ def dars_tekshir(papka: Path, h: Hisobot) -> dict:
                 h.xato(f, f"sarlavhadagi mashgulot={s['mashgulot']} papka raqamiga ({int(m.group(1))}) mos emas")
         else:
             test_tekshir(f, h, dars_testi=True)
-    hukm = None
-    tj = papka / "tekshiruv.json"
-    if tj.exists():
-        try:
-            hukm = json.loads(tj.read_text(encoding="utf-8")).get("hukm")
-        except Exception as e:  # noqa: BLE001
-            h.xato(tj, f"JSON o'qilmadi: {e}")
+    hukm = hukm_tekshiruvi(papka / "tekshiruv.json", h)
     return {"toliq": mavjud == len(toplam), "hukm": hukm}
 
 
@@ -331,7 +646,7 @@ def kalendar_soatlari(fayl: Path) -> tuple[float | None, int]:
 
 
 def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
-    natija = {"kod": papka.name, "hujjatlar": 0, "darslar": 0, "toliq": 0, "otdi": 0, "reja": None}
+    natija = {"kod": papka.name, "hujjatlar": 0, "darslar": 0, "toliq": 0, "otdi": 0, "reja": None, "hukm": None}
     sarlavhalar = {}
     for nom in DASTUR_HUJJATLARI:
         f = papka / nom
@@ -359,6 +674,9 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
                 h.xato(kr, f"soatlar yig'indisi {yigindi:g} — jami_soat={jami_soat} ga teng bo'lishi kerak")
             if mash and str(mash).isdigit() and qatorlar != int(mash):
                 h.xato(kr, f"jadvalda {qatorlar} ta mashg'ulot qatori — mashgulotlar_soni={mash} ga teng bo'lishi kerak")
+    reja_tekshiruvi(papka, h)
+    natija["hukm"] = hukm_tekshiruvi(papka / "tekshiruv.json", h)
+    takror_tekshiruvi(papka, h)
     darslar = papka / "darslar"
     if darslar.is_dir():
         for d in sorted(p for p in darslar.iterdir() if p.is_dir()):
@@ -377,6 +695,7 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
 
 def markaz_tekshir(papka: Path, h: Hisobot) -> dict:
     natija = {"kod": papka.name, "savollar": 0, "amaliy": 0, "hujjatlar": 0}
+    natija["hukm"] = hukm_tekshiruvi(papka / "tekshiruv.json", h)
     for f in sorted(papka.glob("*.md")):
         natija["hujjatlar"] += 1
         md_tekshir(f, HUJJAT_SARLAVHA_MAYDONLARI, h)
@@ -407,7 +726,8 @@ def readme_yangila(dasturlar: list[dict], markazlar: list[dict], h: Hisobot) -> 
     for d in dasturlar:
         reja = d["reja"] if d["reja"] is not None else "?"
         qatorlar.append(
-            f"| [{d['kod']}](dasturlar/{d['kod']}/) | {d['hujjatlar']}/{len(DASTUR_HUJJATLARI)} | "
+            f"| [{d['kod']}](dasturlar/{d['kod']}/) | {d['hujjatlar']}/{len(DASTUR_HUJJATLARI)}"
+            f"{' · tekshiruvdan o`tgan'.replace('`', chr(39)) if d.get('hukm') == 'otdi' else ''} | "
             f"{d['toliq']} / {reja} | {d['otdi']} |"
         )
     if markazlar:
@@ -436,6 +756,7 @@ def main() -> int:
     ap.add_argument("--hammasi", action="store_true", help="hamma dastur va baholash markazi papkalarini tekshirish")
     ap.add_argument("--readme", action="store_true", help="README.md dagi holat jadvalini yangilash (--hammasi bilan)")
     ap.add_argument("--jim", action="store_true", help="faqat yakuniy xulosani chiqarish")
+    ap.add_argument("--tuzat", action="store_true", help="tekshirishdan oldin apostroflarni ' ga keltirish")
     a = ap.parse_args()
 
     h = Hisobot()
@@ -455,6 +776,8 @@ def main() -> int:
         p = Path(y)
         if not p.is_absolute():
             p = (Path.cwd() / p).resolve()
+        if a.tuzat and p.exists():
+            print(f"tuzatildi: {tuzat(p)} fayl")
         if not p.exists():
             h.xato(p, "bunday yo'l yo'q")
         elif p.is_file():

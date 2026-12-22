@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: ishchi-yoriqnoma
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Ishchi yo'riqnomasi — yozuvchi va tekshiruvchi subagentlar uchun
 
 Bu faylni har bir subagent ishni boshlashdan oldin to'liq o'qiydi. Topshiriqning o'zi (nima yoziladi, qaysi faylga) alohida beriladi; bu yerda — hammaga umumiy qoidalar. Asl manba: `TZ.md`.

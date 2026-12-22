@@ -1,3 +1,10 @@
+---
+dastur: umumiy
+tur: tekshiruv-royxati
+holat: qoralama
+yangilandi: 2026-12-22
+---
+
 # Tekshiruv ro'yxati
 
 Mustaqil tekshiruvchi uchun mezonlar va hukm formati (`TZ.md` 5.8-band). Tekshiruvchi natijani yozgan odamning topshirig'ini ko'rmaydi: faqat natija va shu ro'yxat.

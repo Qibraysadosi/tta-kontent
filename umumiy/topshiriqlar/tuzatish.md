@@ -1,0 +1,12 @@
+# Topshiriq: tekshiruvdan keyin tuzatish
+
+Boshqaruvchi sizga papka beradi. Unda `tekshiruv.json` bor.
+
+1. O'qing: `umumiy/ishchi-yoriqnoma.md`, `umumiy/uslub-qollanma.md`, papkadagi `tekshiruv.json` va kamchilik ko'rsatilgan fayllar. Dars bo'lsa: `python3 tools/boshqaruv.py topshiriq <KOD> <N>` va dasturning `06-yozuvchi-yoriqnomasi.md` fayli.
+2. Har kamchilikni tuzating — jiddiysini ham, maydasini ham. Tekshiruvchi adashgan bo'lsa (manba boshqacha desa), tuzatmang va sababini xulosangizda yozing.
+3. Bitta joydagi o'zgarish boshqa faylga ta'sir qilsa (raqam, atama, savol javobi), hammasini moslang.
+4. Tuzatishda tegilmagan yaxshi joylarni qayta yozmang.
+5. `python3 tools/tekshir.py --tuzat <papka>` — XATO qolmasin.
+6. Eski `tekshiruv.json` ni o'chirmang va o'zgartirmang: uni qayta tekshiruvchi yangilaydi.
+
+Boshqaruvchiga 80 so'zgacha javob: nechta kamchilik tuzatildi, tuzatilmagani va sababi, `tekshir.py` natijasi.

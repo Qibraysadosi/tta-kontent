@@ -1,10 +1,10 @@
 # HOLAT — TTA o'quv kontenti fabrikasi
-Yangilandi: 2026-12-22 06:44 (Toshkent) · Ishchi: —
+Yangilandi: 2026-12-22 07:14 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 0 / 24 band (0%)
 - Oxirgi 12 soatda: 0 band
-- Hozir: ish hali boshlanmagan. Repo tayyorlandi: TZ.md, navbat va boshqaruv fayllari joyida.
+- Hozir: T0: uslub qo'llanmasi, shablonlar, me'yoriy baza
 
 ## Ko'rishga tayyor
 - [TZ.md](TZ.md) — to'liq texnik topshiriq
@@ -20,7 +20,8 @@ Yangilandi: 2026-12-22 06:44 (Toshkent) · Ishchi: —
 |---|---|---|
 | T0 — tayyorgarlik | 4 | 0 |
 | T1 — hujjatlar to'plami | 19 | 0 |
-| T2 — A darslari va B vositalari | 1 (+ T1 dan keyin ~540) | 0 |
-| T3 — C va D darslari | T1 dan keyin ~744 | 0 |
-| T4 — yakuniy materiallar | keyin | 0 |
-| T5 — ruscha tarjima | keyin | 0 |
+| T2 — A darslari va B vositalari | 1 | 0 |
+| T3 — C va D darslari | keyin qo'shiladi | 0 |
+| T4 — yakuniy materiallar | keyin qo'shiladi | 0 |
+| T5 — ruscha tarjima | keyin qo'shiladi | 0 |
+| T6 — chuqurlashtirish | keyin qo'shiladi | 0 |
