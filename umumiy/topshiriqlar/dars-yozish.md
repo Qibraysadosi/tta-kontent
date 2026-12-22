@@ -58,4 +58,5 @@ Tavsiya tartib: avval amaliy topshiriq va dars natijasini o'ylang (o'quvchi nima
 - `python3 tools/tekshir.py --tuzat <dars papkasi>` — XATO qolmasin, asosli OGOH lar tuzatilsin.
 - Har faylni bir marta boshidan o'qib chiqing: imlo, takror, bo'sh gaplar.
 - Yangi qonun raqami yoki stavka kerak bo'lib qolsa va u `04-manbalar.md` da bo'lmasa: rasmiy manbadan tekshiring, bo'lmasa `[TEKSHIRILSIN: …]`. Veb-chaqiruvlar 6 tadan oshmasin.
-- Boshqaruvchiga 100 so'zgacha javob: papka yo'li, `tekshir.py` natijasi, `[TEKSHIRILSIN]` lar soni, glossariyga qo'shish kerak bo'lgan yangi atamalar, `05-yangilanadigan-raqamlar.md` ga kiritiladigan yangi raqamlar va `04-manbalar.md` ga qo'shiladigan yangi manbalar, havolasi bilan (bo'lsa).
+- Umumiy hujjatlarga qo'shish yoki tuzatish kerak bo'lgan narsa chiqsa, `holat/qoshimchalar/<KOD>-M<NN>.md` ga yozing (masalan, `A1-M05.md`; hech narsa bo'lmasa, fayl ochilmaydi). Har qatorda bittadan: `glossariy: atama | ruscha | izoh | o'rniga ishlatilmaydi`; `05: ko'rsatkich | qiymat | manba, band, havola`; `04: yangi manba | havola | nima uchun`; `06: qaysi joy | nima xato yoki yetishmaydi`. Umumiy hujjatlarning o'ziga tegmang: ularni boshqaruvchi har modul oxirida yangilaydi.
+- Boshqaruvchiga 50 so'zgacha javob: `tekshir.py` natijasi, `[TEKSHIRILSIN]` lar soni va faqat boshqaruvchi hal qiladigan narsa bo'lsa, o'sha.

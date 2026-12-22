@@ -1,0 +1,97 @@
+{
+  "dastur": "A1-buxgalteriya",
+  "mashgulot": 1,
+  "mavzu": "Buxgalter ishi, xavfsizlik va maxfiylik",
+  "savollar": [
+    {
+      "id": "A1-M01-Q01",
+      "savol": "Buxgalterning bir oylik ishi qaysi bosqichdan boshlanadi?",
+      "variantlar": ["Budjetga to'lanadigan soliqni hisoblashdan", "Hujjatni yig'ish va tekshirishdan", "Summani hisobvaraqqa yozishdan", "Hisobot shakllarini to'ldirishdan"],
+      "togri": 1,
+      "izoh": "Hamma raqam hujjatdan keladi, shuning uchun avval hujjat yig'iladi va tekshiriladi. Yozish, soliq va hisobot shundan keyin turadi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q02",
+      "savol": "Oyning oxirgi kuni novvoyxona buxgalteri oylik daromaddan un, gaz va ish haqi xarajatini ayirdi, foyda chiqdi. Bu qaysi bosqich?",
+      "variantlar": ["Hisobvaraqqa yozish", "Soliqni hisoblash", "Oyni yopish", "Hisobot tayyorlash"],
+      "togri": 2,
+      "izoh": "Daromaddan xarajatni ayirib, foyda yoki zararni chiqarish — oyni yopish. Soliq shundan keyin hisoblanadi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q03",
+      "savol": "Buxgalteriya yozuvlarini boshqa odamga ko'rsatishga korxonada kim ruxsat beradi?",
+      "variantlar": ["Yozuvni yuritgan buxgalter", "Korxona rahbari", "Yozuvni so'ragan xaridor", "Omborga javobgar xodim"],
+      "togri": 1,
+      "izoh": "Qonun bo'yicha yozuvlar rahbar ruxsati bilan yoki qonunda aytilgan holda ko'rsatiladi. Buxgalter o'zicha ruxsat bermaydi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q04",
+      "savol": "Ertalab kompyuterda ish boshladingiz. 15 daqiqalik birinchi tanaffus qachon bo'ladi?",
+      "variantlar": ["Yarim soatdan keyin", "To'rt soatdan keyin", "Ish kuni tugagandan keyin", "Ikki soatdan keyin"],
+      "togri": 3,
+      "izoh": "Kompyuterda ikki soatdan ortiq uzluksiz ishlanmaydi. Tushlikdan keyin esa tanaffus har soatda bo'ladi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q05",
+      "savol": "Do'konga 48 quti choy keldi, hujjatda esa 50 quti yozilgan. Buxgalter nima qiladi?",
+      "variantlar": ["Hujjatda turgan 50 qutini yozib qo'yadi", "Hujjatdagi sonni o'zi 48 ga almashtiradi", "Farqni oy oxirida, oyni yopganda ko'radi", "Yozishni to'xtatib, farq sababini topadi"],
+      "togri": 3,
+      "izoh": "Miqdor mos kelmasa, hujjat hisobvaraqqa yozilmaydi: avval sababi topiladi. Aks holda xato keyingi hamma bosqichga o'tadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q06",
+      "savol": "Usta-tikuvchi Nodira buxgalter Malikadan o'zining noyabr ish haqi qanday chiqqanini so'radi. Malika nima qiladi?",
+      "variantlar": ["Faqat Nodiraning qatorini ko'rsatadi", "Hamma xodimning jadvalini ochib beradi", "Jadvalning suratini telefoniga yuboradi", "Ish haqi maxfiy deb, ko'rsatmaydi"],
+      "togri": 0,
+      "izoh": "Har kim o'z ish haqi hisobini ko'rishi mumkin. Butun jadvalda esa boshqalarning ma'lumoti ham bor, shuning uchun u ochilmaydi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q07",
+      "savol": "Notanish odam qo'ng'iroq qilib, «Bankdanman, tezda ish parolingizni ayting» dedi. Nima qilasiz?",
+      "variantlar": ["Parolning faqat bir qismini aytaman", "Ismini yozib olib, keyin parolni aytaman", "Parolni aytmayman, rahbarga xabar beraman", "Parolni aytaman-u, darhol almashtiraman"],
+      "togri": 2,
+      "izoh": "Parol faqat egasida turadi va hech kimga aytilmaydi. Shoshiltirish qoidani o'zgartirmaydi, bunday so'rov haqida rahbar bilishi kerak.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q08",
+      "savol": "Dars paytida qo'lingiz tegib turgan kompyuter simi qizib ketdi. Birinchi harakatingiz qanday bo'ladi?",
+      "variantlar": ["Qo'limni olib, o'qituvchini chaqiraman", "Vilkani rozetkadan tez sug'urib olaman", "Simni boshqa bo'sh rozetkaga ulayman", "Blokni ochib, qizigan joyini qidiraman"],
+      "togri": 0,
+      "izoh": "Qizigan simga ham, vilkaga ham tegilmaydi: tok urishi mumkin. Tokni o'qituvchi umumiy o'chirgichdan uzadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q09",
+      "savol": "«Moviy ip»da (o'quv misoli) noyabr yopildi, soliq ham hisoblandi. Ertasi kuni noyabrning elektr hujjati topildi, u hech qayerga yozilmagan ekan. Qaysi raqamlar o'zgaradi?",
+      "variantlar": ["Faqat noyabrning elektr xarajati", "Noyabr xarajati, foydasi va solig'i", "Faqat dekabrning xarajati va foydasi", "Hech qaysisi: noyabr allaqachon yopilgan"],
+      "togri": 1,
+      "izoh": "Yozilmagan xarajat foydani ko'p ko'rsatgan, soliq esa shu raqamlardan hisoblangan. Hujjat noyabrniki, shuning uchun noyabrning uch raqami ham o'zgaradi.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    },
+    {
+      "id": "A1-M01-Q10",
+      "savol": "Soliq hisoboti tayyor, direktor Sardor esa safarda. U telefonda dedi: «Imzo kalitim stolda, parolini aytaman, o'zingiz yuboring». Malika qaysi yo'lni tanlaydi?",
+      "variantlar": ["Kalit va parolni olib, hisobotni yuboradi", "O'z kaliti bilan Sardorning nomidan yuboradi", "Parolni yozib olib, kalit yoniga qo'yadi", "Kalitni olmaydi, imzoni Sardorga qoldiradi"],
+      "togri": 3,
+      "izoh": "Hisobotni rahbar imzolaydi, birovning kaliti va paroli bilan esa ishlanmaydi, egasi bersa ham. Malika hisobotni tayyorlaydi, Sardor uni o'zi imzolab yuboradi.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    }
+  ]
+}
