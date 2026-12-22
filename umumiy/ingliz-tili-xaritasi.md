@@ -18,6 +18,7 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 | Hajmi | 240 akademik soat = 160 astronomik soat | 144 akademik soat = 96 astronomik soat |
 | Mashg'ulot | 120 ta, haftasiga 3 marta, 40 hafta | 72 ta, haftasiga 2 marta, 9 oy |
 | Uy vazifasi | 30–40 daqiqa, jami taxminan 70 soat | 20–30 daqiqa, jami taxminan 30 soat |
+| Guruh | 10–12 kishi (markaz qoidasi: gapirish mashqi va himoya shu songa hisoblangan) | 10–15 kishi |
 
 - Hisob: 240 × 40 daqiqa = 9 600 daqiqa = 160 soat; 144 × 40 = 5 760 daqiqa = 96 soat.
 - Kembrij imtihonlari markazi bir darajadan keyingisiga o'tishga taxminan 200 soat dars kerakligini aytadi va buni faqat mo'ljal deb ataydi (manba 5). Bizda 160 soat dars va 70 soatcha uy ishi bor. Demak, uy vazifasi — kursning bir qismi, qo'shimcha emas.
@@ -49,7 +50,7 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 | 5 | 57–72 | 16 | 9 | 7 | 32 | 9 | 23 | 72 — 24-hafta nazorati |
 | 6 | 73–88 | 16 | 9 | 7 | 32 | 9 | 23 | 88 — bo'lim testi |
 | 7 | 89–104 | 16 | 9 | 7 | 32 | 9 | 23 | 104 — bo'lim testi |
-| 8 | 105–120 | 16 | 9 | 7 | 32 | 9 | 23 | 119–120 — yakuniy imtihon |
+| 8 | 105–120 | 16 | 9 | 7 | 32 | 9 | 23 | 118–120 — yakuniy imtihon |
 | Jami | 1–120 | 120 | 72 | 48 | 240 | 72 | 168 | |
 
 Nisbat — 72 nazariy va 168 amaliy soat, ya'ni 30 va 70 foiz. «Nazariy» turdagi mashg'ulot yo'q: grammatika ham vaziyat ichida o'rgatiladi.
@@ -61,11 +62,12 @@ Nisbat — 72 nazariy va 168 amaliy soat, ya'ni 30 va 70 foiz. «Nazariy» turda
 | 1 | tanishuv, kurs tartibi, xona va internet xavfsizligi, imzo varag'i, «Sizga nima qulay?» suhbati, darajani og'zaki tekshirish |
 | 12, 24, 36, 48, 60, 84, 96, 108 | oy yakuni: portfolio ishi tugaydi va guruhda ko'rsatiladi |
 | 14, 28, 42, 56, 88, 104 | bo'lim testi, 80 daqiqa |
-| 72 | 24-hafta nazorati, 80 daqiqa: 1–5-modullarning hamma kodi |
-| 105–116 | ishga joylashish: rezyume, xat, onlayn profil, suhbat, mijoz bilan kelishish |
-| 117–118 | yakuniy loyihani yig'ish va chiqishni mashq qilish |
-| 119 | yakuniy imtihon: tinglash, o'qish, grammatika va leksika, yozish |
-| 120 | yakuniy imtihon: loyiha himoyasi va gapirish |
+| 72 | 24-hafta nazorati, 80 daqiqa. Mavzu nomi: «Stage one final test: 24 weeks» |
+| 105–114 | ishga joylashish: rezyume, xat, onlayn profil, suhbat, mijoz bilan kelishish |
+| 115–117 | yakuniy loyihani yig'ish va chiqishni mashq qilish |
+| 118 | yakuniy imtihon, yozma qism: tinglash, o'qish, grammatika va leksika, yozish |
+| 119 | yakuniy imtihon: loyiha himoyasi va gapirish, guruhning birinchi yarmi |
+| 120 | yakuniy imtihon: loyiha himoyasi va gapirish, ikkinchi yarmi; yakun |
 
 24-haftada ketadigan o'quvchi beshta portfolio ishi, nazorat natijasi va guvohnoma bilan ketadi: dastur shu nuqtada tugallangan bo'lib turadi.
 
@@ -96,14 +98,14 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 | N4 | o'qish: ish matni | e'lon, menyu, qisqa yo'riqnomani tushunadi | shartnoma, siyosat, hisobotdagi nozik shartni topadi |
 | N5 | suhbat: kundalik va xizmat vaziyati | do'konda, yo'lda, qabulda gaplashadi | nozik vaziyatda muloyim va aniq gaplashadi |
 | N6 | suhbat: ish vaziyati (D2 da — maktab va loyiha) | hamkasbdan so'raydi, qisqa javob beradi | muhokamani boshqaradi, kelishuvga olib keladi |
-| N7 | yakka chiqish | 45–60 soniya o'zi yoki ishi haqida gapiradi | 10 daqiqalik tuzilgan ma'ruza qiladi |
+| N7 | yakka chiqish | 45–60 soniya o'zi yoki ishi haqida gapiradi | 6 daqiqalik tuzilgan ma'ruza qiladi |
 | N8 | yozish: xabar va xat | 40–60 so'zlik xabar yozadi | bir mazmunni uch xil uslubda yozadi |
 | N9 | yozish: bog'langan matn | sodda tavsif yoki voqea yozadi | 200–260 so'zlik dalilli matn yozadi |
 | N10 | grammatikani vaziyatda qo'llash | | |
 | N11 | leksika: daraja so'zlari, so'z yasash, lug'at bilan ishlash | | |
 | N12 | vositachilik va mustaqil o'rganish: eshitgan yoki o'qiganini boshqaga yetkazadi; lug'at, tarjimon va AI javobini tekshirib ishlatadi | | |
 
-- Har mashg'ulotga 1–3 kod. Bo'lim testida shu modulning hamma kodi, 72-mashg'ulotda hamma kod tekshiriladi.
+- Har mashg'ulotga 1–3 kod. Nazorat mashg'ulotlarining kodlari 5-bo'limdagi jadvaldan olinadi, o'zgartirilmaydi.
 - To'rt ko'nikma har darsda bor, lekin bittasi **asosiy**: modul ichida gapirish, tinglash, o'qish va yozish navbat bilan almashadi, har biri taxminan teng chiqadi.
 
 ### Hajmlar
@@ -113,7 +115,7 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 | O'qish matni, so'z | 100–150 | 150–220 | 220–300 | 300–400 |
 | Tinglash skripti, so'z | 100–150 | 150–200 | 200–280 | 280–350 |
 | Yozma ish, so'z | 40–60 | 80–120 | 140–190 | 200–260 |
-| Yakka chiqish | 45–60 soniya | 1,5–2 daqiqa | 3–4 daqiqa | 5–6 daqiqa |
+| Yakka chiqish | 45–60 soniya, himoyada 2 daqiqa | 1,5–2 daqiqa, himoyada 3 | 3–4 daqiqa, himoyada 5 | 5–6 daqiqa |
 | Yangi so'z va ibora, bir darsda | 8–10 | 8–12 | 10–12 | 12–15 |
 
 ## 5. Imtihon va baholash
@@ -127,9 +129,36 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 | Yakuniy imtihon | 50 % |
 
 - Har test va imtihon besh qismdan iborat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan, jami 100.
-- Yozish va gapirish to'rt mezon bo'yicha, har biri 0–5 ball: vazifa bajarilgani va ma'no yetib borgani; ravonlik va bog'lanish; grammatika aniqligi va xilma-xilligi; so'z boyligi (gapirishda talaffuz ham shunga kiradi).
+- Yozish mezonlari: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 0–5 ball.
 - Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan o'quvchiga — 24-hafta nazorati kamida 71 bo'lsa. Bu markazning ichki qoidasi.
 - Imtihonda talab hammaga bir xil, bajarish yo'li qulayiga moslanadi: yozish o'rniga klaviatura yoki ovoz bilan kiritish, ko'proq vaqt.
+
+### Nazorat vaqti butun guruhga yetsin
+
+| Nazorat | Daqiqalar | Gapirish qanday sig'adi |
+|---|---|---|
+| Bo'lim testi va 24-hafta nazorati, C2–C5 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 15, gapirish 15, yakun 5 = 80 | 12 kishi — 6 juftlik. Uchtasi testdan oldingi mashg'ulotda (13, 27, 41, 55, 71, 87, 103) erkin nutq bosqichida, uchtasi test kuni baholanadi: juftlikka 5 daqiqa |
+| Bo'lim testi, D2 | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 20, gapirish 15, yakun 5 = 80 | 15 kishi — 7–8 juftlik. To'rttasi oldingi mashg'ulotda (11, 23, 35, 47, 59), qolgani test kuni: juftlikka 3–4 daqiqa |
+| Yakuniy yozma qism, 118 (D2 da 71) | kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, tanaffus 5, yozish 30, yakun 5 = 80 (D2 da tanaffus o'rniga yozish 35) | gapirish yo'q |
+| Himoya, 119 va 120 (D2 da 72) | kirish 5, himoya 60, tanaffus 5, fikr-mulohaza va yakun 10 = 80 | har kuni 6 kishi, 10 daqiqagacha: C2 — chiqish 2 va savol 3; C3 — 3 va 3; C4 — 5 va 4; C5 — 6 va 4 daqiqa. D2 da 15 kishi, 3 va 1 daqiqa |
+
+D2 himoya kuni: kirish 5, himoya 15 × 4 = 60, yakun va hujjat topshirish 15 — jami 80, tanaffus yo'q. Himoyani tinglayotganlar bo'sh o'tirmaydi: tinglovchi varag'iga asosiy fikrni va bitta savolni yozadi (N1). Loyiha bilan birga qisqa xat topshiriladi (N8).
+
+### Nazoratda qaysi kod tekshiriladi
+
+Har test beshala ko'nikmani qamraydi, lekin har birining 3 ta **asosiy** kodi bor (bosqich va yakuniy nazoratda 6 tagacha). `02` ning shu qatoridagi `Natijalar` katagida, `00`, `01` va `03` dagi «qayerda tekshiriladi» ustunlarida aynan shu bog'lanish turadi — farq bo'lmasin.
+
+| C2–C5 | Kodlar | | D2 | Kodlar |
+|---|---|---|---|---|
+| 14 | N1, N5, N10 | | 12 | N1, N5, N10 |
+| 28 | N2, N4, N11 | | 24 | N2, N4, N11 |
+| 42 | N3, N5, N8 | | 36 | N3, N7, N8 |
+| 56 | N7, N9, N10 | | 48 | N6, N9, N10 |
+| 72 | N2, N3, N6, N9, N10, N11 | | 60 | N1, N11, N12 |
+| 88 | N1, N7, N12 | | 71 | N2, N3, N4, N9, N10, N11 |
+| 104 | N4, N6, N8 | | 72 | N1, N5, N6, N7, N8, N12 |
+| 118 | N2, N3, N4, N9, N10, N11 | | | |
+| 119, 120 | N1, N5, N6, N7, N8, N12 | | | |
 
 ### Davlat imtihoni bilan bog'liqlik
 
@@ -198,7 +227,7 @@ Yakuniy loyiha: **Job application pack** — tanlangan e'longa rezyume, qo'shimc
 | 7 | Biznes, pul va mas'uliyat | reporting verbs: admit, deny, suggest; it is said that; needn't have, didn't need to; phrasal verbs (cut down on, carry out) | byudjet, xarid, investitsiya, ijtimoiy mas'uliyat | 96 — Business report |
 | 8 | Ishga joylashish, yakuniy loyiha va imtihon | cleft sentences: What I need is …; emphatic do; yumshatish: would, could, might, a bit | karyera, muzokara, taklif, shart, fikr-mulohaza | 108 — Cover letter and negotiation e-mails |
 
-Yakuniy loyiha: **Project pitch** — xizmat yoki mahsulot g'oyasi: 8 daqiqalik taqdimot, bir betlik hisobot, savol-javob.
+Yakuniy loyiha: **Project pitch** — xizmat yoki mahsulot g'oyasi: 5 daqiqalik taqdimot, bir betlik hisobot, savol-javob.
 
 ### C5 — C1 darajasi. Uslub va nozik ma'no
 
@@ -213,7 +242,7 @@ Yakuniy loyiha: **Project pitch** — xizmat yoki mahsulot g'oyasi: 8 daqiqalik 
 | 7 | Iqtisodiyot, o'zgarish va ommaviy bahs | recommend that + be; murakkab ot birikmasi; be bound to, be to; urg'u: not only … but also | bozor, islohot, tengsizlik, siyosat, auditoriya | 96 — Public debate speech |
 | 8 | Ishga joylashish, yakuniy loyiha va imtihon | fronting va end-weight; matn bog'lanishi; uslubni tahrirlash | ekspertlik, tavsiya, obro', shartlar | 108 — Executive summary |
 
-Yakuniy loyiha: **Expert talk** — 10 daqiqalik ma'ruza, 600–800 so'zlik yozma hisobot, savol-javob.
+Yakuniy loyiha: **Expert talk** — 6 daqiqalik ma'ruza, 600–800 so'zlik yozma hisobot, savol-javob.
 
 ### D2 — maktab o'quvchilari to'garagi
 
@@ -270,7 +299,11 @@ Tashxis so'ralmaydi. Birinchi darsda bitta savol beriladi: «Sizga qanday ishlas
 - Yangi grammatika bir darsda bitta. Keyingi 2–3 darsda u yangi vazifada qaytadi.
 - Test va imtihon mashg'ulotida yangi so'z yo'q: katakka «takror: 1-modul so'zlari» deb yoziladi.
 - Matn turlari almashib turadi: suhbat, xabar, e'lon, xat, yo'riqnoma, sharh, maqola, hisobot, podkast, qo'ng'iroq.
-- Mavzu nomi (`02` da) inglizcha, 3–7 so'z, har biri boshqa. «Review», «Part 2», «Revision» kabi nom ishlatilmaydi.
+- Mavzu nomi (`02` da) inglizcha, 3–7 so'z, har biri boshqa. «Review», «Part 2», «Revision» kabi nom ishlatilmaydi. Test nomi: «Unit 1 test: …», yakuniy imtihon: «Final exam: …».
+- Jadval sarlavhasi aynan shunday: `Mashg'ulot`, `Grammatika`, `Leksik mavzu, 8–12 so'z` (son daraja bo'yicha), `Asosiy ko'nikma`, `Matn turi va uzunligi`. Leksik katak: `mavzu nomi: so'z, so'z, …` — ikki nuqtadan keyin faqat so'zlar, vergul bilan.
+- `Asosiy ko'nikma` — faqat `gapirish`, `tinglash`, `o'qish`, `yozish` yoki `nazorat`.
+- `00` («Qanday tekshiriladi»), `01` («Qaysi nazoratda») va `03` («Qayerda tekshiriladi») da nazorat mashg'ulot raqami bilan yoziladi: `14, 42, 119, 120`.
+- Tekshirish: `python3 tools/til_tekshir.py <KOD>` — takror so'z, so'zlar soni, kodlar va taqvim mosligi. `tekshir.py` o'rnini bosmaydi, ikkalasi ham o'tishi kerak.
 
 ## 10. Umumiy manbalar
 
