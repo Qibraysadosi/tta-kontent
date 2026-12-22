@@ -1,0 +1,97 @@
+{
+  "dastur": "A4-marketing",
+  "mashgulot": 1,
+  "mavzu": "Kasb bilan tanishuv va ish xavfsizligi",
+  "savollar": [
+    {
+      "id": "A4-M01-Q01",
+      "savol": "SMM mutaxassisining qaysi vazifasi «qaysi kuni nima chiqadi?» degan savolga javob beradi?",
+      "variantlar": ["Reja", "Matn", "Vizual", "Hisobot"],
+      "togri": 0,
+      "izoh": "Reja postning kuni va mavzusini oldindan belgilaydi. Hisobot esa chiqib bo'lgan postlarning natijasini ko'rsatadi.",
+      "daraja": "oson",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q02",
+      "savol": "Katta jamoada post va reklama matnini kim yozadi?",
+      "variantlar": ["Dizayner", "Targetolog", "Kopirayter", "Fotograf"],
+      "togri": 2,
+      "izoh": "Kopirayter tayyor matn topshiradi. Dizayner rasm tayyorlaydi, targetolog esa pullik e'lonni sozlaydi.",
+      "daraja": "oson",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q03",
+      "savol": "Ekran to'g'ri masofada turganini chizg'ichsiz qanday bilasiz?",
+      "variantlar": ["Oldinga engashsam, eng mayda yozuv ham o'qiladi", "Qo'limni uzatsam, barmoq uchi ekranga sal yetmaydi", "Qo'limni uzatsam, kaftim ekranga bemalol tegib turadi", "Ekran stolning eng orqa chetiga borib taqalgan bo'ladi"],
+      "togri": 1,
+      "izoh": "Uzatilgan qo'l — taxminan 60–70 sm. Kaft ekranga tegib tursa, u juda yaqin: avval stulni orqaga suring.",
+      "daraja": "oson",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q04",
+      "savol": "Telefoningizda e'lon chiqdi. U pul evaziga ko'rsatilayotganini nimadan bilasiz?",
+      "variantlar": ["Surati juda chiroyli ekanidan", "Matnida narx yozilganidan", "Yoqtirishlar soni ko'pligidan", "«Reklama» belgisi borligidan"],
+      "togri": 3,
+      "izoh": "Pullik e'londa «Reklama» belgisi turadi. Chiroyli surat, narx va ko'p yoqtirish oddiy, bepul postda ham bo'ladi.",
+      "daraja": "oson",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q05",
+      "savol": "Do'kon sahifasida suratlar tiniq, narxlar yozilgan, postlar o'z kunida chiqadi. Kechqurun savol bergan mijoz esa javobni ertasi kuni tushda oldi. Qaysi vazifa chala?",
+      "variantlar": ["Vizual", "Matn", "Yozishma", "Reja"],
+      "togri": 2,
+      "izoh": "Mijozning savoliga javob berish — yozishma. Tiniq surat vizual, yozilgan narx matn, o'z kunida chiqqan post reja joyida ekanini ko'rsatadi.",
+      "daraja": "orta",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q06",
+      "savol": "Ish joyingizni tekshiryapsiz. Vilka rozetkadan yarmi chiqib turibdi. Nima qilasiz?",
+      "variantlar": ["«!» qo'yib, o'qituvchini chaqiraman", "Vilkani bosib kiritib, «T» qo'yaman", "Vilkani sug'urib, boshqa rozetkaga ulayman", "«+» qo'yib, simga tegmay ishlayveraman"],
+      "togri": 0,
+      "izoh": "Bo'shagan vilkaga tegilsa, tok urishi mumkin. Sim, vilka va rozetka faqat ko'z bilan tekshiriladi, buzug'i o'qituvchiga aytiladi.",
+      "daraja": "orta",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q07",
+      "savol": "Poyabzal ustasi: «Postim tayyor. Endi uni pul to'lab, faqat shu tumandagi odamlarga ko'rsatmoqchiman», dedi. Unga kim kerak?",
+      "variantlar": ["Kopirayter", "Fotograf", "Dizayner", "Targetolog"],
+      "togri": 3,
+      "izoh": "Tanlangan odamlarga pul evaziga ko'rsatiladigan e'lonni targetolog sozlaydi. Matn va rasm bu yerda allaqachon tayyor.",
+      "daraja": "orta",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q08",
+      "savol": "Tushlikdan qaytib, soat 14:00 da kompyuterga o'tirdingiz va to'xtamay ishlayapsiz. Birinchi tanaffus soat nechada?",
+      "variantlar": ["14:30 da", "15:00 da", "16:00 da", "17:00 da"],
+      "togri": 1,
+      "izoh": "Tushlikdan keyin tanaffus har soatda qilinadi: 14:00 dan bir soat o'tsa, 15:00. «Ikki soatdan keyin» qoidasi tushlikkacha amal qiladi, 16:00 shundan chiqadi.",
+      "daraja": "orta",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q09",
+      "savol": "Darsda qo'shni stoldan avval kuyuk hidi keldi, birozdan keyin tutun chiqdi. Qaysi tartib to'g'ri?",
+      "variantlar": ["Avval vilkani sug'uraman, tutun chiqqach, o'qituvchini chaqiraman", "Avval derazani ochaman, tutun chiqqach, sumkamni olib chiqaman", "Avval o'qituvchiga aytaman, tutun chiqqach, hammani ogohlantirib chiqaman", "Avval kompyuterni o'chiraman, tutun chiqqach, uning blokini ochib ko'raman"],
+      "togri": 2,
+      "izoh": "Kuyuk hidida hech narsaga tegmay, o'qituvchiga aytiladi. Tutun chiqsa, hamma ogohlantiriladi, narsalar qoldiriladi: eshikdan chiqib, 112 ga qo'ng'iroq qilinadi.",
+      "daraja": "qiyin",
+      "natija": "N8"
+    },
+    {
+      "id": "A4-M01-Q10",
+      "savol": "Novvoyxona egasi: «Matnni o'zim yozaman, rasmni jiyanim tayyorlaydi. Qaysi kuni nima chiqishini belgilaydigan, savollarga javob beradigan va oy oxirida natijani aytadigan odam kerak», dedi. U kimni qidiryapti?",
+      "variantlar": ["SMM mutaxassisini", "Kopirayterni", "Targetologni", "Dizaynerni"],
+      "togri": 0,
+      "izoh": "Egasi aytgan uch ish — reja, yozishma va hisobot. Matn va rasmni boshqalar tayyorlaganda ham shu uchtasi SMM mutaxassisida qoladi.",
+      "daraja": "qiyin",
+      "natija": "N8"
+    }
+  ]
+}
