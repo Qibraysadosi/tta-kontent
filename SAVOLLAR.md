@@ -81,7 +81,7 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Javob:
 
 ### 17. Sinflardagi haqiqiy jihoz qanday?
-- Nega kerak: dars ishlanmalari aniq jihozga yoziladi. Kerakli ma'lumot: kompyuterlar soni, Windows va Office versiyasi, printer-skaner (A3); 1C relizi (A1); videomontaj uchun kompyuter quvvati (A2); beshta o'quv stendi va kamida III guruhli o'qituvchi (A5); massaj kushetkalari (A6).
+- Nega kerak: dars ishlanmalari aniq jihozga yoziladi. Kerakli ma'lumot: kompyuterlar soni, Windows va Office versiyasi, printer-skaner (A3); 1C relizi (A1); videomontaj uchun kompyuter quvvati (A2); beshta o'quv stendi va kamida III guruhli o'qituvchi (A5); massaj kushetkalari (A6); 8 ta ko'zguli ish o'rni va 24 ta shaxsiy asbob to'plami (A7); 3 ta yuvish joyi, tortuvchi ventilyatsiya, 8 fenga alohida elektr liniyasi, har tinglovchiga ikkita tabiiy sochli maneken (A8); 4 ta krovat, 2 ta parvarish va 4 ta jonlantirish mulyaji (A9); 16 GB xotirali kompyuterlar (B2 imtihoni).
 - Hozirgi taxmin: 10–15 kishilik guruh, har kishiga bitta kompyuter, Windows 11 va Microsoft 365 (menyusi ruscha), bepul muqobillari ham ko'rsatiladi; A5 da 5 ta stend.
 - Javob:
 
@@ -105,8 +105,9 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: kurs faqat sog'lom kattalarga dam beruvchi massajni o'rgatadi; bitiruvchi ish beruvchi rahbarligida ishlaydi, o'z xonasini javob kelguncha ochmaydi.
 - Javob:
 
-### 22. Vizaj kursi: 8 ta ish o'rni va 24 ta shaxsiy asbob to'plami bormi? Salondagi makiyaj o'rni «kosmetika kabineti» hisoblanadimi?
-- Nega kerak: sanitariya qoidasi «kosmetika kabineti» xodimidan tibbiy ma'lumot so'raydi (0306-12, 2.3-band), kasbiy standart esa vizajistdan so'ramaydi. Javobni Sanitariya qo'mitasi beradi.
+### 22. Salon kurslari (vizaj, sartaroshlik): sanitariya va mehnat idoralaridan ikki javob olib bera olasizmi?
+- Birinchisi: salondagi makiyaj o'rni «kosmetika kabineti» hisoblanadimi? Sanitariya qoidasi (0306-12, 2.3-band) kosmetika kabineti xodimidan tibbiy ma'lumot so'raydi, kasbiy standart esa vizajistdan so'ramaydi. Javobni Sanitariya qo'mitasi beradi.
+- Ikkinchisi: ish o'rinlari orasi 1,8 metrmi yoki 3 metr? Sanitariya qoidasi va mehnat muhofazasi qoidalari (ro'yxat raqami 2458) ikki xil talab qiladi; xona o'lchami shunga bog'liq.
 - Hozirgi taxmin: 16 kishilik guruh juft bo'lib ishlaydi, 8 ta o'rin; bitiruvchi alohida makiyaj o'rnida ishlaydi.
 - Javob:
 
@@ -143,5 +144,15 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 ### 29. Ingliz tili o'qituvchilaringizda qanday sertifikat bor?
 - Nega kerak: 88-son qaror (6-ilova, 9-band) kamida B2 sertifikatini so'raydi; C1 darajasidagi kursga (C5) kamida C1 darajali o'qituvchi kerak.
 - Hozirgi taxmin: C2–C4 va D2 ga B2, C5 ga C1 sertifikatli o'qituvchi topiladi.
+- Javob:
+
+### 30. Amaliy imtihonlarga to'rttadan baholovchi topiladimi?
+- Nega kerak: elektromontyor (60-dars) va bemor parvarishi (59- va 60-darslar) imtihonida har stansiya yoki krovat yonida bitta baholovchi turadi. Kam bo'lsa, imtihon 80 daqiqaga sig'maydi.
+- Hozirgi taxmin: o'qituvchi, yordamchi va hamkor ish beruvchidan ikki kishi; bemor parvarishida ikki baholovchili zaxira tartib ham yozilgan.
+- Javob:
+
+### 31. Montajchi imtihoni uchun video xomashyoni kim tayyorlaydi?
+- Nega kerak: amaliy topshiriqda talabgor tayyor kadrlarni montaj qiladi, ularsiz imtihon o'tmaydi. Repoda faqat kadrlar ro'yxati va texnik talab turadi: video yoziladi, u ochiq repoga qo'yilmaydi.
+- Hozirgi taxmin: markazning videograf o'qituvchisi ro'yxat bo'yicha bir marta suratga oladi.
 - Javob:
 
