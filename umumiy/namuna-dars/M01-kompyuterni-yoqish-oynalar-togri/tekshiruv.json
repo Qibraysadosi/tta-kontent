@@ -52,7 +52,8 @@
           "eski": "- 4–6: Savat va Kalkulyatorni ochish, «×» bilan yopish",
           "yangi": "- 4–6: Savat (Корзина) va Kalkulyatorni ochish, «×» bilan yopish"
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "konspekt.md; slaydlar.md",
@@ -76,7 +77,8 @@
           "eski": "- Ekran qorong'i — tugmani yana bosmaymiz, kutamiz",
           "yangi": "- Endi yoqdik, ekran qorong'i — tugmani yana bosmaymiz, kutamiz"
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "konspekt.md; dasturlar/A3-kompyuter-savodxonligi/qoshimcha/menyu-tarjimasi.md",
@@ -90,7 +92,8 @@
           "eski": "O'chirish ro'yxatida, odatda, uchta ruscha yozuv turadi.",
           "yangi": "O'chirish ro'yxatidagi yozuvlar ruscha, bugun uchtasini tanib oling."
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "amaliy.md",
@@ -109,7 +112,8 @@
           "eski": "Varag'ingizda «1-marta» ustuni to'la, «2-marta» ustunida",
           "yangi": "Varag'ingizda «1-marta» ustuni to'la (vaqt yetmagan bo'lsa, faqat 6-qator bo'sh), «2-marta» ustunida"
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "dars-ishlanma.md",
@@ -123,7 +127,8 @@
           "eski": "So'rov, imzo varag'i, qadam varag'i va konspektning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida.",
           "yangi": "So'rov, imzo, qadam va menyu tarjimasi varaqlari, konspekt va testning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida; nusxa bo'lmasa, sherigi o'qib beradi."
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "dars-ishlanma.md",
@@ -137,7 +142,8 @@
           "eski": "Kompyuter kerak emas. Konspekt bilan",
           "yangi": "Kompyuter kerak emas. Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, ushlamang: tartibi konspektda. Konspekt bilan"
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "dars-ishlanma.md",
@@ -151,7 +157,8 @@
           "eski": "Ko'rinadi: raqamli oyna, keyin ish stoli.",
           "yangi": "Ko'rinadi: raqamli oyna, keyin ish stoli. To'xtang: kir yuvish mashinasi haqidagi savol."
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "slaydlar.md",
@@ -170,7 +177,8 @@
           "eski": "endi o'n qadam jonli ko'rsatiladi, 9 daqiqa.",
           "yangi": "endi o'n qadam jonli ko'rsatiladi, 9 daqiqa (13–15 kishi bo'lsa, 7)."
         }
-      ]
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "dars-ishlanma.md",
@@ -184,7 +192,8 @@
           "eski": "Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, uni ishlatmang, simini ushlamang. Avval hisoblagich yonidagi umumiy avtomatni o'chiring. Keyin vilkani quruq qo'l bilan korpusidan ushlab sug'uring va qurilmani ustaga ko'rsating. Avtomatni topa olmasangiz, hech narsaga tegmay, ustani chaqiring.",
           "yangi": "Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, konspektdagi tartib bo'yicha ish tutiladi."
         }
-      ]
+      ],
+      "yamaldi": true
     }
   ],
   "tekshiruvchi_izohi": "Avvalgi 35 kamchilikdan 34 tasi yopildi, bittasi qisman (kirillcha nusxalar papkasi hali yo'q); olti faylda yo'l, atama va javoblar mos, test kalitsiz yechildi — 10/10. 14 kishilik guruh (8 + 6) jadvalga sig'adi: yo'l-yo'riqqa taxminan 7,5 daqiqa ketadi, 9 ajratilgan; eng tor joyi — ko'rsatib berish: o'qituvchi kompyuteri 1,5 daqiqada yonsa, 10 daqiqaga sig'adi, 2 daqiqada yonsa, 40 soniyacha oshadi.",

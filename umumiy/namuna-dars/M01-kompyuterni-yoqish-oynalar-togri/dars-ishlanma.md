@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kompyuterni yoqish, oynalar va to'g'ri o'chirish"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror: 2-ilova, 8-, 16- va 17-bandlar (yo'l-yo'riq); 3-ilovadagi nizomning 8-ilovasi, 8-, 10-, 11-, 15-, 16-, 18-, 19-, 20- va 26-bandlar (kompyuterda ishlash yo'riqnomasi) (tekshirilgan: 2026-12-22)"
@@ -31,9 +31,9 @@ Dars oxirida o'quvchi:
 ## Kerakli jihoz va tayyorgarlik
 
 - **Jihoz:** har o'quvchiga va o'qituvchiga bittadan kompyuter, proyektor yoki katta ekran.
-- **Material:** har kishiga bittadan `amaliy.md`, so'rov varag'i, menyu tarjimasi varag'i (`qoshimcha/menyu-tarjimasi.md`), ruchka va bir varaq qog'oz, zaxirasi bilan. Guruhga bitta imzo varag'i. Uyga — konspekt va test, qog'ozda yoki telefonda. So'rov, imzo varag'i, qadam varag'i va konspektning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida.
+- **Material:** har kishiga bittadan `amaliy.md`, so'rov varag'i, menyu tarjimasi varag'i (`qoshimcha/menyu-tarjimasi.md`), ruchka va bir varaq qog'oz, zaxirasi bilan. Guruhga bitta imzo varag'i. Uyga — konspekt va test, qog'ozda yoki telefonda. So'rov, imzo, qadam va menyu tarjimasi varaqlari, konspekt va testning kirillcha nusxasi markaz fayllarining `chiqish/kirill/` papkasida; nusxa bo'lmasa, sherigi o'qib beradi.
 - **Bir kun oldin:** hamma kompyuterni yoqib, menyudan o'chiring: yangilanish bo'lsa, darsda emas, shu kuni o'rnatiladi. Yonganda soat va rasm chiqadimi, uyqu rejimidan sichqoncha uyg'otadimi yoki quvvat tugmasi — ko'rib qo'ying. Kalkulyator yorlig'ini Boshlash menyusidagi ilovalar ro'yxatidan ish stoliga sudrab chiqaring. Uch kompyuterda yozuv kattaligini 125 foiz qiling.
-- **Darsdan oldin, 15 daqiqa:** sim, vilka va rozetkalarni ko'zdan kechiring, oyoq ostida sim qolmasin. Umumiy o'chirgich va o't o'chirgich joyini aniqlang. Menyu nomlarini varaqdagi bilan solishtiring, farqini yozib qo'ying. Imzo varag'iga F.I.Sh. va sanani oldindan yozing. O'z blokingizni hammaga ko'rinadigan joyga qo'ying. O'quvchilar kompyuteri o'chiq, stoli bo'sh tursin.
+- **Darsdan oldin, 15 daqiqa:** sim, vilka va rozetkalarni ko'zdan kechiring, oyoq ostida sim qolmasin. Umumiy o'chirgich va o't o'chirgich joyini aniqlang. Menyu nomlarini varaqdagi bilan solishtiring, farqini yozib qo'ying. Imzo varag'iga F.I.Sh. va sanani oldindan yozing. O'z blokingizni hammaga ko'rinadigan joyga qo'ying. O'quvchilar kompyuteri ham, monitori ham o'chiq, stoli bo'sh tursin.
 - **Biror narsa yetmasa:** kompyuter kam bo'lsa, juftlikka bittasi yetadi, navbat o'zgarmaydi. Proyektor bo'lmasa, yarim guruhdan o'z stolingiz atrofida ko'rsating. Tok o'chsa, ish stolini doskaga chizib, qadamlarni og'zaki ayttiring; kompyuterdagi qismi 2-darsga ko'chadi.
 
 ### So'rov varag'i
@@ -155,7 +155,7 @@ O'tish: «Rahmat. Daftarni oching, uyga ikkita ish bor».
 
 ### Yakun va uy vazifasi
 
-(13-slayd.) «Uchta elektr qurilmani ko'zdan kechirasiz va kompyuterni o'chirish qadamlarini yoddan yozasiz. Kompyuter kerak emas. Konspekt bilan 10 savollik testni ham olib keting: avval o'qing, keyin 10 daqiqada yeching. 7 ta to'g'ri javob yetadi. Keyingi darsda ikki oynani yonma-yon qo'yamiz. Bugun har biringiz kompyuterni ikki marta yoqdingiz va menyudan o'chirdingiz. Endi bir gapda ayting: yana nima qo'lingizdan keldi?»
+(13-slayd.) «Uchta elektr qurilmani ko'zdan kechirasiz va kompyuterni o'chirish qadamlarini yoddan yozasiz. Kompyuter kerak emas. Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, ushlamang: tartibi konspektda. Konspekt bilan 10 savollik testni ham olib keting: avval o'qing, keyin 10 daqiqada yeching. 7 ta to'g'ri javob yetadi. Keyingi darsda ikki oynani yonma-yon qo'yamiz. Bugun har biringiz kompyuterni ikki marta yoqdingiz va menyudan o'chirdingiz. Endi bir gapda ayting: yana nima qo'lingizdan keldi?»
 
 ## Ko'rsatib berish qadamlari
 
@@ -164,9 +164,9 @@ O'tish: «Rahmat. Daftarni oching, uyga ikkita ish bor».
 1. Sim, vilka va stolga qarayman, o'tiraman. «Qo'lim emas, ko'zim ishlayapti». Ko'rinadi: sim butun, stol quruq.
 2. Monitor tugmasini bir marta bosaman. «Avval monitor, keyin blok». Ko'rinadi: monitor chirog'i; «Нет сигнала» yozuvi chiqsa, bu to'g'ri: blok hali o'chiq.
 3. Blokdagi quvvat tugmasini bir marta bosaman. «Bosdim, qo'limni oldim, kutyapman». Soat va rasm chiqsa, chap tugmani bir marta bosaman, keyin **Kirish** (Войти). Ko'rinadi: chiroq, keyin ish stoli. To'xtang: sinf yorliq va tasmani ko'rsatib bersin.
-4. Ko'rsatkichni Savat ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman. «Tik-tik». Ko'rinadi: oyna. To'xtang: sinf sichqonchada takrorlaydi.
+4. Ko'rsatkichni **Savat** (Корзина) ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman. «Tik-tik». Ko'rinadi: oyna. To'xtang: sinf sichqonchada takrorlaydi.
 5. «×» ni bir marta bosaman. «Dastur yopildi, kompyuter yoniq». Ko'rinadi: ish stoli.
-6. Kalkulyatorni ochib-yopaman. «Hammasi Savatdagidek». Ko'rinadi: raqamli oyna, keyin ish stoli.
+6. Kalkulyatorni ochib-yopaman. «Hammasi Savatdagidek». Ko'rinadi: raqamli oyna, keyin ish stoli. To'xtang: kir yuvish mashinasi haqidagi savol.
 7. Oynalar yopiqmi, qarayman, keyin **Boshlash** (Пуск) tugmasini bosaman. «To'rtta ko'k katakcha». Ko'rinadi: menyu.
 8. Quvvat belgisini bosaman. «Blokdagi belgining o'zi». Ko'rinadi: ro'yxat.
 9. Yozuvlarni ovoz chiqarib o'qiyman, **Ishni tugatish** (Завершение работы) ni bosaman. «Avval o'qidim, tarjimasini varaqdan topdim, keyin bosdim». Ko'rinadi: ekran qorayadi.
@@ -217,7 +217,7 @@ Keyingi darsning «Takrorlash» bosqichida eng ko'p xato qilingan 1–2 savol ko
 
 Uyingizda rozetkaga ulangan uchta qurilmani ko'z bilan ko'rib chiqing, hech narsani ochmang: simi, vilkasi, turgan joyi. Har biriga «joyida» yoki «o'zgartirish kerak» deb sababini yozing. Keyin kompyuterni o'chirish qadamlarini yoddan daftarga tushiring.
 
-Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, uni ishlatmang, simini ushlamang. Avval hisoblagich yonidagi umumiy avtomatni o'chiring. Keyin vilkani quruq qo'l bilan korpusidan ushlab sug'uring va qurilmani ustaga ko'rsating. Avtomatni topa olmasangiz, hech narsaga tegmay, ustani chaqiring.
+Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, konspektdagi tartib bo'yicha ish tutiladi.
 
 | Qurilma | Simi | Vilkasi | Turgan joyi | Xulosa va sababi |
 |---|---|---|---|---|

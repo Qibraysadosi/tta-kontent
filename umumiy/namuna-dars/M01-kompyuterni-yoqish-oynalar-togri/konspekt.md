@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kompyuterni yoqish, oynalar va to'g'ri o'chirish"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 3.5.5-, 4.14-, 7.5- va 7.6-bandlar, 2027-yil 14-martgacha (tekshirilgan: 2026-12-22)"
@@ -37,7 +37,7 @@ Tajribali haydovchi yo'lga chiqishdan oldin mashinasini bir aylanib ko'radi. Siz
 
 **Stol.** Kompyuter yonida choy, suv, ho'l latta turmaydi. To'kilgan suv klaviaturani buzadi, simga yetib borsa, tok urishi mumkin.
 
-**O'zingiz.** Suyanchiqqa suyanib o'tiring, oyoq kaftingiz polda, yelkangiz bo'sh tursin. Ekran ko'zdan 60–70 sm uzoqda bo'ladi, 50 sm dan yaqin kelmaydi: sanitariya qoidasi shunday. Qo'lingizni oldinga uzating: barmoq uchi ekranga sal yetmasa, masofa to'g'ri. Ko'zingiz charchasa, sekin yumib oching va derazadan uzoqqa qarang. Ish qancha ko'p bo'lmasin, ikki soatdan keyin 15 daqiqa tanaffus qiling, tushlikdan keyin esa — har soatda.
+**O'zingiz.** Suyanchiqqa suyanib o'tiring, oyoq kaftingiz polda, yelkangiz bo'sh tursin. Ekran ko'zdan 60–70 sm uzoqda bo'ladi, 50 sm dan yaqin kelmaydi: sanitariya qoidasi shunday. Qo'lingizni oldinga uzating: barmoq uchi ekranga sal yetmasa, masofa to'g'ri. Ko'zingiz charchasa, sekin yumib oching va derazadan uzoqqa qarang. Ikki soatdan keyin 15 daqiqa tanaffus qiling, tushlikdan keyin — har soatda.
 
 > **Xavfsizlik.** Sim, vilka va rozetkaga ho'l qo'l bilan tegmang. Sim yorilgan bo'lsa yoki kuyindi hidi chiqsa, hech narsani ushlamang, o'qituvchini chaqiring.
 
@@ -71,7 +71,7 @@ Do'kon kechqurun qanday yopiladi? Kassa sanaladi, mol joyiga qo'yiladi, eshik en
 
 Vilkani sug'urish yoki quvvat tugmasini bosib turish esa kassani sanamay, do'konni ochiq tashlab ketgandek gap. Saqlanmagan ish yo'qoladi, fayllar buzilishi mumkin. Tugma bir marta bosilsa ham natijasi har xil: sozlamaga qarab, kompyuter o'chadi yoki uxlab qoladi. Menyuda esa nima bo'lishini o'zingiz tanlaysiz.
 
-O'chirish ro'yxatida, odatda, uchta ruscha yozuv turadi. Kompyuter yangilanish kutayotgan bo'lsa, «Обновить» (yangilash) so'zli yana ikkitasi qo'shiladi. Avval menyu tarjimasi varag'idan o'zbekchasini toping, keyin bosing. Varaq darsda beriladi, yoningizda bo'lmasa, shu jadval yetadi:
+O'chirish ro'yxatidagi yozuvlar ruscha, bugun uchtasini tanib oling. Kompyuter yangilanish kutayotgan bo'lsa, «Обновить» (yangilash) so'zli yana ikkitasi qo'shiladi. Avval menyu tarjimasi varag'idan o'zbekchasini toping, keyin bosing. Varaq darsda beriladi, yoningizda bo'lmasa, shu jadval yetadi:
 
 | Yozuv | Nima bo'ladi | Qachon tanlanadi |
 |---|---|---|
@@ -102,7 +102,7 @@ Sinfda shu o'n qadam bilan ishlaysiz. Uyda kompyuter bo'lmasa, qadamlarni ikki m
 
 Chiqmasa nima qilinadi:
 
-- **Ekran qorong'i, blok chirog'i esa ikki daqiqadan keyin ham yonib yoki lipillab turibdi.** Kompyuter o'chmagan yoki uxlab qolgan. Sichqonchaning chap tugmasini bir marta bosing. Ekran yonmasa, blokdagi quvvat tugmasini bir marta qisqa bosing: kompyuter uyg'onadi. Soat va rasm chiqsa, 3-qadamdagidek kiring, keyin 7-qadamdan qaytaring.
+- **Ekran qorong'i, blok chirog'i esa ikki daqiqadan keyin ham yonib yoki lipillab turibdi.** Avval monitor chirog'iga qarang: yonmasa, monitorni yoqing. Baribir qorong'imi? Kompyuter uxlab qolgan: sichqonchaning chap tugmasini bir marta bosing. Yonmasa, blokdagi quvvat tugmasini bir marta qisqa bosing. Soat va rasm chiqsa, 3-qadamdagidek kiring. O'chirayotgan bo'lsangiz, 7-qadamdan qaytaring.
 - **Hech qaysi chiroq yonmadi.** Tok kelmayotgan yoki sim bo'shagan bo'lishi mumkin. Simga tegmang, o'qituvchini chaqiring.
 - **Kompyuter qotib qoldi.** Ikki daqiqa kuting. Sichqoncha hamon javob bermasa, o'qituvchini chaqiring. Tugmani bosib turib o'chirish — oxirgi chora, uni o'qituvchi hal qiladi.
 

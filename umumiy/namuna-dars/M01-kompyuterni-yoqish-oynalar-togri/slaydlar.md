@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kompyuterni yoqish, oynalar va to'g'ri o'chirish"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi (tekshirilgan: 2026-12-22)"
@@ -18,7 +18,7 @@ manbalar:
 
 # Slaydlar: Kompyuterni yoqish, oynalar va to'g'ri o'chirish
 
-Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi, taqdimot fayli ish stolida turadi. 8-slayddan keyin taqdimot yopiladi, kompyuter o'chiriladi va o'n qadam jonli ko'rsatiladi. Ikkinchi ko'rsatish 9-qadamda to'xtaydi: o'chirish yozuvi ko'rsatiladi, lekin bosilmaydi. Kompyuter yoniq qoladi va taqdimot darhol 9-slayddan davom etadi.
+Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi, taqdimot fayli ish stolida turadi. 8-slayddan keyin taqdimot yopiladi, kompyuter o'chiriladi va o'n qadam jonli ko'rsatiladi. Ikkinchi ko'rsatish 9-qadamda to'xtaydi: o'chirish yozuvi ko'rsatiladi, lekin bosilmaydi. Guruhda 13–15 kishi bo'lsa, u 3-qadamda tugaydi, qolgani og'zaki aytiladi. Kompyuter yoniq qoladi va taqdimot darhol 9-slayddan davom etadi.
 
 ## Slayd 1
 
@@ -124,7 +124,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi, taqdimot fayli ish stolida t
 
 **Tasvir:** qo'l ostidagi sichqoncha, chap tugmasi rangli; yonida «tik» va «tik-tik» yozuvlari, ekranda oq strelka va uning yo'li
 
-**O'qituvchi izohi:** Ko'rsatib berish, 1 daqiqa. Avval o'z ekraningizda ko'rsatkichni yurgizing, joy tugaganda sichqonchani ko'tarib qo'yishni ko'rsating. Keyin o'quvchilar o'chiq sichqonchada besh martadan bosib ko'radi: ovozidan tez yoki sekinligi bilinadi. Shu payt taqdimotni yoping va kompyuteringizni o'chiring: endi o'n qadam jonli ko'rsatiladi, 9 daqiqa.
+**O'qituvchi izohi:** Ko'rsatib berish, 1 daqiqa. Avval o'z ekraningizda ko'rsatkichni yurgizing, joy tugaganda sichqonchani ko'tarib qo'yishni ko'rsating. Keyin o'quvchilar o'chiq sichqonchada besh martadan bosib ko'radi: ovozidan tez yoki sekinligi bilinadi. Shu payt taqdimotni yoping va kompyuteringizni o'chiring: endi o'n qadam jonli ko'rsatiladi, 9 daqiqa (13–15 kishi bo'lsa, 7).
 
 ## Slayd 9
 
@@ -146,7 +146,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi, taqdimot fayli ish stolida t
 
 - 1: sim, vilka, stol; to'g'ri o'tirish
 - 2–3: monitor, blok, kutish; soat chiqsa — Kirish (Войти)
-- 4–6: Savat va Kalkulyatorni ochish, «×» bilan yopish
+- 4–6: Savat (Корзина) va Kalkulyatorni ochish, «×» bilan yopish
 - 7–9: Boshlash (Пуск), quvvat belgisi, Ishni tugatish (Завершение работы)
 - 10: blok chirog'i o'chgach, monitor
 
@@ -158,7 +158,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi, taqdimot fayli ish stolida t
 
 **Nomi:** Ko'pchilik adashadigan joylar
 
-- Ekran qorong'i — tugmani yana bosmaymiz, kutamiz
+- Endi yoqdik, ekran qorong'i — tugmani yana bosmaymiz, kutamiz
 - Ekran qoraydi — kompyuter hali yoniq bo'lishi mumkin, chiroqqa qaraymiz
 - «×» o'rniga chiziqcha — oyna pastdagi tasmada qoladi
 - Qayta yuklash (Перезагрузка) — o'chirib, yana yoqadi

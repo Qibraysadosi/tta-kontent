@@ -6,7 +6,7 @@ modul: 1
 mavzu: "Kompyuterni yoqish, oynalar va to'g'ri o'chirish"
 soat: 2
 mashgulot_turi: aralash
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://support.microsoft.com/ru-ru/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc — o'chirish, uyqu rejimi va uyg'otish (tekshirilgan: 2026-12-22)"
