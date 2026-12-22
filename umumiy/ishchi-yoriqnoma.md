@@ -47,7 +47,9 @@ Subagent uchun qo'shimcha:
 
 - **lex.uz hujjatlari** — aynan matnini o'qing, qayta hikoyaga tayanmang:
   `python3 tools/lexmatn.py <hujjat raqami> --qidir "<regex>" --kontekst 3` yoki `--qatorlar 120-180`. Hujjat raqami havoladan olinadi: `https://lex.uz/uz/docs/-7577924` → `7577924`. Raqam noma'lum bo'lsa, WebSearch bilan toping.
+- Kelgusi yoki eski tahrir: `python3 tools/lexmatn.py <raqam> --sana 01.01.2027`. Lotin nashri bo'sh chiqsa: `--kirill`.
 - **Boshqa saytlar** — WebSearch va WebFetch. WebFetch uzun sahifaning bir qismini ko'rsatadi: kerakli joy ko'rinmasa, `offset` bilan davom eting.
+- **WebFetch faqat WebSearch yoki oldingi WebFetch natijasida chiqqan havolalar uchun.** O'zingiz yasagan, taxmin qilgan yoki xotiradan yozgan havolani ochmang: ruxsat oynasi chiqadi, egasi uxlayotgan bo'ladi va ish to'xtab qoladi.
 - Sayt ochilmasa, uni chetlab o'tishga urinmang: boshqa rasmiy manba qidiring yoki `[TEKSHIRILSIN]` qo'ying.
 - Uzun matnlarni kontekstingizga to'liq chiqarmang — faqat kerakli qatorlarni o'qing.
 
@@ -72,12 +74,16 @@ Bu darslar repoda «mutaxassis ko'rib chiqishi shart» belgisi bilan turadi; siz
 - Uzun fayllarni bo'lib-bo'lib yozing: avval skelet, keyin bo'limlar. Oxirida faylni o'zingiz bir marta boshidan o'qib chiqing.
 - Tashkilot rekvizitlari faqat `umumiy/tashkilot.yaml` dan olinadi. U yerda yo'q rekvizit o'rniga `[EGASI TO'LDIRADI]`.
 
-## 5. Tekshirish
+## 5. Yangi alifbo haqida
+
+«Lotin yozuviga asoslangan o'zbek alifbosini joriy etish to'g'risida»gi Qonunga o'zgartirish (O'RQ-1184, 2026-yil 21-oktabr, https://lex.uz/uz/docs/-8548754, tekshirilgan: 2026-12-22) 2027-yil 22-apreldan kuchga kiradi: `o'`, `g'`, `sh`, `ch` o'rniga bitta belgili harflar keladi. Materiallar **hozirgi imloda** yoziladi; yangi imloga o'tkazish keyin skript bilan bir yo'la qilinadi. Bu o'zgarish faqat mavzuga tegishli joyda (klaviaturada yozish, hujjat yuritish) tilga olinadi.
+
+## 6. Tekshirish
 
 - Tugatgach, `python3 tools/tekshir.py <papka>` ni ishga tushiring. XATO larni tuzating; OGOH larni ko'rib chiqing va asoslisini tuzating.
 - `holat: tekshirildi` ni yozuvchi o'zi qo'ymaydi: yozuvchi `holat: qoralama` qoldiradi, tekshiruvdan keyin boshqaruvchi o'zgartiradi.
 
-## 6. Qaytarish
+## 7. Qaytarish
 
 Boshqaruvchiga qisqa javob bering (150 so'zdan oshmasin, fayl matnini qaytarmang):
 

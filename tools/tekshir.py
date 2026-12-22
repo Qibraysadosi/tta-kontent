@@ -674,6 +674,9 @@ def dastur_tekshir(papka: Path, h: Hisobot) -> dict:
                 h.xato(kr, f"soatlar yig'indisi {yigindi:g} — jami_soat={jami_soat} ga teng bo'lishi kerak")
             if mash and str(mash).isdigit() and qatorlar != int(mash):
                 h.xato(kr, f"jadvalda {qatorlar} ta mashg'ulot qatori — mashgulotlar_soni={mash} ga teng bo'lishi kerak")
+    for qoshimcha in ("06-yozuvchi-yoriqnomasi.md", "qoshimcha/glossariy.md"):
+        if not (papka / qoshimcha).exists():
+            h.ogoh(papka, f"«{qoshimcha}» yo'q (dars yozuvchilar uchun kerak)")
     reja_tekshiruvi(papka, h)
     natija["hukm"] = hukm_tekshiruvi(papka / "tekshiruv.json", h)
     takror_tekshiruvi(papka, h)

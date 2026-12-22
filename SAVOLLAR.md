@@ -35,3 +35,9 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 ### 8. Hujjatlarda litsenziya yoki guvohnoma rekvizitlari, STIR, telefon ko'rsatilsinmi?
 - Hozirgi taxmin: yo'q; o'rnida `[EGASI TO'LDIRADI]` qoladi.
 - Javob:
+
+### 9. Materiallar 2027-yil 22-apreldan keyin yangi alifboga o'tkazilsinmi?
+- Nega kerak: 2026-yil 21-oktabrdagi O'RQ-1184-son Qonun bilan `o'`, `g'`, `sh`, `ch` o'rniga `ö`, `ğ`, `ş`, `ç` harflari joriy bo'ladi (https://lex.uz/uz/docs/-8548754).
+- Hozirgi taxmin: hammasi hozirgi imloda yoziladi; oxirida yangi imlodagi nusxani skript bilan chiqarish imkoni tayyorlanadi.
+- Javob:
+

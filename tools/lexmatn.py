@@ -8,7 +8,8 @@ Ishlatish:
     python3 tools/lexmatn.py 7577924 --qidir "baholash vosita"    # mos qatorlar (regex, katta-kichik harf farqsiz)
     python3 tools/lexmatn.py 7577924 --qidir "16\\." --kontekst 4 # atrofidagi qatorlar bilan
     python3 tools/lexmatn.py 7577924 --qatorlar 120-180           # berilgan qatorlarni chiqarish
-    python3 tools/lexmatn.py 7577924 --kirill                     # kirill yozuvidagi nashr
+    python3 tools/lexmatn.py 7577924 --kirill                     # kirill yozuvidagi nashr (lotin nashri bo'sh chiqsa)
+    python3 tools/lexmatn.py 4674902 --sana 01.01.2027            # shu sanadagi tahrir (kelgusi o'zgarishlarni ko'rish uchun)
 
 Matn repodan tashqarida saqlanadi (/tmp/lexmatn/), repoga tushmaydi. Apostroflar oddiy ' belgisiga keltiriladi.
 Hujjat raqami — lex.uz havolasidagi son: https://lex.uz/uz/docs/-7577924 → 7577924.
@@ -70,12 +71,14 @@ def tozala(matn: str) -> str:
     return "\n".join(qatorlar)
 
 
-def yukla(raqam: str, kirill: bool, yangidan: bool) -> Path:
+def yukla(raqam: str, kirill: bool, yangidan: bool, sana: str | None = None) -> Path:
     KESH.mkdir(parents=True, exist_ok=True)
-    fayl = KESH / f"{raqam}{'-kirill' if kirill else ''}.txt"
+    fayl = KESH / f"{raqam}{'-kirill' if kirill else ''}{'-' + sana if sana else ''}.txt"
     if fayl.exists() and not yangidan:
         return fayl
     manzil = f"https://lex.uz/docs/{raqam}" if kirill else f"https://lex.uz/uz/docs/-{raqam}"
+    if sana:
+        manzil += f"?ONDATE={sana}"
     sorov = urllib.request.Request(manzil, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(sorov, timeout=90) as javob:
         xom = javob.read().decode("utf-8", errors="replace")
@@ -93,17 +96,20 @@ def main() -> int:
     ap.add_argument("--qatorlar", help="oraliq, masalan 120-180")
     ap.add_argument("--kirill", action="store_true")
     ap.add_argument("--yangidan", action="store_true", help="keshga qaramay qayta yuklash")
+    ap.add_argument("--sana", help="shu sanadagi tahrir, KK.OO.YYYY")
     a = ap.parse_args()
     raqam = re.sub(r"\D", "", a.raqam.split("?")[0])
     if not raqam:
         print("Hujjat raqami noto'g'ri", file=sys.stderr)
         return 2
     try:
-        fayl = yukla(raqam, a.kirill, a.yangidan)
+        fayl = yukla(raqam, a.kirill, a.yangidan, a.sana)
     except Exception as e:  # noqa: BLE001
         print(f"Yuklab bo'lmadi: {e}. WebFetch bilan urinib ko'ring.", file=sys.stderr)
         return 1
     qatorlar = fayl.read_text(encoding="utf-8").split("\n")
+    if sum(map(len, qatorlar)) < 5000 and not a.kirill:
+        print("DIQQAT: matn juda qisqa — bu hujjatning lotin nashri yo'q bo'lishi mumkin, --kirill bilan urinib ko'ring", file=sys.stderr)
     if a.qatorlar:
         bosh, _, oxir = a.qatorlar.partition("-")
         for i in range(max(1, int(bosh)), min(len(qatorlar), int(oxir or bosh)) + 1):
