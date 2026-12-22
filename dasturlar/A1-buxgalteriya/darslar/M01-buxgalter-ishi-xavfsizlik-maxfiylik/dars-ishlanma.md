@@ -14,6 +14,7 @@ manbalar:
   - "https://lex.uz/uz/docs/-8667602 — 0113-26-son SanQvaN, 28-band, 2027-yil 15-martdan (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 va 103 raqamlari (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-4396419 — O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 28-modda (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6257288 — Mehnat kodeksi, 176-, 178- va 179-moddalar (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 3-, 4- va 27-moddalar (tekshirilgan: 2026-12-22)"
@@ -36,7 +37,7 @@ Dars oxirida o'quvchi:
 
 - **Jihoz:** proyektor yoki katta ekran, doska va marker. O'quvchilar kompyuteri bugun o'chiq turadi.
 - **Material:** `amaliy.md` va so'rov varag'i — o'quvchi soniga teng, uchta zaxira bilan; daftar va ruchka; hammaga bitta imzo varag'i. Konspekt va test dars oxirida beriladi: chop etilgan yoki elektron nusxada.
-- **Darsdan oldin, 15 daqiqa:** xonani aylanib chiqing: yorilgan sim, bo'shagan vilka, yo'lakda uzaytirgich yo'qmi? Tok qayerdan o'chirilishini, o't o'chirgich, birinchi yordam qutisi va chiqish yo'lini bilib oling. Imzo varag'iga ism va sana oldindan yozib qo'yiladi. Bitta o'chiq kompyuter yoniga ataylab stakan suv qo'ying: xatoni o'quvchilar topadi.
+- **Darsdan oldin, 15 daqiqa:** xonani aylanib chiqing: yorilgan sim, bo'shagan vilka, yo'lakda uzaytirgich yo'qmi? Tok qayerdan o'chirilishini, o't o'chirgich, birinchi yordam qutisi va chiqish yo'lini bilib oling. Imzo varag'iga ism va sana oldindan yozib qo'yiladi. Bitta o'chiq kompyuter yoniga ataylab bo'sh stakan qo'ying: xatoni o'quvchilar topadi.
 - **Biror narsa yetmasa:** proyektor yoki tok bo'lmasa, slayddagi bandlarni doskaga yozasiz, dars to'liq o'tadi. Varaq chiqmay qolsa, voqealarni o'qib bering, javob daftarga yoziladi.
 
 ### So'rov varag'i
@@ -61,7 +62,7 @@ Olti qoida bilan tanishdim, ularga amal qilaman:
 1. Sim, vilka va rozetkaga faqat ko'z bilan qarayman. Kompyuter blokini ochmayman, simlarni ulab-uzmayman.
 2. Choy va suvni kompyuter stoliga qo'ymayman.
 3. Kuyindi hidi chiqsa yoki sim qizisa, qo'limni olaman va o'qituvchini chaqiraman.
-4. Olov yoki tutun ko'rsam, narsalarni olmay eshikdan chiqaman va 112 ga qo'ng'iroq qilaman.
+4. Olov yoki tutun ko'rsam, hammani ogohlantiraman, narsalarni olmay eshikdan chiqaman va 112 ga qo'ng'iroq qilaman.
 5. Ekranni ko'zimdan 60–70 sm uzoqda tutaman. Ikki soatdan keyin 15 daqiqa dam olaman, tushlikdan keyin — har soatda.
 6. Haqiqiy odamning hujjati va ish haqini darsga olib kelmayman, parolimni hech kimga aytmayman.
 
@@ -84,7 +85,7 @@ Olti qoida bilan tanishdim, ularga amal qilaman:
 | 01:15–01:20 | 5 | Yakun va uy vazifasi | Uy vazifasini aytadi, konspekt va testni ulashadi | Besh tayanch so'zni yozadi, bugungi yangiligini bir gapda aytadi |
 | Jami | 80 | | | |
 
-**Guruh 12 kishidan katta bo'lsa**, yo'l-yo'riq ikki marta o'tiladi: bir safarda ko'pi bilan 12 odam qatnashadi (819-son qaror, 2-ilova, 8-band). Boshidanoq ikki yarimni xonaning ikki chetiga joylang. Ekranda 3-slayd qoladi, 4- va 5-slaydlar ko'rsatilmaydi: qoidalar ish joyining o'zida aytiladi.
+**Guruh 12 kishidan katta bo'lsa**, yo'l-yo'riq ikki marta o'tiladi: bir safarda ko'pi bilan 12 odam qatnashadi (819-son qaror, 2-ilova, 8-band). Guruhning ikki yarmini boshidanoq ikki chetga joylang. Ekranda 3-slayd qoladi, 4- va 5-slaydlar ko'rsatilmaydi: qoidalar ish joyining o'zida aytiladi.
 
 | Vaqt | Siz bilan | Mustaqil |
 |---|---|---|
@@ -177,7 +178,7 @@ Mato hujjati 7-slaydda, jadval doskada to'ladi. Doskaning chetida turing.
 3. Ikkinchi qator — Hisobvaraqqa yozish. «Hisobvaraq (счёт) — bir turdagi summa yig'iladigan varaq. Mato ko'paydi, sotuvchiga qarz paydo bo'ldi: ikkalasini o'z varag'iga yozaman». To'xtayman: «Mato 900 metr emas, 850 metr kelsa-chi?» Kutilgan javob: yozmaymiz, avval sababini topamiz.
 4. Uchinchi qator — Oyni yopish. «30-noyabr. Daromaddan xarajatni ayiraman, sotilgan xalatlarga ketgan mato ham shu xarajatda». Ko'rinadi: «daromad − xarajat = foyda yoki zarar» yozuvi.
 5. To'rtinchi qator — Soliqni hisoblash. «Raqamlar tayyor, budjetga qancha to'lashni endi chiqaraman». Ko'rinadi: uchinchi qatordan to'rtinchisiga strelka.
-6. Beshinchi qator — Hisobot tayyorlash. «Shakllarni to'ldiraman: biri soliq organiga, biri mulk, qarz va foyda haqida. Imzo — Sardordan». Ko'rinadi: to'la jadval.
+6. Beshinchi qator — Hisobot tayyorlash. «Shakllarni to'ldiraman. Soliq hisobotiga Sardor imzo qo'yadi, mulk va foyda hisobotiga — ikkalamiz». Ko'rinadi: to'la jadval.
 7. Barmoq bilan sanayman: «Yig'aman, yozaman, yopaman, hisoblayman, hisobot beraman». To'xtayman: sinf ikki marta takrorlaydi.
 
 ## Ko'p uchraydigan xatolar

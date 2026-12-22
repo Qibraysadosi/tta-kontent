@@ -89,7 +89,7 @@
       "savol": "Soliq hisoboti tayyor, direktor Sardor esa safarda. U telefonda dedi: «Imzo kalitim stolda, parolini aytaman, o'zingiz yuboring». Malika qaysi yo'lni tanlaydi?",
       "variantlar": ["Kalit va parolni olib, hisobotni yuboradi", "O'z kaliti bilan Sardorning nomidan yuboradi", "Parolni yozib olib, kalit yoniga qo'yadi", "Kalitni olmaydi, imzoni Sardorga qoldiradi"],
       "togri": 3,
-      "izoh": "Hisobotni rahbar imzolaydi, birovning kaliti va paroli bilan esa ishlanmaydi, egasi bersa ham. Malika hisobotni tayyorlaydi, Sardor uni o'zi imzolab yuboradi.",
+      "izoh": "Soliq hisobotini rahbar yoki undan yozma vakolat olgan odam imzolaydi, telefondagi gap vakolat emas. Birovning kaliti va paroli bilan ham ishlanmaydi, egasi bersa ham. Malika hisobotni tayyorlaydi, Sardor uni o'zi imzolab yuboradi.",
       "daraja": "qiyin",
       "natija": "N1"
     }

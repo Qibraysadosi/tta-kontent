@@ -66,7 +66,7 @@ Taqdimot faqat o'qituvchi kompyuteridan ko'rsatiladi. Guruhda 13–15 kishi bo'l
 - 1: sim, vilka, rozetkaga faqat ko'z bilan qaraymiz, blokni ochmaymiz
 - 2: choy va suv kompyuter stolida turmaydi
 - 3: kuyindi hidi, qizigan sim — qo'lni olamiz, o'qituvchini chaqiramiz
-- 4: olov yoki tutun — eshikdan chiqamiz, 112
+- 4: olov yoki tutun — hammani ogohlantiramiz, eshikdan chiqamiz, 112
 
 **Tasvir:** to'rtta kichik rasm: yorilgan sim, kompyuter yonidagi stakan, qizigan vilka, chiqish eshigi; dastlabki uchtasining ustida qizil chiziq
 

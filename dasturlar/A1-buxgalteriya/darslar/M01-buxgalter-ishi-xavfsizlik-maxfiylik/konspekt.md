@@ -10,6 +10,7 @@ holat: qoralama
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
   - "https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-4396419 — O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, 28-modda (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6257288 — Mehnat kodeksi, 176-, 178- va 179-moddalar: xodimning shaxsiy ma'lumoti (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 3-, 4- va 27-moddalar (tekshirilgan: 2026-12-22)"
@@ -18,6 +19,7 @@ manbalar:
   - "https://lex.uz/uz/docs/-8667602 — 0113-26-son SanQvaN, 28-band, 2027-yil 15-martdan (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 va 103 raqamlari (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-7694451 — 527-son qaror nizomi, 25-, 29- va 30-bandlar: imtihon va davomat (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-4674902 — Soliq kodeksi, 82-, 273-, 389- va 407-moddalar: soliq hisobotini kim imzolaydi va qachon topshiradi (tekshirilgan: 2026-12-22)"
 ---
 
 # Buxgalter ishi, xavfsizlik va maxfiylik
@@ -50,7 +52,7 @@ Uyda kommunal to'lovlarni qanday yuritasiz? Kvitansiyani olasiz, daftarga yozasi
 
 Hisobvaraq (счёт) — bir turdagi summa yig'iladigan raqamli varaq: mato alohida, bankdagi pul alohida, qarz alohida. Dastlabki ikki bosqich oy davomida har hujjat bilan takrorlanadi. Omborga 900 metrdan kam mato kelgan bo'lsa-chi? Unda hujjat hisobvaraqqa yozilmaydi, avval farqning sababi topiladi.
 
-Oyni yopish (закрытие месяца) oxirgi kuni bajariladi, soliq shundan keyin hisoblanadi. Hisobot ikki xil bo'ladi. Soliq hisoboti (налоговая отчётность) davlatga topshiriladi. Mulk, qarz va foyda ko'rsatilgan hisobot esa rahbarga ham kerak. Ikkalasini rahbar yoki u belgilagan odam imzolaydi. Noyabrning soliq hisoboti dekabrda topshiriladi. Shuning uchun dekabr boshida buxgalterning stolida ikki oy yotadi: noyabr hisoboti va dekabr hujjatlari.
+Oyni yopish (закрытие месяца) oxirgi kuni bajariladi, soliq shundan keyin hisoblanadi. Hisobot ikki xil bo'ladi. Soliq hisoboti (налоговая отчётность) davlatga topshiriladi. Mulk, qarz va foyda ko'rsatilgan hisobot esa rahbarga ham kerak. Ikkalasini rahbar yoki undan yozma vakolat olgan odam imzolaydi. Ikkinchisiga buxgalter ham imzo qo'yadi. Noyabrning soliq hisoboti dekabrda topshiriladi. Shuning uchun dekabr boshida buxgalterning stolida ikki oy yotadi: noyabr hisoboti va dekabr hujjatlari.
 
 Bosqichlarning o'rni almashmaydi. Ofis ijarasi oyiga 1 500 000 so'm turadi. Direktor Sardor shu hujjatni Malikaga aytishni unutdi, deylik. Noyabr xarajati 1 500 000 so'mga kam yoziladi, foyda esa shuncha so'mga ko'p ko'rinadi. Keyin soliq ham, hisobot ham xato chiqadi.
 
@@ -85,7 +87,7 @@ Kompyuterda 4-darsdan ishlaysiz, qoidalarga esa birinchi kuni imzo chekiladi. Da
 1. Sim, vilka va rozetkaga faqat ko'z bilan qaraladi. Kompyuter bloki ochilmaydi, simlar ulab-uzilmaydi.
 2. Choy va suv kompyuter stolida turmaydi.
 3. Kuyindi hidi chiqsa yoki sim qizisa, qo'lingizni oling va o'qituvchini chaqiring: tokni u o'chiradi.
-4. Olov yoki tutun ko'rsangiz, narsalarni olmay eshikdan chiqing va 112 ga qo'ng'iroq qiling.
+4. Olov yoki tutun ko'rsangiz, hammani ogohlantiring, narsalarni olmay eshikdan chiqing va 112 ga qo'ng'iroq qiling.
 5. Ekran ko'zdan 60–70 sm uzoqda tursin. Ikki soat uzluksiz ishlagach, 15 daqiqa tanaffus qiling. Tushlikdan keyin tanaffus har soatda bo'ladi.
 6. Haqiqiy odamning hujjati va ish haqi darsga olib kelinmaydi, parol hech kimga aytilmaydi.
 
@@ -93,7 +95,7 @@ Kimnidir tok ursa, unga qo'l tekkizmang: avval tok o'chiriladi, keyin 103 ga qo'
 
 ## Kurs qanday o'tadi
 
-Kurs 60 dars, sakkiz modul. Noyabr hisobini o'qituvchi bilan yuritasiz, dekabr esa sizning loyihangiz. Imtihonga kirish uchun 120 soatdan kamida 60 soat, ya'ni 30 ta dars qatnashasiz. Yarmidan ko'pini uzrsiz qoldirgan odam kursdan chiqariladi. Og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini keltiring: bu uzrli sabab. Kurs hujjatini olish uchun yakuniy testda 40 savoldan kamida 29 tasiga to'g'ri javob berasiz. Kursdan keyingi birinchi lavozim — buxgalter yordamchisi. Bosh buxgalterlikka staj va qo'shimcha o'qish kerak.
+Kurs 60 dars, sakkiz modul. Noyabr hisobini o'qituvchi bilan yuritasiz, dekabr esa sizning loyihangiz: uni oxirgi darsda himoya qilasiz. 1–7-modullar oraliq nazorat bilan tugaydi. Imtihonga kirish uchun 120 soatdan kamida 60 soat, ya'ni 30 ta dars qatnashasiz. Yarmidan ko'pini uzrsiz qoldirgan odam kursdan chiqariladi. Og'ir kasallik yoki baxtsiz hodisa bo'lsa, hujjatini keltiring: bu uzrli sabab. Kurs hujjatini olish uchun yakuniy testda 40 savoldan kamida 29 tasiga to'g'ri javob berasiz. Kursdan keyingi birinchi lavozim — buxgalter yordamchisi. Bosh buxgalterlikka staj va qo'shimcha o'qish kerak.
 
 ## Qadam-baqadam
 
@@ -137,7 +139,7 @@ Jasur o'zinikini ko'rmoqchi bo'ldi. Malika butun jadvalni ochmadi, faqat Jasurni
 2. Soliq oyning jamlangan raqamlaridan hisoblanadi. Oy yopilmaguncha ular to'liq emas.
 3. Avval ayta olmasligingizni, keyin sababini, oxirida to'g'ri yo'lni aytasiz.
 4. Aytmaysiz: qarz — do'kon va xaridorning ma'lumoti. Do'kon egasiga murojaat qilishni taklif etasiz.
-5. Kompyuterga tegmaysiz, narsalarni olmay eshikdan chiqasiz va 112 ga qo'ng'iroq qilasiz. O'qituvchi hammani olib chiqadi.
+5. Kompyuterga tegmaysiz, hammani ogohlantirasiz, narsalarni olmay eshikdan chiqasiz va 112 ga qo'ng'iroq qilasiz. O'qituvchi hammani olib chiqadi.
 
 ## Yangi atamalar
 

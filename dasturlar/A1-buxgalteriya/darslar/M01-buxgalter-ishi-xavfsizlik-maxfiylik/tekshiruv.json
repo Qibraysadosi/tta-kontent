@@ -1,0 +1,171 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "video-ssenariy.md",
+      "joy": "«Kadrlar jadvali», 03:05–03:50 qatori; konspekt.md, «Buxgalter bir oyda nima qiladi», «Ikkalasini rahbar…» gapi; dars-ishlanma.md, «Ko'rsatib berish qadamlari», 6-qadam",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: «Imzoni Malika emas, direktor qo'yadi» — noto'g'ri. Moliyaviy hisobot shakllariga rahbar bilan birga buxgalteriya hisobini yurituvchi shaxs yoki bosh buxgalter ham imzo qo'yadi (3567-son nizom, 4-band, https://lex.uz/uz/docs/-7194594); balans va natijalar shakli oxirida ikkala imzo uchun joy bor. O'RQ-404-son Qonunning 13-moddasi ham buxgalteriya vazifasini bajaruvchi shaxs imzosini talab qiladi, usiz hujjat haqiqiy emas. «Moviy ip»da bu shaxs — Malika. Konspektda va 6-qadamda ham faqat rahbar imzosi aytilgan, 37-, 38- va 55-darslardagi rasmiy shakl shunga zid chiqadi.",
+      "tuzatish": "Uch joyda ham shunday deng: ikkala hisobotni rahbar (yoki undan yozma vakolat olgan odam) imzolaydi, mulk, qarz va foyda hisobotiga buxgalter ham imzo qo'yadi. Manbalar ro'yxatiga 3567-son nizomning 4-bandini qo'shing. Papkadan tashqarida: `06-yozuvchi-yoriqnomasi.md`, «Vakolat chegarasi» jadvalidagi «hisobotni rahbarga imzoga tayyorlaydi» qatoriga «moliyaviy hisobotga o'zi ham imzo qo'yadi» degan aniqlik kerak.",
+      "yamoq": [
+        {
+          "fayl": "video-ssenariy.md",
+          "eski": "Imzoni Malika emas, direktor qo'yadi.",
+          "yangi": "Ikkala shaklga direktor imzo qo'yadi, ikkinchisiga — Malika ham."
+        },
+        {
+          "fayl": "video-ssenariy.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"\n  - \"https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)\""
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "Ikkalasini rahbar yoki u belgilagan odam imzolaydi.",
+          "yangi": "Ikkalasini rahbar yoki undan yozma vakolat olgan odam imzolaydi. Ikkinchisiga buxgalter ham imzo qo'yadi."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"\n  - \"https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)\""
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "«Shakllarni to'ldiraman: biri soliq organiga, biri mulk, qarz va foyda haqida. Imzo — Sardordan»",
+          "yangi": "«Shakllarni to'ldiraman. Soliq hisobotiga Sardor imzo qo'yadi, mulk va foyda hisobotiga — ikkalamiz»"
+        },
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-2931253 — O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 13- va 28-moddalar (tekshirilgan: 2026-12-22)\"\n  - \"https://lex.uz/uz/docs/-7194594 — 3567-son nizom, 4-band: moliyaviy hisobotga rahbar va buxgalter imzo qo'yadi (tekshirilgan: 2026-12-22)\""
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md",
+      "joy": "Sarlavhadagi «manbalar» ro'yxati va «Noyabrning soliq hisoboti dekabrda topshiriladi» gapi; video-ssenariy.md da ham shunday",
+      "ogirlik": "mayda",
+      "muammo": "5-band: soliq hisoboti muddati haqidagi gap to'g'ri, lekin manbasi ko'rsatilmagan: ikkala faylning ro'yxatida Soliq kodeksi yo'q.",
+      "tuzatish": "Soliq kodeksini qo'shing: QQS hisoboti keyingi oyning 20-sanasigacha (273-modda), daromad solig'i va ijtimoiy soliq hisoboti 15-sanasigacha (389-, 407-moddalar). Konspektda hisobotni kim imzolashi uchun 82-modda ham kerak.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-7694451 — 527-son qaror nizomi, 25-, 29- va 30-bandlar: imtihon va davomat (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-7694451 — 527-son qaror nizomi, 25-, 29- va 30-bandlar: imtihon va davomat (tekshirilgan: 2026-12-22)\"\n  - \"https://lex.uz/uz/docs/-4674902 — Soliq kodeksi, 82-, 273-, 389- va 407-moddalar: soliq hisobotini kim imzolaydi va qachon topshiradi (tekshirilgan: 2026-12-22)\""
+        },
+        {
+          "fayl": "video-ssenariy.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 27-modda (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-6234904 — O'RQ-793-son «Elektron raqamli imzo to'g'risida»gi Qonun, 27-modda (tekshirilgan: 2026-12-22)\"\n  - \"https://lex.uz/uz/docs/-4674902 — Soliq kodeksi, 273-, 389- va 407-moddalar: oylik soliq hisoboti keyingi oyda topshiriladi (tekshirilgan: 2026-12-22)\""
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "test.json",
+      "joy": "A1-M01-Q10",
+      "ogirlik": "mayda",
+      "muammo": "8-band: konspektda hisobotni «u belgilagan odam» ham imzolashi aytilgan, savolda esa Sardor telefonda «o'zingiz yuboring» deydi. Shu sabab «O'z kaliti bilan Sardorning nomidan yuboradi» varianti ham to'g'ridek ko'rinadi, izoh uning nega xato ekanini aytmaydi. Kalit to'g'ri: vakilning vakolati hujjat bilan tasdiqlanadi (Soliq kodeksi, 82-modda).",
+      "tuzatish": "Izohda telefondagi gap yozma vakolat emasligini ayting. Konspektdagi gap 1-kamchilik yamog'ida aniqlashtirilgan.",
+      "yamoq": [
+        {
+          "fayl": "test.json",
+          "eski": "Hisobotni rahbar imzolaydi, birovning kaliti va paroli bilan esa ishlanmaydi, egasi bersa ham. Malika hisobotni tayyorlaydi, Sardor uni o'zi imzolab yuboradi.",
+          "yangi": "Soliq hisobotini rahbar yoki undan yozma vakolat olgan odam imzolaydi, telefondagi gap vakolat emas. Birovning kaliti va paroli bilan ham ishlanmaydi, egasi bersa ham. Malika hisobotni tayyorlaydi, Sardor uni o'zi imzolab yuboradi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Imzo varag'i», 4-qoida; konspekt.md, «Kompyuter xonasidagi olti qoida», 4-qoida va «Javoblar», 5-javob; slaydlar.md, Slayd 4, 4-band",
+      "ogirlik": "mayda",
+      "muammo": "6-band: olov yoki tutunni ko'rgan o'quvchi eshikdan chiqadi va 112 ga qo'ng'iroq qiladi, lekin boshqalarni ogohlantirishi aytilmagan. Manba qilib olingan yo'riqnomada xabar berish ham bor (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 25-band). O'qituvchi tutunni ko'rmagan bo'lishi mumkin.",
+      "tuzatish": "To'rt joyda ham birinchi harakat — hammani ogohlantirish bo'lsin.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "4. Olov yoki tutun ko'rsam, narsalarni olmay eshikdan chiqaman va 112 ga qo'ng'iroq qilaman.",
+          "yangi": "4. Olov yoki tutun ko'rsam, hammani ogohlantiraman, narsalarni olmay eshikdan chiqaman va 112 ga qo'ng'iroq qilaman."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "4. Olov yoki tutun ko'rsangiz, narsalarni olmay eshikdan chiqing va 112 ga qo'ng'iroq qiling.",
+          "yangi": "4. Olov yoki tutun ko'rsangiz, hammani ogohlantiring, narsalarni olmay eshikdan chiqing va 112 ga qo'ng'iroq qiling."
+        },
+        {
+          "fayl": "konspekt.md",
+          "eski": "5. Kompyuterga tegmaysiz, narsalarni olmay eshikdan chiqasiz va 112 ga qo'ng'iroq qilasiz.",
+          "yangi": "5. Kompyuterga tegmaysiz, hammani ogohlantirasiz, narsalarni olmay eshikdan chiqasiz va 112 ga qo'ng'iroq qilasiz."
+        },
+        {
+          "fayl": "slaydlar.md",
+          "eski": "- 4: olov yoki tutun — eshikdan chiqamiz, 112",
+          "yangi": "- 4: olov yoki tutun — hammani ogohlantiramiz, eshikdan chiqamiz, 112"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Kerakli jihoz va tayyorgarlik», «Darsdan oldin» bandi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: o'qituvchi rozetkaga ulangan bo'lishi mumkin bo'lgan kompyuter yoniga ataylab suvli stakan qo'yadi. Bu darsning 2-qoidasiga va yo'riqnomaning namlik haqidagi talabiga zid (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 16-band).",
+      "tuzatish": "Bo'sh stakan qo'yilsin: mashq o'zgarmaydi, to'kilish xavfi yo'qoladi.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Bitta o'chiq kompyuter yoniga ataylab stakan suv qo'ying: xatoni o'quvchilar topadi.",
+          "yangi": "Bitta o'chiq kompyuter yoniga ataylab bo'sh stakan qo'ying: xatoni o'quvchilar topadi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Darsning borishi», «Guruh 12 kishidan katta bo'lsa» abzasi, 2-gap",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «ikki yarimni» so'zi «2,5» deb o'qiladi, gap esa guruhning ikki yarmi haqida.",
+      "tuzatish": "«Guruhning ikki yarmini» deb yozing.",
+      "yamoq": [
+        {
+          "fayl": "dars-ishlanma.md",
+          "eski": "Boshidanoq ikki yarimni xonaning ikki chetiga joylang.",
+          "yangi": "Guruhning ikki yarmini boshidanoq ikki chetga joylang."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "konspekt.md",
+      "joy": "«Kurs qanday o'tadi» bo'limi, 2-gap",
+      "ogirlik": "mayda",
+      "muammo": "2-band: o'quv dasturining 1.1-mavzusida baholash qoidalari bor. Konspektda modul oxiridagi oraliq nazorat va loyiha himoyasi aytilmagan, darsga kelmagan o'quvchi buni bilmay qoladi.",
+      "tuzatish": "1–7-modullar oraliq nazorat bilan tugashini va loyiha oxirgi darsda himoya qilinishini qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "konspekt.md",
+          "eski": "Noyabr hisobini o'qituvchi bilan yuritasiz, dekabr esa sizning loyihangiz.",
+          "yangi": "Noyabr hisobini o'qituvchi bilan yuritasiz, dekabr esa sizning loyihangiz: uni oxirgi darsda himoya qilasiz. 1–7-modullar oraliq nazorat bilan tugaydi."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Dars to'liq, vaqti, hisoblari va test kaliti qayta tekshirildi: farq yo'q, qolgan me'yorlar rasmiy matnga mos. Bitta jiddiy xato — moliyaviy hisobotni kim imzolashi; yamoqlar qo'llangach, qayta tekshiruvga beriladi.",
+  "tekshirildi": "2026-12-22"
+}
