@@ -3,7 +3,7 @@ dastur: A2-mobilografiya
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -351,7 +351,7 @@ Suratga olish va telefonda montaj mashg'ulotlari o'quv xonasida va markaz hovlis
 | Telefonda montaj dasturi | CapCut (bepul imkoniyatlari), muqobili — VN | har telefonda |
 | Kompyuterda montaj dasturi | DaVinci Resolve bepul versiyasi, muqobili — Shotcut | har kompyuterda |
 | Mashq mahsuloti | tandir non, patir, bulochka, qog'oz xalta, lenta | 9 mashg'ulotga, har safar 1 to'plam |
-| Mashq buyumlari | 9-mashg'ulotga piyola, 11-mashg'ulotga likopda olma | 8 ta piyola, 4 ta likop, 16 ta olma |
+| Mashq buyumlari | 9-mashg'ulotga piyola, 11-mashg'ulotga likopda olma, 42-mashg'ulotga likop, piyola va choynak | 8 ta piyola, 4 ta likop, 16 ta olma, 1 ta choynak |
 | Tarqatma varaqalar | xavfsizlik, rozilik, ssenariy, raskadrovka, kadrlar ro'yxati, brif, shartnoma, sifat varag'i | har tinglovchiga 1 to'plam |
 | Aptechka | tarkibi to'liq, joyi ko'rsatilgan | 1 dona |
 

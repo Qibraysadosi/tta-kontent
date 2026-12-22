@@ -1,7 +1,7 @@
 ---
 dastur: A2-mobilografiya
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

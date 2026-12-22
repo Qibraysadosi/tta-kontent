@@ -1,7 +1,7 @@
 ---
 dastur: A2-mobilografiya
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -81,7 +81,7 @@ Suratga olish kuni (33-dars): 06:30 — joyga yetib kelish, xavfsizlik varag'i; 
 
 Kichik misol — bitta 15 soniyalik video: 5 soat × 50 000 = 250 000; xarajat 30 000; zaxira 28 000; jami 308 000; soliq 3 080; 311 080, yaxlitlab 320 000 so'm.
 
-Budjet qisqarsa (Sevara: «1 150 000 so'mdan ko'p bera olmayman»): narx tushirilmaydi, ish qisqaradi. Hikoya videosi olib tashlanadi: montaj 2 soat, suratga olish 1 soat, ssenariy va tuzatish 1 soat kamayadi, 22 soatdan 18 soat qoladi: 900 000 + 120 000 = 1 020 000; zaxira 102 000; 1 122 000; soliq 11 220; 1 133 220, yaxlitlab 1 140 000 so'm.
+Budjet qisqarsa (Sevara: «1 150 000 so'mdan ko'p bera olmayman»): narx tushirilmaydi, ish qisqaradi. Hikoya videosi olib tashlanadi: montaj 2 soat, suratga olish 1 soat, kadrlar ro'yxati va tuzatish 1 soat kamayadi, 22 soatdan 18 soat qoladi: 900 000 + 120 000 = 1 020 000; zaxira 102 000; 1 122 000; soliq 11 220; 1 133 220, yaxlitlab 1 140 000 so'm.
 
 ### Kadrlar banki
 
@@ -205,7 +205,7 @@ Bu — o'qituvchi uchun namuna. O'quvchi shu olti turdan foydalanib o'z rejasini
 | Yorug'lik | deraza, oq karton, LED stol chirog'i | och rangli devor yoki oq mato | 12, 13, 15, 18, 34, 35, 42, 55 |
 | Peshtaxta | sinf stoli, oq mato, savat, narx taxtachasi, fartuk | — | 14, 15, 18, 34, 35, 42, 55 |
 | Mahsulot | 3 tandir non, 1 patir, 4 shirin bulochka, qog'oz xalta, lenta | o'quvchi uydan olib kelgan non | 10, 12, 13, 15, 18, 34, 35, 42, 55 |
-| Mashq buyumi | 9-darsda — har juftlikka piyola; 11-darsda — har guruhga likopda to'rtta olma; 14-darsda — peshtaxtadagi savat, ustiga oq mato yopilgan, mahsulotsiz | uydagi bir rangli oddiy buyum | 9, 11, 14 |
+| Mashq buyumi | 9-darsda — har juftlikka piyola; 11-darsda — har guruhga likopda to'rtta olma; 14-darsda — peshtaxtadagi savat, ustiga oq mato yopilgan, mahsulotsiz; 42-darsda — likop, piyola va choynak | uydagi bir rangli oddiy buyum | 9, 11, 14, 42 |
 
 Kurs standarti: qisqa video — 1080×1920 (9:16), rolik — 1920×1080 (16:9), 30 kadr/soniya, MP4. Telefon 1080p da ola olmasa, 720p qabul qilinadi va bu baholashda kamchilik hisoblanmaydi.
 
@@ -275,7 +275,7 @@ Markaz kadrlar banki: o'qituvchi birinchi guruhdan oldin yuqoridagi 36 kadr va m
 |---|---|---|---|
 | 1 | yo'l-yo'riq imzosi | hamma amaliy ish | yo'l-yo'riq dars oldidan alohida o'tkaziladi, imzosiz suratga olishga chiqilmaydi |
 | 2 | xavfsizlik nazorat varag'i | 8, 13, 14, 33, 34, 35, 42, 55 | bo'sh varaq, sherigi bilan to'ldiradi |
-| 3 | rozilik varaqasi | 8, 17, 18, 33, 35, 42, 55 | bo'sh varaq va uch gap yozilgan kartochka |
+| 3 | rozilik varaqasi | 8, 10, 12, 13, 17, 18, 33, 34, 35, 42, 55 | bo'sh varaq va uch gap yozilgan kartochka |
 | 4 | `iliq-non` papkasi, nomlash qoidasi | 8, 15, 18, 28, 39, 56 | papkani dars boshida uch daqiqada ochadi |
 | 10 | MQ-01 … MQ-05 | 19, 20 | markaz banki |
 | 12, 13 | MQ-11, MQ-12, MQ-13 | 23 | markaz banki |
@@ -346,7 +346,7 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn turadi:
 | Yo'lning qatnov qismida va piyodalar o'tish joyida suratga olmaymiz. Ko'cha kadri trotuardan, sherik kuzatib turganda olinadi. | 2, 8, 14, 33 |
 | Simi yoki vilkasi shikastlangan chiroqni ulamaymiz. Lampani mato yoki qog'oz bilan yopmaymiz: u qizib, yonib ketishi mumkin. | 2, 13, 35, 42 |
 | Orqaga yurib olganda yoningizda sherik bo'lsin: siz ekranga qaraysiz, u yo'lga qaraydi. | 14, 42 |
-| Avval rozilik, keyin yozish tugmasi. Bola bo'lsa — ota-onasining yozma roziligi. Odam fikridan qaytsa, kadrni o'chiramiz. | 3, 8, 10, 17, 18, 35, 42, 55 |
+| Avval rozilik, keyin yozish tugmasi. Bola bo'lsa — ota-onasining yozma roziligi. Odam fikridan qaytsa, kadrni o'chiramiz. | 3, 8, 10, 12, 13, 17, 18, 34, 35, 42, 55 |
 | Quloqchin ovozi eng yuqorisining 60 foizidan oshmasin. Har soatda o'n daqiqa quloq va ko'zga dam bering. | 16, 27, 39, 46 |
 | Nonga toza qo'l bilan tegamiz. Suratga olingan, ko'p qo'l tekkan non sotilmaydi va birovga berilmaydi. | 10, 12, 13, 15, 18, 34, 35, 42, 55 |
 
@@ -354,7 +354,7 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn turadi:
 
 Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim. `amaliy.md` da nazoratga o'xshash mashq turadi: sinfda «Takrorlash» daqiqasiga sig'adigan qismi, davomi — qayta topshiradigan o'quvchi uchun uyda. Haqiqiy varaq faqat `baholash/` papkasida.
 
-Qaysi nazoratda qaysi natija baholanadi: 8 — N1, N2, N3; 18 — N4, N5, N6; 28 — N9, N11; 38 — N8, N9, N12; 48 — N7, N8, N10; 54 — N12, N13; 59 — N1, N3, N4, N9, N11, N14; 60 — N8, N10, N12, N13, N14. Yakuniy testda hamma natija bo'yicha savol bor.
+Qaysi nazoratda qaysi natija baholanadi: 8 — N1, N2, N3; 18 — N4, N5, N6; 28 — N9, N11; 38 — N8, N9, N12; 48 — N7, N8, N10; 54 — N12, N13; 59 — N1, N3, N4, N9, N11, N14; 60 — N8, N10, N12, N13, N14. Nazoratdagi 10 ta savol modulning qolgan kodlarini ham qamraydi: 1-oraliqda N6; 2-oraliqda N1, N2, N3, N7; 3-oraliqda N6, N7; 4-oraliqda N1, N2, N4, N6, N7, N11; 5-oraliqda N3, N4, N5, N11; 6-oraliqda N11, N14. Yakuniy testda hamma natija bo'yicha savol bor.
 
 ### 1-modul. Kirish, xavfsizlik va telefon kamerasi (1–8-mashg'ulotlar)
 
@@ -386,7 +386,7 @@ Qaysi nazoratda qaysi natija baholanadi: 8 — N1, N2, N3; 18 — N4, N5, N6; 28
 
 ### 5-modul. Kompyuterda montaj, rang va ovoz (39–48-mashg'ulotlar)
 
-- **Albatta kiradi:** fayl ko'chirish va loyiha sozlamasi (39); sakkizta tezkor tugma (40); rolik ssenariysi (41); beshta gorizontal kadr va izoh ovozi (42); xomaki variant (43); rang (44, 45); ovoz (46); titr, logotip va eksport (47). 42-darsda ikki guruh kadr oladi, ikkitasi jim joyda izoh matnini petlichka bilan yozib, quloqchinda tekshiradi; taxminan 20 daqiqadan keyin almashadi. Ovoz `IN-izoh-rolik` deb saqlanadi: 43-dars shu fayldan boshlanadi.
+- **Albatta kiradi:** fayl ko'chirish va loyiha sozlamasi (39); sakkizta tezkor tugma (40); rolik ssenariysi (41); beshta gorizontal kadr va izoh ovozi (42); xomaki variant (43); rang (44, 45); ovoz (46); titr, logotip va eksport (47). 42-darsda ikki guruh kadr oladi, ikkitasi jim joyda (shu paytda bo'sh turgan kompyuter xonasida) izoh matnini petlichka bilan yozib, quloqchinda tekshiradi; taxminan 20 daqiqadan keyin almashadi. Ovoz `IN-izoh-rolik` deb saqlanadi: 43-dars shu fayldan boshlanadi.
 - **Boshqa modulga qoldiriladi:** telefonda o'rgatilgan kesish va matn qoidalari qayta tushuntirilmaydi, faqat eslatiladi; maxsus effekt va murakkab grafika kursga kirmaydi; mijoz bilan ishlash — 6-modulga.
 - **Ko'p qiynaladigan joy:** kabel ulanmasa, fayl boshqa yo'l bilan ko'chiriladi (adapter, xotira kartasi); kadr tezligi loyiha boshida qo'yiladi, keyin o'zgarmaydi; papkasi ko'chirilgan kadr dasturda yo'qoladi; menyu inglizcha — har darsda ishlatiladigan 5–7 so'z oldindan doskaga yoziladi.
 - **Oraliq nazorat:** 48-mashg'ulot. Rolik topshiriladi, qarorlar uch-to'rt kishilik guruhda ikki daqiqadan tushuntiriladi.

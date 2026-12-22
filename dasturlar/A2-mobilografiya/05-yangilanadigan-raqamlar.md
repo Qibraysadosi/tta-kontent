@@ -1,7 +1,7 @@
 ---
 dastur: A2-mobilografiya
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

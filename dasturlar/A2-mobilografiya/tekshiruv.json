@@ -1,141 +1,36 @@
 {
-  "hukm": "otmadi",
-  "bandlar": {"1": true, "2": false, "3": true, "4": true, "5": false, "6": true, "7": true, "8": false, "9": true, "10": true, "11": true, "12": false},
+  "hukm": "otdi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
     {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "«Natijalar» ustuni, 8-, 18-, 48- va 59-qatorlar",
-      "ogirlik": "jiddiy",
-      "muammo": "2-band: natija kodlari pasport (natijalar jadvali), 01 (4-bo'lim) va 03 (qamrov jadvali) bilan mos emas. U yerda N6 1- va 2-oraliq nazoratda, N7 5-oraliq nazoratda, N1, N3 va N14 59-mashg'ulotda tekshiriladi deyilgan. Kalendarda esa 8 — N1, N2, N3; 18 — N4, N5, N7; 48 — N8, N10; 59 — N4, N9, N11.",
-      "tuzatish": "Kalendarga qo'shing: 8 — N6, 18 — N6, 48 — N7, 59 — N1, N3, N14. Keyin 03 dagi «Qaysi mashg'ulotlarda o'rgatiladi» ustunini yangilang: N1, N3, N14 ga 59; N6 ga 8 va 18; N7 ga 48."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "38-qator; 01 da 4.7, 4.10 va 4-modul oraliq nazorati; 06 da «Darslar o'rtasidagi bog'liqlik» jadvali, 35-qator",
-      "ogirlik": "jiddiy",
-      "muammo": "8-band: 4-modul nazorati ikkala video uchun ssenariy va raskadrovka so'raydi, 31- va 32-mashg'ulotlarda esa ular faqat 2-video uchun tuziladi (06 da ham shunday). 3-video («Novvoy Karim aka») ssenariysi va raskadrovkasi hech bir mashg'ulotda tayyorlanmaydi, o'quvchi 38-mashg'ulotda uni topshira olmaydi.",
-      "tuzatish": "Eng oson yo'li: 06 dagi 3-video jadvali 35-mashg'ulotda tayyor kadrlar ro'yxati sifatida beriladi; 38-mashg'ulotda 2-videodan ssenariy va raskadrovka, 3-videodan shu ro'yxat va tanlangan ikki gap so'raladi. 02 (38-qator), 01 (4.7, 4.10, oraliq nazorat qatori) va 06 (bog'liqlik jadvali, 4-modul) shunga moslansin."
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Xavfsizlik chegaralari», tayyor ogohlantirishlar jadvali, «Avval rozilik, keyin yozish tugmasi» qatori; «Darslar o'rtasidagi bog'liqlik» jadvali, 3-mashg'ulot qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 04 va 01 ga «rozilik suratga olishning o'ziga ham kerak» degan qoida kiritildi, 06 dagi ikki ro'yxat esa kengaytirilmadi. 12- va 13-darslarda odam yuzi yoritiladi, 34-darsda IN-27 kadrida Sevara o'rta planda ko'rinadi, lekin bu darslarga rozilik eslatmasi ham, rozilik varaqasi ham yozilmagan.",
+      "tuzatish": "Ogohlantirish qatoriga 12, 13 va 34 ni qo'shing. Bog'liqlik jadvalidagi ro'yxat shunday bo'lsin: 8, 10, 12, 13, 17, 18, 33, 34, 35, 42, 55."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Darslar o'rtasidagi bog'liqlik» jadvali, 42- va 43-qatorlar; 01 da 5.4, 5.5 va 5.9",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: 43-mashg'ulotda ovozi ulangan rolik yig'iladi, lekin 53 so'zlik izoh ovozi qaysi darsda yozilishi va fayli qanday nomlanishi hech qayerda aytilmagan (27-darsda faqat ovoz yozish usuli o'rgatiladi). 47-mashg'ulotga kerak bo'lgan logotip fayli ham ro'yxatda yo'q. 42-, 43-, 46- va 47-darslarni turli yozuvchilar yozadi, har biri o'zicha taxmin qiladi.",
-      "tuzatish": "42-mashg'ulotga (petlichka shu yerda bor) yoki 43-mashg'ulot boshiga izoh ovozini yozish qadamini qo'shing va 01 dagi 5.4 yoki 5.5 matnida ayting. Jadvalga ikki fayl kiriting: `IN-izoh-rolik` (43-, 46-, 48-darslarda ishlatiladi) va `IN-logotip` (47-darsda, markaz tayyorlaydi). Ikkalasi markaz bankida ham tursin."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "4-bo'lim, «Mualliflik huquqi», mijoz bilan shartnoma bandi; 01 da 6.4; 06 da E varaq, 8-band",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: «shartnomada aytilmagan huquq o'tmaydi» — umumiy qoida (O'RQ-42, 39-modda). Video esa audiovizual asar, unga 40-moddada maxsus qoida bor: shartnomada boshqacha yozilmasa, mutlaq huquqlar tayyorlovchiga o'tadi. Tayyorlovchi — ish tashabbusi va javobgarligini olgan shaxs (3-modda), u mijoz bo'lib chiqishi ham mumkin. Hujjatlarda 40-modda tilga olinmagan, shuning uchun o'quvchi «yozilmagani menda qoladi» degan noto'g'ri xulosa bilan qoladi.",
-      "tuzatish": "04 ga 40-moddani qo'shing. 01 (6.4) dagi gapni «tayyorlovchi kimligi va huquqlar kimda qolishi shartnomada ochiq yoziladi» deb almashtiring. 06 dagi E varaqning 8-bandiga «tayyorlovchi kim, qaysi huquqlar o'tadi» so'zlarini kiriting."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Umumiy ma'lumot» jadvali, «Yakuniy hujjat» qatori; 01 da 1.5, oxirgi abzas",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: vauchersiz (pullik) guruhga ham sertifikat berilishi yozilgan. 88-son qaror, 6-ilova, 9-band «l» bo'yicha qo'shimcha ta'limdan keyin guvohnoma beriladi. Yangilangan me'yoriy bazada ham shunday, A4 va A5 da to'g'ri yozilgan.",
-      "tuzatish": "«Vaucher guruhida — sertifikat (527-son nizom, 1-ilova); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 23, 6-ilova, 9-band «l»)» deb yozing, 01 ni ham shunga moslang."
-    },
-    {
-      "fayl": "03-kompetensiya-matritsasi.md",
-      "joy": "«Talablar va mashg'ulotlar» jadvali, D2.5 qatori",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: standartdan to'liq ko'chirilmagan. UZ-KS-2026-T1.0-0235 da D2.5 ichida ikki vazifa bor: D2.01.5 (kamera harakati) va D2.02.5 (badiiy yoritish, keskinlik chuqurligi, dinamik diapazon). Jadvalda faqat birinchisining mazmuni bor, ikkinchisi «Bog'lanmagan talablar» da ham yo'q. TZ 4.6-band har bir talabni so'raydi. Xato umumiy klassifikatordan o'tgan.",
-      "tuzatish": "D2.5 o'rniga ikki qator yozing: D2.01.5 — 10, 14, 34, 35, 42 (N4, N6, N7); D2.02.5 — 11, 12, 13, 15, 42 (N4, N5). Log va RAW profillar, professional yoritish sxemalari «Bog'lanmagan talablar» ga kirsin. `umumiy/kasblar-klassifikatori.md` dagi D2.5 qatorini boshqaruvchi to'ldirsin (B2 uchun ham kerak)."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "1.5, umumiy yakuniy ball haqidagi gap; 00 da «Baholash tizimi», 1-band",
+      "joy": "«Har modul bo'yicha eslatma», «Qaysi nazoratda qaysi natija baholanadi» abzasi",
       "ogirlik": "mayda",
-      "muammo": "5-band: vaucher guruhida testdan kamida 71 ball olgan bitiruvchi imtihondan o'tgan hisoblanadi va sertifikat oladi (527-son nizom, 25-band). «Umumiy ball ham 71 bo'lsin» degan ichki qoida bu huquqni toraytirib qo'yadi. A1 va A3 da ham shunga o'xshash ichki chegara bor.",
-      "tuzatish": "«Vaucher guruhida sertifikat uchun test natijasi yetarli, umumiy ball — ichki sifat ko'rsatkichi» deb aniqlang. Hamma A dastur uchun bitta qaror qabul qilinsin."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Baholash tizimi», 3-band (qayta imtihon)",
-      "ogirlik": "mayda",
-      "muammo": "5-band: qayta imtihon rasmiy tartib sifatida berilgan. Bu 183-son qarorning 3-ilovasidagi nizomdan (41-band), vaucher nizomida esa bunday tartib yo'q (yangilangan me'yoriy baza, 5- va 6-bo'limlar).",
-      "tuzatish": "«Markazning ichki qoidasi (namuna — 183-son nizom, 41-band)» deb yozing."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Umumiy ma'lumot» jadvali, «Guruh» qatori; 01 da 1.4",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 12 kishilik chegara 819-son qarorning rasmiy talabi qilib ko'rsatilgan. U xodimlar va korxona amaliyotidagi o'quvchilarga tegishli; oddiy sinf darsida bu — bizning taklif (me'yoriy baza, 9-bo'lim).",
-      "tuzatish": "Yoniga «markaz tartibi» deb qo'shing, 14-manbani namuna sifatida qoldiring."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Bitiruvchi qayerda ishlay oladi», 4-band",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «montajchi yordamchisi» 6-manbada yo'q: standart loyihasida to'rt kasb bor, ular orasida yordamchi lavozim uchramaydi.",
-      "tuzatish": "«Markaz mo'ljali» deb belgilang yoki klassifikatordagi «Videomontaj assistenti» (34350098) nomi va manbasini bering."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Xona, jihoz va sarf materiallari», «Xona» bandi; 01 da 5-bo'lim, «Kompyuter xonasi» qatori",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 59-mashg'ulotda vaucher guruhi testni ecosys.mehnat.uz da topshiradi, lekin kompyuter xonasi faqat 5-modul va 56-mashg'ulotga yozilgan. 42-mashg'ulot esa suratga olish darsi, unga peshtaxta va bo'sh joy kerak.",
-      "tuzatish": "Kompyuter xonasi ro'yxatiga 59 ni qo'shing, 42 uchun o'quv xonasini ko'rsating."
+      "muammo": "12-band: ro'yxatda faqat kalendardagi 2–3 kod bor, oraliq nazorat shabloni (`umumiy/shablonlar/baholash/oraliq.md`) esa modulning har natijasi kamida bir marta uchrashini so'raydi. Nazorat varag'ini yozuvchi faqat shu ro'yxatga tayansa, 7-darsdagi N6 1-oraliqda, 16- va 17-darslardagi N7 2-oraliqda so'ralmay qoladi.",
+      "tuzatish": "Kalendarni o'zgartirmang, abzasga bir gap qo'shing: «Nazoratdagi 10 ta savol modulning qolgan kodlarini ham qamraydi: 1-oraliqda N6; 2-oraliqda N1, N2, N3, N7; 3-oraliqda N6, N7; 4-oraliqda N1, N2, N4, N6, N7, N11; 5-oraliqda N3, N4, N5, N11; 6-oraliqda N11, N14»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Dastur va jihozlar» jadvali, «Mahsulot» qatori; 00 da «Sarf materiallari»; 01 da 5-bo'lim, «Mashq mahsuloti»",
+      "joy": "«Dastur va jihozlar» jadvali, «Mashq buyumi» qatori; 5-modul eslatmasidagi 42-dars; 01 da 5-bo'lim, «Mashq buyumlari» qatori",
       "ogirlik": "mayda",
-      "muammo": "12-band: 12- va 13-darslarda MQ-11 … MQ-13 uchun non kerak, mahsulot esa faqat 10-, 15-, 18-, 34-, 35-, 42-, 55-darslarga yozilgan («7 mashg'ulot»). 9-, 11- va 14-darslarda ham qaysi buyum olinishi aytilmagan.",
-      "tuzatish": "12 va 13 ni qo'shib, sonni uchala faylda 9 ga o'zgartiring yoki bu darslarga o'quvchi uydan bitta non olib kelishini yozing. 9-, 11-, 14-darslar uchun buyum nomini ayting."
+      "muammo": "12-band: 42-darsdagi ikki kadr uchun buyum yozilmagan. IN-41 ga likop, IN-45 ga piyola va choynak kerak; likop va piyola faqat 11- va 9-darslarga berilgan, choynak hech qaysi ro'yxatda yo'q. Izoh ovozi yoziladigan «jim joy» qaysi xona ekani ham aytilmagan, o'quv xonasida esa shu paytda ikki guruh suratga oladi.",
+      "tuzatish": "Ikkala jadvalga «42-darsda — likop, piyola, choynak» deb qo'shing (choynak — 1 ta). 42-dars eslatmasiga «jim joy — shu paytda bo'sh turgan kompyuter xonasi» deb yozing."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Doimiy o'quv misoli», qahramonlar jadvali, Dilnoza qatori",
+      "joy": "«Narx hisobi (51-dars)», «Budjet qisqarsa» abzasi",
       "ogirlik": "mayda",
-      "muammo": "12-band: Dilnozaning maqomi yozilmagan (Sevaraniki bor). 51-darsda soliq, 52-darsda shartnoma tomonlari, 58-darsda ikki maqom farqi shunga bog'liq, yozuvchilar har xil yozib yuborishi mumkin.",
-      "tuzatish": "«O'zini o'zi band qilgan shaxs» deb qo'shing: narx hisobidagi 1 foiz va majburiy ijtimoiy soliq yo'qligi shu maqomga mos keladi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Yozish qoidalari», DaVinci Resolve bandi; 04 da «Topilmagan ma'lumotlar», 4-qator; 01 da 5-bo'lim, «Kompyuter» qatori",
-      "ogirlik": "mayda",
-      "muammo": "5-band: topilmagan deb qoldirilgan eng kam talab ishlab chiqaruvchining readme sahifasida bor. Windows uchun 16 GB xotira (Fusion bilan 32 GB), alohida video karta bo'lsa, unda kamida 4 GB. 8 GB xotirali sinf kompyuteri bu talabga yetmaydi.",
-      "tuzatish": "[TEKSHIRILSIN] o'rniga shu talabni manbasi bilan yozing: https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964 (Studio 21.2.2 readme'si; bepul nashrniki alohida topilmadi). 01 da «Kompyuter» qatoriga qo'shing: DaVinci uchun 16 GB, Shotcut uchun 8 GB. 05 ga ham qator kiriting."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "«Topilmagan ma'lumotlar», Reels qatori; 06 da «Yozish qoidalari», Reels bandi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: rasmiy sahifa «hali o'qilmagan» deb qoldirilgan, aslida ochiladi. Nisbat 1,91:1 dan 9:16 gacha, kamida 30 kadr/soniya va 720 piksel, muqova 420 × 654 piksel. Davomiyligi 20 daqiqagacha, lekin 3 daqiqadan uzuni yangi tomoshabinlarga tavsiya qilinmaydi.",
-      "tuzatish": "Raqamlarni manbasi bilan 04 va 05 ga kiriting, 29-dars jadvali shular bilan tuzilsin: https://help.instagram.com/1038071743007909 (o'lcham, muqova; WebFetch matnni ko'rsatmaydi, brauzerda o'qiladi) va https://about.instagram.com/features/reels/ (davomiylik)."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "7-bo'lim, xorijiy kurs bilan solishtirish",
-      "ogirlik": "mayda",
-      "muammo": "5-band: solishtirish «hali qidirilmagan» deb qolgan. U TZ ning E-ilovasida va PQ-418 reyting mezonlarida so'raladi.",
-      "tuzatish": "WorldSkills UK, Digital Media Production, 2026-yil texnik qo'llanmasi bilan 3–4 gaplik solishtirish yozing (tayyorgarlik, suratga olish, montaj, topshiriqqa moslik, muddat): https://www.worldskillsuk.org/wp-content/uploads/2026/01/Digital-Media-Production-Tech-Handbook-2026.pdf"
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "4-bo'lim, «Odamni suratga olish»",
-      "ogirlik": "mayda",
-      "muammo": "5-band: tasvir uchun rozilik talabi faqat reklama qoidasi bilan asoslangan. Oliy sud Plenumining 2025-yil 24-noyabrdagi 21-son qarori (12-band) bo'yicha rozilik suratga olishning o'ziga ham kerak, deepfake esa huquqbuzarlik. Intervyudan foydalanishga ham intervyu bergan odam roziligi shart (O'RQ-42, 16-modda).",
-      "tuzatish": "Ikkala asosni qo'shing (Plenum qarori: https://lex.uz/uz/docs/-7901164). 3-, 17- va 35-darslar hamda kadrga tasodifan tushgan odam haqidagi qoida shularga tayansin."
-    },
-    {
-      "fayl": "02-kalendar-reja.md",
-      "joy": "57-qator, uy vazifasi; 06 da 7-modul eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: qaysi vakansiyalar sayti ekani aytilmagan. TZ 2.4-bandi bo'yicha bitiruvchiga kasbegasi.uz bazasi taklif qilinadi.",
-      "tuzatish": "«kasbegasi.uz bazasidan o'zingizga mos ikkita e'lon toping» deb yozing, 06 dagi 57-dars eslatmasiga ham qo'shing."
-    },
-    {
-      "fayl": "qoshimcha/glossariy.md",
-      "joy": "«Atamalar» jadvali; «chaqiriq» qatori",
-      "ogirlik": "mayda",
-      "muammo": "7-band: 01 (5.5, 5.6) va 02 (44-qator) dagi «grafik ko'rsatkich (скоп)», «J- va L-kesim» glossariyda yo'q. «Chaqiriq» qatorida «prizev» xato yozilgan. 00 da «Video darslar», 01 da «videodarslar» deyilgan.",
-      "tuzatish": "Ikki atamani izohi bilan qo'shing, «priziv» deb tuzating, hamma joyda «video dars» deb yozing."
+      "muammo": "2-band: hikoya videosi olib tashlansa, «ssenariy va tuzatish 1 soat» kamayadi deyilgan. Tuzatishdan keyin 3-videoga ssenariy yozilmaydi, uning faqat tayyor kadrlar ro'yxati bor.",
+      "tuzatish": "«kadrlar ro'yxati va tuzatish 1 soat» deb yozing. Hisob o'zgarmaydi."
     }
   ],
-  "tekshiruvchi_izohi": "Soatlar, narx va vaqt hisobi, kadrlar soni, MMK kodlari va standart rekvizitlari to'g'ri; 25 manbaning hammasi ochildi (ISCO guruh kodlari sahifada emas, uning Excel ilovasida, u ochilmadi). Olti jiddiy kamchilik tuzatilgach, to'plam qayta tekshiruvga beriladi.",
+  "tekshiruvchi_izohi": "Avvalgi 19 kamchilikning hammasi yopilgan. Tuzatuvchining ikki qarori to'g'ri: 8- va 18-mashg'ulotda ko'pi bilan 3 kod qoidasi saqlangan, N7 ning ovoz balansi qismini faqat 48-mashg'ulotda tekshirsa bo'ladi; izoh ovozi uchun 42-mashg'ulotda petlichka ham, navbat kutayotgan guruhlar ham bor, 43-mashg'ulot shu fayldan boshlanadi. Soatlar, kodlar, modul raqamlari va mavzu nomlari 00, 01, 02 va 03 da skript bilan solishtirildi, farq topilmadi. Manbadan qayta o'qildi: O'RQ-42 (3-, 16-, 39-, 40-moddalar), Plenumning 21-son qarori (12-band), 88-son qaror (6-ilova, 9-band «l»), 527-son nizom (18-, 25-bandlar), PF-100 (2-band), 0235-standartdagi D2.01.5 va D2.02.5 (PDF ning avval saqlangan matnidan). Tekshirilmay qolgani: 04 dagi WorldSkills solishtirishida «to'rt kishilik jamoa» va «pullik montaj dasturlari» (qo'llanmaning faqat 1–2-betlari ko'rildi), 05 dagi DaVinci readme sanasi.",
   "tekshirildi": "2026-12-22"
 }

@@ -1,7 +1,7 @@
 ---
 dastur: A2-mobilografiya
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
