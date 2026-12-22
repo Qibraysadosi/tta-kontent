@@ -33,6 +33,619 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 ## T2 — chuqurlik: A dars to'plamlari va B baholash vositalari
 T1 tugagach, har bir A-dasturning kalendar-rejasidan to'ldiriladi (har mashg'ulot — bitta band; aylanma tartib: TZ.md 6.3-band).
 - [ ] T2-A1-INT — A1: 02b-kalendar-reja-intensiv.md (40 mashg'ulot × 3 soat)
+- [ ] T2-A1-M01 — Buxgalter ishi, xavfsizlik va maxfiylik: dars to'plami
+- [ ] T2-A1-M02 — Korxona mulki: aktivlar ro'yxati: dars to'plami
+- [ ] T2-A1-M03 — Passivlar: kapital va majburiyatlar: dars to'plami
+- [ ] T2-A1-M04 — Boshlang'ich balansni elektron jadvalda tuzish: dars to'plami
+- [ ] T2-A1-M05 — Hisobvaraq: debet, kredit va qoldiq: dars to'plami
+- [ ] T2-A1-M06 — Hisobvaraqlar rejasidan foydalanish: dars to'plami
+- [ ] T2-A1-M07 — Ikkiyoqlama yozuv: oddiy provodkalar: dars to'plami
+- [ ] T2-A1-M08 — Excel'da operatsiyalar jurnalini yuritish: dars to'plami
+- [ ] T2-A1-M09 — Jurnaldan aylanma-saldo qaydnomasini tuzish: dars to'plami
+- [ ] T2-A1-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A2-M01 — Kurs bilan tanishuv va birinchi kadr: dars to'plami
+- [ ] T2-A2-M02 — Suratga olishda xavfsizlik: dars to'plami
+- [ ] T2-A2-M03 — Suratga olishdan oldin rozilik: dars to'plami
+- [ ] T2-A2-M04 — Telefonni suratga olishga tayyorlash: dars to'plami
+- [ ] T2-A2-M05 — Kamera sozlamalari: o'lcham va kadr tezligi: dars to'plami
+- [ ] T2-A2-M06 — Fokus va yorug'likni qulflash: dars to'plami
+- [ ] T2-A2-M07 — Barqaror kadr: qo'l, tirgak va stabilizatsiya: dars to'plami
+- [ ] T2-A2-M08 — 1-modul nazorati: besh kadrli topshiriq: dars to'plami
+- [ ] T2-A2-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A3-M01 — Kompyuterni yoqish, oynalar va to'g'ri o'chirish: dars to'plami
+- [ ] T2-A3-M02 — Windows oynalari va sichqoncha mashqi: dars to'plami
+- [ ] T2-A3-M03 — Klaviatura tugmalari va birinchi matn: dars to'plami
+- [ ] T2-A3-M04 — Faylni saqlash va qayta ochish: dars to'plami
+- [ ] T2-A3-M05 — Papka yaratish, fayllarni ko'chirish va tiklash: dars to'plami
+- [ ] T2-A3-M06 — Kompyuter tuzilishi, qurilmalar va fleshka: dars to'plami
+- [ ] T2-A3-M07 — Windows sozlamalari: ekran, ovoz va til: dars to'plami
+- [ ] T2-A3-M08 — 1-oraliq nazorat: shaxsiy ish papkasini yig'ish: dars to'plami
+- [ ] T2-A3-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A4-M01 — Kasb bilan tanishuv va ish xavfsizligi: dars to'plami
+- [ ] T2-A4-M02 — Akkaunt va parol xavfsizligi: dars to'plami
+- [ ] T2-A4-M03 — Marketing asoslari: 7P jadvali: dars to'plami
+- [ ] T2-A4-M04 — Narx va foyda: jadvalda hisob: dars to'plami
+- [ ] T2-A4-M05 — Raqobatchi tahlili va SWOT: dars to'plami
+- [ ] T2-A4-M06 — Halol reklama va qonun talablari: dars to'plami
+- [ ] T2-A4-M07 — Loyiha biznesi pasporti: 1-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A5-M01 — Xavfsizlik yo'l-yo'rig'i va ustaxona qoidalari: dars to'plami
+- [ ] T2-A5-M02 — Elektr tokining odamga ta'siri: dars to'plami
+- [ ] T2-A5-M03 — Xonalarning elektr xavflilik toifalari: dars to'plami
+- [ ] T2-A5-M04 — Himoya vositalari va izolyatsiyalangan asboblar: dars to'plami
+- [ ] T2-A5-M05 — Kuchlanishni o'chirish va qayta ulanishdan himoya: dars to'plami
+- [ ] T2-A5-M06 — Kuchlanish yo'qligini ko'rsatkich bilan tekshirish: dars to'plami
+- [ ] T2-A5-M07 — Tok urganda birinchi yordam ko'rsatish: dars to'plami
+- [ ] T2-A5-M08 — Elektr xavfsizligi malaka guruhlari va vakolat chegarasi: dars to'plami
+- [ ] T2-A5-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A6-M01 — Xavfsizlik yo'l-yo'rig'i va xona qoidalari: dars to'plami
+- [ ] T2-A6-M02 — Kasbiy odob, rozilik va shaxsiy chegara: dars to'plami
+- [ ] T2-A6-M03 — Vakolat chegarasi: sog'lomlashtiruvchi va tibbiy massaj: dars to'plami
+- [ ] T2-A6-M04 — Qo'l gigiyenasi va shaxsiy tozalik: dars to'plami
+- [ ] T2-A6-M05 — Xona, massaj stoli va choyshabni tayyorlash: dars to'plami
+- [ ] T2-A6-M06 — Massajga ko'rsatma va qarshi ko'rsatmalar: dars to'plami
+- [ ] T2-A6-M07 — Xavfli belgilar va tez yordam chaqirish: dars to'plami
+- [ ] T2-A6-M08 — Mijoz bilan suhbat va so'rovnoma: dars to'plami
+- [ ] T2-A6-M09 — Besh mijoz vaziyati bo'yicha qaror: dars to'plami
+- [ ] T2-A6-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A7-M01 — Kirish, xavfsizlik va birinchi yuz sxemasi: dars to'plami
+- [ ] T2-A7-M02 — Ish joyi, yorug'lik va qo'l gigiyenasi: dars to'plami
+- [ ] T2-A7-M03 — Cho'tka, sponj va kosmetika to'plami: dars to'plami
+- [ ] T2-A7-M04 — Kosmetika yorlig'i, allergiya va sezuvchanlik sinovi: dars to'plami
+- [ ] T2-A7-M05 — Asbobni tozalash va dezinfeksiya qilish: dars to'plami
+- [ ] T2-A7-M06 — Kosmetikani palitraga toza olish: dars to'plami
+- [ ] T2-A7-M07 — Kimga makiyaj qilinmaydi: xavfli belgilar: dars to'plami
+- [ ] T2-A7-M08 — Mijoz kartasi, rozilik va maxfiylik: dars to'plami
+- [ ] T2-A7-M09 — 1-modul nazorati: ishni xavfsiz boshlash: dars to'plami
+- [ ] T2-A7-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A8-M01 — Kirish, xavfsizlik va namunaviy ish joyi: dars to'plami
+- [ ] T2-A8-M02 — Ish joyi, kiyim va qo'l gigiyenasi: dars to'plami
+- [ ] T2-A8-M03 — Taroq, qaychi va elektr asboblar: dars to'plami
+- [ ] T2-A8-M04 — Asbobni yuvish va dezinfeksiya qilish: dars to'plami
+- [ ] T2-A8-M05 — Kesilish va kuyishning oldini olish: dars to'plami
+- [ ] T2-A8-M06 — Vosita yorlig'i va sezuvchanlik sinovi: dars to'plami
+- [ ] T2-A8-M07 — Kimga xizmat qilinmaydi: xavfli belgilar: dars to'plami
+- [ ] T2-A8-M08 — 1-modul nazorati: ishni xavfsiz boshlash: dars to'plami
+- [ ] T2-A8-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-A9-M01 — Xavfsizlik yo'l-yo'rig'i va parvarish xonasi: dars to'plami
+- [ ] T2-A9-M02 — Vakolat chegarasi: parvarishlovchi va tibbiyot hamshirasi: dars to'plami
+- [ ] T2-A9-M03 — Kasbiy odob, rozilik va maxfiylik: dars to'plami
+- [ ] T2-A9-M04 — Qo'l gigiyenasi: besh vaziyat va tartib: dars to'plami
+- [ ] T2-A9-M05 — Qo'lqop, niqob va fartukdan foydalanish: dars to'plami
+- [ ] T2-A9-M06 — Choyshab, yuza va chiqindi bilan ishlash: dars to'plami
+- [ ] T2-A9-M07 — Xavfli belgilar va tez yordam chaqirish: dars to'plami
+- [ ] T2-A9-M08 — Hushsiz odam: yonbosh holat va jonlantirish: dars to'plami
+- [ ] T2-A9-M09 — Vakolat, tozalik va 103 bo'yicha vaziyatlar: dars to'plami
+- [ ] T2-A9-OR1 — 1-modul: oraliq nazorat va xavfsizlik qo'llanmasi
+- [ ] T2-B1-01 — B1: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B2-01 — B2: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B3-01 — B3: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-A1-M10 — Boshlang'ich (birlamchi) hujjat va rekvizitlari: dars to'plami
+- [ ] T2-A1-M11 — Hujjatni tekshirish, tuzatish va saqlash: dars to'plami
+- [ ] T2-A1-M12 — Kassa kirim va chiqim orderi: dars to'plami
+- [ ] T2-A1-M13 — Kassa daftari va avans hisoboti: dars to'plami
+- [ ] T2-A1-M14 — To'lov topshiriqnomasi va bank ko'chirmasi: dars to'plami
+- [ ] T2-A1-M15 — Kassa va bank qoldig'ini solishtirish: dars to'plami
+- [ ] T2-A1-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A2-M09 — Kompozitsiya: uchdan bir qoidasi va fon: dars to'plami
+- [ ] T2-A2-M10 — Umumiy, o'rta va yirik plan: dars to'plami
+- [ ] T2-A2-M11 — Rakurs va kadr chuqurligi: dars to'plami
+- [ ] T2-A2-M12 — Deraza yorug'ligi va oq karton: dars to'plami
+- [ ] T2-A2-M13 — Kechqurun va xonada yoritish: dars to'plami
+- [ ] T2-A2-M14 — Kamera harakati: burilish, yaqinlashish, kuzatish: dars to'plami
+- [ ] T2-A2-M15 — Mahsulotni suratga olish: non va patir: dars to'plami
+- [ ] T2-A2-M16 — Ovoz yozish: petlichka, masofa va xona: dars to'plami
+- [ ] T2-A2-M17 — Kamera oldida intervyu olish: dars to'plami
+- [ ] T2-A2-M18 — 2-modul nazorati: novvoyxona haqida sakkiz kadr: dars to'plami
+- [ ] T2-A2-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A3-M09 — O'n barmoqlab yozish: asosiy qator: dars to'plami
+- [ ] T2-A3-M10 — Yuqori va pastki qator, bosh harflar: dars to'plami
+- [ ] T2-A3-M11 — O'zbek lotin yozuvi va yangi harflar: dars to'plami
+- [ ] T2-A3-M12 — O'zbek kirill yozuvi va til almashtirish: dars to'plami
+- [ ] T2-A3-M13 — Raqam, belgi va tugmalar birikmasi: dars to'plami
+- [ ] T2-A3-M14 — 2-oraliq nazorat: yozish tezligi va aniqligi: dars to'plami
+- [ ] T2-A3-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A4-M08 — Maqsadli auditoriya va segmentlar: dars to'plami
+- [ ] T2-A4-M09 — Mijozni o'rganish: suhbat va so'rovnoma: dars to'plami
+- [ ] T2-A4-M10 — Mijoz portreti va ehtiyojlar jadvali: dars to'plami
+- [ ] T2-A4-M11 — Brend, pozitsiya va ohang: dars to'plami
+- [ ] T2-A4-M12 — Brend varag'i: rang, shrift, logotip: dars to'plami
+- [ ] T2-A4-M13 — SMM maqsadi va ko'rsatkichlari: dars to'plami
+- [ ] T2-A4-M14 — SMM strategiyasi: 2-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A5-M09 — Kuchlanish, tok va qarshilik: dars to'plami
+- [ ] T2-A5-M10 — Om qonuni bilan hisoblash: dars to'plami
+- [ ] T2-A5-M11 — Multimetr bilan kuchlanish va qarshilikni o'lchash: dars to'plami
+- [ ] T2-A5-M12 — Ketma-ket va parallel ulangan zanjirlar: dars to'plami
+- [ ] T2-A5-M13 — Elektr quvvati va energiya sarfi: dars to'plami
+- [ ] T2-A5-M14 — O'zgaruvchan tok: faza, nol va himoya simi: dars to'plami
+- [ ] T2-A5-M15 — Zanjir butunligi va izolyatsiyani tekshirish: dars to'plami
+- [ ] T2-A5-M16 — Xonadon yuklamasini hisoblash: dars to'plami
+- [ ] T2-A5-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A6-M10 — Teri tuzilishi, sezgi va teri belgilari: dars to'plami
+- [ ] T2-A6-M11 — Suyaklar va paypaslanadigan mo'ljal nuqtalari: dars to'plami
+- [ ] T2-A6-M12 — Orqa, bo'yin va yelka mushaklari: dars to'plami
+- [ ] T2-A6-M13 — Qo'l va oyoq mushaklari: dars to'plami
+- [ ] T2-A6-M14 — Qon va limfa oqimi, harakat yo'nalishi: dars to'plami
+- [ ] T2-A6-M15 — Bosilmaydigan xavfli sohalar xaritasi: dars to'plami
+- [ ] T2-A6-M16 — Ish holati, nafas va qo'lni asrash: dars to'plami
+- [ ] T2-A6-M17 — Tana xaritasi va ish holati ko'rigi: dars to'plami
+- [ ] T2-A6-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A7-M10 — Teri turi va holatini aniqlash: dars to'plami
+- [ ] T2-A7-M11 — Terini makiyajga tayyorlash: dars to'plami
+- [ ] T2-A7-M12 — Rang doirasi va uyg'un ranglar: dars to'plami
+- [ ] T2-A7-M13 — Teri ohangi va ton tanlash: dars to'plami
+- [ ] T2-A7-M14 — Ton kremni yupqa surtish: dars to'plami
+- [ ] T2-A7-M15 — Rangli korrektor va konsiler: dars to'plami
+- [ ] T2-A7-M16 — Pudra va makiyajni mustahkamlash: dars to'plami
+- [ ] T2-A7-M17 — Yuz asosi: yog'li va quruq teri: dars to'plami
+- [ ] T2-A7-M18 — 2-modul nazorati: toza yuz asosi: dars to'plami
+- [ ] T2-A7-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A8-M09 — Soch tolasi, ildizi va o'sish davrlari: dars to'plami
+- [ ] T2-A8-M10 — Soch va bosh terisini ko'rikdan o'tkazish: dars to'plami
+- [ ] T2-A8-M11 — Mijoz bilan suhbat va mijoz kartasi: dars to'plami
+- [ ] T2-A8-M12 — Soch yuvish: suv, shampun, harakat: dars to'plami
+- [ ] T2-A8-M13 — Konditsioner, niqob va parvarish rejasi: dars to'plami
+- [ ] T2-A8-M14 — 2-modul nazorati: ko'rik va yuvish: dars to'plami
+- [ ] T2-A8-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-A9-M10 — Bemor bilan suhbat: eshitish va nutq qiyinligi: dars to'plami
+- [ ] T2-A9-M11 — Holatni kuzatish va kunlik parvarish varag'i: dars to'plami
+- [ ] T2-A9-M12 — Tana haroratini elektron termometrda o'lchash: dars to'plami
+- [ ] T2-A9-M13 — Puls va nafasni sanash: dars to'plami
+- [ ] T2-A9-M14 — Qon bosimini avtomat tonometrda o'lchash: dars to'plami
+- [ ] T2-A9-M15 — Ko'rsatkichlar jadvali va to'rt qismli xabar: dars to'plami
+- [ ] T2-A9-M16 — Kundalik mustaqillik: o'nta faoliyatda yordam: dars to'plami
+- [ ] T2-A9-M17 — To'rt ko'rsatkichni o'lchash va xabar berish: dars to'plami
+- [ ] T2-A9-OR2 — 2-modul: oraliq nazorat
+- [ ] T2-B1-02 — B1: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B2-02 — B2: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B3-02 — B3: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-A1-M16 — Material kirimi va QQSni ajratish: dars to'plami
+- [ ] T2-A1-M17 — Zaxirani baholash: AVECO va FIFO: dars to'plami
+- [ ] T2-A1-M18 — Materialni ishlab chiqarishga berish: dars to'plami
+- [ ] T2-A1-M19 — Tovarlar hisobi va savdo ustamasi: dars to'plami
+- [ ] T2-A1-M20 — Inventar va xo'jalik jihozlari hisobi: dars to'plami
+- [ ] T2-A1-M21 — Asosiy vositani kirim qilish: dars to'plami
+- [ ] T2-A1-M22 — Amortizatsiya: to'g'ri chiziqli usul: dars to'plami
+- [ ] T2-A1-M23 — Asosiy vositani sotish va hisobdan chiqarish: dars to'plami
+- [ ] T2-A1-M24 — Omborda inventarizatsiya o'tkazish: dars to'plami
+- [ ] T2-A1-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A2-M19 — CapCut yoki VN: birinchi montaj loyihasi: dars to'plami
+- [ ] T2-A2-M20 — Kesish va kadrlarni ulash: dars to'plami
+- [ ] T2-A2-M21 — Ritm: 40 soniyadan 15 soniyaga: dars to'plami
+- [ ] T2-A2-M22 — Tezlik, kattalashtirish va o'tishlar: dars to'plami
+- [ ] T2-A2-M23 — Telefonda rang va yorug'likni tuzatish: dars to'plami
+- [ ] T2-A2-M24 — Ekrandagi matn va narx yozuvi: dars to'plami
+- [ ] T2-A2-M25 — Subtitr yozish va tekshirish: dars to'plami
+- [ ] T2-A2-M26 — Musiqa va mualliflik huquqi: dars to'plami
+- [ ] T2-A2-M27 — Ovozlar balansi va sifatli eksport: dars to'plami
+- [ ] T2-A2-M28 — 3-modul nazorati: mahsulot videosi: dars to'plami
+- [ ] T2-A2-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A3-M15 — Word: hujjat yaratish va saqlash: dars to'plami
+- [ ] T2-A3-M16 — Matnni bezash: shrift, o'lcham, tekislash: dars to'plami
+- [ ] T2-A3-M17 — Abzas, satr oralig'i va ro'yxatlar: dars to'plami
+- [ ] T2-A3-M18 — Ariza yozish: tuzilishi va namunasi: dars to'plami
+- [ ] T2-A3-M19 — Rasmiy xat: ishga murojaat xati: dars to'plami
+- [ ] T2-A3-M20 — Word'da jadval: narxlar ro'yxati: dars to'plami
+- [ ] T2-A3-M21 — Rasm, sahifa sozlamasi va e'lon: dars to'plami
+- [ ] T2-A3-M22 — Imlo tekshiruvi, topish va almashtirish: dars to'plami
+- [ ] T2-A3-M23 — Rezyume tuzish: bir betlik andoza: dars to'plami
+- [ ] T2-A3-M24 — PDF saqlash va printerda chop etish: dars to'plami
+- [ ] T2-A3-M25 — Skanerlash va nusxa ko'chirish: dars to'plami
+- [ ] T2-A3-M26 — 3-oraliq nazorat: rasmiy xat va jadval: dars to'plami
+- [ ] T2-A3-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A4-M15 — Kontent turlari va ruknlar: dars to'plami
+- [ ] T2-A4-M16 — Kontent g'oyalari banki: dars to'plami
+- [ ] T2-A4-M17 — Haftalik kontent-reja tuzish: dars to'plami
+- [ ] T2-A4-M18 — Sarlavha va birinchi qator yozish: dars to'plami
+- [ ] T2-A4-M19 — Sotuvchi post tuzilmasi: dars to'plami
+- [ ] T2-A4-M20 — Hikoya va mijoz fikri posti: dars to'plami
+- [ ] T2-A4-M21 — Matn tahriri va sun'iy intellekt: dars to'plami
+- [ ] T2-A4-M22 — Oylik kontent-reja: 3-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A5-M17 — Sim va kabel turlari, markirovkasi: dars to'plami
+- [ ] T2-A5-M18 — Montaj asboblari: simni kesish va tozalash: dars to'plami
+- [ ] T2-A5-M19 — Simlarni qisqich va gilza bilan ulash: dars to'plami
+- [ ] T2-A5-M20 — Taqsimlash qutisida ulanishlarni bajarish: dars to'plami
+- [ ] T2-A5-M21 — Elektr sxemasidagi shartli belgilar: dars to'plami
+- [ ] T2-A5-M22 — Xonadon sxemasini chizish: uchta liniya: dars to'plami
+- [ ] T2-A5-M23 — Me'yoriy hujjatlardan kerakli bandni topish: dars to'plami
+- [ ] T2-A5-M24 — Kabel kesimini yuklama bo'yicha tanlash: dars to'plami
+- [ ] T2-A5-M25 — Kabel yotqizish usullari: dars to'plami
+- [ ] T2-A5-M26 — Stendda kabel trassasini belgilash va tortish: dars to'plami
+- [ ] T2-A5-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A6-M18 — Moy, krem, talk va allergiya: dars to'plami
+- [ ] T2-A6-M19 — Mijozni yotqizish va tanani yopish: dars to'plami
+- [ ] T2-A6-M20 — Silash: seansni boshlash va tugatish: dars to'plami
+- [ ] T2-A6-M21 — Bosim shkalasi va mijoz javobi: dars to'plami
+- [ ] T2-A6-M22 — Ishqalash: kaft, barmoq va kaft asosi: dars to'plami
+- [ ] T2-A6-M23 — Uqalash: bo'ylama va ko'ndalang harakat: dars to'plami
+- [ ] T2-A6-M24 — Uqalashni mushak hajmiga moslash: dars to'plami
+- [ ] T2-A6-M25 — Titratish va yengil zarb usullari: dars to'plami
+- [ ] T2-A6-M26 — To'rt usulni to'g'ri tartibda bog'lash: dars to'plami
+- [ ] T2-A6-M27 — Ritm, o'tish va vaqtni ushlash: dars to'plami
+- [ ] T2-A6-M28 — To'rt usul ijrosining ko'rigi: dars to'plami
+- [ ] T2-A6-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A7-M19 — Yuz shakllari va nisbatlari: dars to'plami
+- [ ] T2-A7-M20 — Korreksiya soyasi va yorug'lik: dars to'plami
+- [ ] T2-A7-M21 — Rumyana: joyi, shakli va tusi: dars to'plami
+- [ ] T2-A7-M22 — Qosh shaklini tanlash va chizish: dars to'plami
+- [ ] T2-A7-M23 — Ko'z shakllari va ko'z soyasi sxemasi: dars to'plami
+- [ ] T2-A7-M24 — Ko'z soyasini aralashtirish: uch tusli o'tish: dars to'plami
+- [ ] T2-A7-M25 — Ko'z chizig'i: qalam va layner: dars to'plami
+- [ ] T2-A7-M26 — Kiprikni bukish va tush surtish: dars to'plami
+- [ ] T2-A7-M27 — Soxta kiprik: tasma va tutam: dars to'plami
+- [ ] T2-A7-M28 — Lab shakli va lab bo'yog'i: dars to'plami
+- [ ] T2-A7-M29 — Bitta urg'u: ko'z yoki lab: dars to'plami
+- [ ] T2-A7-M30 — 3-modul nazorati: ko'z, qosh va lab: dars to'plami
+- [ ] T2-A7-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A8-M15 — Qaychi va taroqni to'g'ri ushlash: dars to'plami
+- [ ] T2-A8-M16 — Bosh zonalari va ajratish chiziqlari: dars to'plami
+- [ ] T2-A8-M17 — Burchak, nazorat tutami va qirqim chizmasi: dars to'plami
+- [ ] T2-A8-M18 — Bir tekis qirqim: dars to'plami
+- [ ] T2-A8-M19 — Uzayib boruvchi qatlamli qirqim: dars to'plami
+- [ ] T2-A8-M20 — Graduatsiyali qirqim: ensa zonasi: dars to'plami
+- [ ] T2-A8-M21 — Graduatsiyada yon zonalarni ulash: dars to'plami
+- [ ] T2-A8-M22 — Bir xil qatlamli qirqim: dars to'plami
+- [ ] T2-A8-M23 — Peshona sochi va yuz atrofi: dars to'plami
+- [ ] T2-A8-M24 — Soch uchini yumshatish va siyraklashtirish: dars to'plami
+- [ ] T2-A8-M25 — Yuz shakliga mos qirqim tanlash: dars to'plami
+- [ ] T2-A8-M26 — 3-modul nazorati: ikki tomoni teng qirqim: dars to'plami
+- [ ] T2-A8-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-A9-M18 — Belni asrash va ko'chirish rejasi: dars to'plami
+- [ ] T2-A9-M19 — Yotgan odamni ag'darish va surish: dars to'plami
+- [ ] T2-A9-M20 — Yotish holatlari va tayanch yostiqlar: dars to'plami
+- [ ] T2-A9-M21 — Yotgan odam ostida choyshab almashtirish: dars to'plami
+- [ ] T2-A9-M22 — To'shakdan stulga xavfsiz ko'chirish: dars to'plami
+- [ ] T2-A9-M23 — Hassa va yurgich bilan yurishga yordam: dars to'plami
+- [ ] T2-A9-M24 — Nogironlik aravachasida xavfsiz harakatlanish: dars to'plami
+- [ ] T2-A9-M25 — Yiqilishning oldini olish va yiqilgandan keyin: dars to'plami
+- [ ] T2-A9-M26 — Ko'chirish va yurish bo'yicha amaliy vazifa: dars to'plami
+- [ ] T2-A9-OR3 — 3-modul: oraliq nazorat
+- [ ] T2-B1-03 — B1: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B2-03 — B2: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B3-03 — B3: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-A1-M25 — Yetkazib beruvchilar bilan hisob-kitob: dars to'plami
+- [ ] T2-A1-M26 — Elektron hisobvaraq-faktura tuzish: dars to'plami
+- [ ] T2-A1-M27 — Mahsulot sotish va tushumni yozish: dars to'plami
+- [ ] T2-A1-M28 — Bo'nak, qarz va solishtirma dalolatnoma: dars to'plami
+- [ ] T2-A1-M29 — Ish vaqti tabeli va ish haqi turlari: dars to'plami
+- [ ] T2-A1-M30 — Ish haqidan ushlanmalar va daromad solig'i: dars to'plami
+- [ ] T2-A1-M31 — Ijtimoiy soliq va ish haqi provodkalari: dars to'plami
+- [ ] T2-A1-M32 — Ta'til puli va o'rtacha ish haqi: dars to'plami
+- [ ] T2-A1-M33 — Hisob-kitob qaydnomasini to'ldirish: dars to'plami
+- [ ] T2-A1-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A2-M29 — Vertikal formatlar: Reels, Shorts, Telegram: dars to'plami
+- [ ] T2-A2-M30 — G'oya topish va birinchi uch soniya: dars to'plami
+- [ ] T2-A2-M31 — Qisqa video ssenariysini yozish: dars to'plami
+- [ ] T2-A2-M32 — Raskadrovka va kadrlar ro'yxati: dars to'plami
+- [ ] T2-A2-M33 — Suratga olish kuni rejasi: dars to'plami
+- [ ] T2-A2-M34 — Jarayon videosi: to'plam qanday yig'iladi: dars to'plami
+- [ ] T2-A2-M35 — Odam hikoyasi: novvoy gapiradi: dars to'plami
+- [ ] T2-A2-M36 — Ikki videoni mustaqil montaj qilish: dars to'plami
+- [ ] T2-A2-M37 — Muqova, tavsif va reklama belgisi: dars to'plami
+- [ ] T2-A2-M38 — 4-modul nazorati: ikki vertikal video: dars to'plami
+- [ ] T2-A2-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A3-M27 — Excel: katak, qator va ustun: dars to'plami
+- [ ] T2-A3-M28 — Jadvalni bezash va raqam formati: dars to'plami
+- [ ] T2-A3-M29 — Formula: to'rt amal va hisoblash tartibi: dars to'plami
+- [ ] T2-A3-M30 — Avtoto'ldirish va yig'indi: SUM: dars to'plami
+- [ ] T2-A3-M31 — O'rtacha, eng katta va eng kichik qiymat: dars to'plami
+- [ ] T2-A3-M32 — Foiz, chegirma va qotirilgan katak: dars to'plami
+- [ ] T2-A3-M33 — Ma'lumotni saralash va filtrlash: dars to'plami
+- [ ] T2-A3-M34 — Toifa bo'yicha jami: SUMIF funksiyasi: dars to'plami
+- [ ] T2-A3-M35 — Diagramma: turini tanlash va tuzish: dars to'plami
+- [ ] T2-A3-M36 — Oylik hisobot tuzish va chop etish: dars to'plami
+- [ ] T2-A3-M37 — 4-oraliq nazorat: yangi savdo jadvali: dars to'plami
+- [ ] T2-A3-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A4-M23 — Mahsulotni telefonda suratga olish: dars to'plami
+- [ ] T2-A4-M24 — Canva bilan birinchi post: dars to'plami
+- [ ] T2-A4-M25 — Karusel va Stories maketi: dars to'plami
+- [ ] T2-A4-M26 — Mualliflik huquqi: rasm, musiqa, matn: dars to'plami
+- [ ] T2-A4-M27 — Qisqa video ssenariysi va kadrlar: dars to'plami
+- [ ] T2-A4-M28 — Vertikal videoni telefonda olish: dars to'plami
+- [ ] T2-A4-M29 — Montaj, subtitr va muqova: dars to'plami
+- [ ] T2-A4-M30 — Vizual to'plam: 4-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A5-M27 — Rozetka va o'chirgich joyini tanlash: dars to'plami
+- [ ] T2-A5-M28 — Himoya kontaktli rozetkani o'rnatish: dars to'plami
+- [ ] T2-A5-M29 — Rozetka liniyasida himoya simini uzmaslik: dars to'plami
+- [ ] T2-A5-M30 — Bir klavishli o'chirgich va yoritgich: dars to'plami
+- [ ] T2-A5-M31 — Ikki klavishli o'chirgichni ulash: dars to'plami
+- [ ] T2-A5-M32 — Ikki joydan boshqarish: o'tish o'chirgichlari: dars to'plami
+- [ ] T2-A5-M33 — Yoritgichlarni o'rnatish: patron, lyustra, LED: dars to'plami
+- [ ] T2-A5-M34 — Yoritish liniyasini yig'ish va tekshirish: dars to'plami
+- [ ] T2-A5-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A6-M29 — Orqani ko'rikdan o'tkazish va silash: dars to'plami
+- [ ] T2-A6-M30 — Orqani ishqalash va uqalash: dars to'plami
+- [ ] T2-A6-M31 — Bel sohasi va ehtiyot chegarasi: dars to'plami
+- [ ] T2-A6-M32 — Kurak atrofi va yelka kamari: dars to'plami
+- [ ] T2-A6-M33 — Bo'yinning orqa tomoni: xavfsiz massaj: dars to'plami
+- [ ] T2-A6-M34 — O'tirgan holatda bo'yin va yelka massaji: dars to'plami
+- [ ] T2-A6-M35 — Yigirma daqiqalik orqa massaji: dars to'plami
+- [ ] T2-A6-M36 — Seansni to'xtatish va birinchi yordam: dars to'plami
+- [ ] T2-A6-M37 — Orqa, bo'yin va yelka massaji ko'rigi: dars to'plami
+- [ ] T2-A6-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A7-M31 — Mijoz bilan suhbat va uslub kartasi: dars to'plami
+- [ ] T2-A7-M32 — Kundalik makiyaj: 25 daqiqalik tartib: dars to'plami
+- [ ] T2-A7-M33 — Ofis makiyaji va ko'zoynak: dars to'plami
+- [ ] T2-A7-M34 — Yosh terida yengil makiyaj: dars to'plami
+- [ ] T2-A7-M35 — Yetuk yoshdagi mijoz uchun makiyaj: dars to'plami
+- [ ] T2-A7-M36 — Makiyajni yechish va uy parvarishi: dars to'plami
+- [ ] T2-A7-M37 — 4-modul nazorati: kundalik obraz: dars to'plami
+- [ ] T2-A7-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A8-M27 — Fen va cho'tka bilan quritish: dars to'plami
+- [ ] T2-A8-M28 — Ildizdan hajm va silliq uch: dars to'plami
+- [ ] T2-A8-M29 — Bigudi bilan issiqsiz jingalak: dars to'plami
+- [ ] T2-A8-M30 — Ployka va dazmol: harorat va himoya: dars to'plami
+- [ ] T2-A8-M31 — Modelda soch uchini tekislash: dars to'plami
+- [ ] T2-A8-M32 — O'rim va kundalik yig'ma turmak: dars to'plami
+- [ ] T2-A8-M33 — 4-modul nazorati: kundalik turmak: dars to'plami
+- [ ] T2-A8-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-A9-M27 — To'shakda yuvintirish va odob qoidalari: dars to'plami
+- [ ] T2-A9-M28 — Og'iz va tish protezi parvarishi: dars to'plami
+- [ ] T2-A9-M29 — Soch, soqol va tirnoq parvarishi: dars to'plami
+- [ ] T2-A9-M30 — Qo'li zaif odamni kiyintirish: dars to'plami
+- [ ] T2-A9-M31 — Hojatga yordam va tuvak qo'yish: dars to'plami
+- [ ] T2-A9-M32 — Taglik almashtirish va terini himoyalash: dars to'plami
+- [ ] T2-A9-M33 — Yotoq yarasi: xavfli joylar va teri ko'rigi: dars to'plami
+- [ ] T2-A9-M34 — Holat almashtirish jadvalini tuzish: dars to'plami
+- [ ] T2-A9-M35 — Gigiyena va teri ko'rigi bo'yicha vazifa: dars to'plami
+- [ ] T2-A9-OR4 — 4-modul: oraliq nazorat
+- [ ] T2-B1-04 — B1: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B2-04 — B2: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B3-04 — B3: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-A1-M34 — Daromadlar va davr xarajatlari: dars to'plami
+- [ ] T2-A1-M35 — Mahsulot tannarxini hisoblash: dars to'plami
+- [ ] T2-A1-M36 — Oyni yopish va moliyaviy natija: dars to'plami
+- [ ] T2-A1-M37 — Buxgalteriya balansi shaklini to'ldirish: dars to'plami
+- [ ] T2-A1-M38 — Moliyaviy natijalar to'g'risidagi hisobot: dars to'plami
+- [ ] T2-A1-M39 — Balans va hisobotni o'zaro tekshirish: dars to'plami
+- [ ] T2-A1-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A2-M39 — Kompyuterda montaj: fayl ko'chirish va loyiha: dars to'plami
+- [ ] T2-A2-M40 — Taymlayn va tezkor tugmalar: dars to'plami
+- [ ] T2-A2-M41 — Bir daqiqalik rolik ssenariysi: dars to'plami
+- [ ] T2-A2-M42 — Rolik uchun gorizontal kadrlar: dars to'plami
+- [ ] T2-A2-M43 — Rolikning xomaki montaji: dars to'plami
+- [ ] T2-A2-M44 — Oq rang va kontrastni tuzatish: dars to'plami
+- [ ] T2-A2-M45 — Kadrlar rangini bir-biriga moslash: dars to'plami
+- [ ] T2-A2-M46 — Ovozni tozalash va tenglashtirish: dars to'plami
+- [ ] T2-A2-M47 — Titr, logotip va yakuniy eksport: dars to'plami
+- [ ] T2-A2-M48 — 5-modul nazorati: bir daqiqalik rolik: dars to'plami
+- [ ] T2-A2-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A3-M38 — Brauzer va internetda qidirish: dars to'plami
+- [ ] T2-A3-M39 — Ma'lumot manbasini tekshirish va yuklab olish: dars to'plami
+- [ ] T2-A3-M40 — Elektron pochta: kirish va xat yozish: dars to'plami
+- [ ] T2-A3-M41 — Xatga fayl biriktirish va javob yozish: dars to'plami
+- [ ] T2-A3-M42 — Parol va akkaunt xavfsizligi: dars to'plami
+- [ ] T2-A3-M43 — Firibgar xabar va havolani tanish: dars to'plami
+- [ ] T2-A3-M44 — Onlayn to'lovlar xavfsizligi: dars to'plami
+- [ ] T2-A3-M45 — Bulutda fayl saqlash va ulashish: dars to'plami
+- [ ] T2-A3-M46 — Davlat xizmatlari portali: my.gov.uz: dars to'plami
+- [ ] T2-A3-M47 — 5-oraliq nazorat: xavfsiz elektron yozishma: dars to'plami
+- [ ] T2-A3-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A4-M31 — Instagram sahifasini sozlash: dars to'plami
+- [ ] T2-A4-M32 — Instagram formatlari va statistikasi: dars to'plami
+- [ ] T2-A4-M33 — Telegram kanal va guruh yuritish: dars to'plami
+- [ ] T2-A4-M34 — Izoh va shikoyatga javob: dars to'plami
+- [ ] T2-A4-M35 — Sotuv voronkasi va konversiya: dars to'plami
+- [ ] T2-A4-M36 — Mijoz bilan yozishma skripti: dars to'plami
+- [ ] T2-A4-M37 — Buyurtma, to'lov va iste'molchi huquqi: dars to'plami
+- [ ] T2-A4-M38 — Lidlar jadvali va mijozlar bazasi: dars to'plami
+- [ ] T2-A4-M39 — Bloger va kanallarda reklama: dars to'plami
+- [ ] T2-A4-M40 — Sahifa va voronka maketi: 5-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A5-M35 — Taqsimlash shchiti tuzilishi va sxemasi: dars to'plami
+- [ ] T2-A5-M36 — Avtomat o'chirgichni kabelga moslab tanlash: dars to'plami
+- [ ] T2-A5-M37 — Himoya o'chirish qurilmasini (HO'Q) tanlash va ulash: dars to'plami
+- [ ] T2-A5-M38 — Yerga ulash tizimlari: N, PE va PEN: dars to'plami
+- [ ] T2-A5-M39 — Himoya simini ulash va uzluksizligini tekshirish: dars to'plami
+- [ ] T2-A5-M40 — Shchit qutisi va DIN-reykani o'rnatish: dars to'plami
+- [ ] T2-A5-M41 — Kirish avtomati, HO'Q va shinalarni ulash: dars to'plami
+- [ ] T2-A5-M42 — Guruhli liniyalarni avtomatlarga ulash: dars to'plami
+- [ ] T2-A5-M43 — Shchitni belgilash va hujjatlashtirish: dars to'plami
+- [ ] T2-A5-M44 — Shchitni kuchlanishsiz tekshirish: dars to'plami
+- [ ] T2-A5-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A6-M38 — Oyoq panjasi va to'piq massaji: dars to'plami
+- [ ] T2-A6-M39 — Boldir massaji va tomir belgilari: dars to'plami
+- [ ] T2-A6-M40 — Son massaji: ruxsat va chegaralar: dars to'plami
+- [ ] T2-A6-M41 — Oyoq massaji: yigirma daqiqalik tartib: dars to'plami
+- [ ] T2-A6-M42 — Kaft, barmoq va bilak massaji: dars to'plami
+- [ ] T2-A6-M43 — Qo'l massaji: o'n daqiqalik tartib: dars to'plami
+- [ ] T2-A6-M44 — Ko'krakning yuqori qismi: rozilik va chegara: dars to'plami
+- [ ] T2-A6-M45 — Qo'l va oyoq massajini birlashtirish: dars to'plami
+- [ ] T2-A6-M46 — Oyoq va qo'l massaji ko'rigi: dars to'plami
+- [ ] T2-A6-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A7-M38 — Kechki yorug'lik va obraz rejasi: dars to'plami
+- [ ] T2-A7-M39 — Tutunli ko'z: to'q tusni boshqarish: dars to'plami
+- [ ] T2-A7-M40 — Yaltiroq ko'z soyasi va yorqin lab: dars to'plami
+- [ ] T2-A7-M41 — Kechki makiyaj: to'liq obraz: dars to'plami
+- [ ] T2-A7-M42 — Kechki makiyaj boshqa ko'z shaklida: dars to'plami
+- [ ] T2-A7-M43 — To'y kuni rejasi va sinov makiyaji: dars to'plami
+- [ ] T2-A7-M44 — Uzoq turadigan to'y asosi: dars to'plami
+- [ ] T2-A7-M45 — Kelin ko'zi va tutam kiprik: dars to'plami
+- [ ] T2-A7-M46 — Soch, kiyim va taqinchoq uyg'unligi: dars to'plami
+- [ ] T2-A7-M47 — To'y makiyaji: to'liq obraz: dars to'plami
+- [ ] T2-A7-M48 — 5-modul nazorati: kelin obrazi: dars to'plami
+- [ ] T2-A7-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A8-M34 — Rang doirasi va tabiiy rang darajasi: dars to'plami
+- [ ] T2-A8-M35 — Bo'yoq turlari va oksidant: dars to'plami
+- [ ] T2-A8-M36 — Bo'yashdan oldingi ko'rik va sinov: dars to'plami
+- [ ] T2-A8-M37 — Aralashma hisobi va tayyorlash: dars to'plami
+- [ ] T2-A8-M38 — Surtish texnikasi: to'rt zona: dars to'plami
+- [ ] T2-A8-M39 — Soch ildizini bo'yash: dars to'plami
+- [ ] T2-A8-M40 — Butun uzunlikni tonlash: dars to'plami
+- [ ] T2-A8-M41 — Folga bilan alohida tutamlarni bo'yash: dars to'plami
+- [ ] T2-A8-M42 — Kutilmagan rang va uni tuzatish: dars to'plami
+- [ ] T2-A8-M43 — Kimyoviy jingalak va to'g'rilash xavfsizligi: dars to'plami
+- [ ] T2-A8-M44 — Modelda tonlash: kartadan natijagacha: dars to'plami
+- [ ] T2-A8-M45 — 5-modul nazorati: bo'yash rejasi va surtish: dars to'plami
+- [ ] T2-A8-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-A9-M36 — Ovqat va suyuqlikni hisoblab yozish: dars to'plami
+- [ ] T2-A9-M37 — Xavfsiz ovqatlantirish va yutish qiyinligi: dars to'plami
+- [ ] T2-A9-M38 — Ovqat tiqilganda birinchi yordam: dars to'plami
+- [ ] T2-A9-M39 — Shifokor yozgan dori tartibini kuzatish: dars to'plami
+- [ ] T2-A9-M40 — Insultdan keyingi odamga kundalik yordam: dars to'plami
+- [ ] T2-A9-M41 — Qandli diabeti bor odam parvarishi: dars to'plami
+- [ ] T2-A9-M42 — Xotirasi sustlashgan odam bilan kun tartibi: dars to'plami
+- [ ] T2-A9-M43 — Og'ir bemorga qulaylik va hurmat: dars to'plami
+- [ ] T2-A9-M44 — Ovqatlantirish va surunkali holatlar bo'yicha vazifa: dars to'plami
+- [ ] T2-A9-OR5 — 5-modul: oraliq nazorat
+- [ ] T2-B1-05 — B1: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B2-05 — B2: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-B3-05 — B3: 50 test savoli va 3 amaliy topshiriq
+- [ ] T2-A1-M40 — Soliq turlari va soliq rejimlari: dars to'plami
+- [ ] T2-A1-M41 — Qo'shilgan qiymat solig'i (QQS) hisob-kitobi: dars to'plami
+- [ ] T2-A1-M42 — QQS hisobotini to'ldirish: dars to'plami
+- [ ] T2-A1-M43 — Foyda solig'i hisob-kitobi: dars to'plami
+- [ ] T2-A1-M44 — Aylanmadan olinadigan soliq va YaTT hisobi: dars to'plami
+- [ ] T2-A1-M45 — Ish haqi soliqlari hisoboti: dars to'plami
+- [ ] T2-A1-M46 — Mol-mulk solig'i va soliq kalendari: dars to'plami
+- [ ] T2-A1-M47 — Soliq hisobotini elektron topshirish: dars to'plami
+- [ ] T2-A1-M48 — Soliq hisobotlari to'plamini tayyorlash: dars to'plami
+- [ ] T2-A1-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A2-M49 — Mijoz bilan suhbat va brif: dars to'plami
+- [ ] T2-A2-M50 — Bir oylik kontent-reja: dars to'plami
+- [ ] T2-A2-M51 — Ish narxini hisoblash: dars to'plami
+- [ ] T2-A2-M52 — Shartnoma, huquqlar va topshirish: dars to'plami
+- [ ] T2-A2-M53 — Portfolio va mijoz topish: dars to'plami
+- [ ] T2-A2-M54 — 6-modul nazorati: mijozga taklif: dars to'plami
+- [ ] T2-A2-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A3-M48 — PowerPoint: slayd yaratish va tartiblash: dars to'plami
+- [ ] T2-A3-M49 — Slaydga rasm, jadval va diagramma: dars to'plami
+- [ ] T2-A3-M50 — Taqdimotni namoyish qilish va so'zlash: dars to'plami
+- [ ] T2-A3-M51 — Sun'iy intellekt yordamchisiga so'rov yozish: dars to'plami
+- [ ] T2-A3-M52 — Sun'iy intellekt javobini tekshirish va maxfiylik: dars to'plami
+- [ ] T2-A3-M53 — 6-oraliq nazorat: hisobot taqdimoti: dars to'plami
+- [ ] T2-A3-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A4-M41 — Target reklama qanday ishlaydi: dars to'plami
+- [ ] T2-A4-M42 — Kampaniya maqsadi va tuzilmasi: dars to'plami
+- [ ] T2-A4-M43 — Reklama auditoriyasi va joylashuvi: dars to'plami
+- [ ] T2-A4-M44 — E'lon matni va maketi: dars to'plami
+- [ ] T2-A4-M45 — Lid forma va rozilik matni: dars to'plami
+- [ ] T2-A4-M46 — Reklama budjeti va prognoz: dars to'plami
+- [ ] T2-A4-M47 — CPM, CTR, CPC va CPL hisobi: dars to'plami
+- [ ] T2-A4-M48 — CPA, konversiya va reklama qaytimi: dars to'plami
+- [ ] T2-A4-M49 — E'lonlarni sinash va taqqoslash: dars to'plami
+- [ ] T2-A4-M50 — Reklama hisoboti va xulosa: dars to'plami
+- [ ] T2-A4-M51 — Kampaniya maketi: 6-oraliq nazorat: dars to'plami
+- [ ] T2-A4-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A5-M45 — Elektr dvigatel tuzilishi va pasporti: dars to'plami
+- [ ] T2-A5-M46 — Dvigatel chulg'amini yulduz va uchburchak ulash: dars to'plami
+- [ ] T2-A5-M47 — Dvigatelni magnit ishga tushirgich bilan boshqarish: dars to'plami
+- [ ] T2-A5-M48 — Nosozlik qidirish algoritmi: dars to'plami
+- [ ] T2-A5-M49 — Rozetka va yoritish liniyasi nosozliklari: dars to'plami
+- [ ] T2-A5-M50 — Shchit va himoya apparati nosozliklari: dars to'plami
+- [ ] T2-A5-M51 — Liniyada uzilish va qisqa tutashuvni topish: dars to'plami
+- [ ] T2-A5-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A6-M47 — Umumiy seans rejasi va vaqt taqsimoti: dars to'plami
+- [ ] T2-A6-M48 — Seansdan keyingi suhbat va mijoz kartasi: dars to'plami
+- [ ] T2-A6-M49 — Umumiy massaj seansi: birinchi ijrochi: dars to'plami
+- [ ] T2-A6-M50 — Umumiy massaj seansi: ijrochilar almashganda: dars to'plami
+- [ ] T2-A6-M51 — Seansni mijozga moslash: bosim, joy, vaqt: dars to'plami
+- [ ] T2-A6-M52 — Moslangan yigirma daqiqalik seans ko'rigi: dars to'plami
+- [ ] T2-A6-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A7-M49 — Surat va video uchun makiyaj: dars to'plami
+- [ ] T2-A7-M50 — Ijodiy makiyaj: grafik chiziq va rang: dars to'plami
+- [ ] T2-A7-M51 — Portfolio surati: yorug'lik va halollik: dars to'plami
+- [ ] T2-A7-M52 — Narx, vaqt va sarf hisobi: dars to'plami
+- [ ] T2-A7-M53 — Mijoz topish, yozilish va shikoyat: dars to'plami
+- [ ] T2-A7-M54 — 6-modul nazorati: mijozga taklif: dars to'plami
+- [ ] T2-A7-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A8-M46 — Kechki turmak rejasi va asosi: dars to'plami
+- [ ] T2-A8-M47 — Silliq past bog'lam: dars to'plami
+- [ ] T2-A8-M48 — To'lqinli kechki turmak: dars to'plami
+- [ ] T2-A8-M49 — To'y kuni rejasi va sinov turmagi: dars to'plami
+- [ ] T2-A8-M50 — Kelin turmagi, ro'mol va taqinchoq: dars to'plami
+- [ ] T2-A8-M51 — 6-modul nazorati: tadbir turmagi: dars to'plami
+- [ ] T2-A8-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-A9-M45 — Uydagi xavflarni topish va kamaytirish: dars to'plami
+- [ ] T2-A9-M46 — Uy tozaligi, kir va oziq-ovqat saqlash: dars to'plami
+- [ ] T2-A9-M47 — Xarid, to'lov va onlayn xizmat hisobi: dars to'plami
+- [ ] T2-A9-M48 — Qon ketish, kuyish va tutqanoqda yordam: dars to'plami
+- [ ] T2-A9-M49 — Yaqinlar bilan suhbat va ularga o'rgatish: dars to'plami
+- [ ] T2-A9-M50 — Yolg'izlik, tazyiq va e'tiborsizlik belgilari: dars to'plami
+- [ ] T2-A9-M51 — Parvarishlovchining charchog'i va o'zini asrashi: dars to'plami
+- [ ] T2-A9-M52 — Birinchi yordam va uy xavfsizligi vazifasi: dars to'plami
+- [ ] T2-A9-OR6 — 6-modul: oraliq nazorat
+- [ ] T2-B1-06 — B1: 50 test savoli, mezonlar, jarayon hujjatlari va qo'llanmalar
+- [ ] T2-B2-06 — B2: 50 test savoli, mezonlar, jarayon hujjatlari va qo'llanmalar
+- [ ] T2-B3-06 — B3: 50 test savoli, mezonlar, jarayon hujjatlari va qo'llanmalar
+- [ ] T2-A1-M49 — 1C dasturi: tashkilot va ma'lumotnomalar: dars to'plami
+- [ ] T2-A1-M50 — 1C dasturi: qoldiqlar, kassa va bank: dars to'plami
+- [ ] T2-A1-M51 — 1C dasturi: xarid, sotish va ombor: dars to'plami
+- [ ] T2-A1-M52 — 1C dasturi: ish haqi va amortizatsiya: dars to'plami
+- [ ] T2-A1-M53 — 1C dasturi: oyni yopish va hisobotlar: dars to'plami
+- [ ] T2-A1-M54 — Dastur va jadval natijasini solishtirish: dars to'plami
+- [ ] T2-A1-OR7 — 7-modul: oraliq nazorat
+- [ ] T2-A2-M55 — Loyiha ko'rigi va qayta suratga olish: dars to'plami
+- [ ] T2-A2-M56 — Loyihaning yakuniy montaji: dars to'plami
+- [ ] T2-A2-M57 — Rezyume va ish suhbati: dars to'plami
+- [ ] T2-A2-M58 — O'zini o'zi band qilish va YaTT: dars to'plami
+- [ ] T2-A2-M59 — Yakuniy sinov: test va tezkor video: dars to'plami
+- [ ] T2-A2-M60 — Yakuniy imtihon: loyiha himoyasi: dars to'plami
+- [ ] T2-A3-M54 — Ish qidirish va vakansiyani o'qish: dars to'plami
+- [ ] T2-A3-M55 — Ish suhbati va ishga qabul hujjatlari: dars to'plami
+- [ ] T2-A3-M56 — O'zini o'zi band qilish va narx belgilash: dars to'plami
+- [ ] T2-A3-M57 — Loyiha: ish hujjatlari to'plamini yig'ish: dars to'plami
+- [ ] T2-A3-M58 — Loyihani tekshirish va himoyaga tayyorlash: dars to'plami
+- [ ] T2-A3-M59 — Yakuniy test va tezkor amaliy sinov: dars to'plami
+- [ ] T2-A3-M60 — Yakuniy imtihon: loyiha himoyasi: dars to'plami
+- [ ] T2-A4-M52 — Xizmat paketi va narx hisobi: dars to'plami
+- [ ] T2-A4-M53 — Mijoz topish, brif va taklif: dars to'plami
+- [ ] T2-A4-M54 — O'zini o'zi band qilish tartibi: dars to'plami
+- [ ] T2-A4-M55 — Shartnoma va oylik hisobot: dars to'plami
+- [ ] T2-A4-M56 — Rezyume, portfolio va suhbat: dars to'plami
+- [ ] T2-A4-M57 — Yakuniy loyiha: strategiya va kontent: dars to'plami
+- [ ] T2-A4-M58 — Yakuniy loyiha: reklama va taqdimot: dars to'plami
+- [ ] T2-A4-M59 — Yakuniy test va imtihon ishi: dars to'plami
+- [ ] T2-A4-M60 — Yakuniy imtihon: loyiha himoyasi: dars to'plami
+- [ ] T2-A5-M52 — Loyiha hujjatlari va materiallar ro'yxati: dars to'plami
+- [ ] T2-A5-M53 — Loyiha shchitini stendda yig'ish: dars to'plami
+- [ ] T2-A5-M54 — Uchta liniyani stendda yotqizish va ulash: dars to'plami
+- [ ] T2-A5-M55 — Loyihani tekshirish, sinash va topshirish: dars to'plami
+- [ ] T2-A5-M56 — Razryadlar tizimi va attestatsiyaga tayyorgarlik: dars to'plami
+- [ ] T2-A5-M57 — Rezyume va ish suhbatiga tayyorgarlik: dars to'plami
+- [ ] T2-A5-M58 — Ish narxi, smeta va mijoz bilan kelishuv: dars to'plami
+- [ ] T2-A5-M59 — O'zini o'zi band qilish va YaTT: dars to'plami
+- [ ] T2-A5-M60 — Yakuniy imtihon: stend ishi va himoya: dars to'plami
+- [ ] T2-A6-M53 — Xizmatlar ro'yxati va narx hisobi: dars to'plami
+- [ ] T2-A6-M54 — Reklama matni va mijoz topish: dars to'plami
+- [ ] T2-A6-M55 — Rezyume, ish suhbati va vakansiyalar: dars to'plami
+- [ ] T2-A6-M56 — O'zini o'zi band qilish va YaTT: dars to'plami
+- [ ] T2-A6-M57 — Loyiha papkasi ko'rigi va seans mashqi: dars to'plami
+- [ ] T2-A6-M58 — Yakuniy test va mijoz vaziyatlari: dars to'plami
+- [ ] T2-A6-M59 — Yakuniy imtihon: umumiy massaj seansi: dars to'plami
+- [ ] T2-A6-M60 — Yakuniy imtihon: ikkinchi navbat va yakun: dars to'plami
+- [ ] T2-A7-M55 — Loyiha ko'rigi: uchta obrazni yig'ish: dars to'plami
+- [ ] T2-A7-M56 — Rezyume va ish suhbati: dars to'plami
+- [ ] T2-A7-M57 — O'zini o'zi band qilish va YaTT: dars to'plami
+- [ ] T2-A7-M58 — Yakuniy test va himoya rejasi: dars to'plami
+- [ ] T2-A7-M59 — Yakuniy imtihon: mijoz kartasi bo'yicha obraz: dars to'plami
+- [ ] T2-A7-M60 — Yakuniy imtihon: uchta obraz himoyasi: dars to'plami
+- [ ] T2-A8-M52 — Salonda ish kuni va yozilish jadvali: dars to'plami
+- [ ] T2-A8-M53 — Narx, vaqt va sarf hisobi: dars to'plami
+- [ ] T2-A8-M54 — Mijoz topish va norozi mijozga javob: dars to'plami
+- [ ] T2-A8-M55 — Rezyume, portfolio va ish suhbati: dars to'plami
+- [ ] T2-A8-M56 — O'zini o'zi band qilish va YaTT: dars to'plami
+- [ ] T2-A8-M57 — Yakuniy loyiha: bo'yash bosqichi: dars to'plami
+- [ ] T2-A8-M58 — Yakuniy test va himoya rejasi: dars to'plami
+- [ ] T2-A8-M59 — Yakuniy imtihon: loyiha bo'yicha qirqim: dars to'plami
+- [ ] T2-A8-M60 — Yakuniy imtihon: turmak va loyiha himoyasi: dars to'plami
+- [ ] T2-A9-M53 — To'rt bemor uchun kunlik parvarish rejasi: dars to'plami
+- [ ] T2-A9-M54 — Besh hujjat farqi va ish joylari: dars to'plami
+- [ ] T2-A9-M55 — Rezyume, ish suhbati va vakansiya qidirish: dars to'plami
+- [ ] T2-A9-M56 — Narx, kelishuv va o'zini o'zi band qilish: dars to'plami
+- [ ] T2-A9-M57 — Loyiha papkasi va to'liq tashrif mashqi: dars to'plami
+- [ ] T2-A9-M58 — Yakuniy test va vaziyatlar tahlili: dars to'plami
+- [ ] T2-A9-M59 — Yakuniy imtihon: to'liq tashrif, birinchi navbat: dars to'plami
+- [ ] T2-A9-M60 — Yakuniy imtihon: to'liq tashrif, ikkinchi navbat: dars to'plami
+- [ ] T2-A1-M55 — Yillik moliyaviy hisobot tuzish: dars to'plami
+- [ ] T2-A1-M56 — Rezyume va ish suhbati: dars to'plami
+- [ ] T2-A1-M57 — YaTT ochish, xizmat narxi va mijoz: dars to'plami
+- [ ] T2-A1-M58 — Dekabr loyihasini yig'ish va tekshirish: dars to'plami
+- [ ] T2-A1-M59 — Yakuniy test va loyiha varianti: dars to'plami
+- [ ] T2-A1-M60 — Yakuniy imtihon: loyiha himoyasi: dars to'plami
 
 ## T3 — C va D dars to'plamlari
 T1 tugagach to'ldiriladi (TZ.md 6.4-band).
