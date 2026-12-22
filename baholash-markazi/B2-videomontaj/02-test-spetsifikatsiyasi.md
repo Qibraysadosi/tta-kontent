@@ -12,11 +12,12 @@ manbalar:
   - "https://lex.uz/uz/docs/-7942768 (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-1836468 (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-5056473 (tekshirilgan: 2026-12-22)"
+  - "https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)"
 ---
 
 # Test spetsifikatsiyasi: montajchi (o'rta malakali), 5-daraja
 
-«Nizom» — malakani baholash markazi to'g'risidagi namunaviy nizom: Vazirlar Mahkamasining 2025-yil 17-iyundagi 369-son qarori, 3-ilova (https://lex.uz/uz/docs/-7577924). «Tarmoq kengashi» — kasbiy malakalarni rivojlantirish bo'yicha tarmoq kengashi. «Standart loyihasi» — tasdiqlanmagan «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti (https://mmtri.uz/uz/pdf-opke/544/); «montaj loyihasi» esa montaj dasturidagi ish fayli.
+«Nizom» — malakani baholash markazi to'g'risidagi namunaviy nizom: Vazirlar Mahkamasining 2025-yil 17-iyundagi 369-son qarori, 3-ilova (https://lex.uz/uz/docs/-7577924). «Tarmoq kengashi» — kasbiy malakalarni rivojlantirish bo'yicha tarmoq kengashi. «Standart loyihasi» — tasdiqlanmagan «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti (https://mmtri.uz/uz/pdf-opke/544/); «montaj loyihasi» esa montaj dasturidagi ish fayli. «Qo'llanma» — Milliy malaka tizimini rivojlantirish institutining «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi (https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf), bet raqami sahifada bosilganidek.
 
 Hujjat bandi ko'rsatilgan gap — rasmiy talab. Qolgan sonlar, vaqtlar va tartiblar — markaz taklifi.
 
@@ -53,6 +54,8 @@ Standart loyihasining o'zi baholash usulini aytgan: hujjatlar portfeli, amaliy t
 
 O'tish bali: kamida 56, tarmoq kengashi tasdiqlaydi (Nizom, 29-band).
 
+Test natijasi nazariy qismning yakuniy bali bo'ladi (Qo'llanma, 21-bet). Amaliy qismni har ekspert mustaqil baholaydi va 100 ballik qayd varaqasini to'ldiradi. Varaqdagi ball 60 ga ko'paytirilib, 100 ga bo'linadi, yakuniy amaliy ball — ekspertlar ballarining o'rtachasi, bayonnomaga u butun songacha yaxlitlab yoziladi (27–31-betlar). Misol: uch ekspert varaqda 80, 75 va 85 ball qo'ydi. 80 × 60 / 100 = 48, qolgan ikkisi 45 va 51, o'rtachasi — 48 ball.
+
 Taqsimot — markaz taklifi, uni ham tarmoq kengashi belgilaydi. Montajchi ishining natijasi ko'rinadigan mahsulot, shuning uchun amaliy qismga ko'proq ball berildi. Test 15 vazifaning hammasidan savol beradi, amaliy qism esa beshala funksiyani ishda ko'rsatadi. 1-guruh topshirig'ida ish hajmi katta, shu sababli uning vaqti va bali ham ko'proq.
 
 100 ball funksiyalar bo'yicha shunday bo'linadi:
@@ -60,26 +63,28 @@ Taqsimot — markaz taklifi, uni ham tarmoq kengashi belgilaydi. Montajchi ishin
 | Mehnat funksiyasi | Test | Amaliy | Jami |
 |---|---|---|---|
 | E1.5 — Montaj topshirig'i va materiallarni tizimlashtirish | 8 | 8 | 16 |
-| E2.5 — Bazaviy videomontajni bajarish | 10 | 15 | 25 |
-| E3.5 — Soddalashtirilgan grafik va subtitr bilan ishlash | 7 | 8 | 15 |
+| E2.5 — Bazaviy videomontajni bajarish | 10 | 14 | 24 |
+| E3.5 — Soddalashtirilgan grafik va subtitr bilan ishlash | 7 | 7 | 14 |
 | E4.5 — Texnik tekshiruv va tuzatish | 7 | 12 | 19 |
 | E5.5 — Eksport va ishchi fayllarni topshirish | 8 | 10 | 18 |
-| Umumiy: topshirish varaqasi, xavfsizlik va ish tartibi | — | 7 | 7 |
+| Umumiy: topshirish varaqasi, xavfsizlik va ish tartibi | — | 9 | 9 |
 | Jami | 40 | 60 | 100 |
 
 Imtihon kuni:
 
 | Qism | Davomiyligi | Kompyuterda |
 |---|---|---|
-| Ro'yxatdan o'tish, xavfsizlik yo'l-yo'rig'i, dastur va quloqchinni sinab ko'rish | 30 daqiqa | — |
+| Ro'yxatdan o'tish, xavfsizlik yo'l-yo'rig'i, dastur va quloqchinni sinab ko'rish | 30 daqiqa | 10 daqiqa |
 | Nazariy qism | 60 daqiqa | 60 daqiqa |
 | Tanaffus | 15 daqiqa | — |
+| Qur'a; topshiriq, mezonlar, vaqt va xavfsizlik qoidasini tushuntirish | 5 daqiqa | — |
 | 1-guruh topshirig'i | 100 daqiqa | 100 daqiqa |
 | Tanaffus | 15 daqiqa | — |
+| Qur'a va ikkinchi topshiriqni tushuntirish | 5 daqiqa | — |
 | 2-guruh topshirig'i | 60 daqiqa | 60 daqiqa |
-| Jami | 280 daqiqa | 220 daqiqa |
+| Jami | 290 daqiqa | 230 daqiqa |
 
-Uzluksiz ish 2 soatga yetmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 19-band). Kompyuterdagi jami vaqt — 3 soat 40 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam (0224-07, 7.5-band; 2027-yil 14-martgacha amalda). Bir kunda o'tkazib bo'lmasa, amaliy qism ko'pi bilan ikki ish kuni ichida o'tadi (Nizom, 29-band).
+Uzluksiz ish 2 soatga yetmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 19-band). Amaliy topshiriq oldidan tushuntirishni komissiya a'zosi beradi (Qo'llanma, 14-bet). Kompyuterdagi jami vaqt — sinov bilan birga 3 soat 50 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam (0224-07, 7.5-band; 2027-yil 14-martgacha amalda). Bir kunda o'tkazib bo'lmasa, amaliy qism ko'pi bilan ikki ish kuni ichida o'tadi (Nizom, 29-band).
 
 ## 3. Nazariy qism: savollar taqsimoti
 
@@ -102,7 +107,7 @@ Uzluksiz ish 2 soatga yetmaydi (819-son qaror, 3-ilovadagi nizomning 8-ilovasi, 
 | E5.03.5 | 15 | 2 | 0 | 1 | 1 |
 | Jami | 300 | 40 | 12 | 20 | 8 |
 
-Eng ko'p savol E2.5 funksiyasidan: montajchi kunining asosiy qismi shu ish. E3 va E4 dan bittadan kam savol olindi, chunki ular amaliy qismda yaxshi ko'rinadi. Qiyin savol hisob-kitob yoki sababni topish kerak bo'lgan vazifalarga berildi. Bankda har vazifadan variantdagidan kamida 6 barobar ko'p savol bor, har darajadan esa kamida 5 barobar.
+Eng ko'p savol E2.5 funksiyasidan: montajchi kunining asosiy qismi shu ish. E3 va E4 dan 7 tadan savol olindi, bu E1 va E5 dagidan bittaga kam: ular amaliy qismda yaxshi ko'rinadi. Qiyin savol hisob-kitob yoki sababni topish kerak bo'lgan vazifalarga berildi. Bankda har vazifadan variantdagidan kamida 6 barobar ko'p savol bor, har darajadan esa kamida 5 barobar.
 
 ### Bloklar bo'yicha taqsimot
 
@@ -153,7 +158,7 @@ Har blok ichida, yuqoridagi sonlar hisobida:
 
 1. Kamida 30 savol vaziyatli yoki hisob-kitobli. Yod olingan ta'rifni so'raydigan savol 10 tadan oshmaydi.
 2. Blokning oxirgi 5 savoli (046–050, 096–100 va hokazo) yordamchi montajchi yoki stajyor ishini tekshirish vaziyatidan tuziladi. Asosi — 5-daraja tavsifi: xodim biriktirilgan odamlar ishiga ham javob beradi (PQ-345, 1-ilova, 3-bob).
-3. Kamida 3 savol ruxsat, maxfiylik, vakolat yoki xatoni aytish haqida; kamida 2 savol ish joyi, jihoz yoki ma'lumot xavfsizligi haqida.
+3. Kamida 3 savol ruxsat, maxfiylik, vakolat yoki xatoni aytish haqida; kamida 2 savol mehnat muhofazasi va xavfsizlik haqida: ish joyi, jihoz, ekran oldidagi vaqt, quloqchin ovozi. Bunday savollarni Qo'llanma ham so'raydi (14-bet, 2-jadval, 8- va 9-bandlar), soni — taklif. Ularning izohi «Ruxsat:» yoki «Xavfsizlik:» so'zi bilan boshlanadi: variant tuzuvchi shundan topadi.
 4. Savol hamma montaj dasturiga to'g'ri keladi. Bitta dasturning menyusi, tugma nomi yoki tugmalar birikmasi so'ralmaydi.
 5. Raqamli chegara savol shartida beriladi: subtitr belgilari soni, ovoz balandligi, bit tezligi. Buyurtmachi talabi har xil bo'ladi, yagona milliy me'yor topilmadi.
 6. Qonun moddasining raqami so'ralmaydi, faqat vaziyatdagi to'g'ri qaror so'raladi.
@@ -227,22 +232,42 @@ Talabgor har guruhdan bittadan topshiriq bajaradi. Guruh ichida vaqt, ball, ish 
 | B2-AT-12 | Subtitrli nusxani topshirish | E4.01.5, E4.02.5, E5.01.5, E5.03.5 | 60 daqiqa | 25 |
 | B2-AT-15 | Film va montaj loyihasini arxivga topshirish | E4.01.5, E4.03.5, E5.02.5, E5.03.5 | 60 daqiqa | 25 |
 
+### Ball qanday bo'linadi
+
+Qo'llanma amaliy qism uchun o'nta mezon va ularning balini belgilagan (20–21-betlar, 5-jadval). Ularni 30 foizgacha kasbga moslash mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Bu yerda ulushlar o'zgartirilmadi: har mezonning 100 balldagi ulushi 60 ballga hisoblandi va ikki guruhga bo'lindi. Guruhlarga bo'lish — markaz taklifi.
+
+| Mezon | Rasmiy mezon, qisqacha | 100 balldan | 60 balldan | 1-guruh | 2-guruh | Montajda nimaga qaraladi |
+|---|---|---|---|---|---|---|
+| M1 | ish joyini tayyorlash | 5 | 3 | 2 | 1 | papka va dastur tayyor, fayllar ro'yxat bilan solishtirilgan |
+| M2 | mehnat muhofazasi, yong'in va sanitariya qoidalari | 5 | 3 | 2 | 1 | ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, yo'lak bo'sh |
+| M3 | texnika va elektr xavfsizligi | 5 | 3 | 2 | 1 | sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan |
+| M4 | to'g'ri vosita tanlash va undan foydalanish | 10 | 6 | 4 | 2 | ishga mos dastur vositasi tanlangan, manba faylning asli o'zgarmagan |
+| M5 | ish ketma-ketligi | 10 | 6 | 4 | 2 | bosqichlar tartibi saqlangan, ish muntazam saqlab borilgan |
+| M6 | vaqtni boshqarish | 5 | 3 | 2 | 1 | tayyor fayl va to'liq to'ldirilgan topshirish varaqasi vaqtida topshirilgan |
+| M7 | hujjatdan foydalanish | 10 | 6 | 2 | 4 | 1-guruhda ssenariy, montaj varag'i yoki jurnal to'g'ri o'qilgan; 2-guruhda natija texnik topshiriq yoki manbalar varag'i bilan solishtirilgan |
+| M8 | muammoni topish va bartaraf etish | 10 | 6 | 2 | 4 | ataylab qo'yilgan to'siq, nuqson yoki zid izoh topilgan, yechimi to'g'ri ko'rsatilgan |
+| M9 | mustaqillik va tashabbus | 10 | 6 | 3 | 3 | ish yordamsiz bajarilgan, qarorlar sababi topshirish varaqasida yozilgan |
+| M10 | ish sifati va yakuniy natija | 30 | 18 | 12 | 6 | topshiriladigan natija texnik topshiriq va uslub varag'iga mos |
+| Jami | | 100 | 60 | 35 | 25 | |
+
+Kuzatuv varag'ida ball 60 ballik o'lchovda qo'yiladi. Rasmiy qayd varaqasi 100 ballik, unga ball × 100 / 60 yoziladi: 48 ball — 80 (Qo'llanma, 26–27-betlar).
+
 ### Topshiriq qolipi
 
-Vaqt va ball shu qolipdan olinadi. Bitta topshiriqda jami 8–12 mezon bo'ladi, ular bosqichlarga ball bo'yicha bo'linadi.
+Vaqt va ball shu qolipdan olinadi, oxirgi ustunda bosqich bali qaysi mezonlardan yig'ilishi ko'rsatilgan. M10 har bosqichning o'z natijasiga beriladi, shuning uchun kuzatuv varag'ida 1-guruhda 12, 2-guruhda 11 qator bo'ladi.
 
-| Guruh | Bosqich | Funksiya | Vaqt | Ball |
-|---|---|---|---|---|
-| 1 | Materialni ko'rish, solishtirish yoki moslash, montaj loyihasini ochish | E1.5 | 20 daqiqa | 8 |
-| 1 | Asosiy montaj, 60–75 soniyalik lavha | E2.5 | 45 daqiqa | 15 |
-| 1 | Titul, yozuv yoki subtitr | E3.5 | 20 daqiqa | 8 |
-| 1 | Qayta ko'rish, eksport, topshirish varaqasi — 2 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 15 daqiqa | 4 |
-| 1 | Jami | | 100 daqiqa | 35 |
-| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 |
-| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 |
-| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 |
-| 2 | Topshirish varaqasi — 1 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 5 daqiqa | 3 |
-| 2 | Jami | | 60 daqiqa | 25 |
+| Guruh | Bosqich | Funksiya | Vaqt | Ball | Mezonlar va bali |
+|---|---|---|---|---|---|
+| 1 | Materialni ko'rish, solishtirish yoki moslash, montaj loyihasini ochish | E1.5 | 20 daqiqa | 8 | M1 — 2, M7 — 2, M8 — 2, M10 — 2 |
+| 1 | Asosiy montaj, 60–75 soniyalik lavha | E2.5 | 45 daqiqa | 14 | M4 — 4, M5 — 4, M10 — 6 |
+| 1 | Titul, yozuv yoki subtitr | E3.5 | 20 daqiqa | 7 | M9 — 3, M10 — 4 |
+| 1 | Qayta ko'rish, eksport, topshirish varaqasi — 2 ball; xavfsizlik va ish tartibi — 4 ball | umumiy | 15 daqiqa | 6 | M6 — 2, M2 — 2, M3 — 2 |
+| 1 | Jami | | 100 daqiqa | 35 | |
+| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 | M1 — 1, M8 — 4, M10 — 2 |
+| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 | M4 — 2, M9 — 3 |
+| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 | M5 — 2, M7 — 4, M10 — 4 |
+| 2 | Topshirish varaqasi — 1 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 5 daqiqa | 3 | M6 — 1, M2 — 1, M3 — 1 |
+| 2 | Jami | | 60 daqiqa | 25 | |
 
 Topshirish varaqasi hamma topshiriqda bir xil: qaysi fayllar topshirildi, versiya raqami, ikki muhim qaror va sababi, ochiq qolgan savol va u kimga aytilishi.
 
@@ -265,7 +290,7 @@ Bloklar alohida yoziladi, shuning uchun har topshiriqning vaziyati va sinov nuqt
 | B2-AT-06 | bog'dorchilik ko'rsatuvi lavhasi telekanalga beriladi, kanalning o'z texnik topshirig'i bor | 3 nuqson va 3 format farqi | nazorat varag'i, mos fayl, manbalar ro'yxati |
 | B2-AT-09 | kitobxonlik haftaligi filmi zal ekrani va internet uchun, katta montajchi izohlari bilan | 3 izoh va ikki texnik topshiriq orasida 3 farq | ikki fayl, solishtirish jadvali, nazorat varag'i |
 | B2-AT-11 | yordamchi montajchi hunarmandlar yarmarkasi haqidagi film va o'zi to'ldirgan nazorat varag'ini topshirgan; katta montajchi izoh yozgan | 4 nuqson: varaqada 1 tasi to'g'ri, 1 tasi noto'g'ri yozilgan, 2 tasi yo'q; katta montajchining 2 izohi | tuzatilgan nusxa, yordamchiga aniq izohlar, topshirish to'plami |
-| B2-AT-12 | piyodalar xavfsizligi haqidagi subtitrli film, buyurtmachi toza video va alohida SRT so'raydi | 3 nuqson: qora kadr, ovoz sakrashi, siljigan subtitr; katta montajchining 3 izohi | toza video, to'g'ri SRT fayl, manbalar ro'yxati |
+| B2-AT-12 | piyodalar xavfsizligi haqidagi film: tasvirida yozuv yo'q, subtitri alohida SRT faylda; buyurtmachi ham ikkalasini alohida so'raydi | 3 nuqson: qora kadr, ovoz sakrashi, siljigan subtitr; katta montajchining 3 izohi | toza video, to'g'ri SRT fayl, manbalar ro'yxati |
 | B2-AT-15 | mahalla tarixi haqidagi film arxivga beriladi: tayyor nusxa, montaj loyihasi va manbalari bilan | 3 nuqson; 3 manba masalasi: ruxsati noaniq musiqa, muallifi ko'rsatilmagan surat, ruxsat muddati tugagan shrift | tekshirilgan nusxa, arxiv to'plami, rahbarga yozilgan savol |
 
 2-guruhda har topshiriqning 6 ta sinov nuqtasi bor: ekspert varag'ida ularning vaqt kodi va to'g'ri yechimi turadi. Format farqlari ikkala bepul dasturda tuzatsa bo'ladiganlaridan olinadi: tasvir o'lchami, kadr tezligi, bit tezligi, ovoz balandligi yoki kanallari, bosh va oxirgi bo'sh joy.
@@ -277,7 +302,7 @@ Topshiriqda boshqacha yozilmagan bo'lsa, shu qiymatlar amal qiladi. Bu — imtih
 | Ko'rsatkich | Qiymati |
 |---|---|
 | Tasvir | 1920 × 1080, 16:9, soniyasiga 25 kadr, progressiv |
-| Fayl | MP4; video H.264, 15–20 Mbit/s; ovoz AAC, stereo, 48 kHz, 320 kbit/s |
+| Fayl | MP4; video H.264, 15–20 Mbit/s; ovoz AAC, stereo, 48 kHz, kamida 160 kbit/s |
 | Ovoz balandligi | butun lavha bo'yicha −23 LUFS, farqi ko'pi bilan 1 LU; eng baland nuqtasi −1 dBTP dan oshmaydi |
 | Titul va yozuv | kadr chetidan eni va bo'yining kamida 5 foizicha ichkarida; ekranda kamida 3 soniya |
 | Subtitr | alohida SRT fayl, UTF-8; ko'pi bilan 2 qator, qatorda 40 belgigacha; soniyasiga 17 belgigacha, bo'sh joy ham sanaladi; ekranda 1–7 soniya; ikki subtitr orasida kamida 2 kadr |
@@ -289,11 +314,11 @@ B2-AT-06, B2-AT-09 va B2-AT-12 da buyurtmachining o'z texnik topshirig'i berilad
 
 Topshiriq matnida videoning o'zi emas, fayllar tavsifi beriladi. Shu tavsif bo'yicha haqiqiy to'plamni markaz tayyorlaydi; mas'ul shaxs va muddat: [EGASI TO'LDIRADI].
 
-- 1-guruh: 12 videobo'lak, har biri 10–45 soniya, jami 5–6 daqiqa; 1–2 ovoz fayli; ssenariy yoki montaj varag'i; kadrlar jurnali; yozuvlar ro'yxati va uslub varag'i.
-- 2-guruh: 80–100 soniyalik tayyor nusxa; tuzatish uchun 6 toza bo'lak; izohlar varaqasi yoki texnik topshiriq.
+- 1-guruh: 12 videobo'lak, har biri 10–45 soniya, jami 5–6 daqiqa; 1–2 ovoz fayli; ssenariy yoki montaj varag'i; kadrlar jurnali; yozuvlar ro'yxati va uslub varag'i. E1.02.5 bor topshiriqlarda jurnalga har faylning boshlanish vaqt kodi ham yoziladi: hamma dastur ham uni o'zi o'qib moslamaydi.
+- 2-guruh: 80–100 soniyalik tayyor nusxa; tuzatish uchun 6 toza bo'lak; topshiriqqa qarab izohlar varaqasi, buyurtmachining texnik topshirig'i yoki ikkalasi (B2-AT-09, B2-AT-12). E5.03.5 bor topshiriqlarda manbalar varag'i ham beriladi: fayl nomi, huquq egasi, ruxsat turi va muddati.
 - Fayl nomi bir xil qolipda: `AT01_L03_D2.mp4` — topshiriq, lavha, dubl. Tartibsiz nom faqat B2-AT-04 va B2-AT-10 da beriladi: u yerda fayllarni tartiblash baholanadi.
 - Fayl jadvalining ustunlari: fayl nomi, davomiyligi, kadrda nima bor, ovozi, ishlatiladigan joyi. Ataylab qo'yilgan to'siq va nuqsonlar faqat ekspert nusxasida yoziladi.
-- Formatlar hamma dasturda ochiladi: MP4, WAV, PNG, SRT. Montaj loyihasi fayli berilmaydi, chunki dasturlar bir-birining loyihasini ochmaydi.
+- Formatlar hamma dasturda ochiladi: MP4, WAV, PNG, SRT. Montaj loyihasi fayli berilmaydi, chunki dasturlar bir-birining loyihasini ochmaydi. Topshirish yoki arxiv to'plamiga talabgor nuqsonni tuzatish uchun o'zi ochgan loyihani qo'shadi.
 - To'plamdagi har odam yozma rozilik bergan, musiqa va shriftning ruxsati bor, real korxona yoki belgi ko'rinmaydi. Ruxsat internetda ko'rsatishni ham qamraydi: imtihon jonli translyatsiya qilinadi (Nizom, 29-band).
 - Suratga olib bo'lmaydigan lavhaga ochiq litsenziyali videobo'lak olinadi, litsenziyasi to'plam varag'iga yoziladi.
 - Yangi to'plamni bir ekspert ikkala bepul dasturda, vaqtni o'lchab, bajarib ko'radi. Belgilangan vaqtning 70 foizidan ko'pi ketsa, topshiriq yengillashtiriladi.
@@ -306,9 +331,9 @@ Topshiriq matnida videoning o'zi emas, fayllar tavsifi beriladi. Shu tavsif bo'y
 4. Amaliy topshiriq qur'a bilan tanlanadi, natijasi varaqqa yozib qo'yiladi.
 5. Qur'a ikki marta tashlanadi: 1-guruhdan va 2-guruhdan, jami 8 × 7 = 56 xil juftlik chiqadi. Yonma-yon o'tirganlarga bir xil topshiriq tushsa, ularning o'rni almashtiriladi.
 6. Topshiriq fayllari har kompyuterga imtihondan oldin ko'chiriladi, nazorat yig'indisi asl nusxa bilan solishtiriladi. Shunda hamma bir xil material oladi.
-7. Har variantda yordamchi ishini tekshirish haqidagi 30 savoldan kamida 3 tasi bo'ladi. Kam chiqsa, variant qayta tuziladi: shu talab 5-darajani pastki darajadan ajratadi.
+7. Har variantda yordamchi ishini tekshirish haqidagi 30 savoldan kamida 3 tasi bo'ladi: shu talab 5-darajani pastki darajadan ajratadi. Izohi «Xavfsizlik:» va «Ruxsat:» deb boshlangan savollardan ham kamida bittadan bo'ladi. Kam chiqsa, variant qayta tuziladi.
 
-Variantlarni markazning tashkiliy-uslubiy bo'linmasi imtihon kuni ertalab tuzadi. Bank, kalit va ekspert varaqalari shifrlangan papkada turadi, unga ikki kishining kirish huquqi bor. Variant, talabgor fayllari va baholash varaqalari videoyozuv bilan birga besh yil saqlanadi; yozuvning muddati Nizomda belgilangan (29-band), qolgani — taklif. Savol yoki topshiriq sirqib chiqsa, u darhol bankdan olinadi, o'rniga shu vazifa va darajadagi boshqasi qo'yiladi, voqea dalolatnoma bilan yoziladi.
+Variantlarni markazning tashkiliy-uslubiy bo'linmasi imtihon kuni ertalab tuzadi. Bank, kalit, topshiriqlar va ekspert varaqalari maxfiy (Qo'llanma, 31–32-betlar). Elektron nusxa shifrlangan va parolli papkada turadi, unga ikki kishining kirish huquqi bor. Qog'oz nusxa qulflanadigan shkafda saqlanadi. Bayonnoma, qayd varaqalari va videoyozuv besh yil turadi (Qo'llanma, 31-bet; Nizom, 29-band). Variant va talabgor imtihonda yig'gan fayllar ham shuncha saqlanadi, bu — taklif. Ariza va unga qo'shilgan hujjatlar esa o'n yil saqlanadi (O'RQ-642-son Qonun, 83-modda). Savol yoki topshiriq sirqib chiqsa, u darhol bankdan olinadi, o'rniga shu vazifa va darajadagi boshqasi qo'yiladi, voqea dalolatnoma bilan yoziladi.
 
 Talabgorni o'qitgan odam unga ekspert bo'lmaydi. Nizom manfaatlar to'qnashuvining oldini olishni so'raydi (11-band), aniq qoida — markaz taklifi.
 
@@ -318,11 +343,11 @@ Jonli translyatsiya savollarni oshkor qilmasin: kamera umumiy planda turadi, ekr
 
 | Nomi | Talab | Bir talabgorga | Qaysi qismda |
 |---|---|---|---|
-| kompyuter | Windows 11, kamida 4 yadroli protsessor, 16 GB operativ xotira, SSD diskda 30 GB bo'sh joy | 1 | nazariy va amaliy |
+| kompyuter | Windows 11, kamida 4 yadroli protsessor, 16 GB operativ xotira, SSD diskda 30 GB bo'sh joy; videokarta OpenCL 1.2 yoki CUDA 12.8 ni qo'llaydi, alohida bo'lsa, xotirasi kamida 4 GB | 1 | nazariy va amaliy |
 | ekran | 1920 × 1080, 22 dyuymdan kichik emas | 1 | nazariy va amaliy |
 | quloqchin | simli, quloqni yopib turadigan; bir martalik qoplamasi bilan | 1 | amaliy |
 | montaj dasturi | DaVinci Resolve bepul nashri va Shotcut 24.08 yoki undan yangisi: ikkalasi ham o'rnatiladi, ikkalasi ham bepul | talabgor bittasini tanlaydi | amaliy |
-| fayl xossalarini ko'rsatadigan dastur | MediaInfo yoki shunga o'xshash bepul dastur | 1 | amaliy, 2-guruh |
+| fayl xossalarini ko'rsatadigan dastur | MediaInfo yoki shunga o'xshash bepul dastur: kadr tezligi, o'lcham, ovoz kanallari va boshlanish vaqt kodini ko'rsatadi | 1 | amaliy |
 | video pleer | montaj dasturidan alohida, bepul | 1 | amaliy |
 | matn va jadval dasturi | varaqalarni to'ldirish uchun: LibreOffice yoki markazda bor boshqa dastur | 1 | amaliy |
 | test dasturi | milliy platforma yoki markaz dasturi: savol va javoblarni aralashtiradi, vaqtni o'lchaydi, boshqa sahifalar yopiq | 1 | nazariy |
@@ -337,9 +362,9 @@ Jonli translyatsiya savollarni oshkor qilmasin: kamera umumiy planda turadi, ekr
 
 - Mezonlar natijaga qaraydi, dasturga emas. Pullik dastur faqat markazda litsenziyasi bo'lsa, qo'shimcha tanlov sifatida taklif qilinadi.
 - Shotcut 24.08 dan boshlab SRT faylni ochadi, subtitrni tahrirlaydi va SRT ko'rinishida chiqaradi (https://shotcut.org/blog/new-release-240829/), shuning uchun subtitrli topshiriqlar ham bepul dasturda bajariladi.
-- Talabgor dasturni arizada tanlaydi va imtihon oldidan 30 daqiqalik tayyorgarlikda sinab ko'radi.
+- Talabgor dasturni arizada tanlaydi va imtihon oldidan 10 daqiqa sinab ko'radi (2-bo'lim, imtihon kuni jadvali).
 - Amaliy qismda internet, tashqi shablon, qo'shimcha modul va gapdan avtomatik subtitr chiqaradigan vosita o'chirib qo'yiladi: sharoit hammaga teng bo'lsin.
-- Jihoz ishdan chiqsa, ish zaxira kompyuterda davom etadi, ketgan vaqt qaytariladi va bayonnomaga yoziladi. Talabgor ishini kamida har 10 daqiqada saqlab boradi.
+- Jihoz ishdan chiqsa, ish zaxira kompyuterda davom etadi, ketgan vaqt qaytariladi va bayonnomaga yoziladi. Test texnik sabab bilan to'xtab, uni zaxira kompyuterda davom ettirib bo'lmasa, talabgor testni boshqa variant bilan qayta topshiradi (Qo'llanma, 13-bet). Talabgor ishini kamida har 10 daqiqada saqlab boradi.
 
 ## 7. Mehnat muhofazasi va xavfsizlik
 
@@ -350,7 +375,7 @@ Jonli translyatsiya savollarni oshkor qilmasin: kamera umumiy planda turadi, ekr
 | yong'in xavfsizligi | Chiqish yo'li ochiq va belgilangan, eshik ichkaridan oson ochiladi. Xonada elektr jihoziga yaraydigan uglekislotali yoki xladonli o't o'chirgich turadi, chekilmaydi. Kuyindi hidi yoki tutun chiqsa, ish to'xtaydi, tok uziladi, hamma chiqadi, 101 yoki 112 ga qo'ng'iroq qilinadi. Kechasi qarovsiz eksport qoldirilmaydi, ish tugagach jihozlar o'chiriladi | 649-son qaror, 43-, 45-, 111-bandlar va 6-ilova, 12-band, https://lex.uz/uz/docs/-5056473; 2248-son qoidalar, 158–161-bandlar; 819-son qaror, o'sha yo'riqnoma, 24- va 25-bandlar; raqamlar — 304-son qaror, https://lex.uz/uz/docs/-6945899 |
 | sanitariya va gigiyena | Har ish joyiga kamida 6 m² maydon. Yorug'lik ekranda aks etmaydi, xona tanaffusda shamollatiladi. Quloqchin har talabgordan keyin tozalanadi, qoplamasi almashtiriladi. Tinglash past ovozdan boshlanadi: keskin baland tovush quloqqa zarar qiladi | 0224-07, 4.2-band, https://lex.uz/docs/1886332 (2027-yil 14-martgacha); 0113-26, 2-band, https://lex.uz/uz/docs/-8667602 (2027-yil 15-martdan); 819-son qaror, o'sha yo'riqnoma, 7-band. Quloqchin haqidagi gaplar — markaz qoidasi |
 
-Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor, u ikkala guruhda ham 2 ball. Unda ko'rinadigan narsalar baholanadi: manba faylning asli o'zgarmagan, ish muntazam saqlangan, ovoz past balandlikdan ochilgan, ish joyi tartibli topshirilgan.
+Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor: u M2 va M3 dan iborat, 1-guruhda 4 ball, 2-guruhda 2 ball. Unda ko'rinadigan narsalar baholanadi: ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan, ish joyi tartibli topshirilgan. Manba faylning asli o'zgarmagani M4 ga, ish muntazam saqlangani M5 ga kiradi.
 
 > **Xavfsizlik.** Tok urish xavfi, tutun yoki talabgorning ahvoli yomonlashgani ko'rilsa, ekspert imtihonni darhol to'xtatadi. Tez tibbiy yordam — 103. Bunday to'xtash talabgorning balini kamaytirmaydi: vaqt qaytariladi yoki boshqa kun beriladi.
 
@@ -372,5 +397,6 @@ Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor, u ikkala guruhd
 14. Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori, qisqa raqamlar — https://lex.uz/uz/docs/-6945899 (tekshirilgan: 2026-12-22)
 15. Yevropa eshittirish ittifoqi (EBU). R 128 s1: qisqa lavhalar uchun ovoz balandligi, 2020-yil — https://tech.ebu.ch/docs/r/r128s1.pdf (tekshirilgan: 2026-12-22)
 16. Shotcut dasturining rasmiy sayti: 24.08-versiya, subtitr imkoniyatlari, 2024-yil — https://shotcut.org/blog/new-release-240829/ (tekshirilgan: 2026-12-22)
+17. «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi, Milliy malaka tizimini rivojlantirish instituti, 2025-yil — https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)
 
 DaVinci Resolve bepul nashri haqidagi ma'lumot A2 dasturining tekshirilgan manbalaridan olindi (`dasturlar/A2-mobilografiya/04-manbalar.md`, 20-qator). Dastur kompyuterlarga o'rnatilgach, hamma topshiriq unda sinab ko'riladi (4-bo'lim).

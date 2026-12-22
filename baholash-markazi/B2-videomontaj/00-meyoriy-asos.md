@@ -10,11 +10,12 @@ manbalar:
   - "https://lex.uz/uz/docs/-7132752 (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-5055690 (tekshirilgan: 2026-12-22)"
   - "https://mmtri.uz/uz/pdf-opke/544/ (tekshirilgan: 2026-12-22)"
+  - "https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)"
 ---
 
 # Me'yoriy asos: montajchi (o'rta malakali), 5-daraja
 
-Har talab yonida hujjat va band raqami turadi, talab o'z so'zimiz bilan qisqartirilgan. «Standart loyihasi» — tasdiqlanmagan «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti; uning bet raqamlari PDF sanog'i bo'yicha.
+Har talab yonida hujjat va band raqami turadi, talab o'z so'zimiz bilan qisqartirilgan. «Standart loyihasi» — tasdiqlanmagan «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti; uning bet raqamlari PDF sanog'i bo'yicha. «Qo'llanma» — Institutning baholash mezonlari bo'yicha uslubiy qo'llanmasi (2-bo'lim, 15-qator); uning bet raqami sahifada bosilganidek.
 
 ## 1. Kasb haqida
 
@@ -47,13 +48,26 @@ Har talab yonida hujjat va band raqami turadi, talab o'z so'zimiz bilan qisqarti
 | 12 | Televideniye va radio eshittirish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2248, 2011-yil 25-iyul (keyingi o'rinlarda — 2248-son qoidalar) | montaj xonasiga qo'yilgan talablar (155–161-bandlar) | https://lex.uz/uz/docs/-1836468 | 2026-12-22 |
 | 13 | Yong'in xavfsizligi qoidalari, Vazirlar Mahkamasining 2020-yil 20-oktabrdagi 649-son qarori | chiqish yo'li, elektr jihozi, o't o'chirgich | https://lex.uz/uz/docs/-5056473 | 2026-12-22 |
 | 14 | Kompyuterda ishlash sanitariya qoidalari: 0224-07-son, 2027-yil 14-martgacha; 0113-26-son SanQvaN, 2027-yil 15-martdan | ish joyi maydoni, ekran masofasi, ish vaqti | https://lex.uz/docs/1886332; https://lex.uz/uz/docs/-8667602 | 2026-12-22 |
+| 15 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi; Institut Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi bilan tasdiqlangan (keyingi o'rinlarda — Qo'llanma) | test savollariga talab, amaliy qism mezonlari, yakuniy ballni hisoblash, maxfiylik | https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf | 2026-12-22 |
 
 ## 3. Baholash vositalariga qo'yilgan talablar
 
 - Har kasb uchun yagona baholash vositalari kasbiy standart va malaka talablari asosida tuziladi va platformaga joylanadi; ular besh yil amal qiladi (Nizom, 16-band).
 - Vositalarni markaz ishlab chiqadi, tarmoq kengashi ekspertizadan o'tkazadi, Institut xulosa beradi, keyin markaz tasdiqlaydi (Nizom, 10- va 11-bandlar).
-- Institut baholash vositalarini ishlab chiqish bo'yicha uslubiy qo'llanma tasdiqlaydi (Nizom, 18-band). Qo'llanma 2026-12-22 kuni ochiq internetda topilmadi: [TEKSHIRILSIN: Institutning uslubiy qo'llanmasi va undagi qo'shimcha talablar].
+- Institut baholash vositalarini ishlab chiqish bo'yicha uslubiy qo'llanma tasdiqlaydi (Nizom, 18-band). U topildi: 2-bo'lim, 15-qator. Undagi qo'shimcha talablar pastdagi birinchi jadvalda.
 - Ishlab chiqishga mahalliy va xorijiy mutaxassislar shartnoma asosida jalb qilinishi mumkin (Nizom, 19-band).
+
+| Qo'llanma talabi | Beti | Bizda qayerda |
+|---|---|---|
+| Test savollariga o'nta talab: daraja va standartga mos, bir ma'noli, kamida to'rt javobli, tartibi aralash. Faqat yod olganni emas, tahlilni ham tekshiradi. Mehnat muhofazasi va me'yoriy hujjat bo'yicha savol bor, kamsitish yo'q | 13–14 | `02-test-spetsifikatsiyasi.md`, 3- va 5-bo'limlar |
+| Avval nazariy qism o'tadi. Test natijasi shu qismning yakuniy bali bo'ladi | 13, 21, 29 | o'sha fayl, 2-bo'lim |
+| Amaliy qism o'nta mezon bilan, 100 ballik varaqda baholanadi. Mezonlarning 30 foizigacha kasbga moslash mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi | 20–22 | o'sha fayl, 4-bo'lim: ulushlar o'zgarmagan |
+| Har ekspert mustaqil ball qo'yadi, ball qism ulushiga ko'paytiriladi. Yakuniy natija — ekspertlar ballarining o'rtachasi | 26–31 | o'sha fayl, 2- va 4-bo'limlar; `05-baholash-mezonlari.md` |
+| O'tish bali va qismlar ulushi vositaning o'zida ko'rsatiladi. Kengash xulosasida ulush kasbga mosligi izohlanadi | 23 | o'sha fayl, 2-bo'lim: taklif va asosi |
+| Imtihon tartibi va mezonlari oldindan ochiq e'lon qilinadi, amaliy qism oldidan talabgorga yana tushuntiriladi | 14, 23 | o'sha fayl, 2-bo'lim, imtihon kuni jadvali; `07-talabgor-qollanmasi.md` |
+| Savollar, topshiriqlar, etalon javoblar va ekspertiza xulosalari maxfiy. Elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa maxsus shkaf yoki arxivda turadi | 31–32 | o'sha fayl, 5-bo'lim |
+| Nazariy imtihon texnik sabab bilan to'xtasa, talabgor uni qayta topshiradi | 13 | o'sha fayl, 6-bo'lim |
+| Bayonnoma va qayd varaqalari markazda besh yil saqlanadi | 31 | o'sha fayl, 5-bo'lim |
 
 Rasmiy tarkib va uning bizdagi joyi:
 
@@ -80,7 +94,7 @@ Rasmiy tarkib va uning bizdagi joyi:
 | Ball | 100 ballik tizim. O'tish balini tarmoq kengashi belgilaydi, u 56 dan kam bo'lmaydi. Nazariy va amaliy qism ballarini ham kengash belgilaydi, ular baholash vositalarida ko'rsatiladi | 29 |
 | Yutuqlar | diplom, sertifikat va boshqa hujjatlar inobatga olinadi | 29 |
 | Yozib borish | imtihon internetda jonli ko'rsatiladi va ovozli videoga olinadi; yozuv markazda besh yil saqlanadi | 29 |
-| Ruxsat va taqiq | suv, dori, ko'zoynak va linza mumkin; telefon, kompyuter, kitob, lug'at, yozuv va suhbat mumkin emas. Buzgan talabgor dalolatnoma asosida chetlashtiriladi | 30 |
+| Ruxsat va taqiq | suv, dori, ko'zoynak va linza mumkin; o'z telefoni va kompyuteri, kitob, lug'at, yozuv va suhbat mumkin emas. Buzgan talabgor dalolatnoma asosida chetlashtiriladi | 30 |
 | Begona shaxslar | kiritilmaydi; amaliy qism korxonada o'tsa, uning bir xodimi kuzatuvchi bo'ladi. Kengashlar va Institut vakillari ham kuzatuvchi bo'lib kelishi mumkin | 26, 31 |
 | Natija | Nizomning 4-ilovasidagi shaklda bayonnoma, uni komissiya a'zolari tasdiqlaydi | 32 |
 | Malaka hujjati | besh ish kuni ichida, QR-kodli, platforma orqali; besh yil amal qiladi | 8, 33 |
@@ -96,7 +110,7 @@ Rasmiy tarkib va uning bizdagi joyi:
 | 5-darajali xodim biriktirilgan xodimlar ishini tekshiradi va ularning natijasiga ham javob beradi | PQ-345, 1-ilova, 3-bob | har blokda yordamchi ishini tekshirish haqida 5 savol, har variantda kamida 3 tasi; B2-AT-11 topshirig'i |
 | Montajchi topgan xatosini yashirmaydi. Litsenziya, arxiv va texnik xavfsizlik bo'yicha vakolatidan tashqari masalani o'zi tasdiqlamaydi, rahbarga kiritadi | standart loyihasi, 48-, 50-, 53-, 56-, 59-betlar | test vaziyatlari; topshirish varaqasidagi «kimga aytiladi» mezoni |
 | Boshqaning asari va ovoz yozuvi huquq egasi bilan shartnoma asosida ishlatiladi. Filmga subtitr va dublyaj qilish huquqi, shartnomada boshqacha yozilmasa, filmni tayyorlovchiga o'tadi | O'RQ-42, 19-, 40-, 50-moddalar | E5.03.5 savollari va manbalar ro'yxati; topshiriq materiali ham ruxsatli bo'ladi |
-| Odam tasviri faqat uning roziligi bilan ishlatiladi. Tasvirni buzib yoki chalg'ituvchi o'rinda ko'rsatish ham huquqni buzadi | Plenum qarori, 12-band; O'RQ-547, 28-modda | E2.01.5 va E5.03.5 savollari; materialda ko'ringan har kishidan yozma rozilik |
+| Qonunda to'g'ridan-to'g'ri ko'rsatilgan hollardan tashqari, odam tasviri faqat uning roziligi bilan ishlatiladi. Tasvirni buzib yoki chalg'ituvchi o'rinda ko'rsatish ham huquqni buzadi | Plenum qarori, 12-band; O'RQ-547, 28-modda | E2.01.5 va E5.03.5 savollari; materialda ko'ringan har kishidan yozma rozilik |
 | Reklama matni davlat tilida bo'ladi, tarjimasi kichikroq harfda yoziladi; reklama ekani ajralib turadi | O'RQ-776, 6- va 18-moddalar | E3.01.5 savollari |
 | Montaj xonasi quruq va yorug', balandligi 3 m dan kam emas, moslashtirilgan xonada kamida 2,5 m. Begona odam kirmaydi. Uglekislotali o't o'chirish vositasi va avtomatik signalizatsiya bo'ladi | 2248-son qoidalar, 155-, 157-, 159-, 160-bandlar | `02`, 7-bo'lim; qoidalar teleradio tashkilotlariga yozilgan (1-band), markaz ularni namuna qilib oladi |
 | Kompyuterda uzluksiz ish 2 soatdan oshmaydi, keyin 15 daqiqa tanaffus beriladi. Ekran ko'zdan 60–70 sm, kamida 50 sm uzoqda turadi | 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi, 11-, 19-, 20-bandlar | `02`, 2- va 7-bo'limlar: imtihon kuni jadvali |
@@ -108,16 +122,20 @@ Rasmiy tarkib va uning bizdagi joyi:
 |---|---|---|
 | Qonun va 369-son qaror turlicha: Qonunda akkreditatsiya vazirlikda (82-modda), natija besh ballik (84-modda); qarorda — Institut va 100 ballik tizim | 2-bo'lim, 1-, 2- va 4-qatorlar | 369-son qaror bo'yicha ishlanadi, farqni yurist ko'rishi kerak |
 | Standart hali tasdiqlanmagan: kod, nom va vazifalar o'zgarishi mumkin. Uning loyihasiga tayangan vositani kengash qabul qiladimi, aniq emas | standart loyihasi, 1- va 60-betlar; Nizom, 16-band | to'plam standart tasdiqlangandan keyin topshiriladi; ariza berishdan oldin reyestr qayta ko'riladi |
-| Institut qo'llanmasi topilmadi | Nizom, 18-band | tarkib 17-banddagi besh element bo'yicha tuzildi |
+| Qoida buzilsa nima qilinadi: Nizomda dalolatnoma va chetlashtirish, Qo'llanmada avval bir marta og'zaki ogohlantirish | Nizom, 30-band; Qo'llanma, 13-bet | Nizom yuqori turadi, shu bo'yicha ishlanadi; Institutdan aniqlik so'raladi |
+| Mezonlar ochiqmi yoki maxfiymi: Qo'llanma ularni e'lon qilishni ham, sir saqlashni ham aytadi | Qo'llanma, 23- va 31-betlar | ochiq: imtihon qismlari, ballar va o'nta rasmiy mezon. Maxfiy: savollar, topshiriqlar, kuzatuv varaqalari va kalit |
+| Savollar banki va kalit maxfiy bo'lishi kerak, to'plam yozilayotgan ombor (repozitoriy) esa ochiq bo'lishi mumkin | Qo'llanma, 31–32-betlar | bank yozilguncha ombor yopiladi yoki bank yopiq joyda yuritiladi: [EGASI TO'LDIRADI] |
 | Imtihon shakli: standart loyihasida to'rt usul, Nizomda ikki shakl | standart loyihasi, 44-bet; Nizom, 29-band | test va amaliy topshiriq tanlandi, qolgan ikki usul ularning ichida (`02`, 1-bo'lim) |
-| Ta'lim yo'li: standart loyihasida professional yoki oliy ta'lim; ramkada boshlang'ich yoki o'rta professional ta'limga norasmiy ta'lim yoki amaliy tajriba qo'shilsa ham bo'ladi | standart loyihasi, 45-bet; PQ-345, 1-ilova, 3-bob | talabgorga ikkalasi ham aytiladi; markaz arizani faqat 24-banddagi ikki sabab bilan rad etadi |
+| Ta'lim yo'li: standart loyihasida professional yoki oliy ta'lim, ish joyida o'qish va norasmiy ta'lim natijasi ham amaliy baholanishi mumkin; ramkada boshlang'ich yoki o'rta professional ta'limga norasmiy ta'lim yoki amaliy tajriba qo'shilsa ham bo'ladi | standart loyihasi, 45-bet; PQ-345, 1-ilova, 3-bob | talabgorga ikkalasi ham aytiladi; markaz arizani faqat 24-banddagi ikki sabab bilan rad etadi |
 | Ish tajribasi muddati aytilmagan: standart loyihasi «lavozim malaka talablari»ga havola qiladi | standart loyihasi, 44-bet | muddat so'ralmaydi: [TEKSHIRILSIN: qaysi hujjatda montajchi uchun staj muddati belgilangan] |
 | Yutuq hujjatlari qanday hisobga olinishi yozilmagan | Nizom, 29-band | hujjat qabul qilinadi, ball qo'shilmaydi: [TEKSHIRILSIN: yutuq hujjatlarini hisobga olish tartibi] |
+| Saqlash muddati: Qonunda ariza va unga qo'shilgan hujjatlar o'n yil, Nizomda video, Qo'llanmada bayonnoma va qayd varaqalari besh yil | O'RQ-642, 83-modda; Nizom, 29-band; Qo'llanma, 31-bet | ariza hujjatlari o'n yil, qolgani kamida besh yil saqlanadi |
 | Nizomda qismlar uchun alohida chegara yo'q. Testdan 40, amaliy qismdan 16 ball olgan odam ham 56 ga yetadi | Nizom, 29-band | kengashga taklif beriladi: amaliy qismdan kamida 30 ball ham shart bo'lsin. Qaror chiqquncha bu shart qo'llanmaydi |
 | Boshqa xodim ishini tekshirish ramkada bor, standart loyihasining 15 vazifasida alohida yozilmagan | PQ-345, 1-ilova; standart loyihasi, 44–59-betlar | test va B2-AT-11 ga kiritildi, chunki daraja shuni talab qiladi |
 | Yaqin kasb: 35213007 «Tasvir montajchisi» ham 5-daraja. Unda ko'p rakursli sahna, proksi bilan ishlash, rang va ovozning yakuniy nazorati bor | standart loyihasi, 5-bet | bu to'plamga kirmaydi; markaz uni ham baholamoqchi bo'lsa, alohida to'plam tuziladi |
 | TTA ning 120 soatlik «Mobilografiya va videomontaj» kursi shu imtihonga yetadimi | standart loyihasi, 44–45-betlar; PQ-345, 1-ilova, 3-bob | yo'q: 5-daraja kursdan yuqori, professional ta'lim va ish tajribasi ham kerak. Talabgor qo'llanmasida bu ochiq aytiladi |
 | 2248-son qoidalar baholash markaziga ham tegishlimi | 2248-son qoidalar, 1-band | markaz namuna qilib oladi; majburiyligi Davlat mehnat inspeksiyasidan so'raladi |
 | Sanitariya qoidasi 2027-yil 15-martda almashadi | 0224-07; 0113-26 | ikkala hujjat ko'rsatildi; shu kundan keyin 0224-07 ga havolalar olib tashlanadi |
+| Kompyuter taqiqlangan narsalar qatorida turadi, imtihon esa kompyuterda o'tadi | Nizom, 30-band | taqiq talabgor o'zi olib kiradigan narsaga tegishli deb olindi. Kompyuter va dasturlarni markaz beradi; Institut tasdiqlashi kerak |
 
 Taklif va taxminlar hech qayerda rasmiy talab deb ko'rsatilmaydi: ularning yonida «taklif» yoki «markaz qoidasi» degan so'z turadi.

@@ -1,0 +1,336 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "3-bo'lim, uchinchi punkt; 6-bo'lim, «Institut qo'llanmasi topilmadi» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: «Qo'llanma … topilmadi» degan fakt noto'g'ri. Nizomning 18-bandidagi uslubiy qo'llanma Institut saytining «Nashrlar» sahifasida ochiq turibdi (https://mmtri.uz/uz/publications/): «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari», Institut Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi. Unda test savollariga o'nta talab, amaliy qism uchun o'nta mezon, yakuniy ball formulasi va maxfiylik tartibi bor. Vositaga xulosa beradigan tashkilot — shu Institut, hujjat esa uning talablarini hisobga olmagan. B1 to'plami allaqachon shu qo'llanmaga tayangan.",
+      "tuzatish": "Qo'llanmani hujjatlar ro'yxatiga qo'shish, uning talablari va ularning bizdagi joyini 3-bo'limda jadval qilib berish, 6-bo'limdagi «topilmadi» qatorini haqiqiy ochiq savollarga almashtirish. Matn B1 dagi bilan bir xil ma'noda.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "  - \"https://mmtri.uz/uz/pdf-opke/544/ (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://mmtri.uz/uz/pdf-opke/544/ (tekshirilgan: 2026-12-22)\"\n  - \"https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)\""
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "uning bet raqamlari PDF sanog'i bo'yicha.",
+          "yangi": "uning bet raqamlari PDF sanog'i bo'yicha. «Qo'llanma» — Institutning baholash mezonlari bo'yicha uslubiy qo'llanmasi (2-bo'lim, 15-qator); uning bet raqami sahifada bosilganidek."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| 14 | Kompyuterda ishlash sanitariya qoidalari: 0224-07-son, 2027-yil 14-martgacha; 0113-26-son SanQvaN, 2027-yil 15-martdan | ish joyi maydoni, ekran masofasi, ish vaqti | https://lex.uz/docs/1886332; https://lex.uz/uz/docs/-8667602 | 2026-12-22 |",
+          "yangi": "| 14 | Kompyuterda ishlash sanitariya qoidalari: 0224-07-son, 2027-yil 14-martgacha; 0113-26-son SanQvaN, 2027-yil 15-martdan | ish joyi maydoni, ekran masofasi, ish vaqti | https://lex.uz/docs/1886332; https://lex.uz/uz/docs/-8667602 | 2026-12-22 |\n| 15 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi; Institut Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi bilan tasdiqlangan (keyingi o'rinlarda — Qo'llanma) | test savollariga talab, amaliy qism mezonlari, yakuniy ballni hisoblash, maxfiylik | https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf | 2026-12-22 |"
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "Qo'llanma 2026-12-22 kuni ochiq internetda topilmadi: [TEKSHIRILSIN: Institutning uslubiy qo'llanmasi va undagi qo'shimcha talablar].",
+          "yangi": "U topildi: 2-bo'lim, 15-qator. Undagi qo'shimcha talablar pastdagi birinchi jadvalda."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "- Ishlab chiqishga mahalliy va xorijiy mutaxassislar shartnoma asosida jalb qilinishi mumkin (Nizom, 19-band).",
+          "yangi": "- Ishlab chiqishga mahalliy va xorijiy mutaxassislar shartnoma asosida jalb qilinishi mumkin (Nizom, 19-band).\n\n| Qo'llanma talabi | Beti | Bizda qayerda |\n|---|---|---|\n| Test savollariga o'nta talab: daraja va standartga mos, bir ma'noli, kamida to'rt javobli, tartibi aralash. Faqat yod olganni emas, tahlilni ham tekshiradi. Mehnat muhofazasi va me'yoriy hujjat bo'yicha savol bor, kamsitish yo'q | 13–14 | `02-test-spetsifikatsiyasi.md`, 3- va 5-bo'limlar |\n| Avval nazariy qism o'tadi. Test natijasi shu qismning yakuniy bali bo'ladi | 13, 21, 29 | o'sha fayl, 2-bo'lim |\n| Amaliy qism o'nta mezon bilan, 100 ballik varaqda baholanadi. Mezonlarning 30 foizigacha kasbga moslash mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi | 20–22 | o'sha fayl, 4-bo'lim: ulushlar o'zgarmagan |\n| Har ekspert mustaqil ball qo'yadi, ball qism ulushiga ko'paytiriladi. Yakuniy natija — ekspertlar ballarining o'rtachasi | 26–31 | o'sha fayl, 2- va 4-bo'limlar; `05-baholash-mezonlari.md` |\n| O'tish bali va qismlar ulushi vositaning o'zida ko'rsatiladi. Kengash xulosasida ulush kasbga mosligi izohlanadi | 23 | o'sha fayl, 2-bo'lim: taklif va asosi |\n| Imtihon tartibi va mezonlari oldindan ochiq e'lon qilinadi, amaliy qism oldidan talabgorga yana tushuntiriladi | 14, 23 | o'sha fayl, 2-bo'lim, imtihon kuni jadvali; `07-talabgor-qollanmasi.md` |\n| Savollar, topshiriqlar, etalon javoblar va ekspertiza xulosalari maxfiy. Elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa maxsus shkaf yoki arxivda turadi | 31–32 | o'sha fayl, 5-bo'lim |\n| Nazariy imtihon texnik sabab bilan to'xtasa, talabgor uni qayta topshiradi | 13 | o'sha fayl, 6-bo'lim |\n| Bayonnoma va qayd varaqalari markazda besh yil saqlanadi | 31 | o'sha fayl, 5-bo'lim |"
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Institut qo'llanmasi topilmadi | Nizom, 18-band | tarkib 17-banddagi besh element bo'yicha tuzildi |",
+          "yangi": "| Qoida buzilsa nima qilinadi: Nizomda dalolatnoma va chetlashtirish, Qo'llanmada avval bir marta og'zaki ogohlantirish | Nizom, 30-band; Qo'llanma, 13-bet | Nizom yuqori turadi, shu bo'yicha ishlanadi; Institutdan aniqlik so'raladi |\n| Mezonlar ochiqmi yoki maxfiymi: Qo'llanma ularni e'lon qilishni ham, sir saqlashni ham aytadi | Qo'llanma, 23- va 31-betlar | ochiq: imtihon qismlari, ballar va o'nta rasmiy mezon. Maxfiy: savollar, topshiriqlar, kuzatuv varaqalari va kalit |\n| Savollar banki va kalit maxfiy bo'lishi kerak, to'plam yozilayotgan ombor (repozitoriy) esa ochiq bo'lishi mumkin | Qo'llanma, 31–32-betlar | bank yozilguncha ombor yopiladi yoki bank yopiq joyda yuritiladi: [EGASI TO'LDIRADI] |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "2-bo'lim, funksiyalar bo'yicha ball jadvali; 4-bo'lim, «Topshiriq qolipi»; 7-bo'lim, jadvaldan keyingi birinchi gap",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: amaliy qism bali Institut qo'llanmasiga zid. Unda o'nta mezon va ularning 100 balldagi ulushi berilgan (20–21-betlar), 2-, 3- va 10-mezon balini kamaytirib bo'lmaydi (22-bet). Demak, xavfsizlikka 100 balldan kamida 10, ya'ni 60 balldan 6 ball kerak. `02` da «xavfsizlik va ish tartibi» 2 + 2 = 4 ball, uning yarmi esa xavfsizlik emas, fayl saqlash haqida. O'nta mezon, 100 ballik qayd varaqasi va undan 60 ballga o'tish yo'li aytilmagan. 15 topshiriqning kuzatuv varag'i va `05` shu qolipdan yoziladi, shuning uchun T2 dan oldin tuzatiladi.",
+      "tuzatish": "1-guruhda E2.5 va E3.5 dan bittadan ball xavfsizlikka o'tadi, o'nta mezonning rasmiy ulushi saqlanib, bosqichlarga bo'linadi. Yig'indilar python bilan qayta hisoblandi: 16 + 24 + 14 + 19 + 18 + 9 = 100, guruhlar 35 va 25, qatorlar 12 va 11 ta. Shu kamchilikning hamma yamog'i birga qo'llanadi: bittasi qolib ketsa, yig'indi buziladi. Bosqichlarga bo'lish — tekshiruvchi taklifi, yozuvchi yig'indilarni saqlab, o'zgartirishi mumkin.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "  - \"https://lex.uz/uz/docs/-5056473 (tekshirilgan: 2026-12-22)\"",
+          "yangi": "  - \"https://lex.uz/uz/docs/-5056473 (tekshirilgan: 2026-12-22)\"\n  - \"https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)\""
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "«montaj loyihasi» esa montaj dasturidagi ish fayli.",
+          "yangi": "«montaj loyihasi» esa montaj dasturidagi ish fayli. «Qo'llanma» — Milliy malaka tizimini rivojlantirish institutining «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi (https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf), bet raqami sahifada bosilganidek."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "O'tish bali: kamida 56, tarmoq kengashi tasdiqlaydi (Nizom, 29-band).",
+          "yangi": "O'tish bali: kamida 56, tarmoq kengashi tasdiqlaydi (Nizom, 29-band).\n\nTest natijasi nazariy qismning yakuniy bali bo'ladi (Qo'llanma, 21-bet). Amaliy qismni har ekspert mustaqil baholaydi va 100 ballik qayd varaqasini to'ldiradi. Varaqdagi ball 60 ga ko'paytirilib, 100 ga bo'linadi, yakuniy amaliy ball — ekspertlar ballarining o'rtachasi, bayonnomaga u butun songacha yaxlitlab yoziladi (27–31-betlar). Misol: uch ekspert varaqda 80, 75 va 85 ball qo'ydi. 80 × 60 / 100 = 48, qolgan ikkisi 45 va 51, o'rtachasi — 48 ball."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| E2.5 — Bazaviy videomontajni bajarish | 10 | 15 | 25 |\n| E3.5 — Soddalashtirilgan grafik va subtitr bilan ishlash | 7 | 8 | 15 |\n| E4.5 — Texnik tekshiruv va tuzatish | 7 | 12 | 19 |\n| E5.5 — Eksport va ishchi fayllarni topshirish | 8 | 10 | 18 |\n| Umumiy: topshirish varaqasi, xavfsizlik va ish tartibi | — | 7 | 7 |",
+          "yangi": "| E2.5 — Bazaviy videomontajni bajarish | 10 | 14 | 24 |\n| E3.5 — Soddalashtirilgan grafik va subtitr bilan ishlash | 7 | 7 | 14 |\n| E4.5 — Texnik tekshiruv va tuzatish | 7 | 12 | 19 |\n| E5.5 — Eksport va ishchi fayllarni topshirish | 8 | 10 | 18 |\n| Umumiy: topshirish varaqasi, xavfsizlik va ish tartibi | — | 9 | 9 |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "### Topshiriq qolipi\n\nVaqt va ball shu qolipdan olinadi. Bitta topshiriqda jami 8–12 mezon bo'ladi, ular bosqichlarga ball bo'yicha bo'linadi.\n\n| Guruh | Bosqich | Funksiya | Vaqt | Ball |\n|---|---|---|---|---|\n| 1 | Materialni ko'rish, solishtirish yoki moslash, montaj loyihasini ochish | E1.5 | 20 daqiqa | 8 |\n| 1 | Asosiy montaj, 60–75 soniyalik lavha | E2.5 | 45 daqiqa | 15 |\n| 1 | Titul, yozuv yoki subtitr | E3.5 | 20 daqiqa | 8 |\n| 1 | Qayta ko'rish, eksport, topshirish varaqasi — 2 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 15 daqiqa | 4 |\n| 1 | Jami | | 100 daqiqa | 35 |\n| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 |\n| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 |\n| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 |\n| 2 | Topshirish varaqasi — 1 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 5 daqiqa | 3 |\n| 2 | Jami | | 60 daqiqa | 25 |",
+          "yangi": "### Ball qanday bo'linadi\n\nQo'llanma amaliy qism uchun o'nta mezon va ularning balini belgilagan (20–21-betlar, 5-jadval). Ularni 30 foizgacha kasbga moslash mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Bu yerda ulushlar o'zgartirilmadi: har mezonning 100 balldagi ulushi 60 ballga hisoblandi va ikki guruhga bo'lindi. Guruhlarga bo'lish — markaz taklifi.\n\n| Mezon | Rasmiy mezon, qisqacha | 100 balldan | 60 balldan | 1-guruh | 2-guruh | Montajda nimaga qaraladi |\n|---|---|---|---|---|---|---|\n| M1 | ish joyini tayyorlash | 5 | 3 | 2 | 1 | papka va dastur tayyor, fayllar ro'yxat bilan solishtirilgan |\n| M2 | mehnat muhofazasi, yong'in va sanitariya qoidalari | 5 | 3 | 2 | 1 | ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, yo'lak bo'sh |\n| M3 | texnika va elektr xavfsizligi | 5 | 3 | 2 | 1 | sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan |\n| M4 | to'g'ri vosita tanlash va undan foydalanish | 10 | 6 | 4 | 2 | ishga mos dastur vositasi tanlangan, manba faylning asli o'zgarmagan |\n| M5 | ish ketma-ketligi | 10 | 6 | 4 | 2 | bosqichlar tartibi saqlangan, ish muntazam saqlab borilgan |\n| M6 | vaqtni boshqarish | 5 | 3 | 2 | 1 | tayyor fayl va to'liq to'ldirilgan topshirish varaqasi vaqtida topshirilgan |\n| M7 | hujjatdan foydalanish | 10 | 6 | 2 | 4 | 1-guruhda ssenariy, montaj varag'i yoki jurnal to'g'ri o'qilgan; 2-guruhda natija texnik topshiriq yoki manbalar varag'i bilan solishtirilgan |\n| M8 | muammoni topish va bartaraf etish | 10 | 6 | 2 | 4 | ataylab qo'yilgan to'siq, nuqson yoki zid izoh topilgan, yechimi to'g'ri ko'rsatilgan |\n| M9 | mustaqillik va tashabbus | 10 | 6 | 3 | 3 | ish yordamsiz bajarilgan, qarorlar sababi topshirish varaqasida yozilgan |\n| M10 | ish sifati va yakuniy natija | 30 | 18 | 12 | 6 | topshiriladigan natija texnik topshiriq va uslub varag'iga mos |\n| Jami | | 100 | 60 | 35 | 25 | |\n\nKuzatuv varag'ida ball 60 ballik o'lchovda qo'yiladi. Rasmiy qayd varaqasi 100 ballik, unga ball × 100 / 60 yoziladi: 48 ball — 80 (Qo'llanma, 26–27-betlar).\n\n### Topshiriq qolipi\n\nVaqt va ball shu qolipdan olinadi, oxirgi ustunda bosqich bali qaysi mezonlardan yig'ilishi ko'rsatilgan. M10 har bosqichning o'z natijasiga beriladi, shuning uchun kuzatuv varag'ida 1-guruhda 12, 2-guruhda 11 qator bo'ladi.\n\n| Guruh | Bosqich | Funksiya | Vaqt | Ball | Mezonlar va bali |\n|---|---|---|---|---|---|\n| 1 | Materialni ko'rish, solishtirish yoki moslash, montaj loyihasini ochish | E1.5 | 20 daqiqa | 8 | M1 — 2, M7 — 2, M8 — 2, M10 — 2 |\n| 1 | Asosiy montaj, 60–75 soniyalik lavha | E2.5 | 45 daqiqa | 14 | M4 — 4, M5 — 4, M10 — 6 |\n| 1 | Titul, yozuv yoki subtitr | E3.5 | 20 daqiqa | 7 | M9 — 3, M10 — 4 |\n| 1 | Qayta ko'rish, eksport, topshirish varaqasi — 2 ball; xavfsizlik va ish tartibi — 4 ball | umumiy | 15 daqiqa | 6 | M6 — 2, M2 — 2, M3 — 2 |\n| 1 | Jami | | 100 daqiqa | 35 | |\n| 2 | Nusxani ko'rish, nuqson yoki izohlarni varaqaga yozish | E4.5 | 20 daqiqa | 7 | M1 — 1, M8 — 4, M10 — 2 |\n| 2 | Tuzatish va eksportga tayyorlash | E4.5 | 17 daqiqa | 5 | M4 — 2, M9 — 3 |\n| 2 | Eksport, solishtirish, to'liq ko'rish yoki to'plam va ro'yxat | E5.5 | 18 daqiqa | 10 | M5 — 2, M7 — 4, M10 — 4 |\n| 2 | Topshirish varaqasi — 1 ball; xavfsizlik va ish tartibi — 2 ball | umumiy | 5 daqiqa | 3 | M6 — 1, M2 — 1, M3 — 1 |\n| 2 | Jami | | 60 daqiqa | 25 | |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor, u ikkala guruhda ham 2 ball. Unda ko'rinadigan narsalar baholanadi: manba faylning asli o'zgarmagan, ish muntazam saqlangan, ovoz past balandlikdan ochilgan, ish joyi tartibli topshirilgan.",
+          "yangi": "Har amaliy topshiriqda «xavfsizlik va ish tartibi» mezoni bor: u M2 va M3 dan iborat, 1-guruhda 4 ball, 2-guruhda 2 ball. Unda ko'rinadigan narsalar baholanadi: ekran masofasi to'g'ri, ovoz past balandlikdan ochilgan, sim va rozetkaga tegilmagan, nosozlik ekspertga aytilgan, ish joyi tartibli topshirilgan. Manba faylning asli o'zgarmagani M4 ga, ish muntazam saqlangani M5 ga kiradi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "16. Shotcut dasturining rasmiy sayti: 24.08-versiya, subtitr imkoniyatlari, 2024-yil — https://shotcut.org/blog/new-release-240829/ (tekshirilgan: 2026-12-22)",
+          "yangi": "16. Shotcut dasturining rasmiy sayti: 24.08-versiya, subtitr imkoniyatlari, 2024-yil — https://shotcut.org/blog/new-release-240829/ (tekshirilgan: 2026-12-22)\n17. «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi, Milliy malaka tizimini rivojlantirish instituti, 2025-yil — https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf (tekshirilgan: 2026-12-22)"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Yagona texnik topshiriq», «Fayl» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: majburiy «ovoz AAC … 320 kbit/s» talabini Windows 11 dagi DaVinci Resolve bajara olmasligi mumkin. Windows tizimining AAC kodlovchisi stereo ovozga ko'pi bilan 192 kbit/s beradi (https://learn.microsoft.com/en-us/windows/win32/medfound/aac-encoder). Dastur ishlab chiqaruvchisining forumida 320 tanlanganda 192 chiqishi haqida alohida mavzu bor (https://forum.blackmagicdesign.com/viewtopic.php?p=1140253); sahifa ochilmadi, faqat sarlavhasi ko'rildi. Dasturning o'zida sinab bo'lmadi, shuning uchun bu — asosli shubha, isbotlangan xato emas. Tasdiqlansa, Resolve tanlagan talabgor 15 topshiriqdan 12 tasida bitta majburiy ko'rsatkichni bajara olmaydi.",
+      "tuzatish": "Talabni ikkala bepul dasturda ham chiqadigan qiymatga tushirish. Dasturlar o'rnatilgach, ikkalasidan chiqqan fayl MediaInfo bilan tekshiriladi.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| Fayl | MP4; video H.264, 15–20 Mbit/s; ovoz AAC, stereo, 48 kHz, 320 kbit/s |",
+          "yangi": "| Fayl | MP4; video H.264, 15–20 Mbit/s; ovoz AAC, stereo, 48 kHz, kamida 160 kbit/s |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Boshlang'ich fayllar to'plami», «2-guruh» va «Formatlar» punktlari",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 2-guruh materialida manbalar varag'i yo'q, E5.03.5 bor besh topshiriqda (B2-AT-05, 06, 11, 12, 15) esa talabgor shu ma'lumotsiz manbalar ro'yxatini tuza olmaydi. «Izohlar varaqasi yoki texnik topshiriq» ham noaniq: B2-AT-09 va B2-AT-12 ga ikkalasi kerak. Montaj loyihasi berilmaydi deyilgan, lekin B2-AT-15 da u arxivga topshiriladi: qayerdan olinishi aytilmagan.",
+      "tuzatish": "Materiallar ro'yxatini to'ldirish va loyihani talabgorning o'zi ochishini yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "- 2-guruh: 80–100 soniyalik tayyor nusxa; tuzatish uchun 6 toza bo'lak; izohlar varaqasi yoki texnik topshiriq.",
+          "yangi": "- 2-guruh: 80–100 soniyalik tayyor nusxa; tuzatish uchun 6 toza bo'lak; topshiriqqa qarab izohlar varaqasi, buyurtmachining texnik topshirig'i yoki ikkalasi (B2-AT-09, B2-AT-12). E5.03.5 bor topshiriqlarda manbalar varag'i ham beriladi: fayl nomi, huquq egasi, ruxsat turi va muddati."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Montaj loyihasi fayli berilmaydi, chunki dasturlar bir-birining loyihasini ochmaydi.",
+          "yangi": "Montaj loyihasi fayli berilmaydi, chunki dasturlar bir-birining loyihasini ochmaydi. Topshirish yoki arxiv to'plamiga talabgor nuqsonni tuzatish uchun o'zi ochgan loyihani qo'shadi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "4-bo'lim, «Topshiriqlar mazmuni», B2-AT-12 qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: «subtitrli film» ikki xil tushuniladi. Subtitr tasvirga qo'shib yozilgan bo'lsa, natijada so'ralgan toza videoni chiqarib bo'lmaydi.",
+      "tuzatish": "Subtitr alohida faylda ekanini ochiq yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "piyodalar xavfsizligi haqidagi subtitrli film, buyurtmachi toza video va alohida SRT so'raydi",
+          "yangi": "piyodalar xavfsizligi haqidagi film: tasvirida yozuv yo'q, subtitri alohida SRT faylda; buyurtmachi ham ikkalasini alohida so'raydi"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "6-bo'lim, «fayl xossalarini ko'rsatadigan dastur» qatori; 4-bo'lim, «Boshlang'ich fayllar to'plami», «1-guruh» punkti",
+      "ogirlik": "mayda",
+      "muammo": "12-band: MediaInfo faqat 2-guruhga berilgan, 1-guruhda ham fayl xossasi o'qiladi: kadr tezligi (B2-AT-04), boshlanish vaqt kodi (B2-AT-02, 07, 14). Shotcut faylni ichidagi vaqt kodi bo'yicha o'zi moslamaydi, shu dasturni tanlagan talabgor farqni hisoblash uchun ma'lumotni qayerdan olishi aytilmagan.",
+      "tuzatish": "Dasturni ikkala guruhga berish va vaqt kodini jurnalga ham yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| fayl xossalarini ko'rsatadigan dastur | MediaInfo yoki shunga o'xshash bepul dastur | 1 | amaliy, 2-guruh |",
+          "yangi": "| fayl xossalarini ko'rsatadigan dastur | MediaInfo yoki shunga o'xshash bepul dastur: kadr tezligi, o'lcham, ovoz kanallari va boshlanish vaqt kodini ko'rsatadi | 1 | amaliy |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "1–2 ovoz fayli; ssenariy yoki montaj varag'i; kadrlar jurnali; yozuvlar ro'yxati va uslub varag'i.",
+          "yangi": "1–2 ovoz fayli; ssenariy yoki montaj varag'i; kadrlar jurnali; yozuvlar ro'yxati va uslub varag'i. E1.02.5 bor topshiriqlarda jurnalga har faylning boshlanish vaqt kodi ham yoziladi: hamma dastur ham uni o'zi o'qib moslamaydi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "6-bo'lim, «kompyuter» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: videokarta talabi yozilmagan. DaVinci Resolve 21.2.2 ning o'rnatish talabida o'rnatilgan grafika yoki kamida 4 GB xotirali videokarta, OpenCL 1.2 yoki CUDA 12.8 bor. Shu qatorga qarab olingan kompyuterda ikki dasturdan biri ishga tushmasligi mumkin.",
+      "tuzatish": "Qatorga videokarta talabini qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| kompyuter | Windows 11, kamida 4 yadroli protsessor, 16 GB operativ xotira, SSD diskda 30 GB bo'sh joy | 1 | nazariy va amaliy |",
+          "yangi": "| kompyuter | Windows 11, kamida 4 yadroli protsessor, 16 GB operativ xotira, SSD diskda 30 GB bo'sh joy; videokarta OpenCL 1.2 yoki CUDA 12.8 ni qo'llaydi, alohida bo'lsa, xotirasi kamida 4 GB | 1 | nazariy va amaliy |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "2-bo'lim, «Imtihon kuni» jadvali va undan keyingi abzas",
+      "ogirlik": "mayda",
+      "muammo": "4-band: dasturni sinab ko'rish kompyuterda o'tadi, jadvalda esa «—» turibdi, shuning uchun 3 soat 40 daqiqa va 4 soatlik chegara haqidagi hisob to'liq emas. Butun 30 daqiqa sinovga ketsa, 250 daqiqa chiqadi, bu 240 daqiqadan ko'p. Qur'a va amaliy qism oldidan komissiya beradigan tushuntirishga (Qo'llanma, 14-bet) ham vaqt ajratilmagan.",
+      "tuzatish": "Sinovga 10 daqiqa, har amaliy topshiriq oldidan tushuntirishga 5 daqiqa yozish. Yangi yig'indi: kun 290 daqiqa, kompyuterda 230 daqiqa.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "| Ro'yxatdan o'tish, xavfsizlik yo'l-yo'rig'i, dastur va quloqchinni sinab ko'rish | 30 daqiqa | — |\n| Nazariy qism | 60 daqiqa | 60 daqiqa |\n| Tanaffus | 15 daqiqa | — |\n| 1-guruh topshirig'i | 100 daqiqa | 100 daqiqa |\n| Tanaffus | 15 daqiqa | — |\n| 2-guruh topshirig'i | 60 daqiqa | 60 daqiqa |\n| Jami | 280 daqiqa | 220 daqiqa |",
+          "yangi": "| Ro'yxatdan o'tish, xavfsizlik yo'l-yo'rig'i, dastur va quloqchinni sinab ko'rish | 30 daqiqa | 10 daqiqa |\n| Nazariy qism | 60 daqiqa | 60 daqiqa |\n| Tanaffus | 15 daqiqa | — |\n| Qur'a; topshiriq, mezonlar, vaqt va xavfsizlik qoidasini tushuntirish | 5 daqiqa | — |\n| 1-guruh topshirig'i | 100 daqiqa | 100 daqiqa |\n| Tanaffus | 15 daqiqa | — |\n| Qur'a va ikkinchi topshiriqni tushuntirish | 5 daqiqa | — |\n| 2-guruh topshirig'i | 60 daqiqa | 60 daqiqa |\n| Jami | 290 daqiqa | 230 daqiqa |"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Kompyuterdagi jami vaqt — 3 soat 40 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam",
+          "yangi": "Amaliy topshiriq oldidan tushuntirishni komissiya a'zosi beradi (Qo'llanma, 14-bet). Kompyuterdagi jami vaqt — sinov bilan birga 3 soat 50 daqiqa: sanitariya qoidasidagi 4 soatlik chegaradan kam"
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "- Talabgor dasturni arizada tanlaydi va imtihon oldidan 30 daqiqalik tayyorgarlikda sinab ko'radi.",
+          "yangi": "- Talabgor dasturni arizada tanlaydi va imtihon oldidan 10 daqiqa sinab ko'radi (2-bo'lim, imtihon kuni jadvali)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, «Savollarga qo'shimcha talablar», 3-punkt; 5-bo'lim, 7-punkt",
+      "ogirlik": "mayda",
+      "muammo": "6-band: Qo'llanma testda mehnat muhofazasi va me'yoriy hujjat bo'yicha savol bo'lishini so'raydi (14-bet, 2-jadval, 8- va 9-bandlar). `02` da har blokka «ish joyi, jihoz yoki ma'lumot xavfsizligi» haqida 2 savol yetadi: ikkalasi ham ma'lumot haqida bo'lib qolishi mumkin. Variantga esa umuman kafolat yo'q: hisobga ko'ra, taxminan har oltinchi variantda bunday savol bo'lmaydi.",
+      "tuzatish": "Savol mavzusini aniqlashtirish, uni izohda belgilash (bank sxemasida mavzu maydoni yo'q) va variant tuzish qoidasiga qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "kamida 2 savol ish joyi, jihoz yoki ma'lumot xavfsizligi haqida.",
+          "yangi": "kamida 2 savol mehnat muhofazasi va xavfsizlik haqida: ish joyi, jihoz, ekran oldidagi vaqt, quloqchin ovozi. Bunday savollarni Qo'llanma ham so'raydi (14-bet, 2-jadval, 8- va 9-bandlar), soni — taklif. Ularning izohi «Ruxsat:» yoki «Xavfsizlik:» so'zi bilan boshlanadi: variant tuzuvchi shundan topadi."
+        },
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "7. Har variantda yordamchi ishini tekshirish haqidagi 30 savoldan kamida 3 tasi bo'ladi. Kam chiqsa, variant qayta tuziladi: shu talab 5-darajani pastki darajadan ajratadi.",
+          "yangi": "7. Har variantda yordamchi ishini tekshirish haqidagi 30 savoldan kamida 3 tasi bo'ladi: shu talab 5-darajani pastki darajadan ajratadi. Izohi «Xavfsizlik:» va «Ruxsat:» deb boshlangan savollardan ham kamida bittadan bo'ladi. Kam chiqsa, variant qayta tuziladi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "5-bo'lim, «Variantlarni markazning tashkiliy-uslubiy bo'linmasi…» abzasi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: baholash varaqalarini besh yil saqlash «taklif» deyilgan, Qo'llanmada esa bu talab (31-bet). Parol va qog'oz nusxa uchun shkaf ham aytilmagan (32-bet). Ariza va unga qo'shilgan hujjatlar o'n yil saqlanishi (O'RQ-642, 83-modda) hech bir faylda yo'q: «talabgor fayllari — besh yil» degan gap chalg'itadi.",
+      "tuzatish": "Rasmiy muddatlarni taklifdan ajratish, o'n yillik muddatni `00` ga ham yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "Bank, kalit va ekspert varaqalari shifrlangan papkada turadi, unga ikki kishining kirish huquqi bor. Variant, talabgor fayllari va baholash varaqalari videoyozuv bilan birga besh yil saqlanadi; yozuvning muddati Nizomda belgilangan (29-band), qolgani — taklif.",
+          "yangi": "Bank, kalit, topshiriqlar va ekspert varaqalari maxfiy (Qo'llanma, 31–32-betlar). Elektron nusxa shifrlangan va parolli papkada turadi, unga ikki kishining kirish huquqi bor. Qog'oz nusxa qulflanadigan shkafda saqlanadi. Bayonnoma, qayd varaqalari va videoyozuv besh yil turadi (Qo'llanma, 31-bet; Nizom, 29-band). Variant va talabgor imtihonda yig'gan fayllar ham shuncha saqlanadi, bu — taklif. Ariza va unga qo'shilgan hujjatlar esa o'n yil saqlanadi (O'RQ-642-son Qonun, 83-modda)."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Yutuq hujjatlari qanday hisobga olinishi yozilmagan | Nizom, 29-band | hujjat qabul qilinadi, ball qo'shilmaydi: [TEKSHIRILSIN: yutuq hujjatlarini hisobga olish tartibi] |",
+          "yangi": "| Yutuq hujjatlari qanday hisobga olinishi yozilmagan | Nizom, 29-band | hujjat qabul qilinadi, ball qo'shilmaydi: [TEKSHIRILSIN: yutuq hujjatlarini hisobga olish tartibi] |\n| Saqlash muddati: Qonunda ariza va unga qo'shilgan hujjatlar o'n yil, Nizomda video, Qo'llanmada bayonnoma va qayd varaqalari besh yil | O'RQ-642, 83-modda; Nizom, 29-band; Qo'llanma, 31-bet | ariza hujjatlari o'n yil, qolgani kamida besh yil saqlanadi |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "6-bo'lim, «Jihoz ishdan chiqsa…» punkti",
+      "ogirlik": "mayda",
+      "muammo": "5-band: test texnik sabab bilan to'xtab, uni davom ettirib bo'lmasa nima qilinishi yozilmagan. Qo'llanmada javob bor: talabgor nazariy qismni qayta topshiradi (13-bet).",
+      "tuzatish": "Shu qoidani qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "- Jihoz ishdan chiqsa, ish zaxira kompyuterda davom etadi, ketgan vaqt qaytariladi va bayonnomaga yoziladi.",
+          "yangi": "- Jihoz ishdan chiqsa, ish zaxira kompyuterda davom etadi, ketgan vaqt qaytariladi va bayonnomaga yoziladi. Test texnik sabab bilan to'xtab, uni zaxira kompyuterda davom ettirib bo'lmasa, talabgor testni boshqa variant bilan qayta topshiradi (Qo'llanma, 13-bet)."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "4-bo'lim, «Ruxsat va taqiq» qatori; 6-bo'lim jadvali",
+      "ogirlik": "mayda",
+      "muammo": "5-band: jadvalda «kompyuter … mumkin emas» deyilgan, imtihonning o'zi esa kompyuterda o'tadi (`02`, 6-bo'lim). Nizomning 30-bandi talabgor olib kiradigan narsani taqiqlaydi, shu farq izohsiz qolgan. B1 da u ochiq savol qilib yozilgan.",
+      "tuzatish": "Taqiq talabgorning o'z jihoziga tegishli ekanini yozish va ochiq savollarga qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "telefon, kompyuter, kitob, lug'at, yozuv va suhbat mumkin emas.",
+          "yangi": "o'z telefoni va kompyuteri, kitob, lug'at, yozuv va suhbat mumkin emas."
+        },
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Sanitariya qoidasi 2027-yil 15-martda almashadi | 0224-07; 0113-26 | ikkala hujjat ko'rsatildi; shu kundan keyin 0224-07 ga havolalar olib tashlanadi |",
+          "yangi": "| Sanitariya qoidasi 2027-yil 15-martda almashadi | 0224-07; 0113-26 | ikkala hujjat ko'rsatildi; shu kundan keyin 0224-07 ga havolalar olib tashlanadi |\n| Kompyuter taqiqlangan narsalar qatorida turadi, imtihon esa kompyuterda o'tadi | Nizom, 30-band | taqiq talabgor o'zi olib kiradigan narsaga tegishli deb olindi. Kompyuter va dasturlarni markaz beradi; Institut tasdiqlashi kerak |"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "5-bo'lim, «Odam tasviri…» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: Plenum qarorining 12-bandidagi istisno tushib qolgan: qonunda to'g'ridan-to'g'ri ko'rsatilgan hollarda rozilik talab qilinmaydi. E2.01.5 va E5.03.5 savollari shu qatorga tayanadi, «faqat» so'zi bilan yozilgan javob noto'g'ri chiqishi mumkin.",
+      "tuzatish": "Istisnoni qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "Odam tasviri faqat uning roziligi bilan ishlatiladi.",
+          "yangi": "Qonunda to'g'ridan-to'g'ri ko'rsatilgan hollardan tashqari, odam tasviri faqat uning roziligi bilan ishlatiladi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "00-meyoriy-asos.md",
+      "joy": "6-bo'lim, «Ta'lim yo'li» qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: standart loyihasining 45-betida ish joyida o'qitish, kasbiy tayyorlov, norasmiy va informal ta'lim natijalari ham amaliy baholanishi mumkinligi yozilgan. Qatorda bu yo'q, shuning uchun loyiha va ramka orasidagi farq aslidagidan katta ko'rinadi.",
+      "tuzatish": "Loyihadagi shu imkoniyatni qo'shish.",
+      "yamoq": [
+        {
+          "fayl": "00-meyoriy-asos.md",
+          "eski": "| Ta'lim yo'li: standart loyihasida professional yoki oliy ta'lim; ramkada",
+          "yangi": "| Ta'lim yo'li: standart loyihasida professional yoki oliy ta'lim, ish joyida o'qish va norasmiy ta'lim natijasi ham amaliy baholanishi mumkin; ramkada"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, birinchi jadvaldan keyingi abzas, ikkinchi gap",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «E3 va E4 dan bittadan kam savol olindi» gapi «bitta savolga ham yetmaydi» degan ma'noda o'qiladi. Jadvalda E3 va E4 dan 7 tadan, E1 va E5 dan 8 tadan savol bor.",
+      "tuzatish": "Sonni ochiq yozish.",
+      "yamoq": [
+        {
+          "fayl": "02-test-spetsifikatsiyasi.md",
+          "eski": "E3 va E4 dan bittadan kam savol olindi, chunki ular amaliy qismda yaxshi ko'rinadi.",
+          "yangi": "E3 va E4 dan 7 tadan savol olindi, bu E1 va E5 dagidan bittaga kam: ular amaliy qismda yaxshi ko'rinadi."
+        }
+      ],
+      "yamaldi": true
+    }
+  ],
+  "tekshiruvchi_izohi": "Nizom bandlari (8, 10–11, 13, 16–20, 22–33, 35–38) va standart loyihasining 5 funksiyasi bilan 15 vazifasi (PDF bulut brauzerida ochildi) mos; savol, ball va vaqt yig'indilari python bilan qayta hisoblandi, hammasi to'g'ri; 8, 9 — T1 da qo'llanmaydi. Asosiy kamchilik — Institut qo'llanmasi hisobga olinmagan; hamma kamchilikka yamoq yozilgan, ular nusxada birga qo'llab sinalgan.",
+  "tekshirildi": "2026-12-22"
+}
