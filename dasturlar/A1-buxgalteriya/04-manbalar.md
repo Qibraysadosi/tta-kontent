@@ -86,7 +86,7 @@ Hisobni yuritishni rahbar o'zi bajaradi, xodimga topshiradi, shartnoma asosida b
 | Nomi | Amaldagi versiyasi yoki turi | Bepul muqobili | Manba |
 |---|---|---|---|
 | Elektron jadval | Microsoft Excel (Microsoft 365) | LibreOffice Calc 26.8 | 35 |
-| Buxgalteriya dasturi | 1C:Buxgalteriya 8, O'zbekiston uchun konfiguratsiya, 3.0-tahrir | shu kursda tuziladigan `Moviy_ip_hisob.xlsx` jadvali | 34 |
+| Buxgalteriya dasturi | 1C:Buxgalteriya 8, O'zbekiston uchun konfiguratsiya, 3.0-tahrir | tayyor formulali `Moviy_ip_dastur.xlsx` jadvali (tuzilishi `06-yozuvchi-yoriqnomasi.md` da) | 34 |
 | Soliq hisoboti shakllari | 3221-son buyruq bilan tasdiqlangan shakllar, oxirgi o'zgarish — 2026-yil 5-noyabr | qog'oz nusxasi | 15 |
 | Moliyaviy hisobot shakllari | 1-ilova (balans), 2-ilova (moliyaviy natijalar) | qog'oz nusxasi | 13 |
 | Hisobvaraqlar rejasi | 21-sonli BHMS, 2025-yil 1-yanvardan amalda | qog'oz nusxasi | 6 |

@@ -25,7 +25,7 @@ A harfli vazifalar «Buxgalter yordamchisi» kasbiga (33130002, 3-daraja) tegish
 | A3.01.3 | Tovar-moddiy zaxiralar (TMZ) harakatini hisobga olish | 3 | 16, 17, 18, 19 | N6 | ombor kartochkasi, 3-oraliq nazorat |
 | A3.02.3 | Mahsulot ishlab chiqarish va bevosita xarajatlarni hisobdan chiqarish hisobini yuritish | 3, 5 | 18, 35 | N6, N10 | tannarx hisob-kitobi, loyihaning 4-qismi |
 | A3.03.3 | Asosiy vositalar (AV) harakati hisobini yuritish | 3 | 21, 22, 23 | N7 | hisob-kitob topshirig'i, 3-oraliq nazorat |
-| A4.01.3 | Aktivlarni inventarizatsiya qilishda ishtirok etish | 3 | 24 | N6, N7 | kuzatuv, inventarizatsiya qaydnomasi |
+| A4.01.3 | Aktivlarni inventarizatsiya qilishda ishtirok etish | 3 | 24 | N6, N7 | kuzatuv, inventarizatsiya ro'yxati va solishtirish qaydnomasi |
 | A4.02.3 | Majburiyatlarni inventarizatsiya qilishda ishtirok etish | 2, 4 | 15, 28 | N5, N8 | qoldiqlarni solishtirish amaliy ishi |
 | A5.01.3 | QQS bo'yicha EHAni texnik kuzatib borish | 4, 6 | 26, 41, 42 | N8, N12, N13 | to'ldirilgan hisobvaraq-faktura va hisobot shakli |
 | A5.02.3 | JSHDS va ijtimoiy soliq bo'yicha hisobotlarni texnik kuzatib borish | 6 | 45, 48 | N9, N13 | hisobotning o'quv shakli, 6-oraliq nazorat |

@@ -179,7 +179,7 @@ Oraliq nazorat: 15-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 1-qismi.
 
 **3.6. Asosiy vositaning chiqib ketishi** (2 soat, 23-mashg'ulot). Sotish va hisobdan chiqarish tartibi, qoldiq qiymat, foyda yoki zarar. Tinglovchi eski mashina sotuvi bo'yicha natijani hisoblaydi va provodkalarini tuzadi.
 
-**3.7. Inventarizatsiya** (2 soat, 24-mashg'ulot). Inventarizatsiya qachon majburiy, komissiya tarkibi, sanoq va solishtirish qaydnomalari. Ortiqcha va kamomadni yozish, kamomadda soliqni tuzatish zarurligi. Tinglovchi o'quv omborida sanoq o'tkazadi va loyihaning ikkinchi qismini bajaradi.
+**3.7. Inventarizatsiya** (2 soat, 24-mashg'ulot). Inventarizatsiya qachon majburiy, komissiya tarkibi, inventarizatsiya ro'yxati va solishtirish qaydnomasi. Ortiqcha va kamomadni yozish, kamomadda soliqni tuzatish zarurligi. Tinglovchi o'quv omborida sanoq o'tkazadi va loyihaning ikkinchi qismini bajaradi.
 
 Oraliq nazorat: 24-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 2-qismi.
 
@@ -298,7 +298,7 @@ Bu modulda oraliq nazorat o'rniga yakuniy imtihon o'tkaziladi: 59- va 60-mashg'u
 | Elektron jadval dasturi | Microsoft Excel (Microsoft 365) yoki bepul LibreOffice Calc 26.8 | 16 ish joyi |
 | Buxgalteriya dasturi | 1C:Buxgalteriya 8, O'zbekiston uchun 3.0-tahrir; bo'lmasa, 7-modul elektron jadvalda o'tiladi | 16 ish joyi yoki juftlikka 1 ta |
 | Hujjat shakllari to'plami | kassa orderi, avans hisoboti, talabnoma, kartochka, tabel, qaydnoma, dalolatnoma, bo'sh nusxa | har tinglovchiga 1 to'plam |
-| Hisobvaraqlar rejasining qisqa ro'yxati | kursda ishlatiladigan 40 ta hisobvaraq | har tinglovchiga 1 varaq |
+| Hisobvaraqlar rejasining qisqa ro'yxati | kursda ishlatiladigan 44 ta hisobvaraq | har tinglovchiga 1 varaq |
 | Balans va moliyaviy natijalar hisoboti shakli | rasmiy shakl nusxasi | har tinglovchiga 4 nusxa |
 | Soliq hisoboti shakllari | qo'shilgan qiymat solig'i va ish haqi soliqlari bo'yicha o'quv nusxasi | har tinglovchiga 2 nusxa |
 | Papka-tikgich | A4 | har tinglovchiga 2 dona |

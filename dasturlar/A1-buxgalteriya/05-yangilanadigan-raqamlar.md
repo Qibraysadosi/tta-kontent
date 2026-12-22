@@ -80,6 +80,7 @@ Qisqartmalar: SK — Soliq kodeksi (https://lex.uz/uz/docs/-4674902, 2026-yil 14
 | 49 | Yillik moliyaviy hisobot (BHMS bo'yicha) | keyingi yilning 1-martigacha; kichik korxona balans va moliyaviy natijalar hisobotini topshiradi | 2026-yil holatiga | nizom, ro'yxat raqami 3567, 7- va 10-bandlar: https://lex.uz/uz/docs/-7194594 | 2026-12-22 | M39, M46, M55 |
 | 50 | Muddat dam olish yoki bayram kuniga to'g'ri kelsa | soliq muddati keyingi ish kuniga o'tadi | 2026-yil holatiga | SK, 5-modda | 2026-12-22 | M46 |
 | 51 | Ish haqini to'lash | har yarim oyda kamida bir marta, oraliq 16 kundan oshmaydi; dam olish kuniga tushsa — arafasida | 2026-yil holatiga | MK, 253-modda | 2026-12-22 | M29, M33; `06-…` |
+| 52 | YaTT ning daromad va xarajatlar daftari: yozish va saqlash | oy tugagach, keyingi oyning 3-sanasigacha yoziladi; oxirgi yozuvdan keyin 5 yil saqlanadi | 2026-yil holatiga | 707-son qaror nizomi, 5- va 9-bandlar: https://lex.uz/uz/docs/-5739505 | 2026-12-22 | M44; `06-…` |
 
 «Moviy ip» uchun aniq sanalar shu qoidalardan chiqadi. Noyabr soliqlari: JShDS va ijtimoiy soliq hisoboti — 2026-yil 15-dekabrgacha, QQS — 21-dekabrgacha (20-dekabr — yakshanba). Dekabr soliqlari: 2027-yil 15- va 20-yanvargacha. Yillik hisobotlar: JShDS va ijtimoiy soliq — 2027-yil 15-fevralgacha, foyda solig'i va moliyaviy hisobot — 1-martgacha.
 
