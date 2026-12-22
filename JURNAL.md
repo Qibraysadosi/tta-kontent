@@ -27,3 +27,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - T2 boshlandi: A1-M01, A2-M01, A3-M01 qabul qilindi
 - Vositalar: yamoq, yakunla, darslar, alifbo, kirill_varaq
 - Ruxsat tizimi bir ishchining tekshiruv buyrug'ini (boshqaruv.py topshiriq A7 18) to'xtatgan; ishga ta'sir qilmadi
+
+## 2026-12-22 10:22 UTC · asosiy
+- Egasi «hozircha to'xtat hammasini» dedi: ijara bo'shatildi, soatlik davomchi pauzaga qo'yildi (o'chirilmagan), o'ziga xabar rejalashtirilmagan. «Davom et» deganda davom etiladi
+- Haftalik foydalanish limiti tugagan (29-dekabr 01:00 gacha, Toshkent): oltita tekshiruvchi yarmida uzilgan, natija qoldirmagan, fayllar o'zgarmagan
+- Davomi 1: tekshiruv — A1-M02, A3-M02, A4-M01, A5-M01, A6-M01 (dars-tekshirish.md); C1 qayta tekshiruvi (oldingi commit 07804a7)
+- Davomi 2: B1–B3 ning 02 fayllarini platforma qoidasiga moslash (har topshiriqqa teng ball, amaliy qism to'liq bali bo'yicha baholab, o'rtachasi olinadi), keyin har birini qayta tekshirish
+- Davomi 3: holat/qoshimchalar/ dagi yozuvlarni hujjatlarga kiritish (qoshimchalar-kiritish.md); namuna dars va A1–A4 1-darslarida «101 yoki 112» va «avval hammani ogohlantirish»
+- Davomi 4: T2-A1-INT, A7–A9 ning 1-darslari, keyin har kursdan navbatdagi dars; savol banki repo yopilgach

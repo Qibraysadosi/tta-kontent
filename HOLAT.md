@@ -1,11 +1,11 @@
 # HOLAT — TTA o'quv kontenti fabrikasi
-Yangilandi: 2026-12-22 13:06 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-22 15:22 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
-- Bajarildi: 17 / 1400 band (1,2%)
-- Shundan darslar: 1 / 1284
-- Oxirgi 12 soatda: 17 band, shundan 1 dars
-- Hozir: 9 ta vaucher kursining hujjatlari tayyor; 1-modul darslari yozilyapti (A1, A2, A4); baholash hujjatlari B1, B2 tekshiruvda, B3 va C1 yozilyapti
+- Bajarildi: 21 / 1400 band (1,5%), chiqmagani: 1
+- Shundan darslar: 3 / 1284
+- Oxirgi 12 soatda: 21 band, shundan 3 dars
+- Hozir: TO'XTATILGAN (22-dekabr 15:21): egasi «davom et» deganda davom etadi. Soatlik davomchi ham pauzada
 
 ## Ko'rishga tayyor
 - **Birinchi to'liq dars:** [Kompyuterni yoqish va to'g'ri o'chirish](dasturlar/A3-kompyuter-savodxonligi/darslar/M01-kompyuterni-yoqish-oynalar-togri/dars-ishlanma.md) — keyingi hamma dars shunga o'xshash bo'ladi, fikringiz bo'lsa, ayting
@@ -22,14 +22,16 @@ Yangilandi: 2026-12-22 13:06 (Toshkent) · Ishchi: asosiy
 5. **Beshta xavfli kursni ko'rib beradigan mutaxassislar** va sinflardagi haqiqiy jihoz ro'yxati ([savollar 17 va 20](SAVOLLAR.md)).
 
 ## Muammolar
-- yo'q
+- **Haftalik foydalanish limiti tugagan:** 22-dekabr kuni soat 15:00 atrofida ishchilar to'xtab qoldi, limit 29-dekabr 01:00 da yangilanadi. Ish muddati esa 29-dekabr 06:00 da tugaydi: davom ettirish uchun muddatni uzaytirish kerak bo'ladi.
+- Beshta dars yozilgan, lekin tekshirilmagan: A1-M02, A3-M02, A4-M01, A5-M01, A6-M01. Tekshiruv yarmida uzilgan, guruhga bermang.
+- Me'yoriy bazaning (T0-03) oxirgi 8 tuzatishini mustaqil tekshiruvchi hali ko'rmagan.
 
 ## Bosqichlar
 | Bosqich | Jami | Tayyor |
 |---|---|---|
-| T0 — tayyorgarlik | 4 | 1 |
+| T0 — tayyorgarlik | 4 | 3 |
 | T1 — hujjatlar to'plami | 19 | 15 |
-| T2 — A darslari va B vositalari | 614 | 1 |
+| T2 — A darslari va B vositalari | 614 | 3 |
 | T3 — C va D darslari | keyin qo'shiladi | 0 |
 | T4 — yakuniy materiallar | keyin qo'shiladi | 0 |
 | T5 — ruscha tarjima | keyin qo'shiladi | 0 |
