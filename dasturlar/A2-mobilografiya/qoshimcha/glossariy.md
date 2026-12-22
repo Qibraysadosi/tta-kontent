@@ -26,8 +26,10 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | fon | фон | obyekt orqasida ko'rinadigan joy | zadnik | 9 |
 | fonogramma | фонограмма | ijro yoki boshqa tovushning yozib olingan nusxasi | minus | 26 |
 | gorizontal kadr | горизонтальный кадр | eni bo'yidan katta kadr: televizor, do'kon ekrani va YouTube uchun | keng kadr | 5 |
+| grafik ko'rsatkich | скоп | dasturda kadr yorug'ligi va rangini chizma bilan ko'rsatadigan oyna; ko'z aldansa ham, u aldanmaydi | skop | 44 |
 | intervyu | интервью | kamera oldida savol berib, javobini yozib olish | suhbat (kadrdagi) | 17 |
 | izoh ovozi | закадровый голос | kadrda ko'rinmaydigan odamning gapi | zakadr | 27 |
+| J- va L-kesim | J- и L-склейка | ovozi tasvirdan oldin boshlanadigan (J) yoki tasvirdan keyin ham davom etadigan (L) kesim | — | 43 |
 | joylash | публикация | tayyor videoni platformaga qo'yish | zagruzka, post qilish | 29 |
 | kadr | кадр | yozish boshlanib to'xtaguncha olingan bitta video bo'lagi | klip, lavha | 1 |
 | kadr tezligi | частота кадров | bir soniyada yoziladigan alohida tasvirlar soni | FPS, tezlik | 5 |
@@ -77,6 +79,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | suv belgisi | водяной знак | dastur yoki egasining video ustidagi yozuvi yoki belgisi | vodyanoy znak | 27 |
 | tavsif | описание | video ostiga yoziladigan matn | opisaniye | 29 |
 | taymlayn | таймлайн | montaj dasturida kadrlar vaqt bo'yicha teriladigan maydon | vaqt chizig'i | 19 |
+| tayyorlovchi | изготовитель | videoni tayyorlash tashabbusi va mas'uliyatini o'z zimmasiga olgan odam yoki korxona | prodyuser | 52 |
 | tirgak | упор | shtativ o'rniga telefonni ushlab turadigan oddiy buyum | — | 7 |
 | titr | титр | kadr ustidagi nom, narx yoki aloqa yozuvi | subtitr | 47 |
 | turdosh huquqlar | смежные права | ijrochi va ovoz yozuvini tayyorlagan tomonning huquqlari | — | 26 |
@@ -102,7 +105,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | shovqin | шум | nutqqa xalaqit beradigan keraksiz tovush | shum | 16 |
 | shrift | шрифт | harflarning ko'rinishi | font | 24 |
 | shtativ | штатив | telefonni qimirlatmay ushlaydigan uch oyoqli tayanch | tripod | 2 |
-| chaqiriq | призыв к действию | tomoshabinga keyingi qadamni aytadigan gap, masalan: «Qo'ng'iroq qiling» | prizev, CTA | 24 |
+| chaqiriq | призыв к действию | tomoshabinga keyingi qadamni aytadigan gap, masalan: «Qo'ng'iroq qiling» | priziv, CTA | 24 |
 
 ## Qisqartmalar
 
@@ -137,4 +140,4 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | brif | shartnoma | brif nima kerakligini, shartnoma tomonlar nimaga majburligini yozadi |
 | shovqin | atrof tovushi | shovqin nutqqa xalaqit beradi, atrof tovushi joyni his qildiradi |
 | o'zini o'zi band qilgan shaxs | YaTT | birinchisi bepul ro'yxatdan o'tadi va xodim yollamaydi, ikkinchisi odatda boj to'laydi va xodim yollay oladi |
-| kurs sertifikati | malaka sertifikati | birinchisi kurs tugaganini bildiradi, ikkinchisi malaka darajasini tasdiqlaydi va uni baholash markazi beradi |
+| kurs sertifikati yoki guvohnomasi | malaka sertifikati | birinchisi kurs tugaganini bildiradi, ikkinchisi malaka darajasini tasdiqlaydi va uni baholash markazi beradi |

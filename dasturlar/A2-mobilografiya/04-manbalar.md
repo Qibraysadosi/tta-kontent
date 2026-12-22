@@ -51,6 +51,7 @@ Bu hujjatlarda telefon bilan suratga olish alohida aytilmagan. Talablarni telefo
 
 - **Vaucher guruhi.** Bunday guruhda vazirlik bilan kelishilgan namunaviy dastur majburiy; mavzu, soat yoki dars shaklini o'zgartirish uchun vazirlikka taklif beriladi (manba: 3, 3- va 18-bandlar). «Videograf-mobilograf» yo'nalishining namunaviy dasturi ochiq manbada **topilmadi**: [TEKSHIRILSIN: vazirlikning namunaviy dasturi — mavzulari va soatlari]. U olingach, bizning mavzu va soatlar solishtiriladi.
 - **Yakuniy test va davomat.** O'tish chegarasi — 71 ball. Me'yoriy soatning 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi, bizda bu 60 soat (manba: 3, 25- va 29-bandlar).
+- **Yakuniy hujjat.** Vaucher guruhida — sertifikat, 1-ilovadagi namunada (manba: 3). Pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 23, «l»). Ikkalasining sharti bir xil: testda 71 ball; pullik guruh uchun bu markaz qoidasi.
 - **Standartga moslik.** Nodavlat kasb-hunarga o'qitish tashkiloti dasturini kasbiy standartga muvofiq tuzadi (manba: 1, 3-band). Dasturimiz 5- va 6-manbadagi funksiyalarga bog'langan.
 - **O'quv rejasi tarkibi.** Unda jadval, muddat, haftalar, modullar, soatlar, amaliyot va attestatsiya ko'rsatiladi (manba: 2, 35-modda); hammasi `01-oquv-dasturi.md` da bor. Rasmiy ta'limga qo'shimcha bo'lgan rejali kurs Qonunda norasmiy ta'lim deyiladi (manba: 2, 19-modda), dasturimiz shunga kiradi.
 - **Farqi.** Standartlardagi funksiyalar ro'yxatida yo'q, biz qo'shgan mavzular: vertikal video, kontent-reja, narx hisobi, mijoz topish va o'zini o'zi band qilish. Sababi — bitiruvchi ko'pincha studiyada emas, kichik biznes bilan yakka ishlaydi.
@@ -61,7 +62,7 @@ Bu hujjatlarda telefon bilan suratga olish alohida aytilmagan. Talablarni telefo
 
 **Mehnat muhofazasi.** 12-manba teleradio xodimlari uchun yozilgan, o'quv mashg'ulotida biz undan namuna sifatida foydalanamiz.
 
-- Amaliyotdagi o'quvchi ham kirish yo'l-yo'rig'idan o'tadi; guruh 12 kishidan oshmaydi, jurnal yuritiladi. Oxirida bilim so'raladi, javob bera olmagan odam mustaqil ishlamaydi (manba: 14, 2-ilova, 7-, 8-, 16-, 17-bandlar).
+- Amaliyotdagi o'quvchi ham kirish yo'l-yo'rig'idan o'tadi; guruh 12 kishidan oshmaydi, jurnal yuritiladi. Oxirida bilim so'raladi, javob bera olmagan odam mustaqil ishlamaydi (manba: 14, 2-ilova, 7-, 8-, 16-, 17-bandlar). Bu talab xodimlar va korxonadagi amaliyotga tegishli; o'quv xonasidagi darsda biz uni markaz tartibi sifatida qo'llaymiz.
 - Suratga olishga chiqishdan oldin guruh rahbari hammani tartib va xavfsizlik yo'riqnomasi bilan tanishtiradi, mavsumiy kiyim va aptechkani ta'minlaydi (manba: 12, 103-band). O'ta xavfli kadrni xavfsizlik xizmati bilan kelishmasdan olish taqiqlangan (102-band): bizda bunday kadr umuman olinmaydi.
 - Ko'chma yoritgichning korpusi har kuni ish oldidan ko'riladi, sim va kabel butun bo'ladi, yoritgich rozetkaga faqat ishlatish vaqtida ulanadi. Taqsimlash qutisiga ulash — mas'ul xodimning ishi (manba: 12, 131-, 133-, 137-, 139-bandlar).
 - Quyoshda uzoq olinsa, soyabon, sovuqda — isinish joyi bo'ladi; jar yoqasi va tog'da olish maxsus anjom va ko'nikma talab qiladi (manba: 12, 147-, 149-, 150-bandlar).
@@ -72,14 +73,19 @@ Bu hujjatlarda telefon bilan suratga olish alohida aytilmagan. Talablarni telefo
 
 **Odamni suratga olish**
 
-- Tasvirga bo'lgan huquq — shaxsiy nomulkiy huquq (manba: 8, 99-modda). Reklamada odamning ismi va tasviridan faqat uning roziligi bilan foydalaniladi (manba: 9, 16-modda).
+- Tasvirga bo'lgan huquq — shaxsiy nomulkiy huquq (manba: 8, 99-modda). Rozilik faqat reklamaga emas, suratga olishning o'ziga ham kerak: qonunda ochiq aytilgan hollardan tashqari, odam tasvirini yaratish va tarqatishga uning roziligi bo'lishi shart (manba: 28, 12-band). Reklamada ism va tasvirdan ham faqat rozilik bilan foydalaniladi (manba: 9, 16-modda).
+- Roziliksiz olish, tasvirni kamsituvchi yoki chalg'ituvchi joyga qo'yish, yuzni sun'iy intellekt bilan almashtirish (deepfake) tasvirga bo'lgan huquqni buzadi (manba: 28, 12-band).
+- Intervyuning ikki muallifi bor: savol bergan va javob bergan odam, agar kelishuvda boshqacha yozilmasa. Undan foydalanish uchun intervyu bergan odamning roziligi shart (manba: 7, 16-modda).
+- Kadrga tasodifan tushgan odam ham shu qoidaga kiradi: yuzi taniladigan bo'lsa, rozilik so'raladi yoki kadr qayta olinadi. 3-, 17- va 35-mashg'ulotlar shu bandlarga tayanadi.
 - Rozilik keyin isbotlab bo'ladigan har qanday shaklda olinadi va qaytarib olinishi mumkin. Voyaga yetmagan uchun ota-ona yoki vasiy yozma rozilik beradi, elektron hujjat ham bo'ladi (manba: 10, 21-modda).
 
 **Mualliflik huquqi** (manba: 7)
 
 - Boshqaning asari faqat huquq egasi bilan shartnoma asosida ishlatiladi: nusxa olish, qayta ishlash, internetga qo'yish ham foydalanishdir (19-modda). Musiqada yozuvni tayyorlagan tomonning ham alohida huquqi bor, daromad olinmagani buni o'zgartirmaydi (50-modda).
 - Reklamada iqtibos erkinligiga tayanib bo'lmaydi (26-modda). Ko'chadagi haykal yoki rasm kadrning asosiy obyekti bo'lsa yoki tijoratda ishlatilsa, ruxsat kerak (28-modda).
-- Mijoz bilan yozma shartnomada foydalanish usuli va haqi yoziladi. Shartnomada aytilmagan huquq o'tmaydi; hudud yozilmasa — faqat O'zbekiston, muddat yozilmasa — muallif besh yildan keyin shartnomani tugatishi mumkin (39-, 42-moddalar). Ish beruvchi topshirig'i bilan yaratilgan video huquqi, odatda, ish beruvchiniki (34-modda).
+- Mijoz bilan shartnoma yozma tuziladi, unda foydalanish usuli va haqi ko'rsatiladi. Umumiy qoida: aytilmagan huquq o'tmaydi; hudud yozilmasa — faqat O'zbekiston, muddat yozilmasa — muallif besh yildan keyin, olti oy oldin yozma ogohlantirib, shartnomani tugatishi mumkin (39-, 42-moddalar).
+- Video — audiovizual asar, unga maxsus qoida bor: shartnomada boshqacha yozilmasa, uni takrorlash, tarqatish, internetga qo'yish, subtitr va dublyaj qilish bo'yicha mutlaq huquqlar tayyorlovchiga o'tadi (40-modda). Tayyorlovchi — ish tashabbusi va mas'uliyatini o'z zimmasiga olgan shaxs (3-modda); u mobilograf ham, mijoz ham bo'lishi mumkin. Shuning uchun darsda «yozilmagani menda qoladi» deyilmaydi: tayyorlovchi kimligi, qaysi huquqlar o'tishi va kimda qolishi shartnomada ochiq yoziladi.
+- Ish beruvchi topshirig'i bilan yaratilgan video huquqi, odatda, ish beruvchiniki (34-modda).
 - Huquq buzilsa, tovon talab qilinishi mumkin (65-modda), miqdori — `05-yangilanadigan-raqamlar.md` da.
 
 **Reklama** (manba: 9)
@@ -103,7 +109,8 @@ Bu hujjatlarda telefon bilan suratga olish alohida aytilmagan. Talablarni telefo
 | Shtativ, petlichka, LED stol chirog'i, oq karton | markali emas, oddiy turi | tirgak, telefon mikrofoni, deraza yorug'ligi | markaz tanlovi |
 
 - CapCut'da shablon, oxiridagi qo'shimcha bo'lak va pullik element suv belgisi qo'shadi; oddiy tahrirda video belgisiz chiqadi (manba: 18).
-- DaVinci Resolve sahifasida kompyuterga eng kam talab yozilmagan. Shotcut HD tahrir uchun 4 yadroli protsessor va 8 GB xotira so'raydi (manba: 21).
+- DaVinci Resolve 21 Windows'da kamida 16 GB operativ xotira so'raydi (Fusion bilan — 32 GB); alohida video karta bo'lsa, unda kamida 4 GB (manba: 20, Studio 21.2.2 readme sahifasi; bepul nashrniki alohida topilmadi). Shotcut HD tahrir uchun 4 yadroli protsessor va 8 GB xotira so'raydi (manba: 21).
+- Instagram Reels: nisbati 1,91:1 dan 9:16 gacha, kamida 30 kadr/soniya va 720 piksel, muqovasi 420 × 654 piksel. Uzunligi 20 daqiqagacha, lekin 3 daqiqadan uzuni yangi tomoshabinlarga tavsiya qilinmaydi (manba: 26). YouTube Shorts — 3 daqiqagacha (manba: 24). Bu raqamlar `05-yangilanadigan-raqamlar.md` da ham turadi.
 - YouTube kutubxonasidagi trek YouTube'da xavfsiz, ayrimlarida muallifni ko'rsatish shart. Boshqa platformada ishlatish haqida sahifada gap yo'q (manba: 24).
 
 ## 6. Mehnat bozori
@@ -121,10 +128,11 @@ Ro'yxat rasmiy kasb va faoliyat nomlaridan tuzilgan, vakansiyalar soni o'rganilm
 
 - **Jahon sog'liqni saqlash tashkiloti (JSST), xavfsiz tinglash** (manba: 17). Montajda quloqni asrash qoidasi shundan olingan.
 - **Xalqaro mehnat tashkiloti (XMT), ISCO-08 tasnifi** (manba: 25). Unda fotosuratchi va audiovizual texnik alohida guruhlar. Kursda ham avval kadr va yorug'lik (1-, 2-modullar), keyin yozib olingan materialni tahrirlash (3-, 5-modullar) o'rgatiladi.
+- **WorldSkills UK, Digital Media Production tanlovi, 2026-yil texnik qo'llanmasi** (manba: 27). Unda ish mijoz topshirig'idan tayyor videogacha uch bosqichda ko'riladi; kurs tuzilishi shu tartib bilan solishtirildi.
 
 JSST tavsiyasi bilan qisqa solishtirish. Mos tomoni: 60 foizlik ovoz chegarasi, har soatdagi tanaffus va quloq shang'illaganda to'xtash qoidasi 16-, 27-, 39- va 46-mashg'ulotlarda takrorlanadi. Yo'q tomoni: JSST tovushni detsibelda va haftalik soat bilan hisoblaydi (80 dB — haftasiga 40 soatgacha, 90 dB — 4 soat), biz esa detsibel o'lchamaymiz, faqat ovoz foizi va vaqtni kuzatamiz.
 
-To'liq xorijiy kurs bilan solishtirish hali qilinmagan: [TEKSHIRILSIN: WorldSkills yoki boshqa xorijiy dastur mazmuni].
+WorldSkills UK qo'llanmasi bilan solishtirish. Mos tomoni: u yerda ham, bizda ham ish topshiriqdan boshlanadi, tayyorgarlik, suratga olish va montajdan o'tadi, natija esa topshiriqqa mosligi va muddatida topshirilgani bilan baholanadi. Bizda buni 49-mashg'ulotdagi brif, 33-mashg'ulotdagi reja, sifat varag'i va 60-mashg'ulotdagi dalolatnoma bajaradi. Farqi: tanlovda aniq to'rt kishilik jamoa ishlaydi, bizda loyihani har tinglovchi o'zi topshiradi, jamoada faqat suratga olinadi. Jihozi ham boshqa: almashtiriladigan obyektivli kamera, alohida ovoz yozgich va pullik montaj dasturlari o'rniga bizda telefon, petlichka va bepul dasturlar. Qo'llanmada yo'q, bizda bor mavzular: vertikal video, narx hisobi, shartnoma va mijoz topish.
 
 ## Manbalar jadvali
 
@@ -136,25 +144,28 @@ To'liq xorijiy kurs bilan solishtirish hali qilinmagan: [TEKSHIRILSIN: WorldSkil
 | 4 | Prezidentning 2025-yil 17-yanvardagi PQ-12-son qarori, 12-ilova | https://lex.uz/uz/docs/-7327821 | 2026-12-22 | «Videograf-mobilograf» yo'nalishi |
 | 5 | «Teleradio tasvirga olish va kamera operatorligi» kasbiy standarti, UZ-KS-2026-T1.0-0235 | https://mmtri.uz/uz/pdf-opke/660/ | 2026-12-22 | videooperator va fotooperator funksiyalari, daraja |
 | 6 | «Kino postprodakshn, subtitrlash va prokat ishlari» kasbiy standarti, loyiha | https://mmtri.uz/uz/pdf-opke/544/ | 2026-12-22 | montajchi funksiyalari, daraja |
-| 7 | «Mualliflik huquqi va turdosh huquqlar to'g'risida»gi Qonun, O'RQ-42, 2006-yil 20-iyul | https://lex.uz/uz/docs/-1022944 | 2026-12-22 | 26-, 47-, 52-mashg'ulotlar |
+| 7 | «Mualliflik huquqi va turdosh huquqlar to'g'risida»gi Qonun, O'RQ-42, 2006-yil 20-iyul | https://lex.uz/uz/docs/-1022944 | 2026-12-22 | 17-, 26-, 35-, 47-, 52-mashg'ulotlar |
 | 8 | Fuqarolik kodeksi, birinchi qism, 99- va 100-moddalar | https://lex.uz/uz/docs/-111189 | 2026-12-22 | tasvirga huquq; 3-mashg'ulot |
 | 9 | «Reklama to'g'risida»gi Qonun, O'RQ-776, 2022-yil 7-iyun | https://lex.uz/uz/docs/-6052631 | 2026-12-22 | 3-, 24-, 37-, 41-, 47-, 52-mashg'ulotlar |
 | 10 | «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, O'RQ-547, 2019-yil 2-iyul | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | rozilik shakli; 3-, 17-, 35-mashg'ulotlar |
 | 11 | «Axborotlashtirish to'g'risida»gi Qonun, 560-II, 2003-yil 11-dekabr | https://lex.uz/uz/docs/-83472 | 2026-12-22 | sun'iy intellekt, sahifa egasining javobgarligi; 26-, 37-mashg'ulotlar |
 | 12 | Televideniye va radio eshittirish xodimlari uchun mehnatni muhofaza qilish qoidalari, ro'yxat raqami 2248, 2011-yil 25-iyul | https://lex.uz/uz/docs/-1836468 | 2026-12-22 | suratga olish va yoritish xavfsizligi; 2-, 13-, 33-mashg'ulotlar |
 | 13 | Yo'l harakati qoidalari, Vazirlar Mahkamasining 2022-yil 12-apreldagi 172-son qarori | https://lex.uz/uz/docs/-5953883 | 2026-12-22 | ko'chada suratga olish; 2-, 14-, 33-mashg'ulotlar |
-| 14 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova | https://lex.uz/uz/docs/-7942768 | 2026-12-22 | kirish yo'l-yo'rig'i; 1-mashg'ulot |
+| 14 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova | https://lex.uz/uz/docs/-7942768 | 2026-12-22 | kirish yo'l-yo'rig'i uchun namuna; 1-mashg'ulot |
 | 15 | «Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to'g'risida»gi Qonun, O'RQ-701, 2021-yil 14-iyul | https://lex.uz/uz/docs/-5511879 | 2026-12-22 | ruxsatnoma kerakmi, dron cheklovi; 2-, 58-mashg'ulotlar |
 | 16 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori, ilova | https://lex.uz/uz/docs/-4849607 | 2026-12-22 | o'zini o'zi band qilish faoliyatlari; 58-mashg'ulot |
 | 17 | Jahon sog'liqni saqlash tashkiloti: xavfsiz tinglash | https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening | 2026-12-22 | quloqni asrash; 16-, 27-, 39-, 46-mashg'ulotlar |
 | 18 | CapCut yordam markazi: suv belgisiz eksport | https://www.capcut.com/help/video-without-watermark | 2026-12-22 | 19-, 27-mashg'ulotlar |
 | 19 | VN video muharririning rasmiy sayti | https://www.vlognow.me/ | 2026-12-22 | bepul muqobil; 19–28-mashg'ulotlar |
-| 20 | Blackmagic Design: DaVinci Resolve | https://www.blackmagicdesign.com/ae/products/davinciresolve/studio | 2026-12-22 | bepul nashr imkoniyatlari; 39–48-mashg'ulotlar |
+| 20 | Blackmagic Design: DaVinci Resolve mahsulot sahifasi va Studio 21.2.2 readme sahifasi | https://www.blackmagicdesign.com/ae/products/davinciresolve/studio, https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964 | 2026-12-22 | bepul nashr imkoniyatlari, kompyuterga eng kam talab; 39–48-mashg'ulotlar |
 | 21 | Shotcut: savol-javoblar va tizim talablari | https://mltframework.github.io/shotcut_web/FAQ/ | 2026-12-22 | bepul muqobil; 39–48-mashg'ulotlar |
 | 22 | Kamera sozlamalari: Apple (iPhone) va Samsung (Galaxy) yordam sahifalari | https://support.apple.com/guide/iphone/change-video-recording-settings-iphc1827d32f/ios, https://www.samsung.com/us/support/answer/ANS10001353 | 2026-12-22 | menyu nomlari; 4-, 5-, 6-, 7-mashg'ulotlar |
-| 23 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | o'quv xonasining eng kam sharoiti |
+| 23 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | o'quv xonasining eng kam sharoiti; pullik guruhda beriladigan guvohnoma («l») |
 | 24 | YouTube Yordam: Shorts talablari va audio kutubxona | https://support.google.com/youtube/answer/10059070?hl=en, https://support.google.com/youtube/answer/3376882?hl=en | 2026-12-22 | 26-, 29-mashg'ulotlar |
 | 25 | Xalqaro mehnat tashkiloti: ISCO-08 tasnifi | https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/ | 2026-12-22 | xalqaro kasb guruhlari |
+| 26 | Instagram: Reels o'lchami va muqovasi (yordam sahifasi), davomiyligi (rasmiy sayt, savol-javob qismi) | https://help.instagram.com/1038071743007909, https://about.instagram.com/features/reels/ | 2026-12-22 | 29-, 37-mashg'ulotlar |
+| 27 | WorldSkills UK: Digital Media Production, texnik qo'llanma, 2026-yil | https://www.worldskillsuk.org/wp-content/uploads/2026/01/Digital-Media-Production-Tech-Handbook-2026.pdf | 2026-12-22 | xorijiy dastur bilan solishtirish |
+| 28 | Oliy sud Plenumining 2025-yil 24-noyabrdagi 21-son qarori: shaxsiy nomulkiy huquqlarni himoya qilish amaliyoti | https://lex.uz/uz/docs/-7901164 | 2026-12-22 | suratga olishga rozilik, deepfake; 3-, 17-, 35-mashg'ulotlar |
 
 Soliq, davlat boji va ro'yxatdan o'tish hujjatlari `05-yangilanadigan-raqamlar.md` da va `umumiy/meyoriy-baza.md` ning 10-bo'limida turadi.
 
@@ -162,9 +173,7 @@ Soliq, davlat boji va ro'yxatdan o'tish hujjatlari `05-yangilanadigan-raqamlar.m
 
 | Nima qidirildi | Qayerdan | Sana | Hozirgi yechim |
 |---|---|---|---|
-| Vazirlikning «Videograf-mobilograf» yoki «Videomontaj» namunaviy dasturi | 527-son qaror matni, veb-qidiruv; ecosys.mehnat.uz kabineti markaz egasida | 2026-12-22 | 120 soat = 60 × 2, mavzular `TZ.md` va standartlar bo'yicha; 00 va 01 da ochiq yozilgan |
+| Vazirlikning «Videograf-mobilograf» yoki «Videomontaj» namunaviy dasturi | 527-son qaror matni, veb-qidiruv; ecosys.mehnat.uz kabineti markaz egasida | 2026-12-22 | 120 soat = 60 × 2, mavzular `TZ.md` va standartlar bo'yicha; pasportda ham ochiq yozilgan |
 | «Mobilograf» nomli kasb kodi | MMK bo'yicha yordamchi qidiruv, standartlar reyestri | 2026-12-22 | uchta yaqin kasb kodi olindi |
 | Montajchi uchun tasdiqlangan standart | mmtri.uz reyestri: «Jarayonda» | 2026-12-22 | loyiha matni ishlatildi, keyin qayta tekshiriladi |
-| DaVinci Resolve 21 uchun kompyuterga eng kam talab | ishlab chiqaruvchining mahsulot sahifasi | 2026-12-22 | sinf kompyuterida bir hafta oldin sinov, muqobili — Shotcut |
-| Instagram Reels'ning rasmiy uzunlik va o'lcham talabi | rasmiy yordam sahifasi hali o'qilmagan | 2026-12-22 | 29-mashg'ulotda raqam yozilmaydi, o'quvchi amaldagi talabni yordam sahifasidan topadi |
-| Xorijiy kurs dasturi bilan solishtirish | hali qidirilmagan | 2026-12-22 | keyingi yangilashda WorldSkills yoki boshqa ochiq dastur bilan solishtiriladi |
+| DaVinci Resolve 21 bepul nashrining alohida talablari | ishlab chiqaruvchining readme sahifalari: faqat Studio nashriniki topildi | 2026-12-22 | Studio talabi olindi (16 GB); sinf kompyuterida bir hafta oldin sinov, muqobili — Shotcut |
