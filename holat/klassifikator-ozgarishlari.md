@@ -19,7 +19,7 @@ Asos: `umumiy/kasblar-klassifikatori.md` ning 2026-12-22 dagi tuzatilgan matni. 
 
 | Dastur | Hujjatlar holati, 2026-12-22, 09:50 | Nima qilinadi |
 |---|---|---|
-| A1 | tuzatilyapti | shart: `00`, `01`, `03`, `04` |
+| A1 | tuzatilgan, mos (09:48) | yo'q |
 | A2 | tuzatilgan, klassifikatorga mos | ixtiyoriy: `04` |
 | A3 | qabul qilingan, mos | ixtiyoriy: `04` |
 | A4 | tuzatilyapti; `00`, `03`, `04` mos | shart: `01`, `06`; ixtiyoriy: `04` |
@@ -30,37 +30,11 @@ Asos: `umumiy/kasblar-klassifikatori.md` ning 2026-12-22 dagi tuzatilgan matni. 
 | D1 | hali yozilmagan | kasb kodi faqat kasb tanlash suhbatida, malaka va'da qilinmaydi |
 | C2–C5, D2 | — | yo'q: kasb kodi o'rniga CEFR darajasi |
 
-**Hamma dastur uchun bitta qoida.** «Maktab ma'lumoti va kurs yetadi» degan gapni yozishdan oldin klassifikatordagi jadvalga qarang («Malaka darajasi va ta'lim yo'li» bo'limi). A4, A7 va A8 da standart tajriba ham so'raydi, A2 (videooperator), A6 va B2 da professional ta'lim kerak.
+**Hamma dastur uchun bitta qoida.** «Maktab ma'lumoti va kurs yetadi» degan gapni yozishdan oldin klassifikatordagi jadvalga qarang («Malaka darajasi va ta'lim yo'li» bo'limi). A4, A7 va A8 da standart tajriba ham so'raydi. Videooperator (A2), kompyuter operatori (A3 va C1, loyiha), massajchi (A6) va montajchi (B2) uchun professional ta'lim kerak.
 
 ## A1 — Buxgalteriya hisobi
 
-Shart. 33130001 ning nomi standart loyihasida (5- va 25-betlar) ham, MMK nusxasida ham «Buxgalter (o'rta ma'lumotli)». «O'rta malakali» — tarmoq ramkasidagi nom.
-
-**1. `00-pasport.md`**, «MMK-2025 bo'yicha kasb kodi va nomi» qatori. Eski `[TEKSHIRILSIN]` olinadi: 33130002 kodi ramkada ham, standart loyihasida ham bir xil. Yangi qiymat:
-
-> 33130002 «Buxgalter yordamchisi» (manba: 3, 4). Keyingi bosqich — 33130001 «Buxgalter (o'rta ma'lumotli)», tarmoq ramkasida «o'rta malakali» (manba: 3, 4)
-
-**2. `01-oquv-dasturi.md`**, 1.1-band. Qidiring: «Keyingi bosqich — o'rta malakali buxgalter». O'rniga:
-
-> Keyingi bosqich — «Buxgalter (o'rta ma'lumotli)» (33130001, 5-daraja): unga kamida bir yillik staj va alohida malaka imtihoni kerak.
-
-**3. `03-kompetensiya-matritsasi.md`**, «Asos». «Buxgalter (o'rta malakali)» o'rniga «Buxgalter (o'rta ma'lumotli)».
-
-**4. `04-manbalar.md`**, 1-bo'lim, «Keyingi bosqich» bandi. O'rniga:
-
-> **Keyingi bosqich:** 33130001 «Buxgalter (o'rta ma'lumotli)», 5-daraja; tarmoq ramkasida nomi «o'rta malakali» (manba: 3, 4). Loyiha o'rta maxsus professional ta'limni yoki umumiy o'rta ta'lim bilan buxgalteriya bo'yicha qisqa kursni so'raydi. Boshlang'ich yoki o'rta professional ta'limi bor odam norasmiy ta'lim yoki amaliy tajriba bilan keladi. Hammadan yordamchidan past bo'lmagan lavozimda kamida bir yil staj talab qilinadi (manba: 4, 25-bet).
-
-**5. `04-manbalar.md`**, o'sha bo'limning oxirgi xatboshisi. Qidiring: «Klassifikatorning o'z matni ochilmadi». O'rniga:
-
-> Kod va darajalar tarmoq ramkasi va standart loyihasida bir xil (manba: 3, 4). MMK-2025 — O'zMSt 641:2025 milliy standarti. Uni O'zbekiston standartlar instituti 2025-yil 18-iyuldagi N 94/MSt-sonli buyruq bilan tasdiqlagan. So'z boshi va guruhlar tavsifi ochiq, kasblar ro'yxati pullik (manba: …). `[TEKSHIRILSIN: 33130001 ning rasmiy MMK matnidagi nomi]`
-
-**6. `04-manbalar.md`**, manbalar jadvalining oxiriga birinchi qator; «Topilmagan ma'lumotlar»dagi «MMK-2025 ning rasmiy matni» qatori o'rniga ikkinchisi:
-
-```markdown
-| … | Mashg'ulotlar milliy klassifikatori (MMK-2025), O'zMSt 641:2025, ochiq qismi | https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom | 2026-12-22 | tasdiqlangan sana, kasb guruhlari |
-
-| MMK-2025 dagi kasblar ro'yxatining rasmiy matni | lex.uz va mmtri.uz da yo'q, nrm.uz da pullik | 2026-12-22 | kod tarmoq ramkasi va standart loyihasidan olindi |
-```
+Qo'llangan, boshqa o'zgartirish kerak emas. 33130001 endi «Buxgalter (o'rta ma'lumotli)»: standart loyihasida (5- va 25-betlar) va MMK nusxasida shunday, «o'rta malakali» — tarmoq ramkasidagi nom. Ta'lim yo'llari, bir yillik staj va MMK manbasi ham `04-manbalar.md` ga kirdi.
 
 ## A2 — Mobilografiya va videomontaj
 
@@ -156,7 +130,9 @@ Hujjatlar hali yo'q. Quyidagi matnlar tayyor.
 | 1 yillik amaliy tajriba (maktab ma'lumoti bor nomzoddan) | kurs ish tajribasini bermaydi | salonda, usta nazoratida |
 ```
 
-**5. `06`**, oxirgi modul, rezyume darsiga — A7 dagi 3-band gapi, «51410001, 3-daraja» va o'z manba raqamingiz bilan.
+**5. `06`**, oxirgi modul, rezyume darsiga:
+
+> Malaka darajasi haqida halol gap: kurs hujjati 3-daraja emas. Imtihon malakani baholash markazida; maktab ma'lumoti bilan borgan odamdan 1 yillik amaliy tajriba ham so'raladi (manba: …, PDF ning 9-beti).
 
 ## A9 — Bemor parvarishi
 
@@ -197,6 +173,8 @@ Shu kursning narxi (bazaviy hisoblash miqdorining 0,5 baravari) `05-yangilanadig
 
 ## B1 — Buxgalter, 5-daraja
 
+Shablonlarda namuna nomi «buxgalter (o'rta malakali)» turibdi. YAML dagi `kasb` qatorida, sarlavha va jadvallarda «Buxgalter (o'rta ma'lumotli)» deb yozing: standart loyihasida shunday.
+
 **1. `00-meyoriy-asos.md`**, 1-bo'lim jadvali:
 
 ```markdown
@@ -207,7 +185,7 @@ Shu kursning narxi (bazaviy hisoblash miqdorining 0,5 baravari) `05-yangilanadig
 | Tarmoq kengashi | Iqtisodiyot, moliya, soliq va sug'urta sohalarida kasbiy malakalarni rivojlantirish bo'yicha tarmoq kengashi | PQ-345-son qaror, 4-ilova, 14-qator |
 ```
 
-**2. `00`**, 2-bo'lim, MMK qatori: «Mashg'ulotlarning milliy klassifikatori (MMK-2025), O'zMSt 641:2025; O'zbekiston standartlar institutining 2025-yil 18-iyuldagi N 94/MSt-sonli buyrug'i». Havolasi — A1 ning 6-bandida.
+**2. `00`**, 2-bo'lim, MMK qatori: «Mashg'ulotlarning milliy klassifikatori (MMK-2025), O'zMSt 641:2025; O'zbekiston standartlar institutining 2025-yil 18-iyuldagi N 94/MSt-sonli buyrug'i». Havolasi — https://nrm.uz/contentf?doc=787405_&products=11_raschety_s_personalom (davlat sayti emas).
 
 **3. `00`**, 6-bo'lim, ikki farq:
 
@@ -253,7 +231,7 @@ Kod, nom va funksiyalar o'zgarmadi: 35213003, E1.5–E5.5, 15 vazifa (loyiha, xa
 
 **2. `00`**, 5-bo'lim, kasbga xos talab: «Faol hayotga qadam» dasturida xizmat ko'rsatish uchun kamida 36 soatlik kurs sertifikati kerak (376-son qaror, 3-band «a»). U imtihonda baholanmaydi, faqat qo'llanmada aytiladi.
 
-**3. `00`**, 6-bo'lim, ochiq savol — A9 ning 3-bandidagi `[TEKSHIRILSIN]`.
+**3. `00`**, 6-bo'lim, ochiq savol: `[TEKSHIRILSIN: 62 va 144 soatlik sertifikatni kim beradi]`. Standart ularni birinchi va ikkinchi darajali parvarishlovchi sertifikati deb ataydi (3-bet), kim berishi hujjatlarda topilmadi. Hozirgi yechim: qo'llanmada va'da qilinmaydi.
 
 **4. `01-kasbiy-standart-tahlili.md`**: 8 vazifa, rasmiy nomlari 6–7-betlarda, kasb kartasi 8-betdan. Harorat va bosim, dori qabul rejimi — A3.01.3; dorini yetkazib berish — A2.01.3.
 
@@ -283,20 +261,8 @@ Kod, nom va funksiyalar o'zgarmadi: 35213003, E1.5–E5.5, 15 vazifa (loyiha, xa
 
 **4. `03-kompetensiya-matritsasi.md`**: kompyuter operatorining to'rt funksiyasi (A1.3–A4.3), masofaviy ish mavzulariga 42220003 ning D1.3 funksiyasi, vizual kontentga 41320 ning B1.4 va B2.4 funksiyalari. Sun'iy intellekt savodxonligi, kodsiz sayt va avtomatlashtirishga kasb kodi yozilmaydi: ular — dasturning o'z talabi.
 
-## Boshqaruvchi uchun: men o'zgartira olmagan fayllar
+## Boshqaruvchi uchun
 
-| Fayl | Joyi | Tayyor matn yoki taklif |
-|---|---|---|
-| `umumiy/meyoriy-baza.md` | 2-bo'lim, «Kengashlar» bandi | «Kengashlar (4-ilova; kasbiy standartlar reyestri bilan tekshirildi): B1 — №14 (iqtisodiyot, moliya), B2 — №15 (ommaviy axborot vositalari, video), B3 — №17 (ijtimoiy himoya)» |
-| `umumiy/meyoriy-baza.md` | «Topilmagan yoki noaniq narsalar», «B3 qaysi kengashga tegishli» | qator o'chiriladi: 0158 standarti reyestrda №17 kengashda |
-| `umumiy/meyoriy-baza.md` | «Hujjatlar ro'yxati» oxiri | VM 2025-yil 18-iyundagi 376-son qarori, https://lex.uz/uz/docs/-7581160, amalda, oxirgi tahriri 17.09.2026, A9 va B3 uchun: 3-band «a», 36 soatlik sertifikat |
-| `umumiy/topshiriqlar/dasturga-xos.md` | B3, 1-band | «Tarmoq kengashi: №17, ijtimoiy himoya» |
-| `umumiy/topshiriqlar/dasturga-xos.md` | B1, ta'lim talabi bandi | «Ta'lim va staj talabi ochiq yoziladi: loyihada maktab ma'lumoti va qisqa kurs yo'li ham bor, lekin har holda bir yillik staj kerak. Ramka 5-darajada professional ta'lim so'raydi» |
-| `umumiy/topshiriqlar/dasturga-xos.md` | A8 | «Maktab ma'lumoti bor nomzoddan standart 1 yillik amaliy tajriba ham so'raydi» |
-| `umumiy/topshiriqlar/dasturga-xos.md` | A9 | «62, 144 va 36 soatlik sertifikatlar farqi — klassifikatorning A9 bo'limida; kurs ularning hech birini bermaydi» |
-| `umumiy/shablonlar/baholash-markazi/` va B1 bandlari | kasb nomi | taklif: «Buxgalter (o'rta ma'lumotli)». `TZ.md`, shablonlar va ramkada «o'rta malakali», standart loyihasi va MMK nusxasida «o'rta ma'lumotli» |
+Qo'llangan (09:48): `umumiy/meyoriy-baza.md` (376-son qaror, tarmoq kengashlari), `umumiy/topshiriqlar/dasturga-xos.md` (A8, A9, B1–B3), `SAVOLLAR.md` (3- va 25-savollar).
 
-**`SAVOLLAR.md` ga ikki qo'shimcha:**
-
-- 3-savolga: «Bitiruvchi «Faol hayotga qadam» davlat dasturida ishlamoqchi bo'lsa, Ijtimoiy himoya milliy agentligi markazining kamida 36 soatlik kurs sertifikati ham kerak (376-son qaror, 3-band «a»). Bizning kurs uning o'rnini bosmaydi».
-- Yangi savol: «Ijtimoiy himoya milliy agentligi bilan aloqangiz bormi? Nega kerak: standart 62 va 144 soatlik parvarishlovchi sertifikatini aytadi, kim berishi hujjatlarda topilmadi. 120 soatlik kursimiz birinchisiga tenglashtiriladimi — agentlikdan so'rash kerak. Hozirgi taxmin: hech qaysisi va'da qilinmaydi».
+Qolgani bitta: `umumiy/shablonlar/baholash-markazi/` dagi 11 faylda namuna nomi hali «buxgalter (o'rta malakali)». Taklif — «buxgalter (o'rta ma'lumotli)» ga almashtirish. Shunda B1 ishchisi eski nomni ko'chirib qo'ymaydi.

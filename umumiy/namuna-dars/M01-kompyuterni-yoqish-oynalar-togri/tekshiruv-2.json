@@ -1,0 +1,141 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": false, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
+  "kamchiliklar": [
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md; video-ssenariy.md; konspekt.md",
+      "joy": "dars-ishlanma: «Mustahkamlash», 3-savol javobi; slaydlar: Slayd 12 izohi, 3-javob; video: 03:50–04:15 qatori; konspekt: «Nega menyudan o'chiramiz», 1- va 2-abzaslar",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: noto'g'ri fakt. Ishlanma va slaydda menyudan o'chirilsa, «ish yo'qolmaydi» deyilgan. Videoda «hali saqlanmagan ishlar»ni ham menyu «bekatda tushiradi». Aslida kompyuter saqlanmagan ishni o'zi saqlab qo'ymaydi, ochiq hujjat bo'lsa so'raydi, xolos. Microsoft avval hujjatlarni saqlab, dasturlarni yopishni, keyin o'chirishni aytadi (https://support.microsoft.com/ru-ru/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows, 10-qadam). 819-son qarordagi kompyuterda ishlash yo'riqnomasining 26-bandi ham faol vazifalarni yopishdan boshlanadi. Konspektda bu shart qoida qilib aytilmagan. Menyuga ishongan o'quvchi 3-darsdan boshlab o'z matnini yo'qotishi mumkin.",
+      "tuzatish": "Qoidani ikki qismli qiling: «Avval oynalarni yopamiz, keyin menyudan o'chiramiz». 1) Ishlanma, 3-javob: «avval oynalarni yopadi, keyin Boshlash, quvvat belgisi, Ishni tugatish; shunda kompyuter ishini chala tashlamaydi». 2) Slayd 12: «… Ishni tugatish — kompyuter ishini bitirib o'chadi». 3) Video: «Yo'lovchilari — ochiq dasturlar va hali xotiraga yozilmagan ma'lumotlar. Menyudan o'chirsangiz, u hammasini bekatda tushirib ulguradi. O'zingiz saqlamagan ishni esa saqlab bermaydi: uni avval saqlab, dasturni yopasiz»; qator vaqti so'z soniga qarab uzaytirilsin. 4) Konspekt, 1-abzas oxiriga: «Saqlanmagan ishni kompyuter o'zi saqlab qo'ymaydi, shuning uchun oynalarni avval o'zingiz yoping». Bo'lim oxiridagi «Esda tuting» blokiga ham «avval oynalarni yopamiz» qo'shilsin."
+    },
+    {
+      "fayl": "konspekt.md; video-ssenariy.md; dars-ishlanma.md",
+      "joy": "konspekt: «Qadam-baqadam», 10-qadam; video: 04:15–04:45 qatori; dars-ishlanma: «Ko'p uchraydigan xatolar», «Uyqu rejimi yoki Qayta yuklash bosiladi» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: fayl sarlavhasidagi manbaning o'zida boshqacha yozilgan. Konspekt va video uxlab qolgan kompyuter uchun bitta yo'l beradi: «sichqonchani qimirlating». Microsoft sahifasiga ko'ra, kompyuterlarning ko'pi quvvat tugmasi bilan uyg'onadi, ba'zilari — klaviatura tugmasi, sichqonchani bosish yoki noutbuk qopqog'ini ochish bilan. Sichqoncha yordam bermasa, o'quvchi to'xtab qoladi: 3-qadamda unga tugmani yana bosmaslik aytilgan. «Uyqu rejimi» adashib bosilganda nima qilish ham hech qaysi faylda yo'q, bunday maslahat faqat «Qayta yuklash» uchun bor.",
+      "tuzatish": "Konspekt, 10-qadam: «… kompyuter o'chmagan yoki uxlab qolgan. Sichqonchaning chap tugmasini bosing. Ekran yonmasa, blokdagi quvvat tugmasini bir marta qisqa bosing: kompyuter uyg'onadi. Keyin 7-qadamdan qaytaring». Jadvaldan keyingi «Qayta yuklash» haqidagi abzasga: «“Uyqu rejimi” bosilib ketsa, kompyuterni uyg'oting (10-qadam), keyin menyudan o'chiring». Videoga ham shu ikki yo'l kirsin. Ishlanma jadvalidagi shu qatorning uchinchi katagiga uyg'otish yo'lini yozing."
+    },
+    {
+      "fayl": "konspekt.md; video-ssenariy.md",
+      "joy": "konspekt: «Qadam-baqadam», 9- va 10-qadamlar; video: 02:50–03:35 qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: yangilanish kutayotganda «Обновить» so'zi bitta emas, ikkita yozuvda turadi: «Обновить и завершить работу» va «Обновить и перезагрузить» (Microsoft: https://support.microsoft.com/ru-ru/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows, 10-qadam). Konspekt esa shu so'zni ko'rsa «bosavering», kompyuter «o'zi o'chadi» deydi, video ham shunday. Ruscha o'qimaydigan odam ikkinchisini bosib, uyiga ketadi, kompyuter esa yana yonib, tunda ishlab turadi. Dars aynan shu xatodan ogohlantiradi. 10-qadam chiroq ikki daqiqadan keyin ham yonib tursa, 7-qadamga qaytaradi. Yangilanish paytida bu ham to'g'ri kelmaydi: 9-qadamning o'zida ko'proq kutish aytilgan.",
+      "tuzatish": "Konspekt, 9-qadam: «Yangilanish kutayotgan bo'lsa, “Обновить” (yangilash) so'zli ikkita yozuv chiqadi. Sizga “Обновить и завершить работу” kerak: kompyuter yangilanadi va o'chadi. “Обновить и перезагрузить” esa uni yana yoqadi». 10-qadamga: «Kompyuter yangilanayotgan bo'lsa, tugaguncha kuting». Videoda ham ikki yozuvni farqlang. Ikkala nom `06-yozuvchi-yoriqnomasi.md` dagi «Menyu nomlari» jadvaliga ham kirsin (buni boshqaruvchi qiladi)."
+    },
+    {
+      "fayl": "konspekt.md; slaydlar.md; dars-ishlanma.md",
+      "joy": "konspekt: «Yoqishdan oldin nimaga qaraymiz», «O'zingiz» abzasi, oxirgi gap; slaydlar: Slayd 5, 4-band; dars-ishlanma: «Yangi mavzu», beshinchi qoida",
+      "ogirlik": "mayda",
+      "muammo": "5-band: me'yorning yarmi aytilgan. 819-son qarordagi yo'riqnomaning 20-bandi va 0224-07 ning 7.6-bandiga ko'ra, 15 daqiqalik tanaffus ish boshidan 2 soat o'tgach, tushlikdan keyin esa har ish soatidan so'ng beriladi. Matnda faqat «ikki soatda bir marta». Ishlanma sarlavhasida 19- va 20-bandlar ko'rsatilgan, tayanch matnda esa tanaffus haqida gap yo'q: slayddagi band izohsiz qoladi.",
+      "tuzatish": "Konspekt: «Ish qancha ko'p bo'lmasin, ikki soatdan keyin 15 daqiqa tanaffus qiling, tushlikdan so'ng esa — har soatda». Slayd 5: «Tanaffus 15 daqiqa: ikki soatdan keyin, tushlikdan so'ng har soatda». Ishlanmada beshinchi qoida oxiriga: «Ikki soat ishladingizmi, o'n besh daqiqa dam oling, tushlikdan keyin — har soatda»."
+    },
+    {
+      "fayl": "konspekt.md; dars-ishlanma.md",
+      "joy": "konspekt: «Javoblar», 5-javob; dars-ishlanma: «Xavfsizlik», «O'qituvchi uchun» ro'yxati",
+      "ogirlik": "mayda",
+      "muammo": "6-band: rasmiy tartibdan farq aytilmagan. 0224-07 ning 3.5.5-bandi kuyindi hidi chiqqanda ishni to'xtatib, jihozni o'chirishni va rahbarga aytishni talab qiladi. Konspekt ish joyi uchun ham «hech narsani ushlamaysiz», tokni rahbar uzadi deydi. Sinf uchun bu ehtiyotkor va to'g'ri yo'l, lekin u markaz qoidasi (`06-yozuvchi-yoriqnomasi.md` da shunday belgilangan), darsda belgisi yo'q. 819-son yo'riqnomaning 26-bandidagi oxirgi amal — quvvat manbaini o'chirish — ham hech kimga topshirilmagan.",
+      "tuzatish": "Ishlanmada birinchi bandga «(markaz qoidasi)» qo'shing va yangi band yozing: «Dars tugagach, quvvat manbaini (tarmoq filtri yoki umumiy o'chirgich) o'zingiz o'chirasiz: 819-son yo'riqnoma, 26-band». Konspektda 5-javob oxiriga: «Ish joyida tartib boshqacha bo'lishi mumkin: uni birinchi kuni so'rab oling»."
+    },
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md; konspekt.md",
+      "joy": "dars-ishlanma: «Yangi mavzu», to'rtinchi qoida, va «Xavfsizlik», «O'qituvchi uchun», 1-band; slaydlar: Slayd 4 izohi; konspekt: «Yoqishdan oldin nimaga qaraymiz», «Ish joyida rahbarni…» abzasi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: ikki bo'shliq. 1) Konspektda «olov yoki tutun» ko'rinsa, xonadan chiqib, 112 ga qo'ng'iroq qilinadi, ishlanma va slaydda esa faqat olov aytilgan: tutunda sinfni olib chiqish kerakligi o'qituvchiga yozilmagan. 2) Uy vazifasi o'quvchini uydagi simlarni ko'rishga yuboradi, konspektda esa faqat sinf va ish joyi bor. Uyda yorilgan sim topilsa nima qilish faqat ishlanmada turibdi, darsga kelmagan o'quvchi uni o'qimaydi.",
+      "tuzatish": "Hamma joyda «olov yoki tutun» deb yozing. Konspektdagi shu abzasga: «Uyda yorilgan sim ko'rsangiz, ushlamang, qurilmani ishlatmang, ustani chaqiring»."
+    },
+    {
+      "fayl": "dars-ishlanma.md; amaliy.md",
+      "joy": "dars-ishlanma: «Ko'rsatib berish qadamlari», 2- va 3-qadamlar; amaliy: «Qadam varag'i», 2- va 3-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "12-band: yo'l hamma faylda bir xil emas. Konspekt va videoda «Нет сигнала» yozuvi hamda soatli ekran va Kirish (Войти) tugmasi bor, ishlanma, amaliy va slaydlarda yo'q. Monitor blokdan oldin yoqilgani uchun o'quvchi sinfda birinchi bo'lib shu yozuvni ko'rishi mumkin. O'qituvchi ogohlantirilmagan, o'quvchi varag'ida esa 3-qadamdan keyin darhol ish stoli va'da qilingan.",
+      "tuzatish": "Ishlanma, 2-qadam: «Ko'rinadi: monitor chirog'i; “Нет сигнала” yozuvi chiqsa, bu to'g'ri — blok hali o'chiq». 3-qadam: «Soat chiqsa, sichqonchani bir marta bosaman, keyin Kirish (Войти)». Varaqning 3-qatoriga: «ish stoli ochiladi (soat chiqsa: bir marta bosish, keyin Kirish)»."
+    },
+    {
+      "fayl": "konspekt.md",
+      "joy": "«Nega menyudan o'chiramiz», jadval oldidagi abzas; «Qadam-baqadam», 6-qadam",
+      "ogirlik": "mayda",
+      "muammo": "7-band: darsga kelmagan o'quvchida yo'q narsaga tayanilgan. «Menyu tarjimasi varag'ingizdan» toping deyilgan, u varaq esa faqat darsda tarqatiladi. 6-qadamdagi Kalkulyator yorlig'ini sinf kompyuteriga o'qituvchi chiqarib qo'yadi, uydagi kompyuterda u ish stolida bo'lmasligi mumkin. Konspekt bu haqda ogohlantirmaydi.",
+      "tuzatish": "Abzasga: «Varaq darsda beriladi. Yoningizda bo'lmasa, pastdagi jadval yetadi». 6-qadam oxiriga: «Uydagi kompyuterda bu yorliq bo'lmasa, Savatni yana bir marta ochib yoping»."
+    },
+    {
+      "fayl": "konspekt.md",
+      "joy": "«Ekranda nima ko'rinadi», «Esda tuting» bloki va Savat haqidagi gap; «Nega menyudan o'chiramiz» sarlavhasi va 1-abzasi; «Yangi atamalar»",
+      "ogirlik": "mayda",
+      "muammo": "7-band: darsning asosiy so'zi — «menyu» — olti faylning birortasida tushuntirilmagan, ruschasi ham yo'q. Konspektda u qoidada va butun bir bo'limda ishlatiladi, nimaligi esa 7-qadamdagina taxmin qilinadi. «O'chirilgan fayllar», «fayllar buzilishi» degan joylarda «fayl» ham izohsiz: glossariyda u 4-darsda ochiladi.",
+      "tuzatish": "Bo'lim boshiga: «Menyu (меню) — tugma bosilganda ochiladigan tanlovlar ro'yxati». Atamalar jadvaliga «menyu» kirsin («monitor» o'rniga: 10 tadan oshmasin), glossariyga ham qo'shilsin. Fayl birinchi uchragan joyda: «fayllar, ya'ni kompyuterda saqlangan hujjat va rasmlar»."
+    },
+    {
+      "fayl": "konspekt.md; slaydlar.md",
+      "joy": "konspekt: «Ekranda nima ko'rinadi», «Sichqoncha» abzasi, 2- va 3-gaplar; slaydlar: Slayd 8, 1-band",
+      "ogirlik": "mayda",
+      "muammo": "7-band: yonma-yon ikki gapda bitta so'z ikki ma'noda: «ko'rsatkich (указатель) ham suriladi» va «ko'rsatkich barmog'ingiz chap tugmada tursin». Birinchi marta o'qiyotgan odam ekrandagi belgi bilan barmoqni aralashtiradi.",
+      "tuzatish": "Barmoqni boshqacha ayting: «bosh barmoq yonidagi barmog'ingiz chap tugmada tursin». Slayd 8 da ham shunday."
+    },
+    {
+      "fayl": "konspekt.md; dars-ishlanma.md",
+      "joy": "konspekt: «Hayotdan misol», 1- va 2-abzaslar; dars-ishlanma: «Mustahkamlash», 3-savol",
+      "ogirlik": "mayda",
+      "muammo": "7-band: Sardorning kimligi olti faylning birortasida aytilmagan. Konspektda Gulnora opa ham tanishtirilmasdan paydo bo'ladi. Faqat konspektni o'qigan odamga ular notanish ismlar, qolgan 59 dars esa shu qahramonlarga tayanadi.",
+      "tuzatish": "Birinchi uchragan joyda bitta so'z qo'shing: «do'kon rahbari Gulnora opa», «sotuvchi Sardor». Ishlanmada: «Do'kon sotuvchisi Sardor uyiga shoshyapti…»."
+    },
+    {
+      "fayl": "amaliy.md",
+      "joy": "«Baholash mezoni» jadvali, «Yaxshi» va «Qayta ishlash kerak» qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "9-band: ikki daraja ustma-ust tushadi. O'quvchida 9 ta belgi bo'lib, faqat 4-qadam chiqmagan bo'lsa, u «Yaxshi»ga ham (8–9 ta belgi), «Qayta ishlash kerak»ka ham (to'rt qadamdan biri chiqmagan) to'g'ri keladi. Ikki o'qituvchi ikki xil baho qo'yadi.",
+      "tuzatish": "«Yaxshi» qatori: «“2-marta” ustunida 8–9 ta belgi bor, 3-, 4-, 5- va 9-qadamlar shular ichida; qolgan joyida og'zaki eslatma yetdi»."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn», «Amaliy ish», «Buzib qo'yishdan qo'rqmang…» gapi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: boshqa fayllarga zid. Bu yerda bugungi tugmalarning birortasi kompyuterga zarar qilmasligi aytiladi, quvvat tugmasi ham bugungi tugma. Konspektga ko'ra, uni bosib turish fayllarni buzishi mumkin, amaliyda esa uni bosib turish taqiqlangan.",
+      "tuzatish": "«Buzib qo'yishdan qo'rqmang: varaqdagidek bossangiz, hech narsa buzilmaydi. Faqat quvvat tugmasini bosib turmang»."
+    },
+    {
+      "fayl": "video-ssenariy.md",
+      "joy": "«Kadrlar jadvali», 02:50–03:35 va 04:45–05:15 qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "7-band: atama boshqacha. Konspekt, ishlanma, amaliy va slaydlarda — «quvvat belgisi», videoda — «aylana». Tomoshabin takrorlash paytida «aylana» deb yodlaydi, keyin varag'ida boshqa nomni ko'radi.",
+      "tuzatish": "02:50: «Ikkinchisi — quvvat belgisi: menyuning o'ng pastki burchagidagi aylana va tik chiziqcha». 04:45: «keyin… quvvat belgisi»."
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "Slayd 11, 4-band",
+      "ogirlik": "mayda",
+      "muammo": "7-band: menyu nomi faqat ruscha: «Перезагрузка — o'chirib, yana yoqadi». Uslub qo'llanmasida va qolgan hamma joyda o'zbekchasi, qavsda ruschasi yoziladi.",
+      "tuzatish": "«Qayta yuklash (Перезагрузка) — o'chirib, yana yoqadi»."
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "sarlavhadagi «manbalar» ro'yxati; Slayd 4 izohi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: izohda 112 raqami bor, uning manbasi (304-son qaror) shu faylning ro'yxatida yo'q. Konspekt va ishlanmada bor.",
+      "tuzatish": "Ro'yxatga qo'shing: «https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 raqami (tekshirilgan: 2026-12-22)»."
+    },
+    {
+      "fayl": "test.json",
+      "joy": "NAMUNA-A3-M01-Q09",
+      "ogirlik": "mayda",
+      "muammo": "8-band: savol «qiyin» deb belgilangan, javobi esa konspektda deyarli shu gap bilan turibdi («Qayta yuklash»ni adashib bosgan odamga maslahat). Bu eslab qolishni tekshiradi, ya'ni oson savol. Namunada shunday qolsa, keyingi testlarda ham «qiyin» belgisi ma'nosini yo'qotadi.",
+      "tuzatish": "O'rniga ikki faktni birlashtiradigan vaziyat bering (konspekt, 2- va 3-qadamlar): «Monitor tugmasini bosdingiz. Uning chirog'i yondi, ekranda “Нет сигнала” (signal yo'q) yozuvi turibdi, blok chirog'i esa o'chiq. Endi nima qilasiz?» Variantlar: «Blokdagi quvvat tugmasini bir marta bosaman» (to'g'ri), «Monitor tugmasini yana bir marta bosaman», «Monitor buzilgan deb, o'qituvchini chaqiraman», «Monitor simini sug'urib, qaytadan ulayman». Natija kodi N1, daraja va indekslar taqsimoti o'zgarmaydi."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Kerakli jihoz va tayyorgarlik», «Material» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: menyu tarjimasi varag'i uchun o'qituvchi `06-yozuvchi-yoriqnomasi.md` ga yuborilgan. Bu dars yozuvchilarning ichki fayli, jadval uning o'rtasida, chop etishga tayyor varaq yo'q. So'rov va imzo varaqlari esa shu yerda to'liq berilgan. Namunadan o'rgangan yozuvchilar ham o'qituvchini ichki faylga yuboradigan bo'lib qoladi.",
+      "tuzatish": "Varaq A3 ning `qoshimcha/` papkasida alohida, chop etiladigan fayl bo'lsin (masalan, `qoshimcha/menyu-tarjimasi.md`), ishlanma shunga havola bersin. Faylni ochish — boshqaruvchining qarori."
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "Slayd 1 dan oldingi kirish abzasi; Slayd 9 izohi",
+      "ogirlik": "mayda",
+      "muammo": "4-band: ikkinchi ko'rsatish 10-qadam bilan tugaydi, ya'ni 00:35 da o'qituvchining kompyuteri o'chiq. 9-slaydni ochish uchun uni yana yoqib, taqdimotni ochish kerak. Bu ish ham, unga ketadigan vaqt ham hech qaysi faylda aytilmagan.",
+      "tuzatish": "Kirish abzasiga: «Ikkinchi ko'rsatishdan keyin kompyuterni yana yoqing. U yonguncha varaqlarni tarqating va topshiriqni og'zaki bering, 9-slayd shundan keyin ochiladi»."
+    }
+  ],
+  "tekshiruvchi_izohi": "Tuzilishi, vaqti, testi va tili namunaga loyiq; ekran masofasi, 12 kishilik guruh, yoqish tartibi, 112 raqami hamda «Пуск», «Завершение работы», «Спящий режим» nomlari rasmiy manbaga mos («Войти» yozuvi va ro'yxatda uchta yozuv turishi rasmiy sahifadan tasdiqlanmadi, sinf kompyuterida ko'riladi). 5-band o'tmadi: o'chirish haqidagi uchta noto'g'ri yoki chala ko'rsatma bir necha faylda takrorlangan, ular tuzatilmasdan darsni namuna qilib bo'lmaydi.",
+  "tekshirildi": "2026-12-22"
+}

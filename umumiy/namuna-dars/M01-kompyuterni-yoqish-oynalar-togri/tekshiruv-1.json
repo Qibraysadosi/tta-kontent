@@ -1,0 +1,120 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": false, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": false},
+  "kamchiliklar": [
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md; amaliy.md",
+      "joy": "ishlanma: «Yangi mavzu», «Ko'rsatib berish» (8-slayd gapi) va «Ko'rsatib berish qadamlari», 4-qadam; slaydlar: Slayd 8; amaliy: «Qadam varag'i», 4-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: ko'rsatkichni (указатель) yurgizish sinfda hech qayerda aytilmagan ham, ko'rsatilmagan ham; glossariyda esa u 1-dars atamasi. Sichqoncha haqida faqat bosish o'rgatiladi, ustiga «Kaft qimirlamasin» deyiladi. Stolda surish haqidagi gap faqat uyga beriladigan konspektda. 4–9-qadamlarning hammasi esa ko'rsatkichni joyiga olib borishdan boshlanadi: kompyuterni birinchi marta ushlagan o'quvchi (14 kishidan 7 tasi) 4-qadamda to'xtaydi. Chap tugma ham faqat 8-slaydda aytilgan: o'ng tugma bosilib, boshqa menyu chiqsa, o'qituvchida tayyor javob yo'q.",
+      "tuzatish": "8-slayd gapiga: «Sichqonchani stolda sekin suring: ekrandagi oq strelka — ko'rsatkich (указатель) — shu tomonga yuradi. Joy tugasa, sichqonchani ko'tarib, stol o'rtasiga qo'ying. Faqat chap tugmani bosamiz». Ko'rsatishdagi 4-qadam va varaqning 4-qatori: «ko'rsatkichni Savat ustiga olib boraman, to'xtayman, chap tugmani ikki marta bosaman». Birinchi navbatda 4-qadam oldidan 30 soniya: ko'rsatkichni ekranning to'rt burchagiga olib borish. Xatolar jadvalidagi «yorliq ochilmaydi» qatoriga: «boshqa menyu chiqsa, o'ng tugma bosilgan: bo'sh joyni chap tugma bilan bir marta bosing»."
+    },
+    {
+      "fayl": "dars-ishlanma.md; amaliy.md",
+      "joy": "ishlanma: «So'rov varag'i» (oxirgi qator), «Imzo varag'i», «Orqada qolayotgan va ilg'or o'quvchilar», 3-band; amaliy: «Bosqichlar», 2- va 4-bosqich",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: faqat kirill yozuvini o'qiydigan o'quvchi uchun shu darsda hech narsa yo'q, pasport esa uni kursga qabul qiladi («lotin yoki kirill yozuvida»). So'rov, imzo matni, qadam varag'i, konspekt va test faqat lotinda. «Qaysi yozuvda o'qish qulay» degan savolning o'zi ham lotincha varaqning oxirgi qatorida, o'qiy olmagan matniga esa imzo chekadi. Amaliy ishda u 13 daqiqa (7 + 6) sherigiga qadam o'qib, belgi qo'yishi kerak: yozilgan tartib bu juftlikda ishlamaydi. Ishlanma yordamni keyingi darsga qoldirgan.",
+      "tuzatish": "1) «Tashkiliy qism»da og'zaki so'rang: «Lotin yozuvini o'qish kimga qiyin?» — va shu zahoti lotinni ravon o'qiydigan o'quvchi yoniga o'tqazing. 2) `amaliy.md`, 2-bosqichga: «Sherigingizga lotincha o'qish qiyin bo'lsa, qadamni raqami bilan o'zingiz o'qing, u shu raqam qatoriga belgi qo'yadi». 3) «Material»ga so'rov, qadam varag'i, imzo matni va konspektning kirillcha nusxasini qo'shing (skript bilan o'girsa ham bo'ladi). 4) Imzodan oldin o'qituvchi imzo matnini ovoz chiqarib o'qiydi."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Darsning borishi», jadval ostidagi «Guruhda 13–15 kishi bo'lsa» xatboshisi",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: 14 kishilik guruhda 00:05–00:35 bo'lagi yozilganicha o'tmaydi. Ko'rsatib berish 3 + 5 + 4 = 12 daqiqaga tuzilgan, bu guruhda 10 daqiqa qoladi, nimani qisqartirish aytilmagan. 3 + 5 dan keyin ikkinchi ko'rsatishga 2 daqiqa qoladi, kompyuterning yonishiga o'zi 1–2 daqiqa ketadi (konspekt, 3-qadam): «siz ayting — men bajaraman» tushib qoladi yoki amaliy ish kechikadi. Boshqa yarim guruh 10 daqiqa o'qituvchisiz ishlaydi: unga vazifani qachon tushuntirish, kim qayerda o'tirishi, ikki yarim bir xonada birdan gapirsa nima qilish yozilmagan.",
+      "tuzatish": "Xatboshini kichik jadvalga aylantiring: 00:05–00:06 — so'rov guruhiga vazifa (avval jim so'rov, keyin past ovozda tanishuv); 00:06–00:15 — 1-yarim bilan yo'l-yo'riq; 00:15–00:16 — almashish va vazifa; 00:16–00:25 — 2-yarim bilan yo'l-yo'riq; 00:25–00:35 — ko'rsatib berish: 2 daqiqa vaziyat va ekran, 1 daqiqa sichqoncha, 5 daqiqa o'n qadam, 2 daqiqa takror. Takrorda kompyuter sinf aytganidek faqat yoqiladi (1–3-qadam), yonguncha qolgan qadamlar og'zaki aytiladi. Juftliklar 00:00 da shu ikki yarimga qarab o'tqazilsin."
+    },
+    {
+      "fayl": "konspekt.md; slaydlar.md",
+      "joy": "konspekt: «Yoqishdan oldin nimaga qaraymiz», «O'zingiz» xatboshisi, oxirgi gap; slaydlar: Slayd 5, 4-band",
+      "ogirlik": "jiddiy",
+      "muammo": "5-band: «ikki soatda bir marta 15 daqiqa tanaffus» — me'yorning yarmi. Fayl boshida ko'rsatilgan 20-bandda (819-son qaror, 3-ilovadagi nizomning 8-ilovasi: https://lex.uz/uz/docs/-7942768) tanaffus ish boshidan 2 soat o'tgach 15 daqiqa, tushlikdan keyin esa har ish soatidan keyin belgilangan; 0224-07-son qoidaning 7.6-bandi ham shunday. Darsda tushlik haqida gap yo'q: o'quvchi tushdan keyin ham 2 soat to'xtamay ishlash mumkin deb tushunadi. Namuna bo'lgani uchun bu 7-, 9- va 14-darslarga ham ko'chadi.",
+      "tuzatish": "Konspekt: «Ish qancha ko'p bo'lmasin, ertalab ikki soatdan keyin 15 daqiqa, tushlikdan keyin har soatda tanaffus qiling». Slayd: «Tanaffus: ertalab ikki soatdan keyin, tushlikdan keyin har soatda». `05-yangilanadigan-raqamlar.md` ning 15-qatoriga ham shu qo'shilsin."
+    },
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md",
+      "joy": "ishlanma: «Darsning borishi», 00:15–00:23 qatori, va «Imzo varag'i»; slaydlar: Slayd 5 izohi",
+      "ogirlik": "mayda",
+      "muammo": "4-band: 10–12 kishilik guruhda imzoga 2 daqiqa yetmaydi. Har kim bitta qoidani aytadi, keyin yagona varaqqa F.I.Sh., sana va imzo yozadi, ya'ni bir kishiga 10–12 soniya. Yozishning o'ziga 20–25 soniya ketadi: 12 kishiga 4–5 daqiqa. Kechikish ko'rsatib berishga o'tadi yoki og'zaki tekshiruv shoshilib o'tkaziladi.",
+      "tuzatish": "«Darsdan oldin» bandiga: «imzo varag'iga F.I.Sh. va sanani ro'yxatdan yozib qo'ying». Sinfda o'quvchi qoidani aytib, faqat imzo chekadi; o'qituvchi o'z ustunini darsdan keyin to'ldiradi."
+    },
+    {
+      "fayl": "dars-ishlanma.md; amaliy.md",
+      "joy": "ishlanma: «Kerakli jihoz va tayyorgarlik», «Bir kun oldin» bandi, va «Ko'rsatib berish qadamlari», 3-qadam; amaliy: «Qadam varag'i», 3-qator",
+      "ogirlik": "mayda",
+      "muammo": "12-band: konspekt (3-qadam) va video (01:45) «soat va rasm chiqsa, bir marta bosing, keyin Kirish (Войти)» deydi. Ishlanmada va o'quvchi sinfda ushlab turgan varaqda bu yo'q: tugmadan keyin darrov ish stoli ochiladi. Bu ekran chiqsa, 7 juftlik bir vaqtda 3-qadamda to'xtaydi. Parolsiz `Oquvchi` hisobida u chiqish-chiqmasligini aniqlay olmadim.",
+      "tuzatish": "«Bir kun oldin»ga: «yonganda soat va rasm chiqadimi — ko'ring». 3-qadamga va varaqning 3-qatoriga: «soat va rasm chiqsa, bir marta bosaman, keyin **Kirish** (Войти)». Ekran chiqmaydigan sinfda o'qituvchi bu gapni o'chirib tashlaydi."
+    },
+    {
+      "fayl": "konspekt.md; video-ssenariy.md; dars-ishlanma.md",
+      "joy": "konspekt: «Qadam-baqadam», 10-qadam; video: 04:15–04:45 kadri; ishlanma: «Ko'p uchraydigan xatolar», 5-qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: uxlab qolgan kompyuterni uyg'otishga faqat «sichqonchani qimirlating» deyilgan. Manba qilib olingan Microsoft sahifasida boshqacha: ko'p kompyuterda quvvat tugmasi bosiladi, ba'zisida klaviatura yoki sichqoncha tugmasi yetadi. Dars tugmani qayta bosmaslikni o'rgatgani uchun o'quvchi qora ekran oldida qoladi. Ishlanmada faqat oldini olish bor («tarjimasini varaqdan topsin»): «Uyqu rejimini bosib qo'ydim, endi nima qilay?» degan savolga javob yo'q.",
+      "tuzatish": "Uch joyda ham: «Chiroq lipillab tursa, kompyuter uxlayapti: klaviaturadan bitta tugma bosing. Uyg'onmasa, blokdagi tugmani bir marta qisqa bosing, keyin menyudan o'chiring». «Bir kun oldin»ga: sinf kompyuteri qaysi yo'l bilan uyg'onishini sinab ko'rish."
+    },
+    {
+      "fayl": "amaliy.md; dars-ishlanma.md",
+      "joy": "amaliy: «Bosqichlar», 6-bosqich, va «Baholash mezoni», 1–2-qatorlar; ishlanma: «Baholash», N1 qatori",
+      "ogirlik": "mayda",
+      "muammo": "9-band: bo'sh qolgan qadam qaytarilgach, «2-marta» ustuniga belgi qo'yiladimi — yozilmagan. Qo'yilsa, hamma 10 ta belgi bilan «a'lo» bo'ladi, qo'yilmasa — «yaxshi»: ikki o'qituvchi har xil baholaydi. N1 uchun har kishining 3- va 7–10-qadamlari kuzatiladi deyilgan, lekin 7 kishi bir vaqtda ishlaydi, dars jadvalida esa o'qituvchi faqat 9-qadamni ko'radi.",
+      "tuzatish": "6-bosqichga: «Qaytarib bajarilgan qadamga “q” harfini yozing; daraja belgilar soniga qarab qo'yiladi, “q” sanalmaydi». N1 qatoriga: «9-qadamni o'qituvchi ko'radi (bir navbatda ulgurmaganini keyingisida); 3-, 7-, 8- va 10-qadamlar — sherik belgisi»."
+    },
+    {
+      "fayl": "dars-ishlanma.md; amaliy.md",
+      "joy": "ishlanma: «Darsning borishi», 00:35–01:10 qatori; amaliy: «Bosqichlar», 3- va 5-bosqich",
+      "ogirlik": "mayda",
+      "muammo": "9-band: navbat tugaganda ulgurmagan o'quvchi nima qilishi yozilmagan. Kompyuteri 5- yoki 6-qadamda yoniq qolsa, ikkinchi navbatini yoqishdan boshlay olmaydi. «Vaqti yetmasa, 6-qadamni tashlab ketsin» degan yo'l bor, lekin buni qachon qilish kerakligini hech kim aytmaydi.",
+      "tuzatish": "Jadval qatoriga: har navbat tugashiga 2 daqiqa qolganda o'qituvchi aytadi: «Hali Kalkulyatorga yetmaganlar uni tashlab, 7-qadamdan o'chirishni boshlasin»."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn»: «Yangi mavzu», «Yo'l-yo'riq» bo'lagi, va «Amaliy ish» boshidagi (9-slayd…) izohi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 5- va 11-slaydlar ishlanmada tilga olinmagan, shu faylga qarab dars o'tgan o'qituvchi ularni ko'rsatmay ketadi. 9-slayd kerak bo'lgan paytda esa uning kompyuteri o'chiq: ikkinchi ko'rsatish o'chirish bilan tugaydi. Qayta yoqib, taqdimotni ochishga 1–2 daqiqa ketadi, bu yozilmagan.",
+      "tuzatish": "Matnga «(5-slayd)» va «(11-slayd: oxirgi 6 daqiqaning 1 daqiqasi)» qo'shing. Ikkinchi ko'rsatishni 9-qadamda to'xtating: «Shu yozuvni bossam, o'chadi». Kompyuter yoniq qoladi, 9-slayd darhol ochiladi."
+    },
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md",
+      "joy": "ishlanma: «Tayanch matn», «Yakun va uy vazifasi»; slaydlar: Slayd 13",
+      "ogirlik": "mayda",
+      "muammo": "12-band: tayyorgarlikda «uyga — konspekt va test» bor, «Baholash»da test uyda 10 daqiqada yechiladi deyilgan, lekin o'quvchiga bu aytilmaydi: yakun matnida ham, 13-slaydda ham yo'q. Tarqatish esdan chiqadi, o'quvchi testni yechish kerakligini bilmaydi.",
+      "tuzatish": "Yakun matniga: «Konspekt bilan 10 savollik testni ham olib keting: avval o'qing, keyin 10 daqiqada yeching. 7 ta to'g'ri javob yetadi». 13-slaydda birinchi ikki bandni bittaga birlashtirib, o'rniga: «Konspekt va test: o'zingizni tekshirish uchun»."
+    },
+    {
+      "fayl": "dars-ishlanma.md; slaydlar.md",
+      "joy": "ishlanma: «Uy vazifasi», oxirgi xatboshi; slaydlar: Slayd 13 izohi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: uyda simi yorilgan qurilma topilsa, u rozetkaga ulangan bo'ladi. Slayd izohida hech narsa sug'urilmaydi deyilgan, ishlanmada esa qurilmani ustaga ko'rsatish kerak. Uni tokdan qanday uzish yozilmagan: sinfda vilkani faqat o'qituvchi sug'uradi, uyda u yo'q. Bu holat o'quvchi oladigan vazifa matnida ham aytilmagan.",
+      "tuzatish": "Vazifa matniga: «Simi yorilgan yoki vilkasi qoraygan qurilma chiqsa, simini ushlamang. Avval uydagi umumiy avtomatni o'chiring, keyin vilkani quruq qo'l bilan korpusidan ushlab sug'uring va ustaga ko'rsating»."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Tayanch matn», «Amaliy ish», birinchi xatboshining oxirgi gapi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «bugungi tugmalarning birortasi kompyuterga zarar qilmaydi» degan gap darsning o'ziga zid. Konspektda quvvat tugmasi bosib turilsa, fayllar buzilishi mumkin deyilgan, varaqda ham uni bosib turish taqiqlangan.",
+      "tuzatish": "«Buzib qo'yishdan qo'rqmang: varaqdagi qadamlarning birortasi zarar qilmaydi. Faqat blokdagi tugmani bosib turmang»."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Kerakli jihoz va tayyorgarlik», «Material» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: ruchka va daftar ro'yxatda yo'q. So'rov 11-daqiqada to'ldiriladi, `amaliy.md` har o'quvchiga ruchka so'raydi, yakunda «Daftarni oching» deyiladi. Birinchi darsga hamma ham ruchka-daftar bilan kelmaydi.",
+      "tuzatish": "Bandga: «ruchka va bir varaq qog'oz — har o'quvchiga bittadan, zaxirasi bilan»."
+    },
+    {
+      "fayl": "dars-ishlanma.md",
+      "joy": "«Orqada qolayotgan va ilg'or o'quvchilar», «Qiynalayotgan o'quvchiga» bandi",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 50 yoshdan katta o'quvchining «harflar mayda, ko'rmayapman» degan gapiga javob yo'q. Dars ekranni 60–70 sm ga qo'yishni talab qiladi, yozuv kattaligi esa 7-darsda o'rgatiladi. O'quvchi ekranga engashadi va hozirgina imzo chekkan qoidasini buzadi.",
+      "tuzatish": "Bandga: «Ko'rishi qiyin bo'lsa, ko'zoynagini taqsin yoki yozuvi kattalashtirilgan kompyuterga o'tsin; buni o'zi 7-darsda o'rganadi». «Darsdan oldin»ga: «3 kompyuterda yozuv kattaligini 125 foiz qilib qo'ying»."
+    },
+    {
+      "fayl": "slaydlar.md",
+      "joy": "Slayd 10, 4-band; Slayd 11, 4-band",
+      "ogirlik": "mayda",
+      "muammo": "7-band: menyu nomi o'zbekcha, birinchi marta ruschasi qavsda yoziladi (`06-yozuvchi-yoriqnomasi.md`, «Yozish qoidalari»). 10-slaydda «Boshlash» va «Ishni tugatish» ruschasiz, 11-slaydda «Перезагрузка» o'zbekchasiz. 10-slayd 14 daqiqa ekranda turadi, o'quvchining menyusi esa ruscha.",
+      "tuzatish": "10-slayd: «7–9: Boshlash (Пуск), quvvat belgisi, Ishni tugatish (Завершение работы)». 11-slayd: «Qayta yuklash (Перезагрузка) — o'chirib, yana yoqadi»."
+    }
+  ],
+  "tekshiruvchi_izohi": "Amaliyotchi o'qituvchi ko'zi bilan, 14 kishilik guruhda daqiqama-daqiqa ko'rildi. Ishlaydigan joylari: yig'indi 80 daqiqa, 7 juftlikning navbatlari to'qnashmaydi, bir navbatga 7 daqiqa sekin o'quvchiga ham deyarli yetadi (mo'ljalim: 4–7,5 daqiqa), uy vazifasi kompyutersiz bajariladi, test kalitsiz yechildi — 10/10 mos. Kamchiliklar asosan bir turda: sinfda aniq chiqadigan to'xtash joyiga o'qituvchining tayyor gapi yo'q. 5-band faqat tanaffus me'yori uchun false: masofa (60–70, kamida 50 sm), 12 kishi, yoqish va o'chirish tartibi, 112, 39 soat, 36 000 so'm va 11-yanvar dushanba ekani manbada yoki hisobda tasdiqlandi. Tekshira olmadim: 0113-26-son SanQvaN, 28-band (lex.uz sahifasida matni yo'q, faqat PDF).",
+  "tekshirildi": "2026-12-22"
+}

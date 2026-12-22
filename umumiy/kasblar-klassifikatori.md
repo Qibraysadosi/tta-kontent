@@ -11,7 +11,7 @@ Bu fayl 19 ta dasturni yozadigan ishchilar uchun ma'lumotnoma. Unda har kasbning
 
 ## Qaysi dastur nimani o'qiydi
 
-Faylni to'liq o'qish shart emas. Hammaga uch narsa kerak: shu kirish, umumiy jadvaldagi o'z qatoringiz va «Klassifikator, daraja va standart qanday bog'langan» bo'limi. Undan keyin faqat o'z dasturingiz bo'limini oching.
+Faylni to'liq o'qish shart emas. Hammaga uch narsa kerak: shu kirish, umumiy jadvaldagi o'z qatoringiz va «Klassifikator, daraja va standart qanday bog'langan» bo'limi. Unda maktab ma'lumoti va kurs imtihonga yetadimi degan jadval ham bor. Undan keyin faqat o'z dasturingiz bo'limini oching.
 
 | Dastur | O'z bo'limi |
 |---|---|
@@ -443,11 +443,11 @@ Bular uch alohida narsa. Kurs ularning hech birini bermaydi.
 - Elektr qurilmasida ishlaydigan xodimning guruhi va guvohnomasi bo'lishi shart (M7, 1-ilova, 24-band; M6, 10-band).
 - I guruh elektrotexnik bo'lmagan xodimga har yili beriladi (M7, 1-ilova, 37- va 38-bandlar). Elektr tarmog'i tashkilotida buning uchun yo'l-yo'riq va jurnaldagi qayd yetadi, guvohnoma kerak emas (M6, 1-ilova izohi).
 - Yangi ishga kirgan elektrik bilim sinovidan o'tguncha I guruhli xodimga tenglashtiriladi (M7, 1-ilova, 37-band).
-- O'rta ma'lumotli ta'mirlash xodimi II guruh olish uchun I guruhda kamida 1 oy, III guruh olish uchun II guruhda kamida 2 oy ishlagan bo'lishi kerak (M6, 1-ilova jadvali).
+- O'rta ma'lumotli ta'mirlash xodimi II guruh olishidan oldin I guruhda kamida 1 oy ishlaydi. III guruh uchun II guruhda yana kamida 2 oy kerak (M6, 1-ilova jadvali).
 - 18 yoshga to'lmagan odamga II dan yuqori guruh berilmaydi va u elektr qurilmasida mustaqil ishlamaydi (M6, 1-ilova izohi; M7, 1-ilova, 24- va 25-bandlar).
 - 1000 V gacha qurilmaga bir o'zi xizmat ko'rsatish uchun III guruh kerak (M6, 13-band).
 - M6 elektr energiyasini ishlab chiqaradigan, uzatadigan va taqsimlaydigan tashkilotlar hamda ularning pudratchilari uchun, M7 esa iste'molchilarning qurilmalari uchun yozilgan.
-- Kasbiy ta'lim tashkilotida razryad berish yo'lga qo'yilmagan bo'lsa, bitiruvchi malakasi kamida 3-razryadga tenglashtiriladi (M3, 35-band). Bu qoidaga tayanmang: kasbiy ta'lim tashkiloti — milliy malakalar ramkasining 3, 4 va 5-darajasiga mos dasturlar bo'yicha o'rta bo'g'in kadrlarini tayyorlaydigan tashkilot (M3, 5-band), markazimiz esa qo'shimcha ta'lim beradi. Bu — bizning xulosa, yurist tasdiqlasin.
+- Kasbiy ta'lim tashkilotida razryad berish yo'lga qo'yilmagan bo'lsa, bitiruvchi malakasi kamida 3-razryadga tenglashtiriladi (M3, 35-band). Bu qoidaga tayanmang. Kasbiy ta'lim tashkiloti milliy malakalar ramkasining 3–5-darajalariga mos dasturlar bo'yicha o'rta bo'g'in kadrlarini tayyorlaydi (M3, 5-band). Markazimiz esa qo'shimcha ta'lim beradi. Bu — bizning xulosa, yurist tasdiqlasin.
 
 ### O'quv dasturi uchun xulosa
 

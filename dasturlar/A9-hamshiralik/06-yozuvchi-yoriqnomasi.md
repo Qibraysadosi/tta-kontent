@@ -1,0 +1,395 @@
+---
+dastur: A9-hamshiralik
+tur: yozuvchi-yoriqnomasi
+holat: qoralama
+mutaxassis_tekshiruvi: shart
+---
+
+# Yozuvchi yo'riqnomasi: Hamshiralik ishi asoslari (bemor parvarishi)
+
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli», «Xavfsizlik chegaralari», «Vakolat chegarasi» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz. Bu yerda va `04-manbalar.md` da yo'q tibbiy yoki me'yoriy raqam darsga kirmaydi. **Bemor** — o'quv kartasidagi odam, **sherik** — mashqda bemor rolidagi guruhdosh, **parvarishlovchi** — bitiruvchi. Bitiruvchi hech qayerda «hamshira» deb atalmaydi.
+
+## Doimiy o'quv misoli
+
+«Hamdam» uyda parvarish xizmati (o'quv misoli) keksa va bemor odamlarning uyiga boradi. Kursni o'qiyotgan Gulnora va Sardor shu yerda ishlamoqchi. Ular to'rt bemorning kartasi, kunlik varag'i va oilasi bilan ishlashni o'rganadi.
+
+| Ko'rsatkich | Qiymati |
+|---|---|
+| Manzili va telefoni | Namuna ko'chasi, 12-uy; +998 00 123-45-67 |
+| Ish vaqti | har kuni 8:00–20:00; tashrif 2, 4 yoki 8 soat |
+| Tannarx | mehnat — soatiga 35 000 so'm; yo'l — tashrifga 8 000; sarf — 2 soatga 6 000, 4 soatga 10 000, 8 soatga 16 000 |
+| Narx qoidasi | tannarx × 1,1 (zaxira va soliq), so'ng 5 000 gacha yuqoriga yaxlitlanadi |
+| Narxlar | 2 soat: 84 000 × 1,1 = 92 400 → 95 000 so'm; 4 soat: 158 000 × 1,1 = 173 800 → 175 000; 8 soat: 304 000 × 1,1 = 334 400 → 335 000 |
+| Xizmat qoidasi | rejani hamshira yozadi, har tashrifda varaq to'ldiriladi, muolajani faqat hamshira qiladi |
+| Hujjati | xizmat akkreditatsiya masalasini agentlik bilan hal qilgan, tafsiloti darsda aytilmaydi; davlat dasturida qatnashmaydi |
+
+Narx va bemor raqamlari — o'quv raqamlari: birinchi uchraganda shunday deb yozing.
+
+| Qahramon | Roli | Xarakteri | Qayerda uchraydi |
+|---|---|---|---|
+| Gulnora, 34 yosh | kurs o'quvchisi, ilgari oshxonada ishlagan | sinchkov, hammasini yozadi; «yo'q» deyishga qiynaladi | hamma modulda |
+| Sardor, 26 yosh | kurs o'quvchisi, ilgari yuk tashigan | kuchli, shoshqaloq: so'ramay ko'tarmoqchi bo'ladi, keyin tuzatadi | hamma modulda, xato misollari |
+| Zuhra opa, 51 yosh | xizmatning tibbiyot hamshirasi | xotirjam: «ko'rganingizni ayting, xulosa menda va shifokorda» deydi | hamma modulda |
+| Bahodir aka, 43 yosh | koordinator: jadval, narx, oila bilan kelishuv | tartibli, aniq gapiradi | 1-, 6-, 7-modullar |
+
+### To'rt bemor kartasi
+
+| Bemor | Holati (shifokor yozgan) | Odatdagi raqamlar | Shifokor yozgan bosim chegarasi | Yordam va muloqot | Yaqini |
+|---|---|---|---|---|---|
+| Oysha buvi, 82 | keksalik, qadami sust; yolg'iz yashaydi | 36,4 °C; puls 74; nafas 16; bosim 130/78 | 150/90 va undan yuqori; birinchi raqam 105 dan past | yurgichda o'zi yuradi, yuvinishda nazorat; eshitishi sust | o'g'li Anvar, telefonda |
+| Karim ota, 68 | insultdan keyin besh oy; o'ng qo'l va oyog'i zaif, gapirishi qiyin, ovqatda ba'zan yo'taladi | 36,6; 70; 15; 134/82 | 150/90 va undan yuqori; 110 dan past | stulga bir kishi va kamar bilan; «ha — yo'q» va rasmli karta | rafiqasi Salima opa |
+| Mavluda opa, 61 | qandli diabet; oyoq sezgisi va ko'rishi pasaygan | 36,5; 78; 16; 128/80 | 145/90 va undan yuqori; 100 dan past | o'zi yuradi, oyog'i har kuni ko'riladi; yirik yozuv | qizi Nodira |
+| Hamid ota, 76 | xotirasi sustlashgan | 36,5; 68; 14; 126/74 | 155/90 va undan yuqori; 105 dan past | eslatish va nazorat; qisqa gap, ikki tanlov | o'g'li Jasur |
+
+O'nta faoliyatda yordam turi (16-, 30-, 40–42- va 53-darslar): O — o'zi, N — nazorat bilan, Q — qisman, T — to'liq.
+
+| Faoliyat | Oysha buvi | Karim ota | Mavluda opa | Hamid ota |
+|---|---|---|---|---|
+| ovqatlanish | O | N | O | N |
+| cho'milish | N | Q | O | N |
+| shaxsiy gigiyena | O | Q | O | N |
+| kiyinish | O | Q | O | N |
+| ichak nazorati | O | O | O | O |
+| qovuq nazorati | O | Q, tunda taglik | O | N |
+| hojatdan foydalanish | O | Q | O | N |
+| o'rindan turish | N | Q | O | O |
+| yurish | N, yurgichda | Q, kamar bilan | O | N, adashadi |
+| zina | Q | T | N | N |
+
+Hammasi uchun bir xil: harorat 38 °C va undan yuqori — shu kuni hamshiraga. Tashxis, dori nomi va dozasi yozilmaydi: «shifokor yozib bergan», «A dori», «B dori» deyiladi.
+
+### Misol qaysi darsda qanday holatda
+
+| Dars | Holat |
+|---|---|
+| 2 | Sardor oilaga «inyeksiya ham qilaman» deydi, Zuhra opa to'xtatadi |
+| 3 | qo'shni Oysha buvining kasalini so'raydi, Gulnora aytmaydi |
+| 12 | Mavluda opa: 38,3 °C, shu kuni hamshiraga xabar |
+| 14 | Hamid ota: 168/98, 1 daqiqadan keyin 166/96, shikoyati yo'q — shu kuni hamshiraga |
+| 18, 19 | Sardor Karim otani bir o'zi, qo'ltig'idan tortmoqchi bo'ladi |
+| 25 | Oysha buvi oshxonada yiqiladi: 1-variant — hushida, boshini urmagan, og'rig'i yo'q; 2-variant — boshini urgan, ikki marta qusgan (103) |
+| 33, 34 | Karim otaning chap tovonida rangi o'zgarmaydigan dog'; Zuhra opa oraliqni 3 soat deb yozadi |
+| 36 | Oysha buvi rejadagi 1 500 ml o'rniga 850 ml ichgan |
+| 37 | Karim ota yo'taladi, ovozi «ho'l» chiqadi — ovqat to'xtaydi |
+| 39, 42 | Hamid ota dorisini ichganini unutib, qayta so'raydi |
+| 40 | Karim otaning yuzi birdan qiyshayadi — 103 |
+| 41 | Mavluda opa terlaydi, qo'li titraydi, hushida |
+| 43 | ismsiz «og'ir bemor» kartasi: to'rt bemorning hech biri vafot etmaydi |
+| 45, 47 | Oysha buvining uyi va xaridi |
+| 49 | Jasur «otamni eshikka qulflab ketaman» deydi |
+| 55, 56 | Gulnora Bahodir aka bilan suhbatdan o'tadi; Anvar bilan kelishuv varag'i |
+
+## Dastur va jihozlar
+
+| Nima | Aniq nomi, versiyasi | Bepul muqobili | Mashg'ulotlar |
+|---|---|---|---|
+| Krovat, 4 ta | ikkitasi funksional: balandligi sozlanadi, tormozli | mustahkam oddiy krovat | 6, 18–22, 26, 27, 29–32, 34, 35, 43, 46, 49, 57, 59, 60 |
+| Shirma | har krovatga | parda | 19–22, 26, 27, 30–32, 34, 35, 43, 57, 59, 60 |
+| Suyanchiqli stul | g'ildiraksiz | — | 14, 17, 22, 23, 25, 26, 30, 35, 37, 44, 49, 57, 59, 60 |
+| Parvarish mulyaji, 2 ta | katta odam bo'yida | tuvak va taglik — kiyim ustidan | 27, 29, 31–33, 35, 48, 52 |
+| Jonlantirish mulyaji, 4 ta; o'quv defibrillyatori | bosish chuqurligini ko'rsatadi | — | 8, 38, 52; defibrillyator — 8, 52 |
+| Gilamcha | 8 ta | qalin ko'rpacha | 8, 25, 48, 51, 52 |
+| Sirg'anuvchi choyshab | krovatga bitta | — | 19–21, 26, 34 |
+| Yurish kamari | tutqichli | — | 22–24, 26, 49, 57, 59, 60 |
+| Tayanch yostiq, valik | krovatga 5 ta | o'ralgan ko'rpacha | 19, 20, 26, 34, 43, 49, 57, 59, 60 |
+| Hassa, yurgich | balandligi sozlanadi | — | 23, 25, 26 |
+| Aravacha, ostona, qiyalik | tormozli | — | 24, 26 |
+| Elektron termometr | qo'ltiq osti uchun | — | 12, 15, 17, 57, 59, 60 |
+| Avtomat tonometr | yelkaga, ikki o'lchamli manjeta | — | 14, 15, 17, 57, 59, 60 |
+| Sovun, antiseptik, qog'oz sochiq | — | — | 4–6, 8, 9; 12 dan boshlab har amaliy ishda |
+| Qo'lqop, niqob, fartuk | bir martalik | — | 5, 6, 9, 21, 27–29, 31, 32, 35, 46, 48, 52 |
+| Choyshab, sochiq, yopiq xalta, chiqindi idishi | — | — | 5, 6, 9, 21, 27–29, 31, 32, 35, 46 |
+| Yuza tozalash vositasi | yorlig'i haqiqiy, mashq idishida suv | — | 6, 46 |
+| Tog'ora, suv termometri, lif | — | — | 27, 29, 35 |
+| Soch yuvish idishi, taroq, elektr ustara | ustara — faqat ko'rsatish uchun | — | 29 |
+| O'quv jag'i va protez, tish cho'tkasi, idish | — | — | 28, 35 |
+| Tugmali ko'ylak, shim | katta o'lchamda | o'z kiyimi | 30, 35 |
+| Tuvak, siydik idishi, sanitariya stuli | — | — | 31 |
+| Taglik, himoya kremi qutisi | katta odam uchun | — | 32 |
+| Rangli yopishqoq belgi; qo'l ko'zgusi | — | rangli qog'oz | 33, 35; ko'zgu — 41 |
+| O'lchov idishi, stakan, kosa | 500 ml | — | 36, 44 |
+| Qatiq yoki pyure, suv, shaxsiy qoshiq | allergiya oldin so'raladi | — | 37, 44 |
+| Dori qutichasi, rangli munchoq | haqiqiy dori ishlatilmaydi | — | 39 |
+| Birinchi yordam qutisi, bint, steril salfetka | quti har darsda xonada turadi | — | 1, 48, 52 |
+| Telefon | sekundomer, kalkulyator, brauzer | bepul | 4, 13, 36, 47, 55, 56 |
+
+Ro'yxatda yo'q narsa talab qilinmaydi. Kartochka, varaq va xona rasmi darsning o'z papkasidan chop etiladi. Igna, shprits, haqiqiy dori, shisha termometr va issiq grelka ishlatilmaydi. Marka va do'kon nomi yozilmaydi.
+
+## Atamalar
+
+Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi, yangi atamani xulosasida aytadi.
+
+| Shunday yozamiz | Shunday yozmaymiz |
+|---|---|
+| parvarishlovchi xodim, parvarishlovchi | hamshira, sanitarka, qarovchi ayol |
+| yotgan bemor | to'shakka mixlangan, «lejachiy» |
+| zaif tomon | kasal tomon, ishlamaydigan qo'l |
+| xotirasi sustlashgan odam | esi og'ib qolgan, «marazm» |
+| yotoq yarasi | prolejen |
+| taglik | pampers |
+| ag'darish, holat almashtirish | ag'anatish, pozitsiya |
+| nogironlik aravachasi | kolyaska |
+| inyeksiya, tomchi dori | ukol, sistema |
+| chegaradan chiqdi, odatdagidan yuqori | bosimi oshgan, gipertoniya bor |
+
+## Darslar o'rtasidagi bog'liqlik
+
+| Mashg'ulot | Nima yaratiladi, qanday nomlanadi | Keyin qayerda ishlatiladi | Kelmagan o'quvchiga nima beriladi |
+|---|---|---|---|
+| 1 | imzo varag'i; qog'oz «Loyiha papkasi» | hamma darsda | yo'l-yo'riqdan alohida o'tadi, busiz amaliyot yo'q |
+| 2 | H1 «Vakolat kartasi» | 9, 29, 39, 54, 57 | tayyor nusxa |
+| 3 | «Rozilikning to'rt qadami» kartochkasi | har amaliy ishda | kartochka va 5 daqiqalik mashq |
+| 5 | «Kiyish va yechish» eslatmasi | 6, 9, 21, 27, 31, 32, 35, 48 | rasmli eslatma |
+| 7 | H2 «Xavfli belgilar va 103 xabari» | 8, 9, 25, 37, 40, 41, 44, 57, 58 | tayyor nusxa |
+| 9 | 1-oraliq nazorat natijasi | 12-darsdan sherik bilan ishlashga ruxsat | qo'l tozalash va 103 qismini topshirguncha mulyajda ishlaydi |
+| 10, 16 | H3 «Bemor kartasi»: muloqot, xohish, o'nta faoliyat | 18, 29, 40–43, 53, 57 | tayyor karta |
+| 11 | H4 «Kunlik parvarish varag'i» | 12–15, 17, 31, 36, 39, 53, 57, 59, 60 | bo'sh shakl |
+| 15 | H5 «Ko'rsatkichlar jadvali va xabar» | 17, 36, 44, 57, 59, 60 | tayyor jadval |
+| 18 | H6 «Ko'chirish rejasi» | 19, 22–24, 26, 57 | bo'sh shakl |
+| 33, 34 | H7 «Teri xaritasi va holat jadvali» | 35, 41, 53, 57 | tayyor xarita |
+| 36, 39 | H8 «Ovqat, suyuqlik va dori varag'i» | 44, 53, 57 | bo'sh shakl |
+| 45, 47 | H9 «Uy xavfsizligi va xarid varag'i» | 52, 53, 57 | tayyor ro'yxat |
+| 53 | H10 «Kunlik parvarish rejasi» | 57, 59, 60 | namuna; o'zi bittasini yozadi |
+| 54–56 | H11 «Ish hujjatlari»: hujjatlar jadvali, rezyume, narx, kelishuv | 57, 59, 60 | bo'sh shakl |
+| 57 | K1 «Tashrif kuzatuv varag'i» | 59, 60 | nusxa |
+
+## Yakuniy loyiha bosqichlari
+
+Loyiha — «Kunlik parvarish rejasi» papkasi: bir bemorga to'liq, uch bemorga qisqa reja va o'n bir hujjat (H1–H11). Imtihonda o'quvchi 20 daqiqalik tashrifni bajaradi va papkasi bo'yicha ikki savolga javob beradi.
+
+| Mashg'ulot | Loyihaning qaysi qismi tayyorlanadi | Natija qanday ko'rinadi |
+|---|---|---|
+| 2, 7 | H1, H2 | o'n besh ish, uch guruh belgi, olti bandli 103 xabari |
+| 10, 16 | H3 | muloqot usuli, xohish, o'nta faoliyatga yordam turi |
+| 11, 15 | H4, H5 | o'n bandli varaq, besh kunlik jadval, to'rt qismli xabar |
+| 18 | H6 | yetti bandli ko'chirish rejasi |
+| 33, 34 | H7 | o'n joyli xarita, 24 soatlik jadval |
+| 36, 39 | H8 | suyuqlik hisobi va farqi, dori belgilari |
+| 45, 47 | H9 | o'n to'rt band, xarid hisobi |
+| 53 | H10 | 120 daqiqalik tashrif rejasi, uch qisqa reja |
+| 54–56 | H11 | besh hujjat jadvali, bir betlik rezyume, narx, sakkiz bandli kelishuv |
+| 57 | papka ko'rigi va mashq | o'n bir hujjat to'liq, K1 bo'yicha bir marta mashq |
+| 59, 60 | tashrif va himoya | K1 varag'i, H4 yozuvi, ikki savol |
+
+## Xavfsizlik chegaralari
+
+| O'rgatiladi | O'rgatilmaydi | Shunday holat chiqsa |
+|---|---|---|
+| holatni kuzatish, o'lchash, yozish, xabar berish | tashxis, tahlil natijasini izohlash | «Buni shifokor aytadi» |
+| shifokor yozgan tartibni eslatish va belgilash | dori tanlash, doza, dorini maydalash yoki yashirib berish | qabul kutib turadi, hamshiraga xabar |
+| teri ko'rigi, holat almashtirish | yarani tozalash, malham, bog'lam almashtirish | ochiq yara — hamshiraga |
+| mulyajda yuvintirish, tuvak, taglik | inyeksiya, tomchi dori, kateter, huqna, qondagi qandni o'lchash, insulin | o'qituvchi mashqni to'xtatadi |
+| reja, kamar va ikkinchi odam bilan ko'chirish | odamni yolg'iz ko'tarish, qo'ltiqdan tortish | to'xtash; yiqilayotgan sherik ohista polga tushiriladi |
+| mulyajda ko'krak bosish, zarb va qorin siqish | odamda ko'krak bosish yoki qorin siqish mashqi | darhol to'xtash |
+| oddiy yumshoq ovqat bilan mashq | suyuqlikni quyuqlashtirish, naycha orqali ovqat | yo'tal bo'lsa, mashq to'xtaydi |
+| tozalash vositasi yorlig'ini o'qish | vositalarni aralashtirish | shamollatish, o'qituvchi |
+
+### Har amaliy ishning boshlanishi
+
+12-darsdan boshlab «Tashkiliy qism» ichida turadi:
+
+1. **Rozilik**, past ovozda: «Bugun bemor rolida bo'lishga rozimisiz? Qayerga tegilmasin? Og'riq, bosh aylanishi yoki yuqumli kasallik bormi?» «Yo'q» yoki kasallik bo'lsa, o'quvchi kuzatuvchi yoki mulyajda ishlaydi; sababi so'ralmaydi.
+2. **Toza qo'l**, kerak bo'lsa himoya vositasi.
+3. **Joy:** tormoz, quruq pol, poyabzal, vosita.
+4. **«To'xta»** so'zi mashqni darhol tugatadi.
+
+Ish o'rni to'rtta, har birida 3–4 kishi: ijrochi, bemor, yordamchi, kuzatuvchi. Amaliy darsda har ijrochiga 12, aralash darsda 8 daqiqa. Mulyaj ikkita bo'lgani uchun 27-, 29-, 31- va 32-darslarda ikki o'rin mulyajda, ikkitasi sherikda ishlaydi: 27 — qo'l va oyoq panjasini yuvish, 29 — soch tarash, 31 va 32 — kiyim ustidan. O'rtada almashadi, mulyajda ijrochi va yordamchi birga ishlaydi. Homilador yoki beli og'riydigan o'quvchi ko'chirmaydi va surmaydi. Guruh jinsi bo'yicha ajratilmaydi, sherikni o'quvchi o'zi tanlaydi (manba: 4). Kamera faqat o'qituvchi ko'rsatadigan joyni oladi, o'quvchilar suratga olmaydi.
+
+### Xavfli belgilar jadvali (H2)
+
+| Guruh | Belgilar |
+|---|---|
+| DARHOL 103 | javob bermaydi yoki uyg'onmaydi; nafasi yo'q yoki g'alati; nafas qisishi, lab ko'karishi; ko'krak og'rig'i; yuz qiyshayishi, bir qo'l kuchsizligi, nutq buzilishi — o'tib ketgan bo'lsa ham; birdan boshlangan chalkashlik; to'xtamagan kuchli qon; yo'tala olmaydigan tiqilish; tutqanoq birinchi marta, 5 daqiqadan uzoq yoki jarohat bilan; bosh jarohatidan keyin hushdan ketish, bir martadan ko'p qusish; yiqilgandan keyin qo'l yoki oyoqda kuchli og'riq, shish yoki g'ayritabiiy holat; bosim 180/120 atrofida, ustiga kuchli bosh og'rig'i, ko'rish buzilishi yoki chalkashlik; katta, chuqur yoki yuzdagi kuyish |
+| SHU KUNI HAMSHIRA YOKI SHIFOKORGA | harorat 38 °C va undan yuqori; bosim kartadagi chegaradan chiqqan, boshqa belgi yo'q; terida bosganda rangi o'zgarmaydigan dog' yoki ochiq yara; qayta-qayta yo'tal, «ho'l» ovoz; suyuqlik rejadan ancha kam, siydik to'q; siydik yoki najasda qon; dori ichilmagan yoki rad etilgan; yiqilish, bosh urilmagan bo'lsa ham; diabeti bor odam oyog'ida shilinish; keksa odamda har qanday kuyish |
+| VARAQQA YOZILADI | odatdagi raqam ichidagi o'zgarish; bir kecha yomon uyqu; ishtahaning biroz pasayishi; kayfiyat |
+
+Nafas daqiqasiga 20 tadan ko'p yoki 10 tadan kam chiqsa, qayta sanaladi: tasdiqlansa — darhol hamshiraga, birinchi guruhdagi belgi qo'shilsa — 103. Asosi — manba: 16, 18, 21; guruhlarga bo'lish — kurs qoidasi. Darsda qisqartirsa bo'ladi, guruhini o'zgartirib bo'lmaydi.
+
+**103 xabari:** manzil va mo'ljal; nima bo'ldi; hushi va nafasi; yoshi, nechta odam; telefon raqami; navbatchi aytmaguncha aloqa uzilmaydi. Darsda haqiqiy qo'ng'iroq qilinmaydi.
+
+### Har darsda turadigan bloklar
+
+**Konspekt.** «Qadam-baqadam» bo'limida, qadamlardan oldin X0 turadi. Unga mavzuga mos bitta belgi qo'shiladi. Matnini o'zgartirmang.
+
+| Belgi | Matn | Qaysi darslarda |
+|---|---|---|
+| X0 | > **Xavfsizlik.** Bu ishni haqiqiy bemorda yolg'iz sinamang: avval o'qituvchi, ishda esa hamshira ko'rsatadi. Dori, inyeksiya va yara — hamshira yoki shifokor ishi. | hamma konspekt |
+| X1 | > **Xavfsizlik.** Avval rozilik va toza qo'l. Sherigingiz «to'xta» desa, sababini so'ramasdan to'xtang. | 3–5, 12, 13, 17, 23, 30, 57, 59, 60 |
+| X2 | > **Xavfsizlik.** Odamni qo'lda ko'tarmang, qo'ltig'idan tortmang. Tormozni qo'ying, kerak bo'lsa ikkinchi odamni chaqiring. | 18–22, 24, 26, 31, 49 |
+| X3 | > **Xavfsizlik.** Javob bermasa, nafasi g'alati bo'lsa, yuzi qiyshaysa yoki ko'kragi og'risa — darhol 103. Odamni yolg'iz qoldirmang. | 7–9, 14, 15, 25, 40, 41, 48, 52, 58 |
+| X4 | > **Xavfsizlik.** Yo'tal, «ho'l» ovoz yoki uyquchanlik bo'lsa, ovqatni to'xtating. Yo'tala olmasa — 103, besh zarb, besh siqish. | 28, 37, 38, 44 |
+| X5 | > **Xavfsizlik.** Qizargan joyni ishqalamang, massaj qilmang. Bosganda rangi o'zgarmasa, shu kuni hamshiraga ayting. | 32–35 |
+| X6 | > **Xavfsizlik.** Dorini faqat shifokor yozgan tartibda eslating. Qoldirilgan qabul uchun ikki baravar bermang, hamshiradan so'rang. | 2, 39, 42, 43, 53 |
+| X7 | > **Xavfsizlik.** Tozalash vositalarini aralashtirmang. Qo'lqop kiying, xonani shamollating, yorliqdagi vaqtga amal qiling. | 6, 46 |
+| X8 | > **Xavfsizlik.** Suvni avval termometrda tekshiring: 44 °C dan oshmasin. Keyin bemorning o'zidan so'rang. | 27, 29 |
+| X9 | > **Xavfsizlik.** Kam ichgan odam chalkashsa, uyg'onishi qiyinlashsa yoki tez nafas olsa — 103. Suyuqlik rejasini o'zingiz o'zgartirmang. | 36 |
+
+Ro'yxatda yo'q darsda (1, 10, 11, 16, 45, 47, 50, 51, 54–56) X0 yetarli.
+
+**Ishlanma**, «Xavfsizlik» bo'limi. Uch narsa majburiy: «Xavfli belgilar: darhol 103» — quyidagi ro'yxatdan 3–5 belgi va «boshqa har qanday shubhada — darhol shifokorga»; «Vakolat chegarasi» — ikki gap; doimiy gap: «Kurs tibbiy muolajani o'rgatmaydi. Dori va muolaja faqat shifokor tayinlovi bilan».
+
+| Darslar | Xavfli belgilar | Bitiruvchi qiladi / qilmaydi |
+|---|---|---|
+| 1–9 | javob bermaslik; g'alati nafas; ko'krak og'rig'i; yuz qiyshayishi va nutq buzilishi; to'xtamagan qon | sezadi, 103 chaqiradi, birinchi yordam ko'rsatadi / tashxis aytmaydi, dori bermaydi |
+| 10–17 | nafas qisishi, lab ko'karishi; bosim 180/120 atrofida va kuchli bosh og'rig'i; birdan chalkashlik; ko'krak og'rig'i | o'lchaydi va yozadi / raqamni kasallik deb izohlamaydi |
+| 18–26 | boshini urgandan keyin hushdan ketish yoki qusish; qo'l yoki oyoqda kuchli og'riq, shish yoki g'ayritabiiy holat; bir tomon birdan kuchsizlanishi; ko'krak og'rig'i | reja va vosita bilan ko'chiradi / yolg'iz ko'tarmaydi, singan joyni to'g'rilamaydi |
+| 27–35 | to'xtamagan qon; nafas qisishi; isitma bilan uyg'onmaslik; birdan chalkashlik | yuvintiradi, terini ko'radi, yozadi / yarani davolamaydi, kateterga tegmaydi, xavf guruhida tirnoq kesmaydi |
+| 36–44 | yo'tala olmaydigan tiqilish; lab ko'karishi; yuz qiyshayishi; diabeti bor odamning hushdan ketishi; birdan chalkashlik | ovqatlantiradi, dori belgisini qo'yadi / dozani o'zgartirmaydi, barmoqdan qon olmaydi, insulin qilmaydi |
+| 45–52 | kuchli qon ketish; katta kuyish; 5 daqiqadan uzoq tutqanoq; hushsizlik; hayotga tahdid — 112 | uy xavfini kamaytiradi, yaqiniga o'rgatadi / tashxisni o'zi aytmaydi, tok va gazni ta'mirlamaydi |
+| 53–60 | 1–9-darslardagi besh belgi | rejani hamshira bilan kelishadi / o'zini «hamshira» deb atamaydi |
+
+**Video va uy vazifasi.** Oxirgi chaqiriq — kuzatish, yozish, chizish yoki o'zida sinash. Haqiqiy bemorni ag'darish, ovqatlantirish, yuvintirish yoki birovda birinchi yordam mashq qilishga chaqirilmaydi. **Kadr:** kiyimli sherik, mulyaj, qo'l yoki chizma; ochiq tana ko'rsatilmaydi.
+
+## Vakolat chegarasi
+
+120 soatlik kurs tibbiy ma'lumot o'rnini bosmaydi. Kasb — 53220 «Parvarishlash xizmatlarini ko'rsatuvchi xodim», 3-daraja; tibbiyot hamshirasi esa 32210007, 5-daraja (manba: 5, 6). To'liq jadval:
+
+| Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
+|---|---|---|---|
+| holatni kuzatadi, harorat va bosimni o'lchab yozadi, o'zgarishni xabar qiladi | tashxis qo'ymaydi, ko'rsatkichni kasallik deb izohlamaydi | shifokor | 5: A1.01.3, A3.01.3 |
+| tayinlangan dorini olib keladi, qabul rejimiga rioyani kuzatadi | dori tanlamaydi, dozasini belgilamaydi yoki o'zgartirmaydi | shifokor | 5: A2.01.3, A3.01.3 |
+| teri va yotoq holatini kuzatadi | yarani davolamaydi, inyeksiya, infuziya va kateter qo'ymaydi | tibbiyot hamshirasi | 6: E2.5 |
+| gigiyena, ovqatlanish, hojat va harakatda yordam beradi | huqna, shamcha, kolostoma va kateter parvarishini qilmaydi | patronaj hamshira | 5: A1.01.3, A1.02.3; 11 |
+| ruhiy yoki og'ir holatdagi odamga tibbiy ko'rsatma bo'yicha qaraydi | ko'rsatmasiz o'zboshimcha harakat qilmaydi, odamni bog'lab qo'ymaydi | shifokor, hamshira | 5: A3.02.3 |
+| shoshilinch holatda birinchi yordam beradi, 103 chaqiradi | tez yordamni kutmasdan davolashga kirishmaydi | tez yordam | 5: A3.01.3; 8 |
+| muhtojlikni sezib, ariza berishga undaydi | ball qo'ymaydi, daraja belgilamaydi | «Inson» markazi | 11: 16-band |
+| oila yoki ish beruvchi bilan kelishib qaraydi | «Faol hayotga qadam» xizmatini maxsus sertifikatsiz ko'rsatmaydi | shu sertifikati bor xodim | 10: 3-band «a» |
+| bemor sirini saqlaydi | sog'lig'i haqida begonaga aytmaydi, suratini tarqatmaydi | bemorning o'zi, qonuniy vakili | 8: 45-modda; 9: 26-modda |
+
+Ishlatilmaydigan so'zlar: davolayman, tashxisi shunday, dori tavsiya qilaman, ko'rsatkich haqida «normal» yoki «normal emas», hamshiraman. O'rniga: kuzataman, o'lchadim, odatdagidan yuqori, shifokordan so'raymiz, parvarishlovchi xodimman.
+
+## Har modul bo'yicha eslatma
+
+Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim. `amaliy.md` da nazoratga o'xshash mashq turadi, haqiqiy varaq faqat `baholash/` papkasida. Hamma amaliy nazoratda ikki baholovchi bo'ladi, qo'l gigiyenasi va odob doim kuzatiladi.
+
+### 1-modul. Kasb, xavfsizlik va infeksiya nazorati (1–9-mashg'ulotlar)
+
+- **Albatta kiradi:** yo'l-yo'riq va imzo (1); vakolat (2); rozilik, sir (3); qo'l tozalash (4); himoya vositasi (5); choyshab va chiqindi (6); uch guruh belgi va 103 (7); hushsiz odam (8).
+- **Boshqa modulga qoldiriladi:** ko'rsatkich o'lchash — 2-modulga; tiqilish — 38-darsga; qon ketish, kuyish, tutqanoq — 48-darsga; narx — 7-modulga.
+- **Ko'p qiynaladigan joy:** «ko'rdim» va «kasali shu» gapini ajratish. Zuhra opaning gapi yordam beradi.
+- **Oraliq nazorat:** 9-mashg'ulot, 45 daqiqa: 10 savol — 10 (ikkitasi choyshab va chiqindidan), amaliy — 35. Birinchi baholovchi to'rt kishidan qo'l tozalash, himoya vositalarini kiyish va yechishni ko'radi (guruhga 8 daqiqa), ikkinchisi har o'quvchidan 2 daqiqalik 103 xabarini oladi. Kutayotganlar ish kartochkalarini yozma ajratadi.
+
+Darslar uchun tayyor ma'lumot:
+
+- **1.** Tanishuv, olti savollik bilim so'rovi (baho qo'yilmaydi), yo'l-yo'riq, imzo; 12 kishidan katta guruh ikkiga bo'linadi. Olti nuqta: chiqish yo'li, birinchi yordam qutisi, qo'l yuvish joyi, tormoz, ho'l pol, elektr vilkasi.
+- **2.** O'n besh ish. O'zi: harorat o'lchash, ovqatlantirish, choyshab almashtirish, yurishga hamrohlik, xarid, dori vaqtini eslatish. Hamshira yoki shifokorga: yangi yara, rad etilgan dori, chegaradan chiqqan bosim, diabeti bor odam tirnog'i, to'lgan kateter xaltasi. Bajarmaydi: inyeksiya, dozani oshirish, tashxis aytish, yaraga malham surtish.
+- **3.** To'rt qadam: ismim va vazifam; nima qilaman va nega; rozimisiz — va kutish; ish davomida «davom etaylikmi?». Rad javobi varaqqa yoziladi va hamshiraga aytiladi. Kechiktirib bo'lmaydigan holatda yordam roziliksiz ko'rsatiladi (manba: 9, 25-modda).
+- **4.** Besh vaziyat: bemorga tegishdan oldin; toza ishdan (og'iz parvarishi, ovqat) oldin; ajralmadan keyin; bemorga tekkandan keyin; uning atrofidagi buyumdan keyin. Sovun — 40–60, antiseptik — 20–30 soniya. Ko'rinib turgan kirda faqat sovun. Qo'lqopdan keyin ham qo'l tozalanadi (manba: 16).
+- **5.** Kiyish: qo'l — fartuk — niqob — qo'lqop. Yechish: qo'lqop — qo'l — fartuk — qo'l — niqob — qo'l (manba: 23). «Qo'l» — qo'l tozalash.
+- **6.** Yorliqdagi olti ma'lumot: nomi, maqsadi, suyultirish, ta'sir vaqti, himoya, muddati. Igna yoki singan shisha qo'l bilan olinmaydi.
+- **7.** O'n vaziyat. 103: yuzi qiyshaygan; ko'kragi og'riyotgan; uyg'onmayotgan; yo'tala olmayotgan; yiqilib ikki marta qusgan. Hamshiraga: 38,3 °C; tovonda dog'; dori rad etilgan. Varaqqa: kechasi ikki marta uyg'ongan; nonushtaning yarmini yegan.
+- **8.** Joy xavfsiz — chaqirish, yelkasiga ohista qoqish — yordam so'rash — boshni ohista orqaga egib, iyakni ko'tarish — nafas, 10 soniyagacha. Normal: yonbosh holat (yonida yotadi, boshi orqaga egilgan; usulini mutaxassis ko'rsatadi), 103, nafasini kuzatish. Yiqilib bo'yni yoki beli shikastlangan bo'lishi mumkin bo'lsa, ag'darilmaydi: boshi shu holatda ushlab turiladi, 103. Yo'q yoki g'alati: 103 telefon dinamikda, ko'krak o'rtasini daqiqasiga 100–120 marta, 5 sm (6 dan oshmaydi); o'rgangan odam 30:2; defibrillyator ko'rsatmasi (manba: 18, 19). Nafas berish mashqi ixtiyoriy.
+
+### 2-modul. Kuzatish, muloqot va hayotiy ko'rsatkichlar (10–17-mashg'ulotlar)
+
+- **Albatta kiradi:** suhbat usullari (10); H4 (11); harorat (12); puls, nafas (13); bosim (14); jadval va xabar (15); o'nta faoliyat (16).
+- **Boshqa modulga qoldiriladi:** xotirasi sustlashgan odam bilan suhbat — 42-darsga; yaqinlar bilan suhbat — 49-darsga; suyuqlik hisobi — 36-darsga.
+- **Ko'p qiynaladigan joy:** raqamga baho berib yuborish. Uch gap yordam beradi: «odatdagisi — …, bugun — …, chegarasi — …».
+- **Oraliq nazorat:** 17-mashg'ulot, 50 daqiqa: 10 savol — 10, ikki navbat 20 daqiqadan: rozilik, to'rt ko'rsatkich — 15, varaq va og'zaki xabar — 5. Baholovchi tanlab qayta o'lchaydi. O'quvchining raqami ovoz chiqarib aytilmaydi.
+
+Darslar uchun tayyor ma'lumot:
+
+- **10.** Ko'z balandligida o'tirish, yuzni yoritish, shovqinni o'chirish, bitta savol, kutish. Rasmli karta: suv, ovqat, hojat, og'riq, sovuq, issiq, ha, yo'q. Uch savol: og'riyaptimi, nima ichasiz, yostiqni ko'taraymi?
+- **11.** H4 ning o'n bandi: sana va soat; hush va kayfiyat; to'rt ko'rsatkich; teri; og'riq; ovqat va suyuqlik; hojat; harakat va holat; dori belgisi; o'zgarish, kimga aytildi, imzo. «Ko'rdim»: ovqatning yarmi qoldi. «Taxmin»: ovqat yoqmadi.
+- **12.** Qo'ltiq ostida, signalgacha, yo'riqnoma bo'yicha; har kishidan keyin tozalanadi. 38 °C va undan yuqori — shu kuni hamshiraga (manba: 21). Sherikda shunday chiqsa, u mashqdan ozod.
+- **13.** Bilakda ko'rsatkich va o'rta barmoq bilan, 60 soniya (kurs kelishuvi). Nafas puls sanayotgandek turib sanaladi. Pulsga «me'yor» raqami yozilmaydi.
+- **14.** Orqasi suyangan, qo'li stolda bo'sh, yeng shimarilgan, manjeta yelkada; gaplashilmaydi; 1 daqiqadan keyin takror (manba: 21). 140/90 — yuqori bosim chegarasi, tashxisni shifokor qo'yadi (manba: 16). Insultdan keyin qaysi qo'lda o'lchashni hamshira yozadi. Sherikda 140/90 va undan yuqori chiqsa, o'qituvchi buni yakka aytadi va shifokorga borishni maslahat beradi.
+- **15.** Karim ota, besh kun: 134/82, 138/84, 142/86, 148/88, 156/94; harorati 36,7, pulsi 80, nafasi 17. Mavluda opa harorati: 36,5; 36,6; 36,9; 37,6; 38,3. Xabar: «Zuhra opa, Karim ota bo'yicha. Bosimi to'rt kundan beri ko'tarilyapti, bugun 156/94. Harorati 36,7, pulsi 80, nafasi 17, shikoyati yo'q. Bugun nima qilay?»
+- **16.** Ovqatlanish, cho'milish, shaxsiy gigiyena, kiyinish, ichak nazorati, qovuq nazorati, hojatdan foydalanish, o'rindan turish, yurish, zina (manba: 11). Ball qo'yilmaydi: uni «Inson» markazi qo'yadi.
+
+### 3-modul. Yotqizish, ko'chirish va yurishga yordam (18–26-mashg'ulotlar)
+
+- **Albatta kiradi:** H6 (18); ag'darish va surish (19); uch holat (20); choyshab (21); stulga ko'chirish (22); hassa, yurgich (23); aravacha (24); yiqilish (25).
+- **Boshqa modulga qoldiriladi:** teri ko'rigi — 33-darsga; tuvak uchun ag'darish — 31-darsga.
+- **Ko'p qiynaladigan joy:** qo'l kuchi bilan tortish — Sardor xatosi. Tayanch oyoq, sirg'anuvchi choyshab va buyruq so'zi tuzatadi.
+- **Oraliq nazorat:** 26-mashg'ulot, 60 daqiqa: 10 savol — 10 (uchtasi hassa va yiqilishdan), to'rt krovatda to'rt navbat 12 daqiqadan: ag'darish va yotqizish — 5, stulga — 4, chek bo'yicha yurgich yoki aravacha — 3; 2 daqiqa zaxira.
+
+Darslar uchun tayyor ma'lumot:
+
+- **18.** H6 ning yetti bandi: o'zi nima qila oladi; zaif tomoni; og'rig'i, bosh aylanishi; vosita; joy va tormoz; nechta odam; buyruq so'zi. Qoida: oyoq keng, tizza bukik, bel tekis, odam tanaga yaqin, burilish oyoq bilan.
+- **19.** Ag'darish: tizzasini bukish, qo'lini ko'kragiga qo'yish, yelka va tizzadan o'ziga tomon ohista. Yuqoriga surish — faqat ikki kishi, «bir, ikki, uch» bilan.
+- **20.** Chalqancha: bosh ostiga, zaif qo'l ostiga, boldir ostiga — tovon havoda. Yonbosh: orqaga, tizzalar orasiga, oldingi qo'l ostiga. Yarim o'tirgan: belga, tizza ostiga, qo'llar ostiga. Zaif yelka bosilib qolmaydi.
+- **21.** Bemor yonboshda, ishlatilgan choyshab bo'ylama o'raladi, tozasi yoyiladi, bemor narigi tomonga ag'dariladi. Ikkinchi odam bemorni ushlab turadi, ustki choyshab olinmaydi.
+- **22.** Sakkiz qadam: poyabzal; yonbosh; o'tirish; oyoq polda, «boshingiz aylanmayaptimi?»; kamar; birga sanab turish; oyoq bilan burilish; ohista o'tqazish. Karim otaga stul chap, ya'ni kuchli tomonda qo'yiladi.
+- **23.** Tutqich balandligi — tik turganda bilak chizig'ida, tirsak biroz bukik (kurs kelishuvi). Hassa kuchli qo'lda, yordamchi zaif tomonda.
+- **24.** Ikki aravacha: juftlikka 12 daqiqa, kutayotganlar bino tekshiruvi savollarini tuzadi. To'xtaganda ikki tormoz, oyoq tayanchi ko'tarilgan holda o'tqazish. Ostonadan old g'ildirak ko'tarilib, tik qiyalikdan orqa bilan tushiladi. Qiyalik me'yori 1:12,5, eshik kamida 0,90 m (manba: 10).
+- **25.** Beshta savol: eshityapsizmi, qayeringiz og'riyapti, boshingizni urdingizmi, qo'l-oyog'ingiz qimirlaydimi, boshingiz aylanyaptimi? Bosh urilgan bo'lsa, 24 soat kuzatuv. Qo'l yoki oyoqda kuchli og'riq, shish yoki g'ayritabiiy holat bo'lsa — 103, joyidan qo'zg'atilmaydi (manba: 18).
+
+### 4-modul. Shaxsiy gigiyena va teri parvarishi (27–35-mashg'ulotlar)
+
+- **Albatta kiradi:** yuvintirish (27); og'iz, protez (28); soch, soqol, tirnoq chegarasi (29); kiyintirish (30); tuvak (31); taglik (32); H7 (33, 34).
+- **Boshqa modulga qoldiriladi:** oyoq ko'rigi — 41-darsga; uyni tozalash — 46-darsga.
+- **Ko'p qiynaladigan joy:** uyat. Tayyor gap yordam beradi: «Hozir faqat qo'lingizni ochaman, qolgani yopiq turadi».
+- **Oraliq nazorat:** 35-mashg'ulot, 60 daqiqa: 10 savol — 10 (uchtasi hojat va taglikdan), to'rt o'rinda to'rt navbat 12 daqiqadan: sherikning qo'lini yuvish — 4, o'quv jag'i — 3, kiyintirish — 5; 2 daqiqa zaxira. Kutayotganlar mulyajdagi belgilar bo'yicha teri xaritasi va boshqa oraliqli holat jadvalini yozadi.
+
+Darslar uchun tayyor ma'lumot:
+
+- **27.** Tartib: yuz, qo'l, ko'krak, qorin, oyoq, orqa, oxirida chov — alohida lif va suv. Suv 44 °C dan oshmaydi (manba: 23). Yuz va chov har kuni yuviladi, vanna yoki dush haftasiga kamida ikki marta (manba: 22).
+- **28.** Bemor yarim o'tirgan yoki yonbosh, suv oz. Hushi pasaygan odamning og'zini hamshira tozalaydi. Protez sochiq ustida, iliq suvda cho'tka bilan yuviladi. Xabar beriladi: qon, yara, oq qoplam.
+- **29.** Tirnoqni kesmaydi: qandli diabet, oyoqda qon aylanishi buzilgan, tirnoq qalin yoki o'sib kirgan (kurs qoidasi). Boshqa odamda egov bilan silliqlaydi. Tig'li ustara ishlatilmaydi.
+- **30.** Tugmali ko'ylak: zaif qo'l — orqadan o'tkazish — kuchli qo'l; yechish teskari tartibda. Boshdan kiyiladigan kiyim: zaif qo'l — bosh — kuchli qo'l. Shim yotgan holda zaif oyoqdan boshlanadi.
+- **31.** Tuvak yonboshga ag'darib qo'yiladi, bosh tomon ko'tariladi, eshik yopiladi, chaqirish belgisi kelishiladi. Siydik bo'yicha uch yozuv: rangi, miqdori, odatdagidan farqi.
+- **32.** Taglik ho'l yoki iflos bo'lishi bilan almashadi. Oldindan orqaga, ohista, quriguncha. Himoya kremi — faqat hamshira aytgani (manba: 20).
+- **33.** O'n joy: ensa, quloq, yelka, tirsak, dumg'aza, dumba, son yoni, tizza, to'piq, tovon. Barmoq bilan bosib qo'yib yuboriladi: rangi o'zgarmasa — xabar. Mulyajda olti belgi: ikkitasi xabar (rangi o'zgarmaydigan dog', ochiq yara), to'rttasi yoziladi (xol, eski chandiq, quruq joy, bosganda oqaradigan qizillik — yarim soatdan keyin qayta ko'riladi, kurs kelishuvi).
+- **34.** Karim ota, 3 soat: 06:00 orqa, 09:00 chap yon, 12:00 o'ng yon, 15:00 orqa, 18:00 chap yon, 21:00 o'ng yon, 00:00 orqa, 03:00 chap yon — 8 marta. O'ngda yelka oldinga chiqariladi. Yuqori chegara: xavfi borda 6, xavfi yuqorida 4 soat (manba: 20). Uy vazifasida 4 soat: 24 / 4 = 6 marta.
+
+### 5-modul. Ovqatlantirish, dori tartibi va surunkali holatlar (36–44-mashg'ulotlar)
+
+- **Albatta kiradi:** suyuqlik hisobi (36); ovqatlantirish (37); tiqilish (38); dori belgisi (39); to'rt holat (40–43).
+- **Boshqa modulga qoldiriladi:** oila bilan qiyin suhbat — 49-darsga; to'liq kunlik reja — 53-darsga.
+- **Ko'p qiynaladigan joy:** «bir marta bersam bo'ladi-ku» degan fikr. Javob doim bitta: hamshiradan so'rayman.
+- **Oraliq nazorat:** 44-mashg'ulot, 55 daqiqa: 10 savol — 10, juftlikda ikki navbat 10 daqiqadan ovqatlantirish — 20, suyuqlik hisobi — 10, yangi bemor kartasi bo'yicha ish tartibi va xavfli belgi — 15.
+
+Darslar uchun tayyor ma'lumot:
+
+- **36.** Oysha buvi: choy 200, suv 100, sho'rva 250, choy 150, qatiq 150 — jami 850 ml; reja 1 500, farqi 650 ml — xabar. Idishlar: stakan 200, piyola 150, kosa 250 ml (o'quv raqamlari).
+- **37.** Tik o'tirish, kichik qoshiq, og'iz bo'shaganini ko'rish, ovqatdan keyin 30 daqiqa o'tirib turish (kurs kelishuvi). Beshta to'xtash belgisi: yo'tal, «ho'l» ovoz, nafas o'zgarishi, og'izda qolgan ovqat, uyquchanlik.
+- **38.** Yo'tali kuchli — yo'talga undash. Yo'tala olmasa — 103, 5 marta kurak orasiga zarb, 5 marta qorin siqish, almashtirib; hushi ketsa — jonlantirish. Ko'rinmagan narsa barmoq bilan qidirilmaydi (manba: 18, 19).
+- **39.** Hamid ota: A dori — 8:00; B dori — 8:00 va 20:00; C dori — 21:00. Kuniga 4, haftasiga 28 katak; namunada 2 tasi bo'sh, 1 tasi rad etilgan. Belgi: «+» ichildi, «–» ichilmadi, «R» rad etildi. Majburlanmaydi, maydalanmaydi (manba: 22).
+- **40.** Besh ish tartibi: ko'rsatkichlar, yuvinish, kiyinish, stulga ko'chish, nonushta. Reabilitatsiya topshirig'ini mutaxassis beradi, parvarishlovchi eslatadi.
+- **41.** Oyoq: tovon, tag, barmoqlar orasi, tirnoq, usti, to'piq, qadoq, poyabzal ichi. Past qand, hushida: o'tqazish; shirin ichimlik (karta bo'yicha; Qizil Xoch: 15–20 g, 3 choy qoshiq shakar); 15 daqiqadan keyin qayta qarash; hamshiraga xabar. Yaxshilanmasa yoki hushi ketsa — 103, og'ziga hech narsa solinmaydi (manba: 18).
+- **42.** Tortishmaslik, tuyg'uga javob, ikki tanlov, bir xil vaqt. Kun: 7:30 yuvinish, 8:00 nonushta va dori, 10:00 sayr, 13:00 tushlik, 15:00 rasm yoki radio, 18:00 kechki ovqat, 20:00 dori, 21:00 dori va uyqu.
+- **43.** Olti ish: holat almashtirish; og'iz va labni namlash; toza choyshab; past ovoz va yorug'lik; yonida o'tirish; yaqiniga joy berish. Gapira olmaganda og'riq belgisi: qosh chimirish, ingrash, qo'lini tortish. O'lim va davolash bashorati aytilmaydi.
+
+### 6-modul. Uy sharoiti, birinchi yordam va oila (45–52-mashg'ulotlar)
+
+- **Albatta kiradi:** H9 (45, 47); tozalash tartibi (46); uch birinchi yordam (48); o'rgatish usuli (49); tazyiq va xabar (50); charchoq (51).
+- **Boshqa modulga qoldiriladi:** narx va kelishuv — 56-darsga; to'liq reja — 53-darsga.
+- **Ko'p qiynaladigan joy:** oilani ayblash. Gulnora «ko'rdim, xavotirdaman, birga hal qilaylik» deb boshlaydi.
+- **Oraliq nazorat:** 52-mashg'ulot, 60 daqiqa: 10 savol — 10 (kuyish, tutqanoq, tozalikdan beshta), ikki guruh 25 daqiqadan almashadi. Birinchi yordam: hushsiz odam va jonlantirish — 5, tiqilish — 3, bosuvchi bog'lam — 4. Yozma: xona xavflari va xarid hisobi — 15, yaqiniga xabar — 10.
+
+Darslar uchun tayyor ma'lumot:
+
+- **45.** O'n to'rt band: yo'lak; gilam cheti; sim; tungi yorug'lik; ostona; hammom poli; tutqich; stul balandligi; poyabzal; issiq suv; gaz va plita; dori joyi; telefon yaqinligi; favqulodda raqamlar. Oysha buvining xonasida sakkiztasi buzilgan: yo'lakda quti, qayrilgan gilam, sim yo'lda, tungi chiroq yo'q, hammom poli sirpanchiq, tutqich yo'q, dori ochiq javonda, telefon boshqa xonada.
+- **46.** Toza joydan iflos joyga, yuqoridan pastga, oxirida hojatxona; har joyga alohida latta. Mahsulot sharti — yorlig'idagi harorat va muddat. Sovutgichda: sut, qatiq, go'sht, pishgan ovqat, tuxum; quruq joyda: non, guruch, shakar, piyoz, ochilmagan konserva; ikkitasining muddati o'tgan.
+- **47.** Oysha buvi 200 000 so'm berdi: non 8 000, sut 28 000, guruch 18 000, sabzi 6 000, sovun 22 000, batareya 16 000 — 98 000; retsept bo'yicha dori 64 000. Jami 162 000, qaytim 38 000 so'm. Karta paroli so'ralmaydi, portal bemorning o'zi bilan ochiladi.
+- **48.** Qon ketish: to'g'ridan-to'g'ri bosish, yotqizish, ustidan ikkinchi bog'lam. Kuyish: 10–20 daqiqa salqin oqar suv; muz, yog', pufakni yorish — yo'q. Tutqanoq: vaqtni belgilash, atrofni bo'shatish, bosh ostiga yumshoq narsa; ushlamaslik, og'ziga narsa tiqmaslik (manba: 18).
+- **49.** Jasurga javob: qulflangan uyda yong'in yoki yiqilishda yordam kirolmaydi; o'rniga qo'shni kaliti, eshik qo'ng'irog'i, kunduzgi hamroh. O'rgatiladigan usul: stulga ko'chirish yoki yostiq qo'yish.
+- **50.** Sakkiz vaziyatning to'rttasi xabar qilinadi: tushuntirilmagan ko'karishlar; puli va hujjati olib qo'yilgan; ovqat va dorisiz qoldirilgan; haqorat va qo'rqitish. Qolgani suhbat va reja bilan hal bo'ladi: yolg'iz ovqatlanish, kam qo'ng'iroq, telefondan foydalana olmaslik, sayrga chiqmaslik. Xabar: koordinator, keyin «Inson» markazi; tahdid bo'lsa — 112; jabr ko'rgan ayolga — 1146 (manba: 14, 17).
+- **51.** O'n belgi: uyqusizlik, doim charchash, tez jahl, befarqlik, bel og'rig'i, bosh og'rig'i, ishtaha o'zgarishi, xato ko'payishi, odamlardan qochish, dam olmaslik. Jahl chiqsa: bemor xavfsiz qoldiriladi, besh daqiqaga chetga chiqiladi, yordam so'raladi.
+
+### 7-modul. Kunlik parvarish loyihasi va ishga chiqish (53–60-mashg'ulotlar)
+
+- **Albatta kiradi:** H10 (53); besh hujjat (54); rezyume, suhbat (55); narx, kelishuv, o'zini o'zi band qilish, YaTT (56); K1 bo'yicha mashq (57).
+- **Boshqa modulga qoldiriladi:** yangi parvarish usuli kiritilmaydi, faqat birlashtiriladi.
+- **Ko'p qiynaladigan joy:** hamma ishni o'zi qilib qo'yish. K1 da «bemor o'zi qilgan ish» bandi shuni tuzatadi.
+- **Yakuniy nazorat:** 58 — 40 savol, 60 daqiqa, keyin 10 daqiqa xato tahlili. 59 va 60 — bir kunda 8 tagacha o'quvchi: to'rt krovatda ikki navbat, har biri 30 daqiqa (tashrif 20, savollar 10 — baholovchi ikki o'quvchidan 5 daqiqadan so'raydi). Qolganlar bemor va yordamchi bo'ladi.
+
+Darslar uchun tayyor ma'lumot:
+
+- **53.** Karim ota, 9:00–11:00: qo'l tozalash, salom, rozilik — 5; ko'rsatkichlar — 10; yuvinish, og'iz — 25; teri ko'rigi, holat — 10; kiyinish — 10; stulga ko'chish — 10; nonushta va dori belgisi — 25; choyshab — 10; suhbat, rasmli karta — 5; varaq, xabar, xayrlashuv — 10. Jami 120 daqiqa.
+- **54.** Jadval — pastda, «Besh hujjat». Kunduzgi qatnov xizmatida tibbiy ma'lumot ham kerak; akkreditatsiya va reyestr 2027-yil 1-yanvardan (manba: 5, 9, 10). «Birinchi» va «ikkinchi» daraja malaka darajasi (3) emas.
+- **55.** Qidiruv so'zlari: «sanitar», «parvarish», «ijtimoiy xodim»; e'lon soni aytilmaydi. Suhbatda uch savol: ish vaqti; ko'chirishda ikkinchi odam bormi; muolajani kim qiladi?
+- **56.** Oyiga 22 kun × 2 tashrif = 44; 44 × 95 000 = 4 180 000 so'm; yo'l va sarf 44 × 14 000 = 616 000; soliq 1 % — 41 800; qoladi 3 522 200 so'm (o'quv misoli). Kelishuvning sakkiz bandi: vazifalar; bajarilmaydigan ishlar; vaqt; narx; kalit va pul; maxfiylik; favqulodda aloqa; bekor qilish. Soliq raqamlari — `05-yangilanadigan-raqamlar.md`; ro'yxatdagi raqam — 3, «Hamshiralik ishi» (68) tavsiya qilinmaydi.
+- **57.** K1 ning o'n ikki bandi: qo'l gigiyenasi; salom va rozilik; joy va tormoz; harorat; puls va nafas; bosim; yozuv; ag'darish va yostiqlar; stulga ko'chirish; yopib turish va tushuntirish; bemor o'zi qilgan ish; to'rt qismli xabar. Vaqt: kirish 2, ko'rsatkichlar 8, holat 4, stulga 4, yozuv va xabar 2 — jami 20 daqiqa. Darsda to'rt krovatda ikki navbat: juftlik tashrifni ikkiga bo'ladi — birinchisi kirish va ko'rsatkichlar, ikkinchisi qolgani, 10 daqiqadan. Kutayotganlar papkani tekshiradi.
+- **59, 60.** Papka bo'yicha ikki savol: biri rejadan (xavf yoki xabar chegarasi), biri H11 dan (narx, besh hujjat yoki vakolat). Toq guruhda bemor rolini yordamchi o'qituvchi yoki rozi bo'lgan, 18 yoshga to'lgan odam bajaradi.
+
+**Besh hujjat** (54-dars):
+
+| Hujjat | Kim beradi | Nimani bildiradi |
+|---|---|---|
+| kurs sertifikati yoki guvohnomasi | o'quv markazi | 120 soatlik kurs tugagani |
+| malaka sertifikati | malakani baholash markazi, imtihondan keyin | 53220 kasbi, 3-daraja; 5 yil |
+| 62 soatlik tayyorgarlik sertifikati | standartda aytilmagan `[TEKSHIRILSIN: kim beradi]` | birinchi darajali parvarishlovchi xodim |
+| 144 soatlik tayyorgarlik sertifikati | standartda aytilmagan `[TEKSHIRILSIN: kim beradi]` | ikkinchi darajali parvarishlovchi xodim |
+| maxsus kurs sertifikati, kamida 36 soat | Ijtimoiy himoya milliy agentligi huzuridagi malaka oshirish markazi | «Faol hayotga qadam» xizmatlarini ko'rsatish huquqi; 3 yil |

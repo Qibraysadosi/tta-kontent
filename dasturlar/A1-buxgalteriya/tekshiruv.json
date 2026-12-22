@@ -1,169 +1,50 @@
 {
-  "hukm": "otmadi",
-  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": false, "6": true, "7": true, "8": false, "9": true, "10": true, "11": true, "12": false},
+  "hukm": "otdi",
+  "bandlar": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true, "11": true, "12": true},
   "kamchiliklar": [
     {
-      "fayl": "01-oquv-dasturi.md; 05-yangilanadigan-raqamlar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 6.1-mavzu; 05: 10-qator (3- va 5-qatorlar bilan birga); 06: «Soliq rejimi» qatori, «Umida (YaTT): noyabr» bo'limining oxirgi xatboshisi, 40-mashg'ulot qatori, 6-modul eslatmasi",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: umumiy rejimga majburiy o'tish chegarasi 1 mlrd so'm deyilgan. 2026-yil 1-iyundan u bazaviy hisoblash miqdorining 12 000 baravari: 12 000 × 440 000 = 5 280 000 000 so'm (PF-100-son farmon, 2-band: https://lex.uz/uz/docs/-8236831). Soliq kodeksining 461-moddasida hali eski son turibdi, lekin Soliq qo'mitasi iyundan yangi chegarani qo'llaydi (https://www.spot.uz/ru/2026/06/15/vat-threshold/). Shu sabab 40-mashg'ulotdagi tayyor javob noto'g'ri: yillik tushumi 1,8 mlrd so'm bo'lgan «Toza Oshxona» umumiy rejimga o'tishga majbur emas. Shu farmon kiritgan ixtiyoriy tartib ham yo'q: ovqatlanish, savdo va xizmat sohasida QQS 6 foiz, foyda solig'i 0 foiz (5–7-bandlar, 2030-yil 1-yanvargacha).",
-      "tuzatish": "05, 10-qator: «BHMning 12 000 baravarigacha: 5 280 000 000 so'm | 2026-yil 1-iyun | PF-100-son farmon, 2-band; Soliq kodeksining 461-moddasida hali 1 mlrd so'm». 05 ga yangi qator: «Soddalashtirilgan QQS tartibi: QQS 6 %, foyda solig'i 0 % | 2026-yil 1-iyundan 2030-yil 1-yanvargacha | PF-100-son farmon, 5–7-bandlar | M40, M41, M43». 01, 6.1: «bir milliard so'mlik chegara» o'rniga «umumiy rejimga majburiy o'tish chegarasi, soddalashtirilgan QQS tartibi». 06: hamma joyda 1 mlrd o'rniga 5,28 mlrd so'm; 40-mashg'ulotda «Toza Oshxona» tushumi 6 000 000 000 so'm qilinsin, javobi: «aylanmadan soliqda qola olmaydi, umumiy rejim yoki 6 foizlik tartib»."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 04-manbalar.md; 05-yangilanadigan-raqamlar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 6-bo'lim, 5- va 7-adabiyot; 04: «Manbalar jadvali», 7- va 9-qatorlar; 05: 49-qator va «2027-yil 1-yanvardan o'zgaradigan raqamlar» jadvali; 06: 22-, 38-, 49- va 55-mashg'ulot qatorlari",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: hisob siyosati va hisobot 1-sonli BHMS ga (ro'yxat raqami 3544) tayangan, u 2027-yil 1-yanvardan kuchini yo'qotadi. O'rniga moliyaviy hisobotning milliy standartlari (MHMS) keladi: 1-sonli, hisobotni taqdim etish (ro'yxat raqami 3923: https://lex.uz/uz/docs/-8405084); 2-sonli, hisob siyosati (3810: https://lex.uz/uz/docs/-8130039); konseptual asoslar (3854: https://lex.uz/uz/docs/-8261487). Ular jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlaridan boshqa hamma yuridik shaxsga majburiy; foyda hisoboti operatsion, investitsiya, moliyalashtirish va soliq toifalariga bo'linadi (1-sonli MHMS, 49-band). 5-sonli BHMS ham 2028-yil 1-yanvardan bekor bo'ladi (3990). Hujjatlarning birortasida bu haqda gap yo'q: 2027-yilda imzolanadigan dastur bekor qilingan standartga tayanadi.",
-      "tuzatish": "01 va 04: 1-sonli BHMS yoniga «2026-yil 31-dekabrgacha», 5-sonli BHMS yoniga «2028-yil 1-yanvargacha» deb yozilsin; 1- va 2-sonli MHMS alohida qator bo'lib qo'shilsin. 05, 2027-yil jadvaliga: «Moliyaviy hisobot standarti | 1-sonli BHMS | 1- va 2-sonli MHMS, konseptual asoslar | yuqoridagi havolalar | M22, M36–M39, M49, M55». 06: misol 2026-yil hisoboti, uning raqam va shakllari (3567-son nizom) o'zgarmaydi; 22-, 38- va 55-mashg'ulotlarga «2027-yildan nima o'zgaradi» degan besh daqiqalik izoh kiritilsin. 3567-son shakllar va 21-sonli BHMS da o'zgarish 22-dekabr holatiga ko'rinmadi: [TEKSHIRILSIN: 2027-yil yanvarda — 2026-yil hisoboti uchun o'tish tartibi va yangi shakllar]. umumiy/meyoriy-baza.md da ham bu yo'q, B1 uchun ham kerak."
-    },
-    {
-      "fayl": "05-yangilanadigan-raqamlar.md; 04-manbalar.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "05: 30-qator; 04: «Manbalar jadvali», 20-qator; 06: «Hisob siyosati», «Kassada qoladigan eng ko'p pul» qatori; 01: 2.2-mavzu",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: «kassadagi pul chegarasini rahbar o'zi belgilaydi, 2026-yil 17-noyabrdan» deyilgan. 17-noyabr — ro'yxatdan o'tgan kun; 3977-son yo'riqnoma 2027-yil 19-fevraldan kuchga kiradi. Ungacha 3003-son yo'riqnoma amalda (17- va 21-bandlar: https://lex.uz/uz/docs/-3716827): chegarani har yili bank korxona bilan kelishib belgilaydi, bankka hisob-kitob bermagan korxonaning chegarasi nolga teng. Misol 2026-yil noyabr–dekabrida o'tadi, undagi «rahbar buyrug'i bilan» noto'g'ri.",
-      "tuzatish": "05, 30-qator: «2027-yil 18-fevralgacha — bank korxona bilan kelishib, har yili (3003-son yo'riqnoma, 17-band); 2027-yil 19-fevraldan — korxona rahbari (3977-son yo'riqnoma, 32-band)». 04 ga 3003-son yo'riqnoma qo'shilsin, 20-qatorga «2027-yil 19-fevraldan» yozilsin. 06: «2 000 000 so'm, bank bilan kelishilgan; 2027-yil 19-fevraldan rahbar buyrug'i yetadi». 01, 2.2: «kassadagi naqd pul chegarasi va uni kim belgilashi». Shu xato 05 ning 41-qatorida ham bor: 3577-son nizom 2024-yil 23-noyabrdan amalda, 20-noyabr — ro'yxatdan o'tgan kun."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 3.5-mavzu; 06: «Hisob siyosati» jadvali (Amortizatsiya), 22-mashg'ulot qatori, «Himoya savollari» 5-savol, 3-modul eslatmasi",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: «amortizatsiya topshirilgan oydan keyingi oyda boshlanadi» — bekor qilingan qoida (eski 5-sonli BHMS, ro'yxat raqami 1299, 30-band: https://lex.uz/docs/555806; 2025-yil 1-yanvardan kuchini yo'qotgan). Amaldagi 5-sonli BHMS ning 33-bandi (https://lex.uz/uz/docs/-7058293) va Soliq kodeksining 306-moddasi bo'yicha u obyekt ishga tushirilgan sanadan boshlanadi. Overlok 10-noyabrda topshirilgan, noyabrga esa amortizatsiya yozilmagan: 21 kunga 200 000 × 21 ÷ 30 = 140 000 so'm tushardi. Rahbar imzolaydigan dastur va himoya javobi eski qoidani o'rgatadi.",
-      "tuzatish": "01, 3.5: «Amortizatsiya obyekt ishga tushirilgan sanadan boshlanadi (5-sonli BHMS, 33-band)». 06 uchun ikki yo'l bor. Osoni: «O'quv kelishuvlari» ga 15-band qo'shiladi: «Haqiqiy hisobda amortizatsiya ishga tushirilgan kundan boshlanadi, overlokka noyabrda 140 000 so'm tushardi. Darsda hisob oddiy bo'lishi uchun uni 1-dekabrdan yozamiz»; hisob siyosati, 22-qator, himoya javobi va 3-modul eslatmasi shunga moslanadi, raqamlar o'zgarmaydi. Toza yo'l: overlok 1-dekabrda topshiriladi, noy-14 dekabrga ko'chadi. Unda 30-noyabrda 0130 — 36 000 000, 0820 — 12 000 000 so'm; balansda 010 — 45 600, 012 — 27 200, 100 — 12 000, 130 va 400 o'zgarmaydi; jurnal aylanmasi noyabrda 706 557 000 (77 qator), dekabrda 811 644 000 so'm."
-    },
-    {
-      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
-      "joy": "00: «Baholash tizimi», jadvaldan keyingi birinchi xatboshi; 01: 1.5, ikkinchi xatboshi",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: oraliq nazorat va amaliy imtihonda ham 71 ball «talab qilinadi» deyilgan. Rasmiy shart bitta: yakuniy testda kamida 71 ball (527-son qaror nizomi, 25-band). Hozirgi matn sertifikatga qo'shimcha shart qo'yilgandek o'qiladi. Bu umumiy shablondan o'tgan kamchilik (holat/tekshiruv-T0-01-02.json).",
-      "tuzatish": "Ikkala joyga: «Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball (527-son qaror nizomi, 25-band), ya'ni 40 savoldan kamida 29 ta to'g'ri javob. Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi»."
-    },
-    {
-      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
-      "joy": "00: «Umumiy ma'lumot», «Yakuniy hujjat» qatori; 01: 1.5, oxirgi xatboshi",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: pullik guruhga «markaz sertifikati» yozilgan. Qo'shimcha ta'limda ta'lim olganlik to'g'risidagi guvohnoma beriladi (88-son qaror, 6-ilova, 9-band, «l»: https://lex.uz/uz/docs/-5877863); sertifikat faqat vaucher guruhida.",
-      "tuzatish": "00: «vaucher guruhida — sertifikat (527-son qaror nizomi, 1-ilova); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (88-son qaror, 6-ilova, 9-band, «l»). Davlat namunasidagi hujjat emas». 01, 1.5 ham shunday."
+      "fayl": "05-yangilanadigan-raqamlar.md",
+      "joy": "«Qanday yangilanadi», 3- va 4-bandlar",
+      "ogirlik": "mayda",
+      "muammo": "12-band: tuzatishda kiritilgan yondashuvga zid. 06 ning «Qaysi yilning qoidasi» bo'limida «Moviy ip»ning 2026-yil noyabr va dekabr raqamlari 2026-yil qoidasi bo'yicha qoladi deyilgan. Bu yerda esa soliq stavkasi yoki MHEKM o'zgarsa, shu ikki oyni butunlay qayta hisoblash buyurilgan. 2027-yil yanvarda yangi raqam chiqsa, yangilovchi ishchi 2026-yil hisobini 2027-yil stavkasi bilan qayta chiqarib, 60 darsning raqamini buzadi. MHEKM esa «Moviy ip»ning birorta summasida qatnashmaydi.",
+      "tuzatish": "4-band o'rniga: «2027-yilda stavka, MHEKM yoki BHM o'zgarsa, «Moviy ip»ning 2026-yil noyabr va dekabr raqamlari o'zgarmaydi (`06-yozuvchi-yoriqnomasi.md`, «Qaysi yilning qoidasi»). Qoida matni va bugungi kunga oid misollar yangilanadi: 40-mashg'ulotdagi chegara, 46-mashg'ulotdagi bino va penya mashqlari, 57-mashg'ulotdagi xizmat narxi. Misol boshqa yilga ko'chirilsagina jurnal, qaydnoma, balans va variantlar butunlay qayta hisoblanadi». 3-bandga: «(«Moviy ip»dan tashqari, 4-bandga qarang)»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Buxgalteriya balansi, ming so'm» va «Moliyaviy natijalar to'g'risidagi hisobot, ming so'm» jadvallari",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: «faqat to'ldiriladigan satrlar berilgan, bo'sh satrlar chiziqcha bilan qoladi» deyilgan, lekin rasmiy shaklda to'ldirilishi shart ikki satr yo'q (3567-son nizom, 13-band, 1- va 2-ilovalar: https://lex.uz/uz/docs/-7194594): 601 «joriy kreditorlik qarzlari» va 220 «umumxo'jalik faoliyatining foydasi». O'quvchi 37-, 38-, 39- va 55-mashg'ulotlarda, loyihada ham ularga chiziqcha qo'yadi.",
-      "tuzatish": "Balansga: «601 | shu jumladan, joriy kreditorlik qarzlari | 26 400 | 38 900 | 45 095 | 46 201». Hisobotga: «220 | Umumxo'jalik faoliyati foydasi | 16 000 | 20 000 | 11 700 | 14 000 | 45 700». Tengliklarga: 100 + 110 − 170 = 220; 220 ± 230 = 240."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md; 05-yangilanadigan-raqamlar.md; qoshimcha/glossariy.md",
-      "joy": "06: 30-mashg'ulot qatori va «Ish haqi» jadvallari; 01: 4.5-mavzu; 05: 25-qator; glossariy: «ushlanma»",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: bo'nak ushlanma deb o'rgatiladi va shu darsning o'zida 50 foizlik chegara (Mehnat kodeksi, 270-modda) beriladi. Misolda esa JShDS va bo'nak birga olti xodimning hammasida chegaradan oshadi: Nodira — 2 776 000 ÷ 4 800 000 = 57,8 foiz, qolganlari 56,4–59,6 foiz. Birinchi yarim oy bo'nagi — ish haqining o'zi (253-modda), lekin 269-modda ish haqi hisobiga berilgan bo'nakni ham ushlab qolish asoslari qatorida aytadi. Bu farq hech qayerda izohlanmagan, o'quvchi hisobni noto'g'ri deb topadi.",
-      "tuzatish": "06, «O'quv kelishuvlari» ga: «Birinchi yarim oy uchun berilgan bo'nak — ish haqining birinchi qismi (Mehnat kodeksi, 253-modda), u 50 foizlik chegaraga qo'shib hisoblanmaydi. Chegara soliq, zarar, ijro hujjati kabi ushlanmalarga qo'llanadi (269- va 270-moddalar) [TEKSHIRILSIN: mehnat inspeksiyasining tushuntirishi]». 30-qator, 05 dagi 25-qator va glossariydagi izoh shunga moslansin."
+      "joy": "«Qaysi yilning qoidasi», ro'yxatning ikkinchi bandi; «Moliyaviy natijalar to'g'risidagi hisobot» jadvalidan keyingi «2027-yildan natija…» xatboshisi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «yopilgan davr yangi tartibda qayta tuzilmaydi» degan sabab to'liq to'g'ri emas va shu faylning o'ziga zid. 2026-yil hisobotining o'zi qayta topshirilmaydi, lekin 1-sonli MHMSning 24–26-bandlari bo'yicha uning summalari 2027-yil hisobotidagi o'tgan yil ustuni uchun yangi toifalarga qayta guruhlanadi (https://lex.uz/uz/docs/-8405084). Pastdagi izoh shuni to'g'ri aytadi. 55-dars yozuvchisi birinchi gapni o'quvchiga qoida qilib berib qo'yishi mumkin.",
+      "tuzatish": "Ikkinchi band: «…2026-yil qoidasi bo'yicha qoladi: 2026-yil hisoboti yangi tartibda qayta topshirilmaydi. Uning summalari faqat 2027-yil hisobotidagi «o'tgan yil» ustuni uchun yangi toifalarga qayta guruhlanadi (1-sonli MHMS, 24- va 26-bandlar), buni 55-mashg'ulotda bir gap bilan aytamiz». Pastdagi xatboshida «(24-band)» o'rniga «(24- va 26-bandlar)»."
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: dek-22 va dek-24 (loyihaning 3-qismi), 31-mashg'ulot qatori, 4-modul eslatmasi; 01: 4.5-mavzu",
-      "ogirlik": "jiddiy",
-      "muammo": "8-band: 33-mashg'ulotda o'quvchi mustaqil «Dt 9430 Kt 6710» va «Dt 9430 Kt 6520» yozishi kerak (Nodiraning 1 000 000 so'm mukofoti), bu himoyada ham so'raladi. Bir martalik mukofot esa hech bir darsda o'rgatilmagan: 31-mashg'ulotda faqat 2010, 9410 va 9420 bor.",
-      "tuzatish": "31-qatorga mashq: «bir martalik mukofot 500 000 so'm: Dt 9430 Kt 6710 — 500 000; Dt 9430 Kt 6520 — 60 000 (21-sonli BHMS yo'riqnomasi, 290-band jadvali, 10-qator)». 4-modulning «Albatta kiradi» ro'yxatiga va 01 dagi 4.5 ga «bir martalik mukofot» qo'shilsin."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "02: 24-mashg'ulot va «Modullar» jadvalining 3-qatori; 06: 24-mashg'ulot qatori; 01: 3.7-mavzu va 3-modul nazorati",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: inventarizatsiya faqat 24-mashg'ulotda o'tiladi, u yerda 45 daqiqalik nazorat ham bor, ya'ni yangi mavzuga 10 daqiqa qoladi (umumiy/shablonlar/README.md, 8-bo'lim). Shu vaqtga qoida, komissiya, o'quv omborida sanoq, noy-35, kamomad mashqi va QQS tuzatish sig'maydi: dars yozuvchi rejani bajara olmaydi.",
-      "tuzatish": "Nazorat 30 daqiqa bo'lsin (savollar 10, topshiriq 20): loyihaning 2-qismidan darsda dek-1, dek-2, dek-3 va dek-6 bajariladi, dek-8 (qog'oz) va dek-25 «tayyor» qatorga o'tadi. Shunda yangi mavzuga 25 daqiqa qoladi. 02 dagi «Modullar» jadvali, 01 dagi nazorat qatori va 06 dagi loyiha bosqichlari shunga moslansin."
-    },
-    {
-      "fayl": "00-pasport.md; 01-oquv-dasturi.md",
-      "joy": "00: «Baholash tizimi», «Joriy» qatori; 01: 1.5, birinchi xatboshi",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: «Joriy | har mashg'ulotda | amaliy ish, 10 savollik test» — 80 daqiqada bunga vaqt yo'q, test uyda yechiladi (umumiy/shablonlar/README.md, 5-bo'lim). Rahbar imzolaydigan hujjat bajarib bo'lmaydigan narsani va'da qiladi. Bu ham umumiy shablondan o'tgan.",
-      "tuzatish": "00: «Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun». 01, 1.5 ham shunday."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "2. O'quv-mavzu rejasi, jadvaldan keyin",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: shablondagi majburiy «O'quv jadvali» bo'limi yo'q. «Ta'lim to'g'risida»gi Qonunning 35-moddasi o'quv rejasida jadval, muddat, haftalar, amaliyot va attestatsiya bo'lishini aytadi; busiz hujjat imzolashga tayyor emas.",
-      "tuzatish": "«### O'quv jadvali» jadvali: Boshlanishi va tugashi — guruh ochilganda buyruq bilan belgilanadi; Davomiyligi — 20 hafta, haftasiga 3 mashg'ulot, har biri 2 akademik soat (intensiv: 8 hafta, haftasiga 5 kun, 3 akademik soatdan); Amaliyot — 84 soat, o'quv xonasida; Attestatsiya — 1–7-modullar oxirida oraliq nazorat, 59- va 60-mashg'ulotlarda yakuniy imtihon."
-    },
-    {
-      "fayl": "05-yangilanadigan-raqamlar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "05: 19-qator; 06: 46-mashg'ulot qatori (penya mashqi)",
+      "joy": "06: «Qaysi yilning qoidasi» jadvali va undan keyingi xatboshi, 22- va 37-mashg'ulot qatorlari, 3- va 5-modul eslatmalari; 01: 5.4-mavzu",
       "ogirlik": "mayda",
-      "muammo": "5-band: qayta moliyalash stavkasi «topilmadi» deyilgan, u ochiq turibdi: Markaziy bank 2026-yil 16-dekabrda asosiy stavkani 14 foizda qoldirgan, qayta moliyalash stavkasi unga tenglashtirilgan.",
-      "tuzatish": "«14 % yillik; keyingi ko'rib chiqish — 2027-yil 17-fevral». Manba: https://cbu.uz/uz/monetary-policy/publications/press-releases/5204267/ va https://cbu.uz/uz/monetary-policy/refinancing-rate/ (tekshirilgan: 2026-12-22). Penya mashqi: 4 140 000 × 14 % ÷ 300 × 10 = 19 320 so'm."
+      "muammo": "12-band: yangi qoidaga joy ajratilgan, lekin mazmuni to'liq berilmagan. 1) 22-mashg'ulotga besh daqiqa ajratilgan, 22-qatorda ham, 3-modul eslatmasida ham nima aytilishi yo'q. 2) 01 ning 5.4-mavzusi 37-mashg'ulotda balansning majburiy moddalarini va'da qiladi, 06 dagi 37-qator, 5-modul eslatmasi va besh daqiqalik bo'laklar ro'yxatida esa bu yo'q. Dars yozuvchi 01 ni o'qimaydi, ya'ni va'da bajarilmay qoladi. 3) MHMS kichik korxonaga ham majburiymi — birorta hujjatda aytilmagan, bu kursda birinchi savol shu bo'ladi.",
+      "tuzatish": "Jadvaldan oldin: «MHMS jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlaridan boshqa hamma yuridik shaxsga majburiy, kichik MCHJga ham; YaTTga tegishli emas (1-sonli MHMS, kirish qismi)». 22-qator va 3-modul eslatmasiga: «2027-yildan nima o'zgaradi (5 daqiqa): asos — 2-sonli MHMS; o'xshash operatsiyalarga bitta usul tanlanadi va izchil qo'llanadi (14-band), usul standart talab qilsa yoki hisobot ishonchliroq chiqsagina almashtiriladi (15-band); AVECO va to'g'ri chiziqli usul 2027-yilda ham qoladi». 37-qator va 5-modul eslatmasiga: «1-sonli MHMS: qat'iy shakl yo'q, lekin belgilangan moddalar alohida ko'rsatiladi (44-, 46-bandlar); «Moviy ip»da uchraydiganlari — asosiy vositalar, tovar-moddiy zaxiralar, debitorlik qarzi, pul mablag'lari, kreditorlik qarzi, joriy soliq majburiyati (5 daqiqa)». Xatboshida «22-, 38- va 55-» o'rniga «22-, 37-, 38- va 55-»."
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md; 04-manbalar.md",
+      "joy": "05: «2027-yil 1-yanvardan o'zgaradigan raqamlar», «O'zgarmaydigan stavkalar» xatboshisi va undan keyingi [TEKSHIRILSIN]; 04: «Topilmagan ma'lumotlar», 2027-yil stavkalari qatori",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «o'zgarmaydigan» deyishga hali erta. lex.uz dagi 2027-yil tahririda kurs stavkalari haqiqatan o'sha (faqat 445- va 483-moddalar farq qiladi), lekin yillik soliq qonuni dekabr oxirida chiqadi: 2026-yilgisi 2025-yil 25-dekabrda imzolangan (O'RQ-1108). 2027-yil loyihasi hozir muhokamada, 9-dekabrdagi xabar sarlavhasida yer va mol-mulk solig'ini 6 foizga indeksatsiya qilish rejasi aytilgan (https://daryo.uz/2026/12/09/yer-va-mol-mulk-soliqlarini-6-foizga-indeksatsiya-qilish-rejalashtirilmoqda/; sahifaning o'zi ochilmadi). Bu 46-mashg'ulotdagi 1 m² eng kam qiymatga (3 530 000 so'm) ta'sir qilishi mumkin.",
+      "tuzatish": "05: sarlavha «Hozircha o'zgarmagan stavkalar (2026-yil 22-dekabr holatiga)» bo'lsin; [TEKSHIRILSIN] ga «mol-mulk solig'i uchun 1 m² eng kam qiymati (17-qator)» qo'shilsin. 04: «asosiy stavkalar hozircha o'zgarmagan, yillik soliq qonuni chiqqach qayta tekshiriladi»."
     },
     {
       "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "01: 6.2- va 6.5-mavzular; 06: 41- va 45-mashg'ulot qatorlari",
+      "joy": "01: 4-bo'lim jadvali, N7 qatori; 06: 3-modul eslatmasi, «Oraliq nazorat» bandi",
       "ogirlik": "mayda",
-      "muammo": "5-band: «hisobga olish shartlari» mavzusida 2026-yil 1-yanvardan amaldagi shart yo'q: xavf darajasi yuqori deb baholangan hisobvaraq-faktura bo'yicha QQS faqat budjetga to'langandan keyin hisobga olinadi (830-son qaror nizomi, 14-band: https://lex.uz/uz/docs/-7962143). JShDS va ijtimoiy soliq hisobotini endi shaxsiy kabinet o'zi tayyorlashi, buxgalter esa tekshirib yuborishi ham aytilmagan (https://buxgalter.uz/oz/publish/doc/text212952_fevral_oyida_jshds_va_ijtimoiy_soliq_buyicha_proaktiv_hisobot_tartibini_sinovdan_utkazamiz; rasmiy tartibi topilmadi).",
-      "tuzatish": "41-qatorga: «yuqori xavfli hisobvaraq-faktura: soliq to'lanmaguncha chegirma yo'q» degan bitta savol. 45-qatorga: «hisob-kitobni qo'lda chiqaramiz va kabinet tayyorlagan hisobot bilan solishtiramiz [TEKSHIRILSIN: Soliq qo'mitasining rasmiy tartibi]»."
-    },
-    {
-      "fayl": "00-pasport.md",
-      "joy": "«Baholash tizimi», «Oraliq» va «Yakuniy test» qatorlari",
-      "ogirlik": "mayda",
-      "muammo": "12-band: oraliq nazorat vaqti va vaucher guruhida test qayerda o'tishi yozilmagan, shablonda ikkalasi bor.",
-      "tuzatish": "«Oraliq … qisqa test va amaliy topshiriq, 30–50 daqiqa (kalendar-rejadagidek)»; «Yakuniy test … 40 savol; vaucher guruhida ecosys.mehnat.uz da»."
-    },
-    {
-      "fayl": "02-kalendar-reja.md; 01-oquv-dasturi.md",
-      "joy": "02: 6- va 7-mashg'ulotlar turi; 01: 1.4- va 1.5-mavzu qatorlari (2-bo'lim jadvali)",
-      "ogirlik": "mayda",
-      "muammo": "8-band: ikkiyoqlama yozuv — kursning asosiy tushunchasi, lekin 7-mashg'ulot «amaliy», ya'ni tushuntirishga 10–15 daqiqa; shu yerda balansdagi to'rt xil o'zgarish ham bor. Noldan boshlagan odam uchun bu sakrash.",
-      "tuzatish": "Turlari almashtirilsin: 6 — amaliy (rejadan raqam topish), 7 — aralash. 1-modul 6 + 12 soat bo'lib qoladi; 01 da 1.4 — 1 va 3 soat, 1.5 — 1 va 1 soat."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "15- va 39-mashg'ulot qatorlari (dek-15, dek-y6)",
-      "ogirlik": "mayda",
-      "muammo": "8-band: 15-mashg'ulotda 4210-hisobvaraq (ish haqi bo'nagi) kerak, u 30-mashg'ulotda o'rgatiladi; 39-mashg'ulotda foyda solig'i hisoblanadi, mavzusi 43-mashg'ulotda.",
-      "tuzatish": "15-qatorga: «4210 — ish haqi bo'nagi, tayyor noyabr varag'idagi noy-20 dan ko'rsatiladi, 30-mashg'ulotda batafsil». 39-qatorga: «dek-y6 summasi (2 100 000 so'm) tayyor beriladi»."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«Mashg'ulotlar bo'yicha raqamlar», 60-mashg'ulot qatori",
-      "ogirlik": "mayda",
-      "muammo": "12-band: 15 × 5 = 75 daqiqa, ochilish, almashinish va baholashga jami 5 daqiqa qoladi.",
-      "tuzatish": "Himoya ikki stolda parallel o'tsin yoki har kishiga 4 daqiqa berilsin; tartibi 06 da va keyin yakuniy amaliy imtihon faylida yozilsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "«O'quv kelishuvlari», 12-band",
-      "ogirlik": "mayda",
-      "muammo": "5-band: soliq hisobida asosiy vosita — 50 BHM dan (22 000 000 so'm, 2026-yil holatiga) qimmat mulk; tikuv mashinasi (12 000 000) va kompyuter (9 600 000) undan arzon. Pastroq chegarani soliq hisob siyosatida belgilash kerak (Soliq kodeksi, 306-modda), bu aytilmagan.",
-      "tuzatish": "12-bandga: «Korxona soliq hisob siyosatida ham 5 000 000 so'mlik chegarani belgilagan (Soliq kodeksi, 306-modda)»."
-    },
-    {
-      "fayl": "05-yangilanadigan-raqamlar.md",
-      "joy": "6-qator va «Asosiy miqdorlar va stavkalar» jadvali",
-      "ogirlik": "mayda",
-      "muammo": "5-band: 20 foiz to'lovchilar ro'yxatida polietilen granulalari ishlab chiqaruvchilar yo'q. 40-mashg'ulotga kerakli imtiyoz ham yo'q: aylanmadan soliqdan 2026-yilda yoki keyin birinchi marta foyda solig'iga o'tgan korxona o'tgan yilidan keyingi bir soliq davrida bu soliqdan ozod (Soliq kodeksi, 337-modda).",
-      "tuzatish": "6-qator to'ldirilsin, imtiyoz alohida qator bo'lsin (M40, faqat eslatma)."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "1.3, oxirgi ikki xatboshi",
-      "ogirlik": "mayda",
-      "muammo": "12-band: imzolanadigan hujjatda ichki izoh qolgan: «hali tasdiqlanmagan», «namunaviy dastur olingach».",
-      "tuzatish": "O'rniga: «Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar)». Izohlar 00 va 04 da qoladi."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md",
-      "joy": "tasdiqlash bloki va sarlavha osti",
-      "ogirlik": "mayda",
-      "muammo": "12-band: «2026-yil «____»» va «Toshkent, 2026-yil» — hujjat 2027-yilda imzolanishi mumkin.",
-      "tuzatish": "«20____-yil «____» ________________» va «Toshkent, 2027-yil» (shablondagidek)."
+      "muammo": "2-band: endi loyihaning 2-qismida o'quvchi asosiy vositani hisoblamaydi (`dek-25` va `dek-26` tayyor beriladi), imzolanadigan dasturda esa N7 shu qismdagi hisob-kitob topshirig'i bilan baholanadi deb qolgan. 06 dagi «kamida uch savol amortizatsiyadan» sharti ham N7 ni to'liq qoplamaydi: kodda boshlang'ich qiymat va qoldiq qiymat ham bor.",
+      "tuzatish": "01, N7: «hisob-kitobli savollar, tayyor yozuvlarni tekshirish | 3-oraliq nazorat, loyihaning 2-qismi». 06: «kamida uchta hisob-kitobli savol N7 dan: boshlang'ich qiymat, oylik amortizatsiya, qoldiq qiymat»."
     },
     {
       "fayl": "04-manbalar.md",
-      "joy": "«Manbalar jadvali», 6-qator",
+      "joy": "1-bo'lim, «Asosiy kasb» bandi",
       "ogirlik": "mayda",
-      "muammo": "5-band: 21-sonli BHMS ning keyingi o'zgarishlari ko'rsatilmagan (3593-1, 2025-yil 24-sentabr; 3593-2, 2026-yil 13-mart).",
-      "tuzatish": "Nomidan keyin: «oxirgi o'zgarish — 3593-2, 2026-yil 13-mart». Kursdagi 44 ta hisobvaraqqa ta'siri yo'q."
+      "muammo": "5-band: «umumiy o'rta ta'lim va qisqa kurs yetadi» deyilgan. Tuzatilgan klassifikatorda (`umumiy/kasblar-klassifikatori.md`, «Malaka darajasi va ta'lim yo'li», A1 qatori) loyiha ishga kirishda tibbiy ko'rik ham so'rashi yozilgan.",
+      "tuzatish": "Gap oxiriga: «, ishga kirishda tibbiy ko'rik ham so'raladi (loyiha bo'yicha, manba: 4)»."
     }
   ],
-  "tekshiruvchi_izohi": "Raqamlar mustaqil python modeli bilan qayta hisoblandi: 148 provodka, 38 hisobvaraq, balans, natijalar hisoboti, ish haqi va besh variant to'liq mos, 40 × 3 intensiv taqsimot sig'adi. To'xtatgan sabab hisob emas, eskirgan me'yorlar (12 000 BHM chegarasi, MHMS, kassa chegarasi, amortizatsiya), o'rgatilmagan mukofot provodkasi va 24-mashg'ulot vaqti. 33-manba (ifac.org) va 34-manba (buh.ru) bot tekshiruvi sababli ochilmadi: tekshirib bo'lmadi.",
+  "tekshiruvchi_izohi": "Avvalgi 23 kamchilikning hammasi (12 jiddiy, 11 mayda) yopilgan, klassifikator bo'yicha olti o'zgarish ham kiritilgan. Hisob-kitob mustaqil python modeli bilan qayta chiqarildi: 148 provodka, 38 hisobvaraq, balans, natijalar hisoboti, ish haqi, soliqlar, besh variant va mashg'ulotlar jadvalidagi javoblar to'liq mos. 2027-yil yanvar guruhi uchun yondashuv to'g'ri: MHMS 1-yanvardan MCHJga majburiy, 2026-yil hisoboti uchun 3567-son shakllar amalda, kassa chegarasi (19-fevral) va sanitariya qoidasi (15-mart) o'tish sanasi bilan yozilgan. Yozuvchini chalkashtirishi mumkin bo'lgan joylar — ro'yxatdagi birinchi uch band. Rasmiy matn bilan solishtirildi: PF-100 (2-, 5–7-bandlar), Soliq kodeksi 81-, 266-, 267-, 306-, 337-, 461-, 483-moddalar, Mehnat kodeksi 253-, 257-, 269-, 270-moddalar, 1- va 2-sonli MHMS, 5-sonli BHMS 33-band, 3003- va 3977-son yo'riqnomalar, 0113-26-son qoida, 3567-son shakllar. 48-manba (nrm.uz) brauzersiz ochilmadi: tekshirilmadi.",
   "tekshirildi": "2026-12-22"
 }

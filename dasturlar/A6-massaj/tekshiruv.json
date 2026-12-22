@@ -1,0 +1,182 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": false,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Qaror jadvali», SARIQ qatori; «Besh mijoz kartasi», 3-mijoz; 6-dars kartochkalari; 01: 1.5-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: SARIQ qatoridagi hamma holatga bitta yakun yozilgan: «Keyin faqat yozma ruxsat bilan». Bundan insult, saraton, operatsiya, jarohat yoki homiladorlikda ham shifokor qog'ozi bo'lsa, bitiruvchi massaj qilaveradi, degan ma'no chiqadi. Bu 01 ning 1.6-bandiga, 06 dagi «Vakolat chegarasi» jadvaliga va 3-mijozga aytiladigan «Homiladorlikda biz massaj qilmaymiz» gapiga zid. Teskarisi ham bor: tuzalib ketgan shamollash yoki mastlikdan keyin ham ruxsat so'raladi, 4-mijozga esa «Tuzalgach, kutib qolamiz» deyiladi. Kasbiy standart (G1.01.5, «Bilimlar», 84-bet) mutlaq va vaqtincha qarshi ko'rsatmalarni bilishni talab qiladi. Jadval H2 bo'lib, 6-, 9-, 51-, 52- va 58-darslarga o'zgarishsiz ko'chadi.",
+      "tuzatish": "SARIQ ni ikkiga bo'ling. Vaqtincha: tuzalsa yoki shifokor yozma ruxsat bersa, seans mumkin (isitma, toshma, mastlik, nazoratga olingan qon bosimi — Rahima opa). Bu kurs bitiruvchisi qilmaydi: ruxsat bo'lsa ham shifokorga va tibbiy massajchiga yuboriladi (insultdan, operatsiya yoki jarohatdan keyingi holat, saraton, homiladorlik, umurtqa kasalligi). Qaysi holat qaysi qismda turishini mutaxassis tasdiqlaydi (04, mutaxassis ro'yxatining 2-bandi). 6-dars kartochkalari, 3-mijozning «Qaror» ustuni va 01 ning 1.5-mavzusini shunga moslang."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: 7- va 36-dars eslatmasi, «Hushdan ketish» haqidagi doimiy gap, X3, QIZIL qatori; 01: 4.5-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: hushdan ketishda tartib teskari. Avval yotqizish va oyoqni ko'tarish yozilgan, nafasni tekshirish esa alohida qadam bo'lib faqat 103 dan keyin keladi. O'z manbasida (21, NHS «Fainting», 2026-yil 17-avgust tahriri) tartib boshqa: javob berishini tekshirish, yordam chaqirish, boshini orqaga engashtirib, iyagini ko'tarish, kamida 10 soniya nafasini tekshirish. Oyoq faqat normal nafas olayotgan odamda ko'tariladi, nafas bo'lmasa, tez yordam darhol chaqiriladi. Yotgan holda hushdan ketgan odamga ham tez yordam darhol chaqiriladi: massaj mijozi aynan yotgan bo'ladi, hujjatlarda esa bu belgi yo'q. Nafasi to'xtagan odamda shu tartib bir daqiqagacha vaqtni yo'qotishi mumkin.",
+      "tuzatish": "Bitta tartib yozib, hamma joyga ko'chiring: qo'lni olish va yelkasidan ohista silkitib chaqirish; javob bo'lmasa, yordam chaqirish, boshini orqaga engashtirib, iyagini ko'tarish; 10 soniya nafasini tekshirish; nafas yo'q yoki normal emas — darhol 103 va navbatchi ko'rsatmasi bilan ko'krakni bosish; nafasi normal — oyog'ini ko'tarib, kuzatish. Darhol 103 belgilariga qo'shing: yotgan holda hushdan ketish, ko'krak og'rig'i yoki yurakning notekis urishi, gap yoki harakatning buzilishi, tutqanoq, jiddiy shikast. Shu qisqa tartib 7-darsda ham tursin: sherikda mashq 11-darsdan boshlanadi, to'liq mashq esa 36-darsda. Matnni tibbiyot xodimi tasdiqlaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: 36-dars eslatmasi, «Allergik shok» va «Dori berilmaydi» gaplari; X4; 01: 4.5-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: allergik shokda faqat «103, yotgan holat, turg'azmaslik» deyilgan. Uning asosiy belgisi — nafas qiynalishi, shunday odamni tekis yotqizib qo'yish xavfli. Manbada (21, NHS «Anaphylaxis») nafas qiynalsa, yelkasi ko'tariladi yoki odam sekin o'tqaziladi, turish va yurish esa mumkin emas. Birinchi qadam ham tushib qolgan: odamda o'ziga yozib berilgan adrenalin shprits-ruchkasi bo'lsa, u darhol ishlatiladi. «Dori berilmaydi» degan umumiy gap uni to'xtatib qo'yishi mumkin.",
+      "tuzatish": "Tartibni to'ldiring: massajni to'xtatish; odamning o'z adrenalin shprits-ruchkasi bo'lsa, o'zi ishlatadi, massajchi olib beradi; 103 ga «allergik shok» deb aytish; yotqizish, nafasi qiynalsa, yelkasini ko'tarish yoki sekin o'tqazish; yaxshilansa ham, turg'izmaslik va yurgizmaslik. «Dori berilmaydi» yoniga «odamning shifokor yozgan o'z dorisi bundan mustasno» deb yozing. H3 dagi allergiya savoliga «shprits-ruchkangiz bormi» ni qo'shing. Matnni tibbiyot xodimi tasdiqlaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Har amaliy darsning boshlanishi», 1- va 2-band; «Darslar o'rtasidagi bog'liqlik», 8-dars (H3) qatori; 8-dars eslatmasi",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: model bo'lishi mumkin bo'lmagan o'quvchi mashqqa o'tib ketadi. Kundalik besh savolda homiladorlik, doimiy yuqori bosim, yurak kasalligi, saraton va qon suyultiruvchi dori yo'q (faqat «yangi dori» so'raladi). Ular H3 da bir marta, 8-darsda so'raladi, lekin to'ldirilgan nusxa o'quvchining o'zida qoladi va undan hech kim «model bo'la oladimi» degan xulosa chiqarmaydi. Savollarni guruhdosh beradi: homiladorlik yoki saratonni unga aytish o'ng'aysiz, shuning uchun yashirilishi mumkin. «Ha» javobining sababi umuman so'ralmaydi. Shunda oyog'i shishgan yoki ko'kragi og'riyotgan o'quvchi shifokor yoki 103 o'rniga oddiy kuzatuvchi bo'lib qoladi.",
+      "tuzatish": "11-darsgacha o'qituvchi H3 ni har o'quvchi bilan yakka ko'rsin va ro'yxatga faqat xulosani yozsin: «model bo'ladi», «cheklov bilan», «model bo'lmaydi»; kasallik nomi yozilmaydi. 8-darsdagi suhbat mashqi o'ylab topilgan mijoz javoblari bilan o'tsin. Kundalik savollarga qo'shing: «H3 dan beri biror narsa o'zgardimi: homiladorlik, qon bosimi, dori, tashxis?» «Ha» degan o'quvchi bilan o'qituvchi chetda gaplashadi va sariq yoki qizil qoida bo'yicha ish tutadi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Qaror jadvali»; 8-dars (H3 ning 12 savoli); 51-dars, 67 yoshli mijoz; 01: 1.5-mavzu",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: qarshi ko'rsatmalar ro'yxati o'z manbalariga nisbatan to'liq emas. Osteoporoz va suyakni yupqalashtiradigan dorilar yo'q (manba: 22), 19-manba esa kam uchraydigan og'ir asoratlar orasida suyak sinishini, xavfi katta odamlar orasida keksalarni aytadi. O'tkir qorin og'rig'i (16), o'ta holsizlik (16, 17) va astma (17) ham yo'q. Umurtqa kasalligi `umumiy/kasblar-klassifikatori.md` da chegara qilib qo'yilgan, bu yerda uchramaydi. Diabet, epilepsiya va past bosim haqida qaror yo'q. H3 da ham bunday savol yo'q: 51-darsda 67 yoshli mijozga suyagi so'ralmasdan 40 daqiqalik seans rejalanadi. Hayz davri jadvalda bor, lekin u qanday bilinishi yozilmagan.",
+      "tuzatish": "Shu holatlarni jadvalga qo'shib, har biriga qaror yozing; diabet, epilepsiya va past bosim uchun manba toping yoki mutaxassisdan so'rang. H3 da savollar soni 12 bo'lib qolsin: 7-savolni «jarohat, operatsiya, suyak yoki umurtqa kasalligi» qiling, 9-savolga qon suyultiruvchi va suyakka ta'sir qiladigan dorini misol qilib bering. 67 yoshli mijoz kartasiga suyagi haqidagi javobni qo'shing. Hayz davri uchun qoida: model yoki mijoz «belga tegmang» desa, sababi so'ralmaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Qaror jadvali», QIZIL qatori; «Ishlanma» ostidagi «Xavfli belgilar» jadvali (10–17, 29–37, 38–46); 31-dars eslatmasi; 01: 1.5- va 4.2-mavzular",
+      "ogirlik": "jiddiy",
+      "muammo": "6-band: bitta hujjatda ikki xil «103» ro'yxati bor. Darslar jadvalida va 36-darsda darhol 103 deb turgan to'rt belgi QIZIL qatorda yo'q: to'satdan kuchli bosh og'rig'i, jarohatdan keyingi kuchli og'riq, oyoqning birdan kuchsizlanishi, tutqanoq. «Yangi jarohat» esa SARIQ da turibdi, manbada (21, NHS «Back pain») og'ir baxtsiz hodisadan keyingi bel og'rig'i — darhol tez yordam. «Chov sezgisi yo'qolishi» ham noto'g'ri: manbada jinsiy a'zolar va orqa chiqaruv teshigi atrofidagi sezgi, glossariyda chov — son bilan qorin tutashgan joy. 31-darsdagi besh savolda bu belgi so'ralmaydi, qaysi javob sariq, qaysi biri qizil ekani ham yozilmagan. O'quvchi H2 ni yodlaydi, darsda va testda esa boshqa ro'yxatni ko'radi.",
+      "tuzatish": "QIZIL qatorni to'liq ro'yxat qiling, darslar jadvali belgilarni faqat shundan olsin. Qo'shing: to'satdan kuchli bosh og'rig'i; bir qo'l yoki oyoqning birdan kuchsizlanishi; og'ir jarohatdan keyingi kuchli og'riq; tutqanoq; bel og'rig'i bilan jinsiy a'zolar va orqa chiqaruv teshigi atrofida sezgi yo'qolishi. 31-darsga javoblar jadvalini bering: ikki oyoq uvishishi, peshob yoki ichak o'zgarishi, shu soha sezgisi, og'ir jarohat — 103; isitma — shu kuni shifokor; bir oyoqqa o'tadigan yoki haftalab davom etgan og'riq — sariq. 01 dagi ikki mavzuni ham tenglashtiring."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Ish navbati» xatboshisi; 28-, 46- va 57-dars eslatmalari; «Dastur va jihozlar», «Massaj mulyaji» qatori; 01: 1.4",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: 11, 13 yoki 15 kishilik guruhda uch kishi birga ishlaydi. Uchinchi navbatga vaqt yetmaydigan darslar ro'yxatida uch dars tushib qolgan: 28 va 46 da 10 + 3 × 20 = 70 daqiqa kerak, ajratilgani 50; 57 da 20 + 3 × 15 = 65, amaliy ishga esa 45–50 daqiqa beriladi. 28 va 46 — baholanadigan nazorat, ya'ni bir o'quvchi baholanmay qoladi. Model rad etsa yoki o'sha kuni unga sariq qaror chiqsa, nima qilinishi ham yozilmagan. Mulyaj faqat 19–46-darslarda bor, 47–52, 57, 59 va 60 da esa uzun seanslar, nazorat va imtihon turibdi. Model bo'lmaslik — o'quvchining huquqi, lekin uning sherigi seanssiz qoladi.",
+      "tuzatish": "Qo'shimcha model kunlariga 28, 46 va 57 ni qo'shing; 34-darsni ham ko'ring, 15 daqiqalik tartib 13 daqiqalik navbatga sig'maydi. 01 ning 1.4 dagi «20 daqiqa va undan uzun seans» sharti o'rniga shu ro'yxatni bering. «Zaxira model» qoidasini yozing: 47-darsdan boshlab har kunga H3 ni to'ldirgan bitta zaxira model tayyor turadi, u ham bo'lmasa, seans boshqa kunga ko'chiriladi va o'quvchi ball yo'qotmaydi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: 37-, 49-, 50-, 52-, 59- va 60-darslarning vaqt qatorlari; 01: 7.5-mavzu; 5-bo'lim, «Avtomat tonometr» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: yakuniy imtihon hisobda 80 daqiqaga sig'adi (5 + 10 + 45 + 15 + 5), lekin tayyorgarlikka amalda vaqt yetmaydi. 10 daqiqaga ish o'rni (5-darsda o'ziga 10 daqiqa berilgan), 12 savollik H3, qon bosimi (8 juftlikka 4 ta tonometr), ko'rik, qaror, rozilik, yechinish va yopish sig'dirilgan. Shu qism 100 balldan 45 ball turadi. 49 va 50 da bunga 5 daqiqa qolgan. 52 da navbat 2 + 20 + 3 = 25: yechinish, yopish, qo'l yuvish va choyshab almashtirishga vaqt yo'q, 37 da ham almashinuv hisobga olinmagan. Vaqt yetmasa, birinchi bo'lib xavfsizlik tekshiruvi qisqaradi. Bir paytda ketadigan 5–8 seansni necha kishi baholashi ham aytilmagan.",
+      "tuzatish": "59, 60: ish o'rni dars boshlanishidan oldin tayyorlansin, H3 oldingi kuni to'ldirilsin, imtihonda faqat o'zgarish so'ralsin; tayyorgarlik va qarorga 15, karta va savollarga 10 daqiqa bering (5 + 15 + 45 + 10 + 5 = 80). 49, 50 da ham H1 va H3 oldindan tayyor bo'lishini yozing. 52 da kartani «Mustahkamlash» bosqichiga o'tkazing: qaror 2, yopish va qo'l yuvish 3, seans 20. 37 da yakunga choyshab almashtirishni kiriting. Tonometr 8 ta bo'lsin yoki bosim darsdan oldin o'lchansin. Nazorat va imtihonda har to'rt stolga bitta baholovchi yozing."
+    },
+    {
+      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "04: 4-bo'lim, «Boshqa talablar», «Moy va krem» qatori; 06: «Vakolat chegarasi», vosita haqidagi qator",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 0340-16-son SanQvaM kosmetika ishlab chiqaruvchi korxonalarga yozilgan. 2.22-band — «yorliq» atamasining ta'rifi, 3.7.6 va 3.7.7 — ishlab chiqaruvchi qadog'iga talab. «Yorlig'i to'liq, muddati o'tmagan mahsulot ishlatiladi» degan talab ularda yo'q, jadvalda esa rasmiy talab deb turibdi.",
+      "tuzatish": "Qatorni «kurs qoidasi» deb belgilang yoki xizmat xavfsizligi normasiga bog'lang (O'RQ-393, 16-modda; 221-I, 12-modda). 0340-16 ni faqat yorliq nima ekanini tushuntirishga qoldiring."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 04-manbalar.md",
+      "joy": "01: 1.6, birinchi xatboshi; 04: 4-bo'lim, «Kim bajaradi» qatori va «Litsenziya bo'yicha nima aniqlandi», 1-band",
+      "ogirlik": "mayda",
+      "muammo": "5-band: «Tibbiy faoliyat faqat … tibbiyot diplomi bor odamga ruxsat etilgan» to'liq emas. 265-I-son Qonun 41-moddasining ikkinchi qismi xalq tabobati usullari uchun istisno beradi: tibbiy ma'lumoti yo'q odam ham vazirlik huzuridagi maxsus komissiya xulosasi bilan shug'ullanadi. Litsenziyani ham markaz emas, Sog'liqni saqlash vazirligi beradi: 80-son qaror, 27-ilovada litsenziyalovchi organ shunday yozilgan, markaz faqat yig'imning bir qismini oladi.",
+      "tuzatish": "Istisnoni bir gap bilan qo'shing va u bu kursga tegishli emasligini yozing. «Markazi beradi» o'rniga «vazirlik beradi» deb tuzating; 56-darsdagi savol kimga yozilishini ham shunga moslang."
+    },
+    {
+      "fayl": "04-manbalar.md; 05-yangilanadigan-raqamlar.md",
+      "joy": "04: «Topilmagan ma'lumotlar», oxirgi qator; 05: «2027-yil 1-yanvardan o'zgaradigan raqamlar»",
+      "ogirlik": "mayda",
+      "muammo": "5-band: litsenziya hujjatlarining kelgusi tahrirlari «ochilmadi» deyilgan. Ular ochiladi: O'RQ-701 — `tools/lexmatn.py 5511879 --sana 30.12.2026`, 80-son qaror — `tools/lexmatn.py 5870213 --sana 01.01.2027`. Tibbiy faoliyat litsenziyasi qatorlari hozirgi tahrir bilan bir xil.",
+      "tuzatish": "Ikkala faylga natijani yozing: 2026-yil 30-dekabr va 2027-yil 1-yanvar tahrirlarida tibbiy faoliyat litsenziyasi bo'yicha o'zgarish yo'q."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "01: 6-bo'lim, 13-adabiyot; 06: 16-dars eslatmasi",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 13-adabiyotda maqolaning haqiqiy nomi yo'q, o'rnida mavzu tavsifi turibdi. Asl nomi — «Barriers and Facilitators of Implementing Injury Prevention Practices by Massage Therapists» (JOEM, 2022, 64(5), 443–449-betlar). «Massajchilarning yarmi oxirgi 30 kunda og'riq sezgan» degan son ko'rsatilgan sahifada yo'q: annotatsiyada «ko'pchiligi» deyilgan.",
+      "tuzatish": "Nomni aslidek yozing. Sonning maqoladagi betini ko'rsating, topilmasa, «ko'pchiligi» deb almashtiring."
+    },
+    {
+      "fayl": "04-manbalar.md",
+      "joy": "1-bo'lim jadvali, ikkinchi qator («alohida kodi yo'q»)",
+      "ogirlik": "mayda",
+      "muammo": "5-band: 514-guruhda «alohida kodi yo'q» deyilgan. `umumiy/kasblar-klassifikatori.md` ning A6 bo'limida shu guruhdagi 51420008 «Vanna xizmati ishchisi», 2-daraja ko'rsatilgan, `holat/tekshiruv-T0-03b.json` ham uni eslatgan.",
+      "tuzatish": "Qatorga shu kodni «massajchi kasbi emas, faqat ma'lumot uchun» degan izoh bilan qo'shing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «O'n ikki xavfli soha», 5- va 12-band; 44-dars eslatmasi; 01: 2.3-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "6-band: ro'yxat asosi bo'lgan 22-manbadagi uch nerv joyi tushib qolgan: tirsakning ichki orqa chuqurchasi, yelka suyagining orqasi (uch boshli mushak osti) va tizzadan pastda, boldirning tashqi tomoni (kichik boldir suyagi boshchasi osti). 39–43-darslarda shu joylar ishlanadi. O'mrov osti chuqurchasida barmoq uchi bilan bosmaslik ham aytilmagan.",
+      "tuzatish": "Soni 12 bo'lib qolsin: 5-bandga birinchi ikkitasini, 12-bandga uchinchisini qo'shing. 44-darsga «faqat ochiq kaft bilan» deb yozing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "39-dars eslatmasi; «Konspekt» belgilari, X5",
+      "ogirlik": "mayda",
+      "muammo": "6-band: «Birinchi ikki savolga «ha»» ikki xil o'qiladi: ikkalasiga ham yoki bittasiga. Uchinchi savolga (operatsiya, uzoq yotish, uzoq safar) «ha» chiqsa, nima qilinishi yo'q. Nafas qisishi faqat oyoq belgilariga qo'shilsa 103 deb berilgan, QIZIL qatorda esa u yolg'iz o'zi ham 103. X5 da ko'krak og'rig'i yo'q, manbada (21, «DVT») u ham tez yordam belgisi.",
+      "tuzatish": "Shunday yozing: birinchi ikki savoldan bittasiga «ha» — oyoqqa tegilmaydi, shu kuni shifokor; nafas qisishi yoki ko'krak og'rig'i — har qanday holatda 103; faqat uchinchisiga «ha» — oyoq massaji shifokor maslahatigacha qoldiriladi. X5 ga ko'krak og'rig'ini qo'shing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
+      "joy": "06: «Har amaliy darsning boshlanishi», 1-band; 7-dars eslatmasi; 00: «Tinglovchilar va kirish talablari», «O'qituvchiga talablar»",
+      "ogirlik": "mayda",
+      "muammo": "6-band: pasportdagi ikki xavfsizlik sharti 06 ga o'tmagan. Kundalik savollar faqat modelga beriladi, ijrochining o'zida isitma, yo'tal yoki qo'lida yara bo'lsa, nima qilinishi yo'q. 7-darsda tibbiyot xodimi qatnashishi ham aytilmagan. Dars yozuvchi 06 ga qaraydi va ikkalasini tushirib qoldiradi.",
+      "tuzatish": "Kundalik tartibga ijrochi uchun bitta savol qo'shing: isitma, yo'tal, qo'lda yara yoki toshma bo'lsa, u bugun kuzatuvchi bo'ladi. 7-dars eslatmasiga «tibbiyot xodimi bilan» deb yozing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
+      "joy": "06: «Ish navbati» xatboshisining oxirgi gapi, 1-dars eslatmasi; 00: «Dars videosi» bandi",
+      "ogirlik": "mayda",
+      "muammo": "6-band: kamera faqat o'qituvchi stolini oladi, lekin u yerda ham ko'rsatish uchun yotgan model bo'ladi. Uning yozma roziligi, qay darajada yopiq turishi va yozuvni kim ko'rishi aytilmagan. Yozuv ovozli: juftliklardagi sog'liq savollari ham tushib qolishi mumkin.",
+      "tuzatish": "Ko'rsatish modeli uchun yozma rozilik va «kadrda faqat ishlanayotgan soha» qoidasini yozing. Sog'liq savollariga javob ovoz chiqarmasdan, varaqda belgilansin. Yozuvni kim ko'rishi egasi va yurist javobigacha `[TEKSHIRILSIN]` bilan tursin."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 00-pasport.md",
+      "joy": "01: 1.1; 00: «Tinglovchilar va kirish talablari»",
+      "ogirlik": "mayda",
+      "muammo": "2-band: pasport 17 yoshli odamni vaucher va ota-ona roziligi bilan qabul qiladi, o'quv dasturida esa «18 yoshga to'lgan» deyilgan. U ijrochi bo'la oladimi, sherigi kimda mashq qiladi va imtihonni qanday topshiradi — yozilmagan.",
+      "tuzatish": "01 ning 1.1 ga ham shu istisnoni ko'chiring va bir gap qo'shing: u faqat katta yoshli modelda ishlaydi, sherigiga ham qo'shimcha model beriladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md; 02-kalendar-reja.md",
+      "joy": "06: 3-modul eslatmasi, 1- va 2-band; 01: 3.4–3.6-mavzular; 02: 22–25-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "2-band: 3-modulda qayerda mashq qilinishi uch xil. 06: «faqat bilak va orqaning yuqori qismi», kurak atrofi 4-modulga qoldiriladi. 01: ishqalash kurak atrofida, uqalash va zarb yelka kamari va keng orqa mushagida. 02: yelka kamari va keng orqa mushagi. Keng orqa mushagi belgacha tushadi, uning pastki qismi buyrak sohasiga yaqin, u yerda zarb taqiqlangan.",
+      "tuzatish": "Bitta ro'yxat yozing: bilak, yelka kamari, orqaning yuqori qismi va keng orqa mushagining faqat kurak yonidagi yuqori qismi. 01 ning 3.4-mavzusidagi «kurak atrofi» ni ham shunga almashtiring."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: jadval oldidagi xatboshi va 20-dars uy vazifasi; 06: «Xavfsizlik chegaralari», 3–6 bosim qatori; 51-dars",
+      "ogirlik": "mayda",
+      "muammo": "2-band: ikki kichik nomuvofiqlik. Uy vazifasi «o'z qo'li yoki panjasida» deyilgan, 20-darsda esa son ham bor. Bosim 3–6 deb qat'iy yozilgan, cheklovli mijozda esa 2–3 ishlatiladi.",
+      "tuzatish": "Birinchisiga «sonida» ni qo'shing, ikkinchisini «odatda 3–6, cheklov bilan 2–3» deb yozing."
+    },
+    {
+      "fayl": "qoshimcha/glossariy.md; 06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "glossariy: «mijoz kartasi» qatori; 06: «Besh mijoz kartasi», 48-dars (H6); 02: 9- va 48-qatorlar",
+      "ogirlik": "mayda",
+      "muammo": "7-band: «mijoz kartasi» ikki narsani bildiradi: 9-darsda vaziyat kartochkasi, 48-darsdan esa seans yoziladigan varaq (H6). Glossariydagi ta'rif faqat ikkinchisiga to'g'ri keladi, «Birinchi dars» ustunida esa 9 turibdi.",
+      "tuzatish": "Birinchisini «mijoz vaziyati» deb atang va glossariyga alohida qator qiling; H6 uchun birinchi dars — 48."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md",
+      "joy": "06: 4-modul eslatmasi, 31-dars; 02: 29- va 30-qatorlar; 01: 4.1-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "8-band: 29- va 30-darslarda butun orqa ishlanadi, harakat beldan boshlanadi. Bel uchun bosim chegarasi (3–5) va besh savol esa 31-darsda beriladi: o'quvchi belda chegarani bilmasdan ishlaydi.",
+      "tuzatish": "29, 30 da ish sohasini «beldan yuqori» deb cheklang yoki 29-dars eslatmasiga «belda faqat silash, bosim 3–4» deb yozing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "28-dars (K1 ning 12 bandi), 59- va 60-darslar ball taqsimoti; «Dastur va jihozlar», «Massaj mulyaji» qatori",
+      "ogirlik": "mayda",
+      "muammo": "12-band: imtihon K1 bilan baholanadi, lekin K1 da «qaror» va «karta» bandi yo'q, ball taqsimotida ular 15 va 10 ball. K1 10 daqiqalik tartibga tuzilgan: vaqt farqi 1 daqiqagacha, 45 daqiqalik seansda qancha farqqa ruxsat — aytilmagan. 36-darsda massaj mulyaji «hamma uchun» deyilgan, u nimaga kerakligi ham yo'q.",
+      "tuzatish": "Imtihon uchun K1 ning kengaytirilgan nusxasini bering: har band qaysi ball qatoriga kirishi va ruxsat etilgan vaqt farqi yozilsin. 36-darsda mulyaj bilan nima qilinishini yozing yoki qatordan oling."
+    }
+  ],
+  "tekshiruvchi_izohi": "Soatlar (36 + 84 = 120), modul nomlari, natija kodlari va 06 dagi hamma hisob qayta sanaldi va to'g'ri; standart rekvizitlari, MMK kodi, 28 ta lex.uz hujjati va xorijiy tibbiy manbalar ochib solishtirildi, davolash va'dasi ham, uyda birovga massaj qilish topshirig'i ham topilmadi. To'xtatgan sabab — qaror jadvali, birinchi yordam tartibi, modelni saralash hamda nazorat va imtihon vaqti; tuzatilgach, qaror jadvali, H3, 7- va 36-dars matnini tibbiyot mutaxassisi ko'rishi shart.",
+  "tekshirildi": "2026-12-22"
+}
