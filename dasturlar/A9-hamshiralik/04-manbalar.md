@@ -1,7 +1,7 @@
 ---
 dastur: A9-hamshiralik
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -102,7 +102,7 @@ A1.3 va A2.3 kursga to'liq kiradi, bitta istisno bilan: jismoniy mashqni kurs o'
 | Qo'l gigiyenasi | besh vaziyat; suv va sovun bilan 40–60 soniya, spirtli antiseptik bilan 20–30 soniya; qo'lqop qo'l tozalashning o'rnini bosmaydi | 16 |
 | Himoya vositalari | kiyish: qo'l tozalash, fartuk, niqob, qo'lqop. Yechish: qo'lqop, qo'l tozalash, fartuk, qo'l tozalash, niqob, qo'l tozalash | 23 |
 | Harorat | 38 °C va undan yuqori — yuqori harorat; shisha termometr ishlatilmaydi | 21 |
-| Qon bosimi | 140/90 va undan yuqori — yuqori bosim chegarasi, tashxisni shifokor ikki kunlik o'lchov bilan qo'yadi. 180/120 atrofida ustiga kuchli bosh og'rig'i, ko'krak og'rig'i, nafas qisishi yoki chalkashlik bo'lsa — shoshilinch yordam | 16 |
+| Qon bosimi | 140/90 va undan yuqori — yuqori bosim chegarasi, tashxisni shifokor ikki kunlik o'lchov bilan qo'yadi. 180/120 atrofida ustiga kuchli bosh og'rig'i, ko'krak og'rig'i, nafas qisishi, ko'rish buzilishi yoki chalkashlik bo'lsa — shoshilinch yordam | 16 |
 | Bosimni o'lchash | kamida 5 daqiqa tinch o'tirgandan keyin; orqa suyangan, ikki oyoq polda, qo'l stolda ko'krak balandligida, manjeta yalang'och yelkada, gaplashilmaydi; 1–2 daqiqa oralatib kamida ikki marta (kursda — 1 daqiqa) | 21, 26 |
 | Nafas | katta odamda daqiqasiga 20 tadan ko'p yoki 10 tadan kam nafas — nafas buzilishi belgisi. Nafas sekinlashsa, kuchli qissa, lab ko'karsa yoki odam chalkashsa — darhol 103 | 18: 176-bet |
 | Ko'chirish | qarovchida eng ko'p uchraydigan jarohat — bel jarohati; usulni mutaxassis ko'rsatadi, sirg'anuvchi choyshab va ko'chirish taxtasi ishni yengillashtiradi | 22 |
@@ -114,11 +114,11 @@ A1.3 va A2.3 kursga to'liq kiradi, bitta istisno bilan: jismoniy mashqni kurs o'
 | Suvsizlanish | chanqash, quruq og'iz, to'q siydik, kam siydik, bosh aylanishi; chalkashlik, qattiq uyquchanlik yoki tez nafas — shoshilinch yordam | 21; 18: 337–338-betlar |
 | Dori tartibi | vaqti va ovqat bilan aloqasi tekshiriladi; o'tkazib yuborilgan qabul uchun ikki baravar berilmaydi; dori zo'rlab ichirilmaydi, so'ramasdan maydalanmaydi | 22 |
 | Insult | yuz qiyshayishi, bir qo'l kuchsizligi, nutq buzilishi — o'tib ketgan bo'lsa ham darhol 103 | 21 |
-| Past qand | terlash, qaltirash, ochlik, chalkashlik. Hushida va yuta oladigan odamga shirin ichimlik, 15 daqiqadan keyin qayta qarash, belgi qolsa — yana shuncha; yaxshilanmasa yoki hushi ketsa — 103. Hushsiz odamning og'ziga hech narsa solinmaydi | 18: 291–292-betlar; 21 |
+| Past qand | terlash, qaltirash, ochlik, chalkashlik. Hushida va yuta oladigan odamga shirin ichimlik, 15 daqiqadan keyin qayta qarash, belgi qolsa — yana shuncha; chalkashsa, yaxshilanmasa yoki hushi ketsa — 103. Hushsiz odamning og'ziga hech narsa solinmaydi | 18: 291–292-betlar; 21 |
 | Hushsiz odam | joy xavfsizligi; chaqirish, yelkasiga ohista qoqish; javob bo'lmasa — yordam so'rash va 103, telefon dinamikda; boshni orqaga egib, iyakni ko'tarish; nafas, 10 soniyagacha; normal bo'lsa — yonbosh holat; yo'q, sekin yoki g'alati bo'lsa — ko'krak bosish: daqiqasiga 100–120 marta, 5 sm (6 sm dan oshmaydi), o'rgangan odam 30:2, defibrillyator. Krovatdagi odam polga tushirilmaydi, kerak bo'lsa chuqurroq bosiladi | 19; 18: 128–136-betlar |
 | Umurtqa va chanoq jarohati | bo'yin yoki bel og'rig'i, uvishish, kuchsizlik, son yoki chov og'rig'i, oyoqqa tayana olmaslik — qo'zg'atilmaydi, 103. 65 yoshdan oshgan odamda oddiy yiqilish ham umurtqani shikastlashi mumkin. Hushsiz bo'lsa, topilgan holatida qoladi, nafas yo'li ochiq tutiladi | 18: 229–230-betlar |
 | Qon ketish | yarasini o'zi bosib turadi, yotqiziladi, 103 — to'xtashini kutmasdan; to'g'ridan-to'g'ri bosish, ho'l bo'lsa ustidan ikkinchi mato; to'xtagach bog'lam; sanchilgan narsa sug'urilmaydi | 18: 187–188-betlar |
-| Kuyish | kamida 10, yaxshisi 20 daqiqa salqin oqar suv; muz yo'q, pufak yorilmaydi. 103: katta yoki chuqur kuyish; yuz, og'iz, tomoq yoki jinsiy a'zolar atrofi; kimyoviy modda, tok yoki olovdan | 18: 214–215-betlar |
+| Kuyish | kamida 10, yaxshisi 20 daqiqa salqin oqar suv, faqat kuygan joyga; teriga yopishmagan kiyim va taqinchoq yechiladi, keyin yopishmaydigan toza mato bilan yopiladi; muz yo'q, pufak yorilmaydi. 103: katta yoki chuqur kuyish; yuz, og'iz, tomoq yoki jinsiy a'zolar atrofi; kimyoviy modda, tok yoki olovdan | 18: 213–216-betlar |
 | Tutqanoq | atrof bo'shatiladi, bosh ostiga yumshoq narsa; ushlab turilmaydi, og'izga narsa tiqilmaydi; tugagach nafas tekshiriladi, normal bo'lsa — yonbosh holat. 103: birinchi marta, 5 daqiqadan uzoq, takrorlansa yoki odatdagidan boshqacha bo'lsa, jarohat olsa, hushi qaytmasa, yuqori isitmada, qandli diabeti bor odamda, shubha bo'lsa | 18: 296-bet |
 | Bosh jarohati | 103: hushdan ketish, bir martadan ko'p qusish, xulq, nutq yoki ko'rish o'zgarishi, qo'l-oyoq uvishishi, muvozanat yo'qolishi, tutqanoq, ikki soatdan oshgan kuchli bosh og'rig'i, burun, quloq yoki og'izdan qon yoxud tiniq suyuqlik. Belgi bo'lmasa — 24 soat kuzatish | 18: 233–235-betlar |
 | Qo'l-oyoq jarohati | kuchli og'riq, shish yoki g'ayritabiiy holat — 103; jarohatlangan joy qimirlatilmaydi, singan yoki singan emasini parvarishlovchi aniqlamaydi | 18: 224-bet |
@@ -127,7 +127,7 @@ A1.3 va A2.3 kursga to'liq kiradi, bitta istisno bilan: jismoniy mashqni kurs o'
 | Xotira sustlashishi | tanish joyda adashish, vaqtni yo'qotish, kayfiyat o'zgarishi; bemorning avvalgi kun tartibini saqlash, o'zi qila oladigan ishni o'ziga qoldirish, o'zgarishning sababini izlash; qarovchining o'ziga ham dam kerak | 17 |
 | Tazyiq | jismoniy, ruhiy, moliyaviy tazyiq va qarovsiz qoldirish; bog'liqlik va xotira sustligi xavfni oshiradi | 17 |
 
-**Ikki manba farqi.** 18-manba (2020) javob bermagan odamda avval nafasni tekshirib, keyin tez yordamni chaqiradi. 19-manba (2025) tartibni o'zgartirgan: avval chaqiriladi, nafas navbatchi javobini kutayotganda tekshiriladi. Kursda yangi tartib olindi.
+**Ikki manba farqi.** 18-manba (2020) javob bermagan odamda avval nafasni tekshirib, keyin tez yordamni chaqiradi. 19-manba (2025) tartibni o'zgartirgan: avval chaqiriladi, nafas navbatchi javobini kutayotganda tekshiriladi. Kursda yangi tartib olindi. Yana ikki farq bor. Tiqilishda 18-manba tez yordamni birinchi besh zarb va besh siqishdan keyin chaqiradi (171-bet), 19-manba — darhol. Ko'krak bosishni 18-manba imkon bo'lsa qattiq yuzada so'raydi (134-bet), 19-manba krovatdagi odamni polga tushirmaydi. Kursda 19-manba olindi; uydagi yumshoq to'shak bo'yicha qarorni tibbiyot xodimi tasdiqlaydi.
 
 Puls uchun «me'yor» raqami darsga olinmadi: o'quvchi uni bemorning odatdagi raqami va shifokor yozgan chegara bilan solishtiradi.
 
@@ -135,7 +135,7 @@ Puls uchun «me'yor» raqami darsga olinmadi: o'quvchi uni bemorning odatdagi ra
 
 | Nomi | Amaldagi versiyasi yoki turi | Bepul muqobili | Manba |
 |---|---|---|---|
-| Krovat | balandligi sozlanadigan, tormozli funksional krovat | baland va mustahkam oddiy krovat | 5, 22 |
+| Krovat | balandligi sozlanadigan, tormozli funksional krovat | mustahkam oddiy krovat, bemor o'tirganda oyog'i polga tegadi; surish va choyshab mashqi unda qilinmaydi | 5, 22 |
 | Parvarish va jonlantirish mulyajlari | katta odam bo'yida; ko'krak bosish chuqurligini ko'rsatadigan | — | 18, 19 |
 | Tiqilish mashqi gavdasi | stulga o'tqazsa bo'ladigan, qorin siqish mumkin bo'lgan mulyaj yoki unga kiydirilgan mashq nimchasi | mato to'ldirilgan qop | 18: 173-bet |
 | Ko'chirish vositalari | sirg'anuvchi choyshab, tutqichli yurish kamari | — | 22 |
@@ -230,12 +230,12 @@ AQSH qoidasi bilan qisqa solishtirish:
 2. Xavfli belgilar jadvali (H2) va guruhlari: darhol 103, shu kuni hamshiraga, varaqqa yozish; nafas soni qoidasi (manba: 16, 18, 19, 21).
 3. Bemor kartalaridagi «shifokor yozgan chegara» raqamlari — o'quv misoli, tibbiy me'yor emas. Shu ko'rinishda qolishi to'g'rimi.
 4. Hushsiz odam tartibi (avval 103, keyin nafas), krovatda ko'krak bosish, yonbosh holat, umurtqa jarohatida qo'zg'atmaslik, tiqilish, qon ketish, kuyish va tutqanoq (manba: 18, 19). Bu darslarda birinchi yordamni o'qigan tibbiyot xodimi qatnashadi.
-5. Ko'chirish qarori jadvali (18-dars), stulga ko'chirishning o'n qadami (22-dars), ag'darish va yiqilgandan keyin o'zi turish tartibi (25-dars). Rasmiy manba umumiy qoidani beradi, mezon va qadamlar — kurs kelishuvi.
+5. Ko'chirish qarori jadvali (18-dars), stulga ko'chirishning o'n qadami (22-dars), ag'darish, uydagi past krovatda ishlash va yiqilgandan keyin o'zi turish tartibi (25-dars). Rasmiy manba umumiy qoidani beradi, mezon va qadamlar — kurs kelishuvi.
 6. Holat almashtirish oralig'i: 6 va 4 soat — yuqori chegara (manba: 20), aniq oraliqni hamshira yozadi. Zaif tomonga yotqizish va bosganda oqaradigan qizillikni yarim soatdan keyin qayta ko'rish — kurs kelishuvi. Uzoq yotish xavflari va shishgan oyoqni ishqalamaslik (20-, 34-darslar) ham ko'riladi.
 7. Ovqatlantirish tartibi, tik o'tirish vaqti va to'xtatish belgilari; suyuqlikni quyuqlashtirish o'rgatilmaydi.
 8. Tirnoq qoidasi: parvarishlovchi kimning tirnog'ini kesmaydi. Rasmiy manba topilmadi, ehtiyot uchun kurs qoidasi.
 9. Taglik almashtirish va chov terisini oldindan orqaga artish tartibi — kurs kelishuvi.
-10. Past qandda shirin ichimlik miqdori bemor kartasidagi shifokor yozuvidan olinadi; kursda raqam faqat Qizil Xoch federatsiyasidan (manba: 18).
+10. Past qandda shirin ichimlik miqdori bemor kartasidagi shifokor yozuvidan olinadi; kursda raqam faqat Qizil Xoch federatsiyasidan (manba: 18). Chalkashlikda 103 va shirin ichimlik birga — kurs qoidasi.
 11. Og'ir bemorga qulaylik (43-mashg'ulot): og'iz namlash, holat va suhbat. Og'riq dorisi muhokama qilinmaydi.
 12. Amaliy darsni videoga yozish talabi va tinglovchi maxfiyligi: kamera faqat o'qituvchi ko'rsatadigan joyni oladi, 1-darsda yozma rozilik olinadi. Tartibni egasi va yurist tasdiqlaydi.
 13. Tajovuz paytida o'zini asrash tartibi (42-dars).

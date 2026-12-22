@@ -15,7 +15,7 @@ Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz 
 2. `umumiy/tekshiruv-royxati.md` — 1-, 2-, 5-bo'limlar (qayta tekshiruv bo'lsa, 6 ham).
 3. `umumiy/uslub-qollanma.md` — to'liq.
 4. `python3 tools/boshqaruv.py topshiriq <KOD> <N>` — reja qatori va qo'shni darslar. `umumiy/shablonlar/README.md` 5-bo'limi (dars vaqti); nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'limi ham.
-5. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` — kelishuvlar (qahramonlar, raqamlar, dasturlar).
+5. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` — kelishuvlar (qahramonlar, raqamlar, dasturlar). Shu darsga tegishli qatorlar 4-banddagi buyruq chiqishida bor; uning oxirida ko'rsatilgan bo'limlarni `Read` ga `offset` va `limit` berib o'qing.
 6. Dars papkasidagi hamma fayllar, boshidan oxirigacha.
 
 ## Tekshiring

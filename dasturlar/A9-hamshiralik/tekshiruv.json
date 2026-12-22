@@ -1,175 +1,401 @@
 {
-  "hukm": "otmadi",
+  "hukm": "otdi",
   "bandlar": {
     "1": true,
     "2": true,
     "3": true,
     "4": true,
-    "5": false,
-    "6": false,
+    "5": true,
+    "6": true,
     "7": true,
     "8": true,
     "9": true,
     "10": true,
     "11": true,
-    "12": false
+    "12": true
   },
   "kamchiliklar": [
     {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "59-, 60-darslar eslatmasi, «Variantlar teng» gapi; «Ko'chirish qarori» jadvali, «ko'chirilmaydi» qatori",
+      "ogirlik": "mayda",
+      "muammo": "6-band: tuzatishda qo'shilgan ikki matn bir-biriga to'g'ri kelmaydi. Imtihon kartasida «bugun holsiz, stulga bir kishi va kamar» deyiladi, qaror jadvalida esa yangi kuchsizlikda odam ko'chirilmaydi va hamshiraga aytiladi. Oysha buvi bilan Mavluda opa odatda o'zi yuradi, ularda holsizlik yangi belgi bo'lib o'qiladi. Jadvalga amal qilgan o'quvchi ko'chirishdan bosh tortadi, qolganlari kursning oxirgi mashqida xavfli qarorni takrorlaydi.",
+      "tuzatish": "Kartadan «holsiz» so'zini oling, o'rniga jadvaldagi uch shart va «usul oldin sinalgan» degan belgini yozing. 57–60-darslar yozilishidan oldin qo'llansin.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Variantlar teng: kartada «bugun holsiz, stulga bir kishi va kamar» deyiladi.",
+          "yangi": "Variantlar teng: har kartada «yangi shikoyati yo'q; suyanmay o'tiradi, bir oyog'iga to'liq tayanadi, buyruqni bajaradi; hamshira rejasi — stulga bir kishi va kamar, usul oldin sinalgan» deyiladi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "06: «Ko'chirish qarori» jadvali, «ikki kishi» va «ko'chirilmaydi» qatorlari; 01: 3.1-mavzu",
+      "ogirlik": "mayda",
+      "muammo": "6-band: mezon endi bor, o'lchanadi va ehtiyotkor tuzilgan, lekin bitta bo'shliq qolgan. Suyanmay umuman o'tira olmaydigan yoki buyruqni umuman bajarmaydigan odam ham, ikki sharti qisman bajariladigan odam ham hech qaysi qatorga tushmaydi. «Ikkilansa — ikki kishi» qoidasi uni ko'chirishga olib boradi. Ikkinchi odam kim bo'lishi ham aytilmagan: uyda bu o'rgatilmagan keksa yaqini bo'lib chiqishi mumkin.",
+      "tuzatish": "Shu holatlarni «ko'chirilmaydi» qatoriga kiriting, ikkinchi odamni ta'riflang. Jadvalni tasdiqlaydigan tibbiyot xodimi uni OSHA ning 3182-qo'llanmasidagi sxema bilan solishtirsin: 04 da u «topildi, lekin o'qilmadi» deb turibdi, men ham ocha olmadim.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| ikki kishi | birinchi marta; uch shartdan biri qisman; parvarishlovchi ikkilansa | ikkalasi kamarda, bittasi sanaydi |",
+          "yangi": "| ikki kishi | uch shart bor, lekin birinchi marta; bittasi qisman; parvarishlovchi ikkilansa | ikkalasi kamarda, bittasi sanaydi; ikkinchisi — hamshira yoki shu usulga o'rgatilgan odam |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| ko'chirilmaydi | oyog'iga umuman tayana olmaydi; bosh aylanishi o'tmaydi;",
+          "yangi": "| ko'chirilmaydi | uch shartdan biri umuman yo'q: o'tira olmaydi, oyog'iga tayana olmaydi yoki buyruqni bajarmaydi; ikkitasi qisman; bosh aylanishi o'tmaydi;"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Mezonlari: suyanmay o'tirishi, oyog'iga tayanishi, buyruqni bajarishi va usul oldin sinalgani.",
+          "yangi": "Mezonlari: suyanmay o'tirishi, oyog'iga tayanishi, buyruqni bajarishi va usul oldin sinalgani; dastlabki uch shartdan biri umuman bo'lmasa, odam ko'chirilmaydi."
+        }
+      ],
+      "yamaldi": true
+    },
+    {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md; 04-manbalar.md",
-      "joy": "06: 8-dars eslatmasi; 01: 1.6-mavzu; 04: «Darslarga olingan tibbiy qoidalar», «Hushsiz odam» qatori",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: 103 ga qo'ng'iroq nafas tekshirilgandan keyin turibdi, nafasi normal odamda esa yonbosh holatdan ham keyin. Bu 18-manbaga (2020) mos, lekin ketma-ketlik uchun ko'rsatilgan 19-manbaga zid: uning 2025-yilgi asosiy o'zgarishi — javob bermagan har qanday odamga avval tez yordam chaqiriladi, nafas navbatchi javobini kutayotganda tekshiriladi. O'sha sahifadagi yana bir qoida ham yo'q: krovatda yotgan odam polga tushirilmaydi, ko'krak bosish shu joyda boshlanadi, kerak bo'lsa chuqurroq bosiladi. Bu kursdagi bemor esa ko'pincha krovatda yotadi.",
-      "tuzatish": "Bitta tartibni 01, 04 va 06 ga bir xil yozing: joy xavfsizligi; chaqirish, yelkasiga ohista qoqish; javob bo'lmasa — yordam so'rash va 103, telefon dinamikda; boshni orqaga egib, iyakni ko'tarish; nafas, 10 soniyagacha; normal bo'lsa — yonbosh holat, yo'q, sekin yoki g'alati bo'lsa — ko'krak bosish. «Krovatdagi odam polga tushirilmaydi» degan gapni qo'shing. 04 da ikki manba farqini bir qatorda ayting. Matnni tibbiyot xodimi tasdiqlaydi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md",
-      "joy": "06: «Xavfli belgilar jadvali (H2)», DARHOL 103 qatori; «Ishlanma» ostidagi belgilar jadvali, 1–9, 27–35, 45–52 qatorlari; 04: «Bosh jarohati», «Kuyish», «Tutqanoq» qatorlari",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: H2 hamma darsga o'zgarishsiz ko'chadi, lekin o'z manbasidagi (18) 103 belgilarining bir qismi unda yo'q. Kuyish: og'iz, tomoq va jinsiy a'zolar atrofi, kimyoviy modda, tok va olovdan kuyish (214–215-betlar). Bosh jarohati: xulqi o'zgarishi, nutq yoki ko'rish buzilishi, qo'l-oyoq uvishishi, muvozanat yo'qolishi, tutqanoq, ikki soatdan oshgan kuchli bosh og'rig'i, quloq yoki burundan qon yoxud suyuqlik (234-bet); ko'rish va suyuqlik 04 da bor, H2 da yo'q. Tutqanoq: hushi qaytmasa, takrorlansa, yuqori isitmada va qandli diabeti bor odamda (296-bet), Mavluda opada esa aynan diabet bor. «To'xtamagan kuchli qon» kutib turishga undaydi, manbada tez yordam qon to'xtashini kutmasdan chaqiriladi (188-bet). H2 va darslar jadvalida shu belgi uch xil yozilgan.",
-      "tuzatish": "H2 ni to'liq va yagona ro'yxat qiling, darslar jadvali belgilarni faqat shundan olsin. Yuqoridagi belgilarni qo'shing, qon ketish qatorini «kuchli qon ketish: to'xtashini kutmasdan» deb yozing. 04 dagi uch qatorni ham shunga tenglang."
+      "joy": "06: «Har amaliy ishning boshlanishi», «Krovat» xatboshisi, oxirgi gap; 01: 3.2-mavzu, birinchi gap; 04: 5-bo'lim, «Krovat» qatori, va mutaxassis ko'radigan joylar, 5-band",
+      "ogirlik": "mayda",
+      "muammo": "12-band: sinf uchun yozilgan cheklov bitta gap bilan uyga ham ko'chirilgan: «Uydagi past krovatda ham shu qoida». Shunday o'qilsa, uyda surish, choyshab, yuvintirish, tuvak va taglik ishi bajarilmaydi. 27-, 31- va 32-darslar esa aynan shunga o'rgatadi, 53-darsda Karim ota uyida yuvintiriladi. Bitiruvchi ko'pincha uyda ishlaydi, u yerda krovat balandligi odatda sozlanmaydi, o'rniga nima qilinishi aytilmagan. 04 da «baland» oddiy krovat yozilgan, 01 va 06 da esa bemorning oyog'i polga tegishi kerak.",
+      "tuzatish": "Uy uchun alohida qoida bering: choyshab bemor stulda o'tirganda almashtiriladi, ko'chirilmaydigan bemorda usulni hamshira shu uyda ko'rsatadi. 01 va 04 ni shunga moslang.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Uydagi past krovatda ham shu qoida.",
+          "yangi": "Uydagi past krovatda choyshab bemor stulda o'tirganda almashtiriladi. Ko'chirilmaydigan bemorda surish va choyshab — faqat ikki kishi; yuvintirish, tuvak va taglik — hamshira shu uyda ko'rsatgan usulda (kurs kelishuvi, tibbiyot xodimi tasdiqlaydi)."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "balandligi sozlanmaydigan krovatda surish va choyshab almashtirish bajarilmaydi.",
+          "yangi": "surish va choyshab almashtirish balandligi sozlanadigan krovatda mashq qilinadi, uydagi past krovatda choyshab bemor stulda o'tirganda almashtiriladi."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "| Krovat | balandligi sozlanadigan, tormozli funksional krovat | baland va mustahkam oddiy krovat | 5, 22 |",
+          "yangi": "| Krovat | balandligi sozlanadigan, tormozli funksional krovat | mustahkam oddiy krovat, bemor o'tirganda oyog'i polga tegadi; surish va choyshab mashqi unda qilinmaydi | 5, 22 |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "ag'darish va yiqilgandan keyin o'zi turish tartibi (25-dars).",
+          "yangi": "ag'darish, uydagi past krovatda ishlash va yiqilgandan keyin o'zi turish tartibi (25-dars)."
+        }
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "H2 jadvali ostidagi nafas haqidagi xatboshi; 13-dars eslatmasi",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: nafas daqiqasiga 10 tadan kam chiqsa, qayta sanab, «darhol hamshiraga» aytish yozilgan, 103 faqat boshqa belgi qo'shilsa. Shu raqam olingan manbaning (18) o'sha betida, 176-betda, nafas sekinlashsa, tez yordam darhol chaqiriladi deyilgan. 19-manba esa javob bermagan odamda sekin, qiyin nafasni yurak to'xtashi belgisi deb beradi. Hamshira javobini kutish daqiqalarni yo'qotadi.",
-      "tuzatish": "Ikkiga bo'ling: 10 tadan kam — darhol 103, qayta sanash qo'ng'iroq paytida; 20 tadan ko'p — qayta sanash, tasdiqlansa darhol hamshiraga, nafas qisishi, lab ko'karishi yoki chalkashlik bo'lsa 103. Shu gapni H2 ga ham, 13-dars eslatmasiga ham kiriting."
+      "joy": "1-modul, 7- va 8-dars eslatmalari",
+      "ogirlik": "mayda",
+      "muammo": "6-band: 103 tartibi hamma faylda bir xil va manbaga mos, uch joyi to'liq emas. 1) Tuzatishda yonbosh holatning natijasi tushib qolgan: faqat «usulini mutaxassis ko'rsatadi» qolgan, dars yozuvchi nimani yozishini bilmaydi. 2) Umurtqasi shikastlangan bo'lishi mumkin bo'lgan hushsiz odamda nafas yo'lini ochiq tutish 04 da va 18-manbada (230-bet) bor, 8-darsda yo'q; nafasini kuzatish ham aytilmagan. 3) 04 dagi «qulay o'tqazish, harakat qildirmaslik» 06 ga o'tmagan: 103 dan keyin hushidagi odam bilan nima qilinishi hech bir darsda yozilmagan.",
+      "tuzatish": "Uchala joyni manbadagi qadam bilan to'ldiring.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Varaqqa: kechasi ikki marta uyg'ongan; nonushtaning yarmini yegan.",
+          "yangi": "Varaqqa: kechasi ikki marta uyg'ongan; nonushtaning yarmini yegan. Ko'krak og'rig'i yoki nafas qisishida 103 dan keyin: qulay o'tqazish, yurgizmaslik, siqadigan kiyimni bo'shatish, yonida turish; hushi ketsa — 8-dars tartibi (manba: 18, 176- va 264–265-betlar)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "yonbosh holat (usulini mutaxassis ko'rsatadi), nafasini kuzatish;",
+          "yangi": "yonbosh holat: yonida yotadi, boshi orqaga egilgan, nafas yo'li ochiq (usulini mutaxassis ko'rsatadi), nafasini kuzatish;"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "ag'darilmaydi, boshi shu holatda ushlab turiladi (manba: 18, 230-bet).",
+          "yangi": "ag'darilmaydi: topilgan holatida qoladi, iyagi ko'tarilib, boshi ohista ushlab turiladi, nafasi kuzatiladi; nafasi yo'q, sekin yoki g'alati bo'lsa — ko'krak bosish (manba: 18, 230-bet)."
+        }
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: 25-dars eslatmasi, H2, darslar jadvalining 18–26 qatori; 01: 3.6-mavzu",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: hushi joyida yiqilgan odamda bo'yin yoki bel og'rig'i, uvishish, son yoki chov og'rig'i chiqsa, nima qilinishi yozilmagan: H2 da faqat «qo'l yoki oyoqda kuchli og'riq» bor, umurtqa ehtiyoti 8-darsda hushsiz odam uchungina aytilgan. 18-manbaning 229–230-betlarida bunday odam qimirlatilmaydi va tez yordam chaqiriladi, 65 yoshdan oshganlarda oddiy sirg'anib yiqilish ham umurtqani shikastlashi mumkinligi alohida ko'rsatilgan. Kursning asosiy bemori keksa odam, shu darsda esa uni stul yordamida turg'izish o'rgatiladi.",
-      "tuzatish": "Besh savolga kiriting: bo'yningiz yoki belingiz og'riyaptimi, qo'l-oyog'ingiz uvishyaptimi; soningiz yoki chovingiz og'riyaptimi. Bittasiga «ha» bo'lsa, joyidan qo'zg'atilmaydi, 103. Turg'izish faqat shu belgilarning birortasi ham bo'lmaganda. H2, darslar jadvali va 01 ning 3.6-mavzusini shunga moslang."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md; 04-manbalar.md",
-      "joy": "06: 18-, 19-, 22-dars eslatmalari, Karim ota kartasi, «Xavfsizlik chegaralari» jadvalining ko'chirish qatori; 02: 18-qator; 01: 5-bo'lim, «Krovat» va «Suyanchiqli stul»; 04: mutaxassis ko'radigan joylar, 5-band",
-      "ogirlik": "jiddiy",
-      "muammo": "6-band: o'quvchi «nechta odam, qaysi vosita» degan qarorni o'zi chiqaradi (02, 18-qator), lekin mezon hech qayerda yo'q, 04 da «qachon ikki kishi kerak» ochiq savol. Chegaralar jadvalida «ikkinchi odam bilan», Karim ota kartasida esa «bir kishi va kamar bilan». 22-darsning sakkiz qadamiga krovatni pastlatish, stulni yaqin qo'yish va zaif tizzani asrash kirmagan (oxirgi ikkitasi 01 da bor); bemor stulni oyog'i bilan sezishini kutish va uning parvarishlovchi bo'yniga osilmasligi hech qayerda aytilmagan. Ag'darishda pastda qoladigan qo'lni chetga olish yo'q. To'rt krovatdan ikkitasining balandligi sozlanmaydi, unda belni qanday asrash yozilmagan. Stulga tirsak qo'ygich so'ralmagan, bir tomoni zaif odam undan yonga og'ishi mumkin.",
-      "tuzatish": "18-darsga qaror jadvali bering, masalan: bir kishi va kamar — bemor suyanmay o'tiradi, oyog'iga tayanadi, buyruqni bajaradi; ikki kishi — shulardan biri bo'lmasa yoki birinchi marta bo'lsa; ko'chirilmaydi — bosh aylanishi o'tmasa, yangi og'riq chiqsa yoki oyoqqa umuman tayana olmasa: hamshiraga. Sakkiz qadamni to'ldiring va «qo'lini bo'yningizga qo'ymaydi» deb yozing. Sozlanmaydigan krovatda qaysi ish bajarilmasligini ayting, 4 ta tirsakli stul qo'shing. Jadval va qadamlarni tibbiyot xodimi tasdiqlaydi."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md",
-      "joy": "06: «Har amaliy ishning boshlanishi», ish o'rni xatboshisi; 27-dars eslatmasi; 3-, 4-, 6-modullarning «Oraliq nazorat» bandlari; 02: 27-qator, «Modullar» jadvali; 01: 6.7-mavzu",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: hisobda faqat sof ish bor, almashish, qo'l tozalash, suv to'kish, choyshab, termometr va mulyajni artishga daqiqa ajratilmagan. Amaliy darsda 4 × 12 = 48, aralash darsda 4 × 8 = 32 daqiqa butun amaliy bosqichni oladi (45–50 va 30–35 daqiqa). 26-darsda 5 + 4 + 3, 35-darsda 4 + 3 + 5 daqiqa har 12 daqiqalik navbatni to'ldiradi, uch almashishga jami 2 daqiqa qoladi, rozilik va qo'l gigiyenasi esa baholanadi. 52-darsda yaqiniga xabar 01 va 03 da rolli mashq, 06 da yozma ish: rolli bo'lsa, ikki baholovchidan biri to'rt mulyajni yolg'iz kuzatadi. 27-darsda ikki mulyajda har juftlikka 8 daqiqa tushadi, 02 dagi natija esa yuzdan oyoqqacha to'liq yuvintirishni kutadi.",
-      "tuzatish": "Tozalash va almashishni ochiq yozing: amaliy darsda ijrochiga 10, aralash darsda 6 daqiqa, qolgani almashish va tozalash. 26- va 35-darslarda qur'a bo'yicha uch harakatdan ikkitasi baholansin: 9 daqiqa ish, 3 daqiqa almashish. 52-darsda xabarni hamma hujjatda yozma qiling yoki uchinchi baholovchi qo'shing. 27-darsda har juftlik tananing bir qismini yuvsin, to'liq tartibni o'qituvchi ko'rsatsin, 02 dagi natijani shunga moslang."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 01-oquv-dasturi.md; 00-pasport.md",
-      "joy": "06: 57-, 59- va 60-dars eslatmalari, 7-modulning «Yakuniy nazorat» bandi; 02: 17-, 57-, 59-, 60-qatorlar; 01: 7.5- va 7.6-mavzular, 4-bo'lim, N4; 00: «Baholash tizimi»",
-      "ogirlik": "jiddiy",
-      "muammo": "12-band: 20 daqiqalik tashrifda to'rt ko'rsatkichga 8 daqiqa berilgan, 17-darsda xuddi shu ishga rozilik bilan 15 daqiqa ajratilgan. Puls va nafas 60 soniyadan, 1 daqiqa oralatib ikki marta bosim, manjeta taqish va termometr signali 8 daqiqani to'ldiradi: birinchi bo'lib tinch o'tirish, takroriy o'lchov va asbobni artish qisqaradi. Har baholovchi bir vaqtda ikki krovatdagi ko'chirishni kuzatadi, N4 uchun yozilgan «qayta o'lchab tekshirish» ga vaqt yo'q. Ikki navbat 60 daqiqa, qolgan 20 daqiqa (qur'a, krovatni tayyorlash, almashish, yakun) taqsimlanmagan. Yakuniy ballning yarmini beradigan tashrifni o'quvchi imtihongacha to'liq bajarmaydi: 57-darsda juftlik uni ikkiga bo'ladi. K1 bandlari va papka savollari 100 ballga qanday aylanishi ham yozilmagan.",
-      "tuzatish": "Imtihonda qur'a bo'yicha qon bosimi va yana bitta ko'rsatkich o'lchansin, qolgani 17-darsdagi ball bilan hisobga olinsin. 80 daqiqani yozing: tashkiliy qism va qur'a 5, birinchi navbat 30, almashish va tozalash 5, ikkinchi navbat 30, yakun 10. Har krovatga bitta baholovchi qo'ying; ko'proq baholovchi topilmasa, qo'shni krovatda tashrif 10 daqiqa keyin boshlansin va vaqt qayta hisoblansin. 57-darsda ko'rsatkichlar qismi stullarda, ko'chirish qismi krovatlarda o'tsin va guruhlar 20 daqiqadan keyin almashsin: shunda har kim K1 ning hamma bandini bajaradi. K1 va papkaga jami 100 ball taqsimlang."
-    },
-    {
-      "fayl": "03-kompetensiya-matritsasi.md; 04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "03: «Asos», ikkinchi xatboshi, va «Bog'lanmagan talablar»; 04: 2-bo'lim, «A1.3 va A2.3 kursga to'liq kiradi», va 7-bo'limdagi solishtirish jadvali, bo'g'im harakati qatori; 06: 20-, 34-, 42-, 47-dars eslatmalari",
-      "ogirlik": "jiddiy",
-      "muammo": "5-band: «A1.3 va A2.3 to'liq qamraladi» degan gap standart matniga to'g'ri kelmaydi. A1.02.3 da (11-bet) kontraktura, tromboz va dimlanish xavfini kamaytirish, jismoniy mashqlarga yordam berish va mashq tanlash bor, kurs hujjatlarida ular uchramaydi; 04 bo'g'im harakatini saqlashni «reabilitatsiya mutaxassisi va hamshira ishi» deb chiqarib qo'ygan. A2.02.3 dagi kommunal to'lovlarga yordam (13-bet; 47-dars nomida «to'lov» bor, mazmuni esa xarid puli), A3.01.3 dagi tibbiyot muassasasiga kuzatib borish (15-bet) va A3.02.3 dagi tajovuzkorlik holatlari (16-bet) ham yo'q. «Bog'lanmagan talablar» da bulardan faqat reabilitatsiya mashqi bor, u ham A3.01.3 uchun. B3 baholash to'plami shu jadvalga tayanadi, yotgan odamda tromboz belgisi ham hech qayerda aytilmagan.",
-      "tuzatish": "Kontraktura, tromboz va dimlanishni 20- va 34-darslarga qo'shing: sababi, holat almashtirish va harakatga undash. Bir oyoqda shish, og'riq yoki rang o'zgarishi — shu kuni shifokorga, ustiga nafas qisishi yoki ko'krak og'rig'i — 103 (manba: https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/, mutaxassis tasdiqlaydi). Kommunal to'lovni 47-, poliklinikaga kuzatib borishni 24-, tajovuz paytida o'zini asrashni 42-darsga kiriting. Mashq tanlashni «Bog'lanmagan talablar» ga sababi bilan yozing. «To'liq» so'zi shundan keyin qolsin."
-    },
-    {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: 38-, 41-, 48-dars eslatmalari, X4; 01: 5.2-, 5.4-, 6.3-mavzular",
+      "joy": "06: 25-dars eslatmasi; H2 jadvali, «Yiqilish va umurtqa» qatori; 01: 3.6-mavzu",
       "ogirlik": "mayda",
-      "muammo": "6-band: birinchi yordamning oxirgi qadamlari tushib qolgan. Past qandda belgilar 15 daqiqadan keyin qolsa, shirin ichimlik yana beriladi (18: 291–292-betlar; 21), hujjatda faqat «qayta qarash» bor. Tiqilish o'tib ketsa ham, qorin siqilgan odamni shifokor ko'radi (18: 172-bet). Tutqanoq tugagach, nafas tekshiriladi va odam yonboshga yotqiziladi (18: 296-bet). Tiqilishda 103 birinchi turgani 19-manbadagi sxemaga mos, lekin yolg'iz odam telefonni dinamikka qo'yib, zarbni kechiktirmasligi aytilmagan.",
-      "tuzatish": "Uch darsga shu qadamlarni qo'shing, X4 ga «103, telefon dinamikda» deb yozing."
+      "muammo": "6-band: og'rig'i yo'q, lekin o'zi tura olmayotgan yoki boshi aylanishi o'tmayotgan odam bilan nima qilinishi aytilmagan. «Ko'tarmaydi» degan taqiq bor, davomi yo'q: parvarishlovchi aynan shu paytda odamni ko'tarishga urinadi.",
+      "tuzatish": "Bir gap qo'shing: ko'tarilmaydi, 103, yonida turiladi. Belgini yagona ro'yxatga (H2) ham kiriting.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "parvarishlovchi stulni ushlaydi, ko'tarmaydi (kurs kelishuvi).",
+          "yangi": "parvarishlovchi stulni ushlaydi, ko'tarmaydi. O'zi tura olmasa yoki bosh aylanishi o'tmasa ham ko'tarilmaydi: ustini yopib, 103 chaqiriladi, yonida turiladi (kurs kelishuvi)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "son yoki chov og'rig'i; oyog'iga tayana olmaslik;",
+          "yangi": "son yoki chov og'rig'i; oyog'iga tayana olmaslik, yiqilgach o'zi tura olmaslik;"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Birorta belgi bo'lmasa, odam stulga tayanib o'zi turadi.",
+          "yangi": "Birorta belgi bo'lmasa, odam stulga tayanib o'zi turadi; tura olmasa, ko'tarilmaydi — 103."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "04-manbalar.md",
-      "joy": "«Darslarga olingan tibbiy qoidalar», «Nafas» va «Suvsizlanish» qatorlari",
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md; 01-oquv-dasturi.md",
+      "joy": "06: 48-dars eslatmasi, «Kuyish»; 04: «Darslarga olingan tibbiy qoidalar», «Kuyish» qatori; 01: 6.3-mavzu",
       "ogirlik": "mayda",
-      "muammo": "5-band: 18-manbaning ikki beti noto'g'ri: nafas soni 175 emas, 176-betda; suvsizlanish 336 emas, 337–338-betlarda.",
-      "tuzatish": "Bet raqamlarini tuzating."
+      "muammo": "6-band: suv vaqti va 103 belgilari manbaga mos va hamma joyda bir xil, lekin 18-manbadagi (214- va 216-betlar) uch qadam yo'q: teriga yopishmagan kiyim va taqinchoqni yechish; sovitilgach, yopishmaydigan toza mato bilan yopish; keksa odamda faqat kuygan joyni sovitish, aks holda u sovqotib qoladi. Kursdagi bemorlar asosan keksa.",
+      "tuzatish": "Uch qadamni uch faylga bir xil qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Kuyish: 10–20 daqiqa salqin oqar suv; muz, yog', pufakni yorish — yo'q.",
+          "yangi": "Kuyish: 10–20 daqiqa salqin oqar suv, faqat kuygan joyga (keksa odam sovqotib qolmasin); teriga yopishmagan kiyim va taqinchoqni yechish; keyin yopishmaydigan toza mato bilan yopish; muz, yog', pufakni yorish — yo'q."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "187–188-, 214- va 296-betlar",
+          "yangi": "187–188-, 214–216- va 296-betlar"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "kamida 10, yaxshisi 20 daqiqa salqin oqar suv; muz yo'q, pufak yorilmaydi. 103: katta yoki chuqur kuyish; yuz, og'iz, tomoq yoki jinsiy a'zolar atrofi; kimyoviy modda, tok yoki olovdan | 18: 214–215-betlar |",
+          "yangi": "kamida 10, yaxshisi 20 daqiqa salqin oqar suv, faqat kuygan joyga; teriga yopishmagan kiyim va taqinchoq yechiladi, keyin yopishmaydigan toza mato bilan yopiladi; muz yo'q, pufak yorilmaydi. 103: katta yoki chuqur kuyish; yuz, og'iz, tomoq yoki jinsiy a'zolar atrofi; kimyoviy modda, tok yoki olovdan | 18: 213–216-betlar |"
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "Kuyishda 10–20 daqiqa salqin oqar suv; muz, yog' va pufakni yorish mumkin emas.",
+          "yangi": "Kuyishda 10–20 daqiqa salqin oqar suv, yopishmagan kiyim va taqinchoqni yechish, toza mato bilan yopish; muz, yog' va pufakni yorish mumkin emas."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "00-pasport.md; 04-manbalar.md; 01-oquv-dasturi.md",
-      "joy": "00: «MMK-2025 bo'yicha kasb kodi va nomi» qatori; 04: 1-bo'lim jadvali, «Klassifikatordagi nomi» ustuni, va manbalar jadvali, 6-qator; 01: 6-bo'lim, 1-band",
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 04-manbalar.md; 01-oquv-dasturi.md",
+      "joy": "06: H2 jadvali, «Yurak va miya» va «Past qand» qatorlari; 41-dars eslatmasi; Mavluda opa kartasi; 04: «Past qand» qatori va mutaxassis ko'radigan joylar, 10-band; 01: 5.4-mavzu",
       "ogirlik": "mayda",
-      "muammo": "5-band: kodlar to'g'ri, lekin ikki rasmiy nom aynan emas. 53220 ning MMK-2025 dagi nomi — «Bemorga uyda parvarishlash bo'yicha yakka tartibda xizmat ko'rsatuvchi xodim yordamchisi» (manba: 7, ochiq qism), hujjatlarda esa klassifikatordagi nom sifatida standartdagi nom berilgan. 0054 standartining to'liq nomi — «Bemorlarga tibbiy yordam ko'rsatish, parvarish va profilaktika ishlarini amalga oshiruvchi hamshiralar», qo'shtirnoq ichida qisqartirib yozilgan.",
-      "tuzatish": "Standartdagi nomni qoldiring, yoniga MMK dagi nomini qavsda yozing; 0054 ning to'liq nomini qo'ying. 53220 nomi `umumiy/kasblar-klassifikatori.md` da ham faqat standartdan olingan, uni boshqaruvchi to'ldiradi."
-    },
-    {
-      "fayl": "04-manbalar.md",
-      "joy": "«Boshqa rasmiy talablar», «Yosh» qatori",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «18 yoshgacha taqiqlangan ishlar ro'yxatida parvarish topilmadi» deyilgan. 290-son qaror ilovasining 32-bobi, 1-paragrafida sil, yuqumli, teri-tanosil va ruhiy kasallarga xizmat ko'rsatish taqiqlangan ishlar qatorida turibdi.",
-      "tuzatish": "Qatorni shu taqiq bilan to'ldiring: u 18 yosh talabini yana bir asos bilan mustahkamlaydi."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 04-manbalar.md",
-      "joy": "01: 1.6-band; 04: «Bitiruvchi nimaga haqli», birinchi qator",
-      "ogirlik": "mayda",
-      "muammo": "5-band: tibbiy faoliyat faqat tibbiyot diplomi bor odamga ruxsat etilgan, degan gap to'liq emas: 265-I-son Qonun 41-moddasining ikkinchi qismida xalq tabobati uchun istisno bor.",
-      "tuzatish": "Istisnoni bir gap bilan ayting va u bu kursga tegishli emasligini yozing."
-    },
-    {
-      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "04: «Darslarga olingan tibbiy qoidalar», «Xotira sustlashishi» qatori; 06: 42-dars eslatmasi",
-      "ogirlik": "mayda",
-      "muammo": "5-band: «muntazam kun tartibi yordam beradi» degan gap ko'rsatilgan 17-manbada (demensiya varag'i) yo'q, 42-dars esa asosan shunga qurilgan.",
-      "tuzatish": "Manbani almashtiring: JSST ning qarovchilar uchun savol-javob sahifasida bemorning avvalgi tartibini saqlash aytilgan (https://www.who.int/news-room/questions-and-answers/item/dementia-information-for-caregivers, «everyday care» bo'limi)."
-    },
-    {
-      "fayl": "01-oquv-dasturi.md; 00-pasport.md",
-      "joy": "01: 1.1-band; 00: «Tinglovchilar va kirish talablari»",
-      "ogirlik": "mayda",
-      "muammo": "2-band: pasport 17 yoshli odamni ota-ona roziligi bilan, sherik mashqisiz qabul qiladi, o'quv dasturida esa faqat «18 yoshga to'lgan» deyilgan. U nazorat va imtihonni kim bilan topshirishi ham yozilmagan.",
-      "tuzatish": "Istisnoni 01 ga ham ko'chiring va bir gap qo'shing: u mulyajda yoki katta yoshli yordamchi bilan topshiradi."
+      "muammo": "6-band: bitta belgiga ikki xil qaror. H2 da birdan boshlangan chalkashlik — darhol 103, 04 da esa chalkashlik past qand belgisi sifatida turibdi va unga avval shirin ichimlik beriladi. Qandli diabeti bor odam terlab, chalkashib qolsa, testda ikki to'g'ri javob chiqishi mumkin. Yana biri: 41-darsda ichimlik miqdori «karta bo'yicha» deyilgan, Mavluda opaning kartasida bunday yozuv yo'q.",
+      "tuzatish": "Chalkashlikda ikkalasi birga: 103 va, hushida bo'lib yuta olsa, kutayotganda shirin ichimlik. Miqdorni o'quv kartasiga yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "hushi ketsa yoki yuta olmasa; ikki marta shirin ichimlikdan keyin ham yaxshilanmasa",
+          "yangi": "hushi ketsa yoki yuta olmasa; chalkashsa (hushida va yuta olsa, 103 ni kutayotganda shirin ichimlik); ikki marta shirin ichimlikdan keyin ham yaxshilanmasa"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Yaxshilanmasa yoki hushi ketsa — 103, og'ziga hech narsa solinmaydi (manba: 18, 291–292-betlar).",
+          "yangi": "Chalkashsa, avval 103, yuta olsa — kutayotganda shirin ichimlik (kurs qoidasi). Yaxshilanmasa yoki hushi ketsa ham 103; hushsiz odamning og'ziga hech narsa solinmaydi (manba: 18, 291–292-betlar)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| qandli diabet; oyoq sezgisi va ko'rishi pasaygan |",
+          "yangi": "| qandli diabet; oyoq sezgisi va ko'rishi pasaygan; past qandda — 3 choy qoshiq shakar solingan ichimlik |"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "yaxshilanmasa yoki hushi ketsa — 103. Hushsiz odamning og'ziga",
+          "yangi": "chalkashsa, yaxshilanmasa yoki hushi ketsa — 103. Hushsiz odamning og'ziga"
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "kursda raqam faqat Qizil Xoch federatsiyasidan (manba: 18).",
+          "yangi": "kursda raqam faqat Qizil Xoch federatsiyasidan (manba: 18). Chalkashlikda 103 va shirin ichimlik birga — kurs qoidasi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "belgi qolsa — yana bir marta; yaxshilanmasa yoki hushi ketsa — 103.",
+          "yangi": "belgi qolsa — yana bir marta; chalkashsa, yaxshilanmasa yoki hushi ketsa — 103."
+        }
+      ],
+      "yamaldi": true
     },
     {
       "fayl": "06-yozuvchi-yoriqnomasi.md",
-      "joy": "20-, 34-, 37- va 53-dars eslatmalari (Karim ota)",
+      "joy": "13-dars eslatmasi",
       "ogirlik": "mayda",
-      "muammo": "2-band: bitta papkadagi ikki hujjat bir-biriga zid. 34-dars jadvalida Karim ota 24 soat yotadi, 53-dars rejasida esa 9:00–11:00 da stulga ko'chib, nonushta qiladi. Chap tovonida dog' bor odam uch marta chap yonga va uch marta orqaga yotqiziladi, jadvalda tovonni bo'sh tutish eslatilmagan. Nonushtadan keyin 25 daqiqa qoladi, kurs qoidasi esa 30 daqiqa o'tirish; uni to'shakka kim qaytarishi yozilmagan.",
-      "tuzatish": "34-dars jadvaliga stulda o'tirish vaqtini va «tovon har holatda havoda» eslatmasini kiriting. 53-dars rejasini nonushtadan keyin 30 daqiqa qoladigan qilib suring va oxiriga «qaytarish tartibini rafiqasi bilan kelishish, u yolg'iz ko'tarmaydi» deb yozing."
+      "muammo": "6-band: «10 tadan kam — darhol 103» qoidasi bemor uchun to'g'ri va manbaga mos (18, 176-bet). Mashqda esa boshlovchi o'quvchi sog'lom sherigining nafasini noto'g'ri sanashi mumkin: qoida bo'yicha 103 chaqirilishi kerak, H2 ostida esa «darsda haqiqiy qo'ng'iroq qilinmaydi» deyilgan. Harorat va bosim uchun «sherikda shunday chiqsa» degan ko'rsatma bor, nafas uchun yo'q.",
+      "tuzatish": "Mashq uchun alohida gap qo'shing, takrorlangan raqamlar o'rniga H2 ga havola qoldiring.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Nafas puls sanayotgandek turib sanaladi: 10 tadan kam — darhol 103, qayta sanash qo'ng'iroq paytida; 20 tadan ko'p — qayta sanash, tasdiqlansa darhol hamshiraga (H2).",
+          "yangi": "Nafas puls sanayotgandek turib sanaladi; bemorda 10 tadan kam yoki 20 tadan ko'p chiqsa — H2 ostidagi «Nafas soni» qoidasi. Mashqda sherikda 10 tadan kam chiqsa, o'qituvchi darhol o'zi qayta sanaydi va qarorni u chiqaradi; sherik o'zini yomon his qilsa — haqiqiy 103."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
-      "joy": "06: 1–6-modullarning «Oraliq nazorat» bandlari; 02: 58–60-qatorlar, natija kodlari ustuni",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "7-modul, «Yakuniy nazorat» bandi, «Baholovchi ikkita bo'lsa» gapi; 3-modul, «Oraliq nazorat» bandi",
       "ogirlik": "mayda",
-      "muammo": "3-band: oraliq nazorat shabloni modulning har kodi kamida bir marta uchrashini so'raydi, lekin 1-nazoratda N11, 2-da N12, 3-da N3 va N9, 4-da N1 va N6, 5-da N1, N5, N9 va N11, 6-da N3 va N5 na topshiriqda, na savollar izohida ko'rsatilgan. T4 mezoni (7-bo'lim, 3-band) har kod yakuniy test yoki imtihonda ham tekshirilishini talab qiladi: N8 va N14 ikkalasida ham yo'q, N2 K1 ning birinchi bandida bor, lekin 59–60-qatorlarda kodi yozilmagan.",
-      "tuzatish": "06 da har nazoratning 10 savoli qaysi qo'shimcha kodlarni qamrashini yozing. 58-qatorga N8 va N14 ni, 59–60-qatorlarga N2 ni qo'shing, 00, 01 va 03 dagi jadvallarni shunga moslang."
+      "muammo": "12-band: asosiy jadval to'g'ri: 5 + 30 + 5 + 30 + 10 = 80, to'rt baholovchi kuniga 8 o'quvchiga yetadi. Ikki baholovchili variant esa ishlamaydi. 15–25- va 50–60-daqiqalarda bir krovatda ag'darish va stulga ko'chirish, qo'shnisida rozilik va o'lchash boradi: baholovchi ko'chirishni kuzatib turib, pulsni birga sanay olmaydi. Ikki o'quvchining to'rt savoliga 5 daqiqa qolgan, ball qo'yishga vaqt yo'q. 26-nazoratda ham bitta baholovchi bir vaqtda ko'chirishni va yurishni ko'radi, yurishda nimani belgilashi yozilmagan.",
+      "tuzatish": "Ikki baholovchili variantda o'lchash birga, ko'chirish navbat bilan o'tsin: navbat yana 30 daqiqa, umumiy jadval o'zgarmaydi. 26 da yurish uchun uch ko'rinadigan belgini yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Baholovchi ikkita bo'lsa, qo'shni krovat 10 daqiqa keyin boshlanadi: tashriflar 5–25 va 15–35, savollar 35–40, ikkinchi navbat 40–60 va 50–70, savollar 70–75, yakun 75–80.",
+          "yangi": "Zaxira variant, baholovchi ikkita bo'lsa: har biri yonma-yon ikki krovatni oladi, navbat yana 30 daqiqa: 10 — ikkala o'quvchi kirish va ko'rsatkichlar (qur'ada faqat harorat, raqamlar asbobdan tekshiriladi); 10 — birinchisi holat, stulga ko'chirish, yozuv va xabar, ikkinchisi ikki savolga yozma javob; 10 — almashadi."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Baholovchi yonma-yon ikki krovatni oladi: birida ko'chirish, ikkinchisida yurish boradi.",
+          "yangi": "Baholovchi yonma-yon ikki krovatni oladi: birida ko'chirish, ikkinchisida yurish boradi. U ko'chirish yonida turadi; yurishda uch narsani belgilaydi: balandlik yoki tormoz tekshirilgani, yordamchining joyi, «to'xta» ga amal qilingani."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
-      "joy": "02: 37- va 38-qatorlar; 06: 37-dars eslatmasi",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Har amaliy ishning boshlanishi», «Vaqt» jadvali va undan keyingi xatboshi; 6-modul, «Oraliq nazorat» bandi; 57-dars eslatmasi",
       "ogirlik": "mayda",
-      "muammo": "8-band: o'quvchilar bir-birini 37-darsda haqiqiy ovqat bilan ovqatlantiradi, tiqilishda birinchi yordam esa faqat 38-darsda o'rgatiladi.",
-      "tuzatish": "Ikki darsning o'rnini almashtiring yoki 37-dars boshiga o'qituvchining 3 daqiqalik ko'rsatuvini qo'shing: yo'tala olmasa, zarb va qorin siqish."
+      "muammo": "12-band: jadvaldagi yig'indilar to'g'ri (4 × 8 = 32, 4 × 12 = 48, 2 × 16 = 32, 2 × 24 = 48), uch joyi to'liq emas. 1) 33- va 48-darslarda ham mulyaj ikkita, lekin ular jadvalning ikki mulyajli qatorlarida yo'q: umumiy qator bo'yicha ikki guruh mulyajga yetib bormaydi. 2) 52-nazoratda to'rt o'quvchi bir vaqtda ishlaydi, tiqilish gavdasi ikkita: qur'a uch kishiga tiqilishni bersa, o'rin yetmaydi. 3) 57-darsda 12 + 24 + 24 = 60 daqiqa chiqadi, amaliy bosqich esa 45–50: papka ko'rigi qaysi bosqichda o'tishi aytilmagan.",
+      "tuzatish": "33 va 48 ni ikki mulyajli qatorlarga kiriting, 52 da qur'ani teng bo'ling. 57 da papka ko'rigini «Yangi mavzu» o'rniga qo'ying: 5 + 5 + 12 + 48 + 5 + 5 = 80.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 19, 27, 31, 32 | 32 daqiqa |",
+          "yangi": "| 19, 27, 31–33 | 32 daqiqa |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 21, 29, 38 | 48 daqiqa |",
+          "yangi": "| 21, 29, 38, 48 | 48 daqiqa |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "31, 32 — kiyim ustidan; 38 — qopda.",
+          "yangi": "31, 32 — kiyim ustidan; 33 — tana xaritasi; 38 — qopda; 48 — sherikning bilagida bosish va bog'lam."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "qur'a bo'yicha tiqilish yoki qon ketish — 4,",
+          "yangi": "qur'a bo'yicha tiqilish yoki qon ketish (har navbatda ikkitadan) — 4,"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Juftlik papkani o'n bir bandli ro'yxat bo'yicha tekshiradi — 12 daqiqa.",
+          "yangi": "Juftlik papkani o'n bir bandli ro'yxat bo'yicha tekshiradi — 12 daqiqa, «Yangi mavzu» o'rnida."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
-      "joy": "06: «Har amaliy ishning boshlanishi», 1-band va oxirgi xatboshi; 17-dars eslatmasi; 00: «Tinglovchilar va kirish talablari»",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Har amaliy ishning boshlanishi», birinchi gap; «Darslar o'rtasidagi bog'liqlik» jadvali, 9-mashg'ulot qatori",
       "ogirlik": "mayda",
-      "muammo": "6-band: pasportda yuqumli kasallik o'qituvchiga yakka aytiladi, 06 da esa buni har kuni sherik so'raydi. Ijrochining o'zida isitma, yo'tal yoki qo'lida yara bo'lsa, nima qilinishi yo'q. O'quvchilarning bosimi va harorati — sog'liq ma'lumoti, unga yozma rozilik kerak (manba: 13, 21- va 25-moddalar), kurs hujjatlarida bu faqat bemorga aytilgan. Ko'rsatish uchun yotgan o'quvchining videoga roziligi ham yozilmagan (04 da videoga yozish tartibi ochiq savol).",
-      "tuzatish": "Sherik faqat «bugun qatnashasizmi, qayerga tegilmasin?» deb so'rasin, kasallikni o'quvchi o'qituvchiga aytsin; ijrochi uchun ham shu qoida bo'lsin. 1-darsdagi imzo varag'iga o'lchov natijasi va videoga yozma rozilikni qo'shing, varaqda ism o'rniga raqam tursin."
+      "muammo": "6-band: rozilik, toza qo'l va «to'xta» qoidasi «12-darsdan boshlab» deyilgan, sherik bilan ishlashga ruxsat ham 9-mashg'ulotdagi nazoratdan keyin beriladi. 8-darsda esa o'quvchi sherigini yonbosh holatga o'tkazadi: odamga tegiladigan birinchi mashq shu tartibdan tashqarida qolgan.",
+      "tuzatish": "8-darsni istisno qilib yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "12-darsdan boshlab «Tashkiliy qism» ichida turadi:",
+          "yangi": "8-darsda va 12-darsdan boshlab «Tashkiliy qism» ichida turadi:"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 12-darsdan sherik bilan ishlashga ruxsat |",
+          "yangi": "| 12-darsdan sherik bilan ishlashga ruxsat (8-darsda faqat yonbosh holat, o'qituvchi nazoratida) |"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: «Dastur va jihozlar», «Jonlantirish mulyaji» qatori; 01: 5-bo'lim, shu mulyaj qatori",
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Ishlanma» ostidagi jadval, 27–35 qatori; X4; 43-dars eslatmasi",
       "ogirlik": "mayda",
-      "muammo": "12-band: 38-darsdagi tiqilish mashqi jonlantirish mulyajida o'tadi, lekin u yotgan holda ko'krak bosishga mo'ljallangan. Kurak orasiga zarb va qorin siqishni tik turgan yoki o'tirgan gavdada mashq qilish kerak, bunday imkon jihoz talabida yo'q.",
-      "tuzatish": "Talabga «stulga o'tqazsa bo'ladigan, qorin siqish mumkin bo'lgan gavda mulyaji yoki mashq nimchasi» deb qo'shing."
+      "muammo": "6-band: 28-darsning asosiy xavfi — tiqilish (01, 4.2-mavzu), lekin uning «darhol 103» qatorlarida «Tiqilish» yo'q, unga berilgan X4 esa faqat ovqat haqida gapiradi. 28-darsda hushi pasaygan odamning og'zini hamshira tozalaydi, 43-darsda esa og'ir bemorning og'zini namlash parvarishlovchiga shartsiz berilgan.",
+      "tuzatish": "28-darsga «Tiqilish» qatorini qo'shing, X4 ni og'iz parvarishiga ham moslang, 43 ga shart yozing.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "| 27–35 | Hush va nafas; Tromb va suvsizlanish; Yurak va miya |",
+          "yangi": "| 27–35 | Hush va nafas; Tromb va suvsizlanish; Yurak va miya; 28-darsda — Tiqilish |"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "uyquchanlik bo'lsa, ovqatni to'xtating.",
+          "yangi": "uyquchanlik bo'lsa, ovqat yoki og'iz parvarishini to'xtating."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "og'iz va labni namlash; burmasiz choyshab;",
+          "yangi": "labni, hushi joyida bo'lsa og'zini ham namlash; burmasiz choyshab;"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
-      "joy": "06: 14-dars eslatmasi; 01: 2.4-mavzu",
+      "fayl": "04-manbalar.md; 06-yozuvchi-yoriqnomasi.md; 01-oquv-dasturi.md",
+      "joy": "04: «Ikki manba farqi» xatboshisi, «Qon bosimi» qatori; 06: 8-dars eslatmasi, «Krovatdagi odam» gapi; 01: 6-bo'lim, 12-band",
       "ogirlik": "mayda",
-      "muammo": "12-band: 01 da bosimdan oldin «tinch o'tirish» bor, necha daqiqa ekani esa hech qayerda yo'q, ko'rsatilgan manbada (21) ham aytilmagan. Dars yozuvchi raqamni o'zi o'ylab topadi.",
-      "tuzatish": "Vaqtni manbasi bilan yozing yoki `[TEKSHIRILSIN: bosimdan oldin necha daqiqa tinch o'tiriladi]` qo'ying."
+      "muammo": "5-band: 04 da ikki manbaning faqat bitta farqi aytilgan. 18-manbada yana ikkitasi bor: tiqilishda tez yordam birinchi besh zarb va besh siqishdan keyin chaqiriladi (171-bet), ko'krak imkon bo'lsa qattiq yuzada bosiladi (134-bet). Kurs ikkalasida ham 19-manbani olgan, lekin tasdiqlaydigan tibbiyot xodimi buni ko'rmaydi; uydagi yumshoq to'shakda bu muhim. Yana ikki mayda joy: 180/120 dagi belgilar ro'yxatida 04 da «ko'rish buzilishi» yo'q, H2 da bor; 01 dagi 44 °C ning manbasi (HSE) shu hujjat adabiyotlarida yo'q, faqat 04 da bor.",
+      "tuzatish": "Farqlarni 04 ga yozing, 06 ga navbatchi ko'rsatmasi haqidagi gapni qo'shing, belgilar va manbalar ro'yxatini tenglang.",
+      "yamoq": [
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "Kursda yangi tartib olindi.",
+          "yangi": "Kursda yangi tartib olindi. Yana ikki farq bor. Tiqilishda 18-manba tez yordamni birinchi besh zarb va besh siqishdan keyin chaqiradi (171-bet), 19-manba — darhol. Ko'krak bosishni 18-manba imkon bo'lsa qattiq yuzada so'raydi (134-bet), 19-manba krovatdagi odamni polga tushirmaydi. Kursda 19-manba olindi; uydagi yumshoq to'shak bo'yicha qarorni tibbiyot xodimi tasdiqlaydi."
+        },
+        {
+          "fayl": "04-manbalar.md",
+          "eski": "ustiga kuchli bosh og'rig'i, ko'krak og'rig'i, nafas qisishi yoki chalkashlik bo'lsa — shoshilinch yordam",
+          "yangi": "ustiga kuchli bosh og'rig'i, ko'krak og'rig'i, nafas qisishi, ko'rish buzilishi yoki chalkashlik bo'lsa — shoshilinch yordam"
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "bosish shu yerda, kerak bo'lsa chuqurroq.",
+          "yangi": "bosish shu yerda, kerak bo'lsa chuqurroq; navbatchi boshqacha aytsa, uning ko'rsatmasi bajariladi."
+        },
+        {
+          "fayl": "01-oquv-dasturi.md",
+          "eski": "guide-to-donning-putting-on-and-doffing-removing-ppe-non-agp-in-adult-social-care-settings-text-only-version (tekshirilgan: 2026-12-22)",
+          "yangi": "guide-to-donning-putting-on-and-doffing-removing-ppe-non-agp-in-adult-social-care-settings-text-only-version. Mehnat xavfsizligi idorasi (HSE): issiq suv va kuyish xavfi. https://www.hse.gov.uk/healthservices/scalding-burning.htm (tekshirilgan: 2026-12-22)"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; 03-kompetensiya-matritsasi.md",
-      "joy": "01: 3-modulning oraliq nazorat gapi, 6.2-, 7.6-mavzular, N7; 02: 47-, 59-, 60-qatorlar; 03: A1.02.3 ning yurish qatori; 06: 3-modulning «Oraliq nazorat» bandi",
+      "fayl": "00-pasport.md",
+      "joy": "«O'qituvchiga talablar», ikkinchi band",
       "ogirlik": "mayda",
-      "muammo": "7-band: «chek» ikki ma'noda ishlatilgan: imtihonda tortiladigan qur'a va do'kon cheki. Ikkalasi glossariyda yo'q.",
-      "tuzatish": "Birinchisini hamma joyda «qur'a» deb almashtiring yoki ikkalasini glossariyga izohi bilan kiriting."
+      "muammo": "2-band: tuzatishda 37-dars boshiga tiqilishda yordam ko'rsatuvi qo'shilgan, pasport esa birinchi yordamni o'qigan mutaxassisni faqat 8-, 38- va 48-mashg'ulotlarga so'raydi. 37-darsda o'quvchilar bir-birini haqiqiy ovqat bilan ovqatlantiradi.",
+      "tuzatish": "37-mashg'ulotni ham qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "00-pasport.md",
+          "eski": "8-, 38- va 48-mashg'ulotlarda uni ko'rsatadi",
+          "yangi": "8-, 37-, 38- va 48-mashg'ulotlarda uni ko'rsatadi"
+        }
+      ],
+      "yamaldi": true
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«To'rt bemor kartasi» ostidagi xatboshi; «Har modul bo'yicha eslatma», kirish xatboshisi; 34- va 37-dars eslatmalari",
+      "ogirlik": "mayda",
+      "muammo": "12-band: hajmi 5 701 so'z, shablonda — 5 000 gacha; keraksiz takror kam. So'zma-so'z qaytgani uch joy: nafas soni (H2 osti va 13-dars), «qorni siqilgan odamni shifokor ko'radi» (H2 va 38-dars), 38 °C qoidasi (bemor kartalari osti, H2 va 12-dars). Ma'nosi qaytgani: uzoq yotish xavflari (20 va 34), tiqilishdagi yordam (X4, 37 va 38), baholovchilar soni (kirish xatboshisi va 7-modul). «Yakuniy loyiha bosqichlari» H1–H11 ni «Bog'liqlik» jadvalidan, «Xavfsizlik chegaralari» birinchi uch qatorni «Vakolat chegarasi» dan takrorlaydi, lekin bu bo'limlarning hammasini shablon so'raydi.",
+      "tuzatish": "Quyidagi to'rt joyni qisqartiring; nafas soni 8-kamchilik yamog'ida qisqaradi. Xavfsizlikka oid qolgan takrorlar tursin.",
+      "yamoq": [
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Hammasi uchun bir xil: harorat 38 °C va undan yuqori — shu kuni hamshiraga.",
+          "yangi": "Harorat chegarasi hammasida bir xil: 38 °C (H2)."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": " Jadval kontraktura, tromb va dimlanish xavfini ham kamaytiradi.",
+          "yangi": ""
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Dars boshida o'qituvchi gavda mulyajida 3 daqiqa ko'rsatadi: yo'tala olmasa — 103, besh zarb, besh siqish.",
+          "yangi": "Dars boshida o'qituvchi X4 dagi yordamni gavda mulyajida 3 daqiqa ko'rsatadi."
+        },
+        {
+          "fayl": "06-yozuvchi-yoriqnomasi.md",
+          "eski": "Oraliq nazoratda ikki baholovchi, yakuniy imtihonda har krovatga bittadan. ",
+          "yangi": "Oraliq nazoratda ikki baholovchi. "
+        }
+      ],
+      "yamaldi": true
     }
   ],
-  "tekshiruvchi_izohi": "Soatlar (36 + 84 = 120), modul nomlari, natija kodlari, matritsa va 06 dagi hisoblar qayta sanaldi va to'g'ri; 0158 va 0054 standartlari, MMK ning ochiq qismi, lex.uz hujjatlari, Qizil Xoch federatsiyasi, JSST, NICE va Britaniya manbalari ochib solishtirildi, inyeksiya, doza, tashxis yoki yara davolashni o'rgatadigan joy topilmadi. To'xtatgan sabab — 103 va birinchi yordam tartibi, ko'chirish qarori, standart qamrovi, nazorat va imtihon vaqti; tuzatilgach, bu qismlarni tibbiyot xodimi ko'rishi shart.",
+  "tekshiruvchi_izohi": "Avvalgi 22 kamchilikning (8 jiddiy, 14 mayda) hammasi yopilgan va bog'liq fayllarga o'tgan, tuzatuvchi birortasini rad etmagan; ko'chirish mezoni va imtihon vaqtining kichik qoldig'i 1–3- va 9-kamchiliklarda. Inyeksiya, tomchi dori, dori tanlash, doza, tashxis yoki yara davolashni o'rgatadigan joy topilmadi. Birinchi yordam Qizil Xoch federatsiyasi yo'riqnomasining (18-manba) saqlangan nusxasi bilan bet-bet solishtirildi (128–136, 170–173, 175–177, 187–189, 213–216, 223–225, 228–236, 264–265, 291–293, 295–297, 337–339): tartib mos, ko'rsatilgan betlar to'g'ri, 01, 02, 04, 06 va glossariyda ketma-ketlik bir xil. Skriptda qayta sanaldi: 36 + 84 = 120 soat, 15 natija kodi, matritsaning 41 qatori — farq yo'q. Nazorat vaqtlari 45, 50, 60, 60, 55 va 60, imtihon 80 daqiqa, K1 80 + 20 ball — yig'indilar to'g'ri; to'rt baholovchi yetadi, ikkitasi amaldagi matn bilan yetmaydi. lex.uz dan 265-I, 41-modda va 290-son, 32-bob ko'rildi. Ocholmaganim: 19-manba (RCUK) va OSHA sahifalari — qidiruv faqat havola berdi; «krovatdagi odam polga tushirilmaydi» qoidasi avvalgi tekshiruvga tayanadi, uni tibbiyot xodimi alohida tasdiqlasin. Yamoqlar nusxada ketma-ket sinaldi, keyin ham tekshir.py xatosiz. 1–8-, 11- va 12-kamchiliklar xavfsizlikka tegadi: yamog'i dars yozish boshlanishidan oldin qo'llansin.",
   "tekshirildi": "2026-12-22"
 }

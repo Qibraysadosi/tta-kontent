@@ -12,8 +12,8 @@ Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`. Qolgan hammasi shu ye
 ## Avval o'qing
 
 1. `umumiy/ishchi-yoriqnoma.md` va `umumiy/uslub-qollanma.md` — to'liq.
-2. `python3 tools/boshqaruv.py topshiriq <KOD> <N>` — mavzu, papka nomi, qo'shni darslar, natija kodlari. **Fayllar aynan shu ko'rsatilgan papkaga yoziladi.**
-3. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` — o'quv misoli, «Xavfsizlik chegaralari» (A5–A9 da «Vakolat chegarasi», C da «Moslashtirish» ham) va o'z modulingiz bo'limi; qolganini jadvaldan mashg'ulot raqami bo'yicha qidiring.
+2. `python3 tools/boshqaruv.py topshiriq <KOD> <N>` — mavzu, papka nomi, qo'shni darslar, natija kodlari, o'quv dasturidagi shu mavzu matni, `06` dan shu darsga tegishli qatorlar va yangilanadigan raqamlar. **Fayllar aynan shu ko'rsatilgan papkaga yoziladi.**
+3. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` ni to'liq o'qish shart emas: 2-banddagi buyruq oxirida «TO'LIQ O'QILADIGAN BO'LIMLAR» qator oralig'i bilan chiqadi — `Read` ga `offset` va `limit` berib, aynan shularni o'qing. Qolgan jadvallardan darsingizga tegishli qatorlar buyruq chiqishida turibdi; biror kelishuv noaniq bo'lsa, faylda qidiring.
 4. `dasturlar/<papka>/04-manbalar.md` — «Manbalar jadvali» va mavzuga oid bo'lim; `00-pasport.md` — «Xona, jihoz va sarf materiallari». Fakt faqat shu manbalardan yoki rasmiy saytlardan.
 5. `dasturlar/<papka>/qoshimcha/glossariy.md` — faqat shu mavzu atamalari.
 6. `umumiy/namuna-dars/` — sifat namunasi. Tuzilmani va chuqurlikni oling, matnni ko'chirmang. Hajmni undan olmang: u 1-mashg'ulot; me'yor — uslub qo'llanmasining 10-bo'limi.

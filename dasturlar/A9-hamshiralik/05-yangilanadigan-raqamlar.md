@@ -1,7 +1,7 @@
 ---
 dastur: A9-hamshiralik
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

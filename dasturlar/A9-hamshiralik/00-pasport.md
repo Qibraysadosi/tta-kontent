@@ -3,7 +3,7 @@ dastur: A9-hamshiralik
 tur: pasport
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -92,7 +92,7 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 ## O'qituvchiga talablar
 
 - Tibbiyot hamshirasi yoki shifokor, bemor parvarishida kamida 3 yil tajriba (markaz talabi; solishtirish uchun — manba: 24).
-- Birinchi yordamni o'qigan; 8-, 38- va 48-mashg'ulotlarda uni ko'rsatadi yoki shunday mutaxassisni taklif qiladi (markaz talabi).
+- Birinchi yordamni o'qigan; 8-, 37-, 38- va 48-mashg'ulotlarda uni ko'rsatadi yoki shunday mutaxassisni taklif qiladi (markaz talabi).
 - Kattalarni o'qitgan, rozilik va sir saqlash tartibini yuritadi (markaz talabi; asosi — manba: 13).
 - Oraliq nazoratda ikki, yakuniy imtihonda to'rt baholovchi bo'ladi, har krovatga bittadan: hamshira yoki yordamchi o'qituvchi (markaz talabi).
 

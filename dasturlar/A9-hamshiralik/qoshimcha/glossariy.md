@@ -1,7 +1,7 @@
 ---
 dastur: A9-hamshiralik
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

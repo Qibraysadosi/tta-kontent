@@ -18,7 +18,7 @@ Tartib yuqoridan pastga. Band matni o'zgartirilmaydi, faqat belgisi o'zgaradi; y
 - [ ] T1-A6 — Massaj: hujjatlar to'plami
 - [x] T1-A7 — Vizajistlik: hujjatlar to'plami
 - [x] T1-A8 — Ayollar sartaroshligi: hujjatlar to'plami
-- [ ] T1-A9 — Hamshiralik ishi asoslari (bemor parvarishi): hujjatlar to'plami
+- [x] T1-A9 — Hamshiralik ishi asoslari (bemor parvarishi): hujjatlar to'plami
 - [ ] T1-B1 — Buxgalter (o'rta malakali), 5-daraja: me'yoriy asos, kasbiy standart tahlili, test spetsifikatsiyasi
 - [ ] T1-B2 — Videomontajchi: me'yoriy asos, kasbiy standart tahlili, test spetsifikatsiyasi
 - [ ] T1-B3 — Parvarishlash xodimi, 53220, 3-daraja: me'yoriy asos, kasbiy standart tahlili, test spetsifikatsiyasi
