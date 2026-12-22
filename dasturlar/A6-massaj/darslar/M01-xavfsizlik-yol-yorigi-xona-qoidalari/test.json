@@ -1,0 +1,97 @@
+{
+  "dastur": "A6-massaj",
+  "mashgulot": 1,
+  "mavzu": "Xavfsizlik yo'l-yo'rig'i va xona qoidalari",
+  "savollar": [
+    {
+      "id": "A6-M01-Q01",
+      "savol": "Massaj xonasiga birinchi marta kirdingiz. Eshik oldida to'xtab, avval nimani bilib olasiz?",
+      "variantlar": ["Chiqish yo'li qayerdaligini", "Moy qaysi javonda turishini", "Choyshablar nechta ekanini", "Massaj stoli balandligini"],
+      "togri": 0,
+      "izoh": "Olti bekat eshikdan boshlanadi: olov yoki tutun chiqsa, birinchi kerak bo'ladigan joy — chiqish yo'li.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q02",
+      "savol": "Moy tomgan joy artildi va sovunli suv bilan yuvildi. U yerdan qachon yurish mumkin?",
+      "variantlar": ["Artib bo'lingan zahoti", "Pol qurigandan keyin", "Ustiga sochiq tashlangach", "Moy ko'rinmay qolgach"],
+      "togri": 1,
+      "izoh": "Nam pol ham sirpantiradi. Shuning uchun moy yuvilgandan keyin ham pol qurishi kutiladi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q03",
+      "savol": "Sherigingiz «to'xta» dedi. Birinchi harakatingiz qaysi?",
+      "variantlar": ["Nima bo'lganini so'rayman", "Bosimni sal kamaytiraman", "Boshlagan ishimni tugataman", "Qo'limni darhol olaman"],
+      "togri": 3,
+      "izoh": "Avval qo'l olinadi, keyin bir qadam orqaga chekiniladi va «To'xtadim» deyiladi. Sababi so'ralmaydi.",
+      "daraja": "oson",
+      "natija": "N3"
+    },
+    {
+      "id": "A6-M01-Q04",
+      "savol": "Darsda ko'rsatish uchun yotadigan model oldindan nima beradi?",
+      "variantlar": ["Og'zaki va'da", "Tibbiyot diplomi", "Yozma rozilik", "Pasport nusxasi"],
+      "togri": 2,
+      "izoh": "Kamera o'qituvchi stolini oladi, shuning uchun u yerda yotadigan model oldindan yozma rozilik beradi.",
+      "daraja": "oson",
+      "natija": "N3"
+    },
+    {
+      "id": "A6-M01-Q05",
+      "savol": "Stol yonida polga moy tomdi, sherigingiz shu tomonga kelyapti. Avval nima qilasiz?",
+      "variantlar": ["Qog'oz sochiq olib kelgani ketaman", "Uni baland ovozda ogohlantiraman", "Egilib, moyni tez artib tashlayman", "Stolni boshqa tomonga suraman"],
+      "togri": 1,
+      "izoh": "Avval ovoz, keyin qo'l: sochiq olib kelguncha yoki artguncha sherigingiz moyni bosib, yiqilishi mumkin.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q06",
+      "savol": "Dars paytida xona burchagidan tutun chiqayotganini birinchi bo'lib siz ko'rdingiz. Nima qilasiz?",
+      "variantlar": ["Sumkamni olib, keyin chiqaman", "Derazani ochib, kutib turaman", "Hammani ogohlantirib, chiqaman", "O't o'chirgichni izlab, qolaman"],
+      "togri": 2,
+      "izoh": "Boshqalar tutunni ko'rmagan bo'lishi mumkin. Shuning uchun avval ogohlantiriladi, narsalar olinmaydi, o't o'chirgichni darsda o'qituvchi ishlatadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q07",
+      "savol": "Nigora bugun model bo'lishni istamasligini aytdi. O'qituvchi qanday yo'l tutadi?",
+      "variantlar": ["Sababini so'ramaydi, bahosini tushirmaydi", "Sababini yozma tushuntirishini so'raydi", "Uni keyingi darsda ikki marta model qiladi", "Sherigidan uni ko'ndirishni iltimos qiladi"],
+      "togri": 0,
+      "izoh": "Model bo'lish majburiy emas. Istamagan odamdan sababi so'ralmaydi, bahosi ham kamaymaydi.",
+      "daraja": "orta",
+      "natija": "N3"
+    },
+    {
+      "id": "A6-M01-Q08",
+      "savol": "Ertalab qo'lingizga toshma chiqdi, bugun esa amaliy dars bor. Nima qilasiz?",
+      "variantlar": ["Qo'lqop kiyib, hammadek ishlayman", "Guruhdan maslahat so'rab, ishlayman", "Hech kimga aytmay, orqada turaman", "Darsdan oldin o'qituvchiga aytaman"],
+      "togri": 3,
+      "izoh": "Toshma, yara, isitma yoki yo'tal haqida o'qituvchiga darsdan oldin, yakka aytiladi. O'sha kuni o'quvchi faqat kuzatadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q09",
+      "savol": "Eshik yo'lidagi moy artildi, pol hali nam. Shu payt tutun ko'rindi. Nima qilasiz?",
+      "variantlar": ["Pol quriguncha hammani xonada ushlab turaman", "Nam joydan yugurib o'tib, birinchi chiqaman", "Ogohlantirib, nam joyni chetlab chiqaman", "Avval polni quruq artib, keyin chiqaman"],
+      "togri": 2,
+      "izoh": "Ikki qoida birga ishlaydi: tutunda hamma ogohlantiriladi va kutmasdan chiqiladi, nam poldan esa yurilmaydi — uni chetlab o'tasiz.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    },
+    {
+      "id": "A6-M01-Q10",
+      "savol": "Sherigingiz «to'xta» dedi, siz qo'lingizni oldingiz. U jim, rangi oqarib ketyapti. Endi nima qilasiz?",
+      "variantlar": ["Sababini bilguncha savol beraman", "O'qituvchini chaqirib, yonida turaman", "Davom etishimni aytguncha kutaman", "Suv keltirish uchun tashqariga chiqaman"],
+      "togri": 1,
+      "izoh": "Odatda «to'xta»dan keyin jim kutiladi. Rangi oqargan odam — istisno: o'qituvchi chaqiriladi, odam yolg'iz qoldirilmaydi.",
+      "daraja": "qiyin",
+      "natija": "N3"
+    }
+  ]
+}
