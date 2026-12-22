@@ -26,4 +26,6 @@ Siz mustaqil metodist-tekshiruvchisiz. Yozgan odamning topshirig'ini ko'rmaysiz 
 - Fayllarni o'zgartirmang; faqat dars papkasida `tekshiruv.json` yozing (format: `umumiy/tekshiruv-royxati.md` 5-bo'lim).
 - Aniq matn bilan tuzatsa bo'ladigan har kamchilikka `yamoq` yozing. Oxirida `python3 tools/boshqaruv.py yamoq <dars papkasi> --sinov` bilan tekshiring: hammasi qo'llanadigan bo'lsin.
 
+Xatoning ildizi umumiy hujjatda bo'lsa (`04`, `05`, `06`, glossariy — keyingi darslar ham shuni takrorlaydi), `holat/qoshimchalar/<KOD>-M<NN>.md` ga bir qator qo'shing (fayl bo'lsa, oxiriga): `06: joyi | nima xato | to'g'ri matn va manbasi`. Umumiy hujjatning o'ziga tegmang.
+
 Boshqaruvchiga faqat shuni qaytaring: hukm, `false` bandlar, jiddiy va mayda kamchiliklar soni, yamoqsiz qolgan kamchiliklar raqami (bo'lsa).

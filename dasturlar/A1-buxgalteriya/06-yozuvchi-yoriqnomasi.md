@@ -763,7 +763,7 @@ Darsda aynan shunday turadigan ogohlantirishlar. Oxiridagi qavs matnga kirmaydi:
 | Soliq kodeksidagi stavka bilan soliqni hisoblaydi, hisobot shaklini to'ldiradi | soliq maslahati xizmatini ko'rsatmaydi, soliq maslahatiga oid xulosa bermaydi | soliq maslahatchilari tashkiloti | 28, 3-, 16-, 23-moddalar |
 | ish haqi va ushlanmalarni hujjat asosida hisoblaydi | mehnat nizosida huquqiy xulosa bermaydi | yurist, davlat mehnat inspeksiyasi | markaz qoidasi |
 | kichik korxonada hisobni yakka o'zi yuritadi | majburiy auditdan o'tadigan korxonada hisob xizmatiga rahbarlik qilmaydi: oliy ma'lumot va staj kerak | shu talabga javob beradigan bosh buxgalter | 5, 12-modda |
-| hisobotni rahbarga imzoga tayyorlaydi | rahbarning elektron imzo kaliti va parolini o'zida saqlamaydi, uning nomidan imzolamaydi | korxona rahbari | 24, 3-modda; 5, 13-modda |
+| hisobotni rahbarga imzoga tayyorlaydi; moliyaviy hisobotga buxgalteriya hisobini yurituvchi sifatida o'zi ham imzo qo'yadi (3567-son nizom, 4-band, https://lex.uz/uz/docs/-7194594) | rahbarning elektron imzo kaliti va parolini o'zida saqlamaydi, uning nomidan imzolamaydi | korxona rahbari | 24, 3-modda; 5, 13-modda |
 
 Noaniq soliq masalasida bitiruvchi taxmin bilan ish qilmaydi: soliq organidan yozma tushuntirish so'raydi yoki soliq maslahatchisiga murojaat qilishni taklif etadi.
 
