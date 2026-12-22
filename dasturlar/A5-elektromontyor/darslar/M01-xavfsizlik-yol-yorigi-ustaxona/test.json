@@ -1,0 +1,97 @@
+{
+  "dastur": "A5-elektromontyor",
+  "mashgulot": 1,
+  "mavzu": "Xavfsizlik yo'l-yo'rig'i va ustaxona qoidalari",
+  "savollar": [
+    {
+      "id": "A5-M01-Q01",
+      "savol": "Ustaxonadagi hamma stenddan kuchlanishni birdan oladigan narsa qaysi?",
+      "variantlar": ["Xona chirog'ining o'chirgichi", "Stenddagi bitta avtomat", "Favqulodda o'chirish tugmasi", "Uzaytirgichning vilkasi"],
+      "togri": 2,
+      "izoh": "Tugma bosilsa, hamma stend birdan kuchlanishsiz qoladi. Chiroq o'chirgichi, vilka va bitta stendning avtomati faqat o'ziga ulangan narsani o'chiradi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q02",
+      "savol": "Birinchi darsga kela olmadingiz. Amaliy ishga qo'yilish uchun nima qilasiz?",
+      "variantlar": ["Yo'l-yo'riqdan o'tib, imzo qo'yaman", "Sherigimdan qoidalarni so'rab olaman", "Konspektni uyda o'qib chiqaman", "Testda 7 ta to'g'ri javob olaman"],
+      "togri": 0,
+      "izoh": "Yo'l-yo'riqdan keyingi mashg'ulotgacha alohida o'tiladi va imzo qo'yiladi. Konspekt bilan test yordam beradi, lekin imzoning o'rnini bosmaydi.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q03",
+      "savol": "Asbob bilan ishlanadigan darsga to'rt o'quvchi keldi. Qaysi biri to'g'ri kiyingan?",
+      "variantlar": ["Kalta yeng, yopiq krossovka, soati yechilgan", "Uzun yeng, shippak, soati yechilgan", "Uzun yeng, yopiq krossovka, barmog'ida uzuk", "Uzun yeng, yopiq krossovka, soati yechilgan"],
+      "togri": 3,
+      "izoh": "Uch shart birga bajariladi: uzun yeng, yopiq poyabzal, yechilgan uzuk va soat. Qolgan uch o'quvchida bittadan shart buzilgan.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q04",
+      "savol": "Malika opaning xonadonida ish boshlanishidan oldin kuchlanish yo'qligini ko'rsatkich bilan kim tekshiradi?",
+      "variantlar": ["Yordamchi Jasur", "Boshliq Karim aka", "Malika opaning o'zi", "Ta'minot korxonasi xodimi"],
+      "togri": 1,
+      "izoh": "Bu ishga kamida III malaka guruhi kerak. Jasur hali yordamchi, shuning uchun tekshirishni brigada boshlig'i Karim aka qiladi.",
+      "daraja": "oson",
+      "natija": "N14"
+    },
+    {
+      "id": "A5-M01-Q05",
+      "savol": "Stenddan olov chiqdi, tugmagacha yo'l ochiq. Sherigingiz bir chelak suv ko'tarib keldi. Unga nima deysiz?",
+      "variantlar": ["Ozroq seping, faqat olovning o'ziga", "Suvni qo'ying, tugmani bosib chiqamiz", "Menga bering, uzoqroqdan o'zim sepaman", "Bu kam, yana ikki chelak olib keling"],
+      "togri": 1,
+      "izoh": "Suv tokni o'tkazadi, shuning uchun elektr jihoziga sepilmaydi. Yo'l xavfsiz bo'lsa, tugma bosiladi, keyin hamma narsalarini olmay chiqadi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q06",
+      "savol": "Dars ketyapti, yong'in yo'q. O't o'chirgich oldida stul turganini ko'rdingiz. Nima qilasiz?",
+      "variantlar": ["Dars tugashini kutib, keyin aytaman", "O't o'chirgichni ochiqroq joyga olaman", "Yong'in yo'q ekan, e'tibor bermayman", "O'qituvchiga aytaman, yo'lini ochamiz"],
+      "togri": 3,
+      "izoh": "O't o'chirgich oldi doim bo'sh turadi, o'zi esa joyidan olinmaydi: xavf paytida uni o'z joyidan izlashadi. Olov chiqqanda stulni surishga vaqt bo'lmaydi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q07",
+      "savol": "Stendda bir o'quvchini tok uryapti, ikkinchisi uning qo'lidan tortmoqchi. Birinchi harakatingiz qanday bo'ladi?",
+      "variantlar": ["Ikkinchisiga yordam berib, birga tortaman", "Telefonni olib, 103 ga qo'ng'iroq qilaman", "«Tegmang!» deb, tugmani bosaman", "O'qituvchini izlab, tashqariga chiqaman"],
+      "togri": 2,
+      "izoh": "Qo'l tekkizgan odamga ham tok o'tadi, shuning uchun avval kuchlanish olinadi va ruxsat kutilmaydi. O'qituvchi bilan 103 — keyingi qadamlar.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q08",
+      "savol": "Podyezddagi qavat shchitining eshigi sinib, ochiq qolibdi. Bu haqda kimga xabar berasiz?",
+      "variantlar": ["Elektr ta'minoti korxonasining o'ziga", "Uyni boshqaradigan tashkilotga", "Eng yaqin xonadonning egasiga", "Karim akaning brigadasiga"],
+      "togri": 1,
+      "izoh": "Qavat shchitiga uyni boshqaradigan tashkilot qaraydi. Elektr ta'minoti korxonasining ishi — hisoblagich va plomba. Shchitga o'zingiz tegmaysiz.",
+      "daraja": "orta",
+      "natija": "N14"
+    },
+    {
+      "id": "A5-M01-Q09",
+      "savol": "Stenddan quyuq tutun chiqyapti, boshqaruv shchiti ham tutun ichida qoldi. O'qituvchi xonada yo'q. Nima qilasiz?",
+      "variantlar": ["Ogohlantiraman, tugmani bosmay chiqaman", "Nafasni ushlab, tugmani bosib kelaman", "O't o'chirgichni olib, tutunga yaqinlashaman", "Tugma atrofidagi tutun tarqalishini kutaman"],
+      "togri": 0,
+      "izoh": "Tugma faqat yo'li xavfsiz bo'lsa bosiladi, bu yerda esa u tutun ichida. Hamma ogohlantiriladi, chiqiladi va shu zahoti 101 yoki 112 ga qo'ng'iroq qilinadi.",
+      "daraja": "qiyin",
+      "natija": "N1"
+    },
+    {
+      "id": "A5-M01-Q10",
+      "savol": "Karim akaning brigadasida birinchi haftangiz. Montajchi: «Kuchlanish olingan, oxirgi rozetkani o'zingiz ulab turing», — deb tushlikka ketdi. Nima qilasiz?",
+      "variantlar": ["Ruxsat bor, rozetkani sekin ulab qo'yaman", "Ko'rsatkich bilan tekshirib, keyin ulayman", "Jasurni chaqirib, rozetkani birga ulaymiz", "U qaytguncha simga tegmay, asbob sanayman"],
+      "togri": 3,
+      "izoh": "Ruxsatning o'zi yetmaydi: yordamchi montajchining ko'z oldida ishlaydi. Tekshirishga kamida III guruh kerak, ikkinchi yordamchi esa montajchining o'rnini bosmaydi.",
+      "daraja": "qiyin",
+      "natija": "N14"
+    }
+  ]
+}
