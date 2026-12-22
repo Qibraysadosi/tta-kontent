@@ -74,7 +74,7 @@ Bir tushunchaga bitta atama ishlatiladi. Atama birinchi marta uchraganda ruschas
 | rukn | рубрика | sahifada muntazam qaytadigan doimiy mavzu | rubrika | 15 |
 | sarlavha | заголовок | post yoki e'londa odamni o'qishga undaydigan qisqa qator | zagolovok | 18 |
 | segment | сегмент | ehtiyoji o'xshash mijozlar guruhi | — | 8 |
-| sinov | тест | bitta narsasi farq qiladigan ikki e'lonni teng sharoitda solishtirish | A/B test | 49 |
+| sinov | тест | bitta narsasi farq qiladigan ikki e'lonni teng sharoitda solishtirish; kabinetda — A/B test | — | 49 |
 | SMM mutaxassisi | специалист по соцсетям | biznesning ijtimoiy tarmoqdagi sahifasini yuritadigan xodim | smmchi | 1 |
 | sotuv voronkasi | воронка продаж | mijozning ko'rishdan buyurtmagacha bosib o'tadigan bosqichlari | — | 35 |
 | spam | спам | so'ramagan odamlarga yuborilgan ommaviy xabar | rassilka | 6 |

@@ -13,17 +13,17 @@ mutaxassis_tekshiruvi: tavsiya
 
 ________________ M. K. Karimbekova
 
-2026-yil «____» ________________
+20____-yil «____» ________________
 
 # «Marketing: SMM va target reklama» kursining o'quv dasturi
 
-Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2026-yil.
+Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2027-yil.
 
 ## 1. Tushuntirish xati
 
 ### 1.1. Dastur kimga mo'ljallangan
 
-Dastur 17 yoshdan katta, ishlamaydigan va o'qimaydigan fuqarolar uchun tuzilgan. SMM — biznesning ijtimoiy tarmoqdagi sahifasini yuritish, target reklama — shu tarmoqda tanlangan odamlarga ko'rsatiladigan pullik e'lon. Marketing bo'yicha oldingi bilim talab qilinmaydi: telefonda ijtimoiy tarmoq ilovasidan foydalanish, o'zbek tilida xabar yozish va foizni hisoblash yetarli. Kurs tinglovchini shu ikki ishga tayyorlaydi: kichik biznes sahifasini yuritish va reklama kampaniyasini sozlash. Bitiruvchi yordamchi mutaxassis bo'lib ishga kiradi yoki o'zini o'zi band qilgan shaxs sifatida buyurtma oladi. Kurs ish bilan ta'minlashni yoki daromad miqdorini kafolatlamaydi.
+Dastur 17 yoshdan katta, ishlamaydigan va o'qimaydigan fuqarolar uchun tuzilgan. SMM — biznesning ijtimoiy tarmoqdagi sahifasini yuritish, target reklama — shu tarmoqda tanlangan odamlarga ko'rsatiladigan pullik e'lon. Marketing bo'yicha oldingi bilim talab qilinmaydi: telefonda ijtimoiy tarmoq ilovasidan foydalanish, o'zbek tilida xabar yozish va foizni hisoblash yetarli. Kurs «Marketolog» kasbining 4-daraja funksiyalariga moslangan va tinglovchini ikki ishga tayyorlaydi: kichik biznes sahifasini yuritish va reklama kampaniyasini sozlash. Bitiruvchi yordamchi mutaxassis bo'lib ishga kiradi yoki o'zini o'zi band qilgan shaxs sifatida buyurtma oladi. Kurs ish bilan ta'minlashni yoki daromad miqdorini kafolatlamaydi.
 
 ### 1.2. Maqsad va vazifalar
 
@@ -42,7 +42,7 @@ Vazifalar:
 
 1. O'zbekiston Respublikasining 2020-yil 23-sentabrdagi O'RQ-637-son «Ta'lim to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-5013007
 2. Vazirlar Mahkamasining 2025-yil 17-iyundagi 369-son qarori, 3-band: nodavlat kasb-hunarga o'qitish tashkilotlari ta'lim dasturini kasbiy standartga muvofiq ishlab chiqadi — https://lex.uz/uz/docs/-7577924
-3. «Marketing bo'yicha mutaxassislar» kasbiy standarti, reyestr raqami UZ-KS-2026-T1.0-0191; mehnat va kasbiy faoliyatning yordamchi tarmoqlararo turlari sohasidagi tarmoq kengashining 2026-yil 25-sentabrdagi 2-son bayoni bilan tasdiqlangan; 24311 — «Marketing bo'yicha mutaxassis», 4-malaka darajasi — https://mmtri.uz/en/pub-detail/370/
+3. «Marketing va brend boshqaruvi» kasbiy standarti, reyestr raqami UZ-KS-2026-T1.0-0100; investitsiyalar, bank va savdo sohalari tarmoq kengashining 2026-yil 13-fevraldagi 2-son bayoni bilan tasdiqlangan; 24311005 — «Marketolog», 4-malaka darajasi (https://mmtri.uz/uz/pdf-opke/254/). Qo'shimcha asos — «Marketing bo'yicha mutaxassislar» kasbiy standarti, UZ-KS-2026-T1.0-0191; tarmoq kengashining 2026-yil 25-sentabrdagi 2-son bayoni bilan tasdiqlangan; 24311 — «Marketing bo'yicha mutaxassis», 4-malaka darajasi — https://mmtri.uz/en/pub-detail/370/
 4. Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori: vaucher asosida kasbga o'qitish, yakuniy imtihon va davomat shartlari — https://lex.uz/uz/docs/-7694451
 5. O'zbekiston Respublikasining 2022-yil 7-iyundagi O'RQ-776-son «Reklama to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-6052631
 6. O'zbekiston Respublikasining 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni — https://lex.uz/uz/docs/-4396419
@@ -50,13 +50,13 @@ Vazifalar:
 8. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova: mehnatni muhofaza qilish bo'yicha yo'l-yo'riq berish tartibi — https://lex.uz/uz/docs/-7942768
 9. Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova: qo'shimcha ta'lim ko'rsatish shartlari, o'quv xonasi va yakuniy hujjat — https://lex.uz/uz/docs/-5877863
 
-Vaucher asosida o'qiydigan guruhda Kambag'allikni qisqartirish va bandlik vazirligi tasdiqlagan namunaviy dastur qo'llanadi (4-hujjat, nizomning 3- va 18-bandlari). Namunaviy dastur olingach, ushbu dasturning mavzulari va soatlari u bilan solishtiriladi; farq bo'lsa, vazirlikka taklif beriladi.
+Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar).
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
 Dastur 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa). Haftasiga 3 mashg'ulot o'tiladi, kurs 20 hafta davom etadi. Boshlanish sanasi va dars jadvali guruh ochilganda markaz buyrug'i bilan belgilanadi. Guruhda 10–15 kishi o'qiydi. Nazariyaga 36 soat (30 foiz), amaliyotga 84 soat (70 foiz) ajratilgan. Juftlikda ish, rolli mashq, vaziyat tahlili va loyiha usuli qo'llanadi: har tinglovchi bitta mahalliy biznes yoki o'quv keysi bilan kurs oxirigacha ishlaydi.
 
-Reklama kabineti demo tarzda va qoralama holatida ko'rsatiladi: reklama ishga tushirilmaydi, pul sarflanmaydi. Video darslar o'quv soatiga kirmaydi, ular uyda ko'riladigan qo'shimcha material hisoblanadi.
+Reklama kabineti markazning to'lov usuli ulanmagan akkauntida, qoralama holatida ko'rsatiladi: reklama ishga tushirilmaydi, pul sarflanmaydi. Video darslar o'quv soatiga kirmaydi, ular uyda ko'riladigan qo'shimcha material hisoblanadi.
 
 | Modul | Haftalar | Mashg'ulotlar | Hajmi, soat | Nazorat |
 |---|---|---|---|---|
@@ -70,11 +70,13 @@ Reklama kabineti demo tarzda va qoralama holatida ko'rsatiladi: reklama ishga tu
 
 ### 1.5. Baholash va yakuniy hujjat
 
-Joriy nazorat har mashg'ulotda o'tadi: amaliy ish va 10 savollik test; u yakuniy ballga qo'shilmaydi. Yakuniy ball uch qismdan yig'iladi: oltita oraliq nazorat — 30 foiz, yakuniy test — 20 foiz, yakuniy amaliy imtihon — 50 foiz. Har nazorat 100 ballik shkalada baholanadi. Yakuniy testda o'tish chegarasi — 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (4-hujjat, nizomning 25-bandi). Markazning ichki talabi bo'yicha yakuniy amaliy imtihonda ham chegara 71 ball, oraliq nazoratda — 56 ball.
+Joriy nazoratda amaliy ish mashg'ulotda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi. Yakuniy ball uch qismdan yig'iladi: oltita oraliq nazorat — 30 foiz, yakuniy test — 20 foiz, yakuniy amaliy imtihon — 50 foiz.
 
-O'quv soatining 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi o'qishdan chetlashtiriladi (4-hujjat, nizomning 29-bandi). Yakuniy imtihonga kamida 60 soat qatnashgan tinglovchi qo'yiladi. Imtihondan o'ta olmagan tinglovchiga markaz qoidasi bo'yicha qo'shimcha mashg'ulot o'tkaziladi va imtihon qayta olinadi.
+Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
 
-Yakuniy test va amaliy imtihondan o'tgan tinglovchiga vaucher guruhida sertifikat, pullik guruhda guvohnoma beriladi. Bu hujjat malaka darajasini bermaydi: darajani malakani baholash markazi alohida tartibda tasdiqlaydi.
+O'quv soatining 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi o'qishdan chetlashtiriladi (o'sha nizom, 29-band). Yakuniy imtihonga kamida 60 soat qatnashgan tinglovchi qo'yiladi. Davomat 15- va 25-mashg'ulotlarda ko'rib chiqiladi, ko'p qoldirgan tinglovchi ogohlantiriladi. Testdan o'tmagan tinglovchi markaz qoidasi bo'yicha qo'shimcha mashg'ulotdan keyin uni qayta topshiradi.
+
+Yakuniy testdan kamida 71 ball olgan tinglovchiga vaucher guruhida sertifikat (vaucher nizomining 1-ilovasidagi namunada), pullik guruhda qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma beriladi. Bu hujjat malaka darajasini bermaydi: darajani malakani baholash markazi alohida tartibda tasdiqlaydi. Marketolog kasbi uchun standart 18 yosh va marketing, reklama yoki bozor tahlilida kamida 1–2 yil tajribani ham so'raydi (kasbiy standart, 13–14-betlar).
 
 ## 2. O'quv-mavzu rejasi
 
@@ -165,11 +167,11 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **1.5. Raqobatchi tahlili va SWOT** (2 soat, 5-mashg'ulot). Raqobatchini ochiq ma'lumot bo'yicha o'rganish: narx, yetkazish, kontent, javob tezligi. Nima qilinmaydi: soxta buyurtma berish, o'zini boshqa odam deb tanishtirish. Amaliy ish: juftlikda ikki raqobatchini jadvalda solishtirish, kuchli va zaif tomon, imkoniyat va xavfni SWOT jadvaliga yozish. Natija — solishtirish jadvali va undan chiqarilgan ikkita xulosa.
 
-**1.6. Halol reklama va qonun talablari** (2 soat, 6-mashg'ulot). «Reklama to'g'risida»gi Qonunning asosiy talablari: reklamani boshqa axborotdan ajratish, davlat tili, narxni so'mda ko'rsatish, va'daning dalili, muhim shartni yashirmaslik, odam nomi va tasviridan rozilik bilan foydalanish. Sun'iy obunachi, soxta sharh va spamning zarari. Amaliy ish: oltita namunani «Reklama tekshiruv varag'i» bilan ko'rib chiqish va xatosini to'g'rilab yozish. Varaq kurs oxirigacha har post va e'longa qo'llanadi.
+**1.6. Halol reklama va qonun talablari** (2 soat, 6-mashg'ulot). «Reklama to'g'risida»gi Qonunning asosiy talablari: reklamani boshqa axborotdan ajratish, davlat tili, narxni so'mda ko'rsatish, va'daning dalili, muhim shartni yashirmaslik, odam nomi va tasviridan rozilik bilan foydalanish. Aksiyaning sharti va muddati oldindan e'lon qilinadi, litsenziya yoki sertifikat kerak bo'lgan tovar hujjatsiz reklama qilinmaydi. Sun'iy obunachi, soxta sharh va spamning zarari. Amaliy ish: oltita namunani «Reklama tekshiruv varag'i» bilan ko'rib chiqish va xatosini to'g'rilab yozish. Varaq kurs oxirigacha har post va e'longa qo'llanadi.
 
 **1.7. Loyiha biznesi pasporti: 1-oraliq nazorat** (2 soat, 7-mashg'ulot). Yakuniy loyiha tarkibi va baholash mezonlari bilan tanishish. Loyiha uchun mahalliy biznes yoki tayyor o'quv keysi tanlanadi. Amaliy ish: biznes pasportini to'ldirish — mahsulot, narx, mijoz, hozirgi sahifa, asosiy muammo. Biznes egasining roziligi olinadi, shaxsga doir ma'lumot yozilmaydi.
 
-**1-oraliq nazorat** — 7-mashg'ulotda, 30 daqiqa: 10 savol va to'ldirilgan biznes pasporti.
+**1-oraliq nazorat** — 7-mashg'ulotda, 50 daqiqa: 10 savol va to'ldirilgan biznes pasporti.
 
 
 ### 2-modul. Auditoriya, brend va strategiya (14 soat)
@@ -188,7 +190,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **2.7. SMM strategiyasi: 2-oraliq nazorat** (2 soat, 14-mashg'ulot). Strategiya — tanlov: kim uchun, nima deymiz, qayerda, qanday natija uchun. Amaliy ish: oldingi varaqlardan bir betlik strategiyani yig'ish, bir-biriga zid joylarini tuzatish va 1 daqiqada aytib berish.
 
-**2-oraliq nazorat** — 14-mashg'ulotda, 30 daqiqa: 10 savol va bir betlik strategiya.
+**2-oraliq nazorat** — 14-mashg'ulotda, 50 daqiqa: 10 savol va bir betlik strategiya.
 
 
 ### 3-modul. Kontent-reja va kopirayting (16 soat)
@@ -209,7 +211,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **3.8. Oylik kontent-reja: 3-oraliq nazorat** (2 soat, 22-mashg'ulot). Oylik rejaning muvozanati: ruknlar, formatlar, mavsumiy kunlar, zaxira mavzu. Amaliy ish: haftalik reja va g'oyalar bankidan foydalanib, loyiha biznesi uchun 12 ta postli oylik rejani tuzish va uni bajarishga vaqt yetishini tekshirish.
 
-**3-oraliq nazorat** — 22-mashg'ulotda, 30 daqiqa: 10 savol va 12 ta postli oylik kontent-reja.
+**3-oraliq nazorat** — 22-mashg'ulotda, 50 daqiqa: 10 savol va 12 ta postli oylik kontent-reja.
 
 
 ### 4-modul. Surat, dizayn va qisqa video (16 soat)
@@ -220,7 +222,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **4.3. Karusel va Stories maketi** (2 soat, 25-mashg'ulot). Karusel tuzilmasi: birinchi slaydda savol, o'rtada bittadan fikr, oxirida chaqiriq. Stories kadrlari va chetida yozuv qo'yilmaydigan joylar. Amaliy ish: bitta foydali mavzuni 5 slaydli karusel va 3 kadrli Stories maketiga aylantirish, matnning telefonda o'qilishini tekshirish.
 
-**4.4. Mualliflik huquqi: rasm, musiqa, matn** (2 soat, 26-mashg'ulot). Asar yaratilgan paytdan himoyalanadi, ro'yxatdan o'tkazish shart emas. Internetdagi rasm, musiqa va matn kimniki, ruxsat va litsenziya nima, iqtibosning chegarasi. Odamning o'z tasviriga huquqi. Amaliy ish: sakkizta vaziyatni «mumkin», «mumkin emas» va «ruxsat kerak» deb ajratish, ruxsat so'rash xabarini yozish.
+**4.4. Mualliflik huquqi: rasm, musiqa, matn** (2 soat, 26-mashg'ulot). Asar yaratilgan paytdan himoyalanadi, ro'yxatdan o'tkazish shart emas. Internetdagi rasm, musiqa va matn kimniki, ruxsat va litsenziya nima. Iqtibosning chegarasi: u reklamada va sotuvchi postda ishlatilmaydi. Odamning o'z tasviriga huquqi. Amaliy ish: sakkizta vaziyatni «mumkin», «mumkin emas» va «ruxsat kerak» deb ajratish, ruxsat so'rash xabarini yozish.
 
 **4.5. Qisqa video ssenariysi va kadrlar** (2 soat, 27-mashg'ulot). Vertikal video tuzilmasi: birinchi uch soniya, asosiy qism, chaqiriq. Kadrlar jadvali: nima ko'rinadi, nima aytiladi, necha soniya. Amaliy ish: 20–30 soniyalik ssenariy va 5–7 kadrli jadval tuzish, vaqtini ovoz chiqarib o'lchash.
 
@@ -230,14 +232,14 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **4.8. Vizual to'plam: 4-oraliq nazorat** (2 soat, 30-mashg'ulot). Maketlarni bitta uslubga keltirish, fayllarni nomlash va saqlash. Amaliy ish: rasmli post, karusel, Stories, video muqovasi va tayyor videoni bitta to'plamga yig'ish, «Reklama tekshiruv varag'i» va mualliflik jadvali bo'yicha belgilab chiqish.
 
-**4-oraliq nazorat** — 30-mashg'ulotda, 30 daqiqa: 10 savol va vizual to'plam (to'rtta maket, bitta video).
+**4-oraliq nazorat** — 30-mashg'ulotda, 50 daqiqa: 10 savol va vizual to'plam (to'rtta maket, bitta video).
 
 
 ### 5-modul. Instagram, Telegram va sotuv (20 soat)
 
-**5.1. Instagram sahifasini sozlash** (2 soat, 31-mashg'ulot). Professional akkaunt turlari, nom va tavsif, aloqa tugmasi, birinchi 9 ta post tartibi. Xaridorga oldindan aytiladigan ma'lumot: sotuvchi nomi, aloqa, narx, yetkazish va to'lov sharti. Amaliy ish: sozlamalar tartibini ko'rsatish va loyiha biznesi uchun sahifa maketini to'ldirish.
+**5.1. Instagram sahifasini sozlash** (2 soat, 31-mashg'ulot). Professional akkaunt turlari, nom va tavsif, aloqa tugmasi, birinchi 9 ta post tartibi. Xaridorga oldindan aytiladigan ma'lumot: sotuvchining nomi va manzili, aloqa, narx, yetkazish, to'lov va bekor qilish sharti, shikoyat qayerga yozilishi. Amaliy ish: sozlamalar tartibini ko'rsatish va loyiha biznesi uchun sahifa maketini to'ldirish.
 
-**5.2. Instagram formatlari va statistikasi** (2 soat, 32-mashg'ulot). Rasm, karusel, Reels va Stories qaysi maqsadga mosligi. Qamrov, saqlash, ulashish; faollik darajasi (ER) formulasi. Amaliy ish: oltita postning tayyor statistikasidan ER ni hisoblash, formatlarni solishtirish va keyingi hafta nima ko'paytirilishini ikki gapda asoslash.
+**5.2. Instagram formatlari va statistikasi** (2 soat, 32-mashg'ulot). Rasm, karusel, Reels va Stories qaysi maqsadga mosligi. Tasmada post tartibini nima belgilashi — Instagram'ning rasmiy tushuntirishi bo'yicha. Qamrov, saqlash, ulashish; faollik darajasi (ER) formulasi. Amaliy ish: oltita postning tayyor statistikasidan ER ni hisoblash, formatlarni solishtirish va keyingi hafta nima ko'paytirilishini ikki gapda asoslash.
 
 **5.3. Telegram kanal va guruh yuritish** (2 soat, 33-mashg'ulot). Kanal, guruh va shaxsiy yozishmaning farqi; ochiq va yopiq kanal, qadalgan xabar, muhokama. Odamni so'ramasdan qo'shish va notanish odamlarga ommaviy xabar yuborish mumkin emas. Amaliy ish: yopiq sinov kanalini ochish, qadalgan xabar va uchta post namunasini joylash.
 
@@ -255,34 +257,34 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **5.10. Sahifa va voronka maketi: 5-oraliq nazorat** (2 soat, 40-mashg'ulot). Mijoz yo'lini boshidan oxirigacha tekshirish: post, sahifa, xabar, buyurtma. Amaliy ish: sahifa maketi, voronka va yozishma skriptini bitta to'plamga yig'ish. Guruhdosh mijoz rolida sinab ko'radi, topilgan bo'sh joylar to'ldiriladi.
 
-**5-oraliq nazorat** — 40-mashg'ulotda, 30 daqiqa: 10 savol va sahifa maketi, voronka, yozishma skripti.
+**5-oraliq nazorat** — 40-mashg'ulotda, 50 daqiqa: 10 savol va sahifa maketi, voronka, yozishma skripti.
 
 
 ### 6-modul. Target reklama va tahlil (22 soat)
 
-**6.1. Target reklama qanday ishlaydi** (2 soat, 41-mashg'ulot). Target reklama, oddiy post va bloger reklamasining farqi. Olti qadam: maqsad, auditoriya, joylashuv, budjet, e'lon, natija. Amaliy ish: olti qadamli sxemani chizish va o'quv misolida tushuntirish. Reklama kabineti o'qituvchi ekranida demo tarzda ko'rsatiladi, tinglovchi «Kampaniya varag'i»da ishlaydi.
+**6.1. Target reklama qanday ishlaydi** (2 soat, 41-mashg'ulot). Target reklama, oddiy post va bloger reklamasining farqi. Olti qadam: maqsad, auditoriya, joylashuv, budjet, e'lon, natija. Amaliy ish: olti qadamli sxemani chizish va o'quv misolida tushuntirish. Reklama kabineti faqat o'qituvchi ekranida, to'lov usuli ulanmagan akkauntda ko'rsatiladi, tinglovchi «Kampaniya varag'i»da ishlaydi.
 
 **6.2. Kampaniya maqsadi va tuzilmasi** (2 soat, 42-mashg'ulot). Uch daraja: kampaniya — maqsad; e'lonlar guruhi — auditoriya, joylashuv va budjet; e'lon — rasm yoki video, matn, tugma. Reklama kabinetidagi maqsadlar va ular qaysi vaziyatga mosligi. Amaliy ish: maqsadni tanlash, ikkita guruh va to'rtta e'londan iborat tuzilmani chizish va nomlash.
 
-**6.3. Reklama auditoriyasi va joylashuvi** (2 soat, 43-mashg'ulot). Hudud, yosh va qiziqish bo'yicha tanlash; juda tor va juda keng auditoriyaning kamchiligi. Joylashuv: tasma, Stories, Reels. Ish, uy-joy va moliya reklamasidagi cheklovlar. Amaliy ish: ikki segment uchun auditoriyani kampaniya varag'iga yozish va har tanlovni mijoz portreti bilan asoslash.
+**6.3. Reklama auditoriyasi va joylashuvi** (2 soat, 43-mashg'ulot). Hudud, yosh va qiziqish bo'yicha tanlash; juda tor va juda keng auditoriyaning kamchiligi. Joylashuv: tasma, Stories, Reels. Ish, uy-joy va moliya e'lonlari uchun alohida toifa qaysi mamlakatlarda majburiy ekani; odamni jinsi, millati yoki e'tiqodiga qarab kamsitish taqiqi. Amaliy ish: ikki segment uchun auditoriyani kampaniya varag'iga yozish va har tanlovni mijoz portreti bilan asoslash.
 
 **6.4. E'lon matni va maketi** (2 soat, 44-mashg'ulot). E'lon qismlari: rasm yoki video, asosiy matn, sarlavha, tugma. Bitta e'londa bitta taklif. E'lon nega rad etilishi mumkin. Amaliy ish: bitta taklif uchun ikki xil g'oyadagi e'lon tayyorlash, «Reklama tekshiruv varag'i» bo'yicha tekshirish va telefon ekranida ko'rish.
 
 **6.5. Lid forma va rozilik matni** (2 soat, 45-mashg'ulot). Lid forma qachon sahifaga yuborishdan qulay. Kam savol qoidasi, taqiqlangan savollar, ma'lumot nega yig'ilayotganini aytish, rozilik va uni qaytarib olish. Amaliy ish: to'rt savolli forma, rozilik matni va yakuniy xabarni yozib, kampaniya varag'iga qoralama qilib kiritish.
 
-**6.6. Reklama budjeti va prognoz** (2 soat, 46-mashg'ulot). Kunlik va umumiy budjet, qo'shilgan qiymat solig'i, biznes bajara oladigan buyurtma soni. Prognoz zanjiri: budjet, ko'rsatish, bosish, lid, sotuv. Amaliy ish: o'quv misoli raqamlari bilan prognoz jadvalini hisoblash va bitta shart o'zgarsa, natija qanday o'zgarishini ko'rish. Prognoz — taxmin, mijozga va'da qilinmaydi.
+**6.6. Reklama budjeti va prognoz** (2 soat, 46-mashg'ulot). Kunlik va umumiy budjet, qo'shilgan qiymat solig'i, so'mdagi summani akkaunt valyutasiga o'tkazish, biznes bajara oladigan buyurtma soni. Prognoz zanjiri: budjet, ko'rsatish, bosish, lid, sotuv. Amaliy ish: o'quv misoli raqamlari bilan prognoz jadvalini hisoblash va bitta shart o'zgarsa, natija qanday o'zgarishini ko'rish. Prognoz — taxmin, mijozga va'da qilinmaydi.
 
 **6.7. CPM, CTR, CPC va CPL hisobi** (2 soat, 47-mashg'ulot). Har ko'rsatkichning ma'nosi, formulasi va qaysi savolga javob berishi. Amaliy ish: to'rtta e'lon natijasini jadvalga kiritish, to'rt ko'rsatkichni formula bilan hisoblash, kalkulyatorda tekshirish va qaysi e'lon arzonroq lid berganini aytish.
 
-**6.8. CPA, konversiya va reklama qaytimi** (2 soat, 48-mashg'ulot). Bitta sotuvning reklama narxi, konversiya va reklama qaytimi (ROAS). Bitta sotuvga eng ko'pi bilan qancha to'lash mumkin: o'rtacha foyda chegarasi. Arzon bosish nega doim foyda emas. Amaliy ish: to'rtta e'lonning CPA sini o'rtacha foyda bilan solishtirish, soliqni ham hisobga olib, foyda va zararni aniqlash.
+**6.8. CPA, konversiya va reklama qaytimi** (2 soat, 48-mashg'ulot). Bitta sotuvning reklama narxi, konversiya va reklama qaytimi (ROAS). Bitta sotuvga eng ko'pi bilan qancha to'lash mumkin: o'rtacha foyda chegarasi. Chegirma foydani va shu chegarani qanday kamaytirishi. Arzon bosish nega doim foyda emas. Amaliy ish: to'rtta e'lonning CPA sini o'rtacha foyda bilan solishtirish, soliqni ham hisobga olib, foyda va zararni aniqlash. Keyin bitta e'lon 10 foizli chegirma bilan qayta hisoblanadi.
 
-**6.9. E'lonlarni sinash va taqqoslash** (2 soat, 49-mashg'ulot). Sinov qoidasi: faqat bitta narsa o'zgaradi, muddat va budjet teng. Kichik son bilan shoshib xulosa qilinmaydi. Amaliy ish: tayyor natijalardan to'g'ri va noto'g'ri o'tkazilgan sinovni ajratish, yangi sinov rejasini tuzish va keyingi qadamni yozish: to'xtatish, davom ettirish yoki o'zgartirish.
+**6.9. E'lonlarni sinash va taqqoslash** (2 soat, 49-mashg'ulot). Sinov qoidasi: faqat bitta narsa o'zgaradi, muddat va budjet teng, auditoriya teng ikkiga bo'linadi. Kichik son bilan shoshib xulosa qilinmaydi. Amaliy ish: tayyor natijalardan to'g'ri va noto'g'ri o'tkazilgan sinovni ajratish, yangi sinov rejasini tuzish va keyingi qadamni yozish: to'xtatish, davom ettirish yoki o'zgartirish.
 
 **6.10. Reklama hisoboti va xulosa** (2 soat, 50-mashg'ulot). Hisobot tuzilmasi: maqsad, reja va natija, uchta xulosa, uchta taklif. Raqamni oddiy tilda tushuntirish, yomon natijani yashirmaslik. Amaliy ish: kampaniya natijasidan bir betlik hisobot tuzish va uni biznes egasi rolidagi guruhdoshga 2 daqiqada aytib berish.
 
 **6.11. Kampaniya maketi: 6-oraliq nazorat** (2 soat, 51-mashg'ulot). Maketning to'liqligi: kampaniya varag'i, auditoriya, ikki e'lon, lid forma, prognoz. Amaliy ish: loyiha biznesi uchun kampaniya maketini yig'ish va qismlari bir-biriga mosligini tekshirish. Kampaniya e'lon qilinmaydi, qoralama holida qoladi.
 
-**6-oraliq nazorat** — 51-mashg'ulotda, 30 daqiqa: 10 savol (hisob topshiriqlari bilan) va kampaniya maketi.
+**6-oraliq nazorat** — 51-mashg'ulotda, 50 daqiqa: 10 savol (hisob topshiriqlari bilan) va kampaniya maketi.
 
 
 ### 7-modul. Frilans, ishga joylashish va yakuniy loyiha (18 soat)
@@ -303,7 +305,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 **7.8. Yakuniy test va imtihon ishi** (2 soat, 59-mashg'ulot). Yakuniy test — 40 savol, 40 daqiqa. Imtihon ishi — 30 daqiqa: tinglovchi variant oladi, unda buyurtmachi bitta shartni o'zgartiradi (budjet, auditoriya yoki taklif). Tinglovchi loyihasining shu qismini qayta hisoblaydi va tuzatadi.
 
-**7.9. Yakuniy imtihon: loyiha himoyasi** (2 soat, 60-mashg'ulot). Har tinglovchi loyihasini 3 daqiqada taqdim etadi va komissiyaning ikki savoliga dalil bilan javob beradi. Komissiya kuzatuv varag'i bo'yicha baholaydi, natija shu kuni aytiladi. Tinglovchi kursdan keyingi 30 kunlik reja tuzish topshirig'ini oladi.
+**7.9. Yakuniy imtihon: loyiha himoyasi** (2 soat, 60-mashg'ulot). Har tinglovchi loyihasini 3 daqiqada taqdim etadi va komissiya savollariga dalil bilan javob beradi. Komissiya kuzatuv varag'i bo'yicha baholaydi, natija shu kuni aytiladi. Tinglovchi kursdan keyingi 30 kunlik reja tuzish topshirig'ini oladi.
 
 **Yakuniy nazorat** — 59-mashg'ulotda yakuniy test va imtihon ishi, 60-mashg'ulotda loyiha himoyasi.
 
@@ -319,7 +321,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 | N6 | Canva dasturining bepul tarifida yoki muqobil dasturda post, karusel, Stories va e'lon maketini tayyorlaydi | tayyor maketni mezon bo'yicha baholash | 4-oraliq nazorat, yakuniy amaliy imtihon |
 | N7 | telefonda mahsulot surati va 20–30 soniyalik vertikal video oladi, montaj qiladi, subtitr va muqova qo'yadi | tayyor video va suratni mezon bo'yicha baholash | 4-oraliq nazorat, yakuniy amaliy imtihon |
 | N8 | ish joyi va akkaunt xavfsizligini ta'minlaydi, Instagram va Telegram sahifasini sozlaydi, statistikasini o'qiydi | kuzatuv varag'i va sahifa maketini baholash | 1- va 5-oraliq nazorat, yakuniy test |
-| N9 | reklama kabinetida yoki kampaniya varag'ida kampaniya maketini tuzadi: maqsad, auditoriya, joylashuv, budjet, e'lon, lid forma; e'lon qilmasdan qoralama holida qoldiradi | kampaniya maketini mezon bo'yicha baholash | 6-oraliq nazorat, yakuniy amaliy imtihon |
+| N9 | «Kampaniya varag'i»da kampaniya maketini tuzadi: maqsad, auditoriya, joylashuv, budjet, e'lon, lid forma; holatini «Qoralama — e'lon qilinmaydi» deb belgilaydi | kampaniya maketini mezon bo'yicha baholash | 6-oraliq nazorat, yakuniy amaliy imtihon |
 | N10 | reklama budjeti va ko'rsatkichlarini (CPM, CTR, CPC, CPL, CPA, konversiya, ROAS) hisoblaydi, natijadan hisobot va xulosa yozadi | hisob topshirig'i va hisobotni tekshirish | 6-oraliq nazorat, yakuniy test, yakuniy amaliy imtihon |
 | N11 | sotuv voronkasini chizadi, yozishma va shikoyatga javob skriptini tuzadi, lidlar jadvalini yuritadi | rolli mashqni kuzatish, skript va jadvalni tekshirish | 5-oraliq nazorat, yakuniy test |
 | N12 | kontent va reklamani reklama, mualliflik huquqi, iste'molchi huquqi va shaxsga doir ma'lumotlar talablari bo'yicha tekshiradi va xatosini tuzatadi | vaziyatli topshiriq va test | 1-, 4- va 6-oraliq nazorat, yakuniy test |
@@ -343,7 +345,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 | Dizayn dasturi | Canva, bepul tarif; muqobili — Google Slaydlar | 15 ish o'rnida |
 | Video montaj ilovasi | CapCut, bepul imkoniyatlari; muqobili — Instagram ichidagi muharrir | tinglovchi telefonida |
 | Ijtimoiy tarmoq ilovalari | Instagram va Telegram, bepul | tinglovchi telefonida |
-| Reklama kabineti | Meta Ads Manager; demo va qoralama holatida, to'lov usuli ulanmaydi | o'qituvchi kompyuterida |
+| Reklama kabineti | Meta Ads Manager; markazning alohida akkaunti: to'lov usuli ulanmagan, mijoz kampaniyasi yo'q; muqobili — «Kampaniya varag'i» | o'qituvchi kompyuterida |
 | Tarqatma varaqlar | ish joyi va akkaunt xavfsizligi varaqlari, «Reklama tekshiruv varag'i», «Kampaniya varag'i», buyurtma varag'i | 15 to'plam |
 | Yozuv ashyolari | 48 varaqli daftar va ruchka | 15 to'plam |
 | Qog'oz | A4 — 600 varaq, A3 — 60 varaq, yopishqoq qog'oz — 300 varaq | guruhga |
@@ -353,7 +355,7 @@ Har qatorda jami soat nazariy va amaliy soat yig'indisiga teng. Oraliq nazorat m
 
 1. O'zbekiston Respublikasining O'RQ-637-son «Ta'lim to'g'risida»gi Qonuni. 2020. https://lex.uz/uz/docs/-5013007 (tekshirilgan: 2026-12-22)
 2. Vazirlar Mahkamasining 527-son qarori, vaucher nizomi. 2025. https://lex.uz/uz/docs/-7694451 (tekshirilgan: 2026-12-22)
-3. «Marketing bo'yicha mutaxassislar» kasbiy standarti, UZ-KS-2026-T1.0-0191. 2026. https://mmtri.uz/en/pub-detail/370/ (tekshirilgan: 2026-12-22)
+3. «Marketing va brend boshqaruvi» kasbiy standarti, UZ-KS-2026-T1.0-0100. 2026. https://mmtri.uz/uz/pdf-opke/254/ (tekshirilgan: 2026-12-22); «Marketing bo'yicha mutaxassislar» kasbiy standarti, UZ-KS-2026-T1.0-0191. 2026. https://mmtri.uz/en/pub-detail/370/ (tekshirilgan: 2026-12-22)
 4. O'zbekiston Respublikasining O'RQ-776-son «Reklama to'g'risida»gi Qonuni. 2022. https://lex.uz/uz/docs/-6052631 (tekshirilgan: 2026-12-22)
 5. O'zbekiston Respublikasining O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni. 2019. https://lex.uz/uz/docs/-4396419 (tekshirilgan: 2026-12-22)
 6. O'zbekiston Respublikasining O'RQ-42-son «Mualliflik huquqi va turdosh huquqlar to'g'risida»gi Qonuni. 2006. https://lex.uz/uz/docs/-1022944 (tekshirilgan: 2026-12-22)
