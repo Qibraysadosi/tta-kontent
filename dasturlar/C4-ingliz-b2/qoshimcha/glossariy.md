@@ -19,7 +19,8 @@ Bu yerda butun kurs bo'ylab ishlatiladigan grammatika, dars va baholash atamalar
 | back up a claim | da'voni asoslamoq | fikrni raqam, misol yoki manba bilan isbotlamoq | orqasidan turmoq | 59 |
 | be about to | endigina … moqchi | ish shu zahoti boshlanishini bildiradi | — | 43 |
 | be due to | belgilangan, kutilmoqda | reja yoki jadval bo'yicha bo'ladigan ish | tufayli (bu due to) | 43 |
-| brief | texnik topshiriq | buyurtmachi nima xohlashini yozgan qisqa hujjat | brif | 43 |
+| brief | texnik topshiriq | mijoz nima xohlashini yozgan qisqa hujjat | brif | 43 |
+| budget | budjet | kutilgan daromad va xarajatlar rejasi | byudjet, smeta | 89 |
 | bug report | xato haqida xabar | dasturdagi xatoni takrorlab bo'ladigan qilib yozilgan xabar | bag-report | 33 |
 | clause | band | shartnomaning bitta sharti; grammatikada — ergash gap | punkt | 47 |
 | cleft sentence | ajratib ko'rsatuvchi gap | What I need is … qolipi, muhim qismni oldinga chiqaradi | bo'lingan gap | 105 |
@@ -30,7 +31,8 @@ Bu yerda butun kurs bo'ylab ishlatiladigan grammatika, dars va baholash atamalar
 | core hours | umumiy ish vaqti | butun jamoa aloqada bo'ladigan soatlar | asosiy soatlar | 11 |
 | counter-argument | qarshi dalil | boshqa tomonning fikrini quvvatlaydigan sabab | kontrargument | 59 |
 | counter-offer | javob taklifi | birinchi taklifga rozi bo'lmay, o'z shartini aytish | qarshi taklif | 101 |
-| cover letter | qo'shimcha xat | rezyume bilan birga yuboriladigan, vakansiyaga moslangan xat | motivatsion xat | 108 |
+| cover letter | murojaat xati | rezyume bilan birga yuboriladigan, vakansiyaga moslangan xat | qo'shimcha xat, motivatsion xat | 108 |
+| credit note | xarid qog'ozi | qaytarilgan tovar summasiga shu do'kondan boshqa narsa olish huquqini beradigan hujjat | do'kon krediti | 41 |
 | cue card | tayanch kartochka | chiqishda qaraladigan, 5–6 tayanch so'zli kartochka | shpargalka | 84 |
 | data breach | ma'lumot sizishi | yopiq ma'lumotning begona odamga ochilib qolishi | utechka | 63 |
 | deliverable | topshiriladigan natija | bosqich oxirida mijoz oladigan tayyor narsa | mahsulot | 43 |
@@ -123,4 +125,4 @@ Bu yerda butun kurs bo'ylab ishlatiladigan grammatika, dars va baholash atamalar
 | quote | quotation mark | narx taklifi va qo'shtirnoq |
 | agenda | minutes | yig'ilish oldidan reja va yig'ilishdan keyin bayonnoma |
 | programme | program | o'quv dasturi va kompyuter dasturi |
-| customer | client | do'kon xaridori va xizmat buyurtmachisi |
+| customer | client | do'kon xaridori va xizmatdan foydalanadigan mijoz |

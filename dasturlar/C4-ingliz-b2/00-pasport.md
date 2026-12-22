@@ -21,13 +21,13 @@ mutaxassis_tekshiruvi: tavsiya
 | Uy vazifasi | 30–40 daqiqa, jami taxminan 70 soat; kursning bir qismi |
 | O'qitish shakli va tili | kunduzgi, o'quv markazida; dars ingliz tilida, izoh o'zbek tilida |
 | Guruh | 10–12 kishi (markaz qoidasi) |
-| Subsidiya | nogironligi bo'lgan, 14–30 yoshli tinglovchiga til kursi uchun oylik subsidiya beriladi, muddati 12 oygacha (manba: 10, 2- va 3-bandlar) |
+| Subsidiya | nogironligi bo'lgan, 14–30 yoshli tinglovchi til kursi uchun oylik subsidiya so'rashi mumkin: 12 oygacha, yiliga 500 nafarga, ariza navbati bilan (manba: 10, 2-, 3- va 5-bandlar) |
 | Ish beruvchi ishtiroki | hamkor: [EGASI TO'LDIRADI]. U yakuniy loyiha mezonini ko'rib chiqadi va himoya komissiyasida qatnashadi |
 | Yakuniy hujjat | qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 11, 6-ilova, 9-band, «l»). U til darajasi sertifikati o'rnini bosmaydi |
 
 ## Tinglovchilar va kirish talablari
 
-Dastur 18–30 yoshli, nogironligi bo'lgan yoshlar uchun tuzilgan (asosan qo'l yoki oyog'ida). Tinglovchi — bo'lajak mutaxassis: unga ingliz tili masofaviy ish, frilans, chet ellik hamkor bilan yozishma yoki o'qish uchun kerak. Kirish darajasi — B1: tanish mavzuda bog'langan gapiradi, voqeani aytib beradi, oddiy xat yozadi.
+Dastur 18–30 yoshli, nogironligi bo'lgan yoshlar uchun tuzilgan; ko'pchiligining ehtiyoji qo'l yoki oyoq harakati bilan bog'liq. Tinglovchi — bo'lajak mutaxassis: unga ingliz tili masofaviy ish, frilans, chet ellik hamkor bilan yozishma yoki o'qish uchun kerak. Kirish darajasi — B1: tanish mavzuda bog'langan gapiradi, voqeani aytib beradi, oddiy xat yozadi.
 
 Ariza kuni joylashtirish testi o'tkaziladi, u dars soatiga kirmaydi: 40 savol, 30 daqiqa (20 tasi B1, 20 tasi B2 darajasidan) va 5 daqiqalik suhbat. B1 savollaridan kamida 12 tasi to'g'ri bo'lsa, tinglovchi qabul qilinadi, aks holda B1 dasturi (C3) tavsiya etiladi. B2 savollaridan ham kamida 12 tasi to'g'ri bo'lsa, C1 dasturi (C5) taklif qilinadi. Bular — markaz qoidasi.
 
@@ -72,10 +72,12 @@ Butunlay nazariy mashg'ulot yo'q: 72 mashg'ulot aralash (1 + 1 soat), 48 tasi am
 |---|---|---|---|
 | Joriy | har mashg'ulotda | mashq va erkin nutq — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q |
 | Bo'lim testlari va 24-hafta nazorati | 14, 28, 42, 56, 72, 88, 104-mashg'ulotlar | tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan; 80 daqiqa | 30 % |
-| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish, har biri 20 ballik mezon bilan | 20 % |
+| Portfolio | 12, 24, 36, 48, 60, 84, 96, 108-mashg'ulotlar | sakkizta ish, har biri 20 ballik mezon bilan; o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0 | 20 % |
 | Yakuniy imtihon | 118, 119, 120-mashg'ulotlar | yozma qism; loyiha himoyasi va juftlik suhbati | 50 % |
 
-Har nazorat 100 ballik shkalada baholanadi. Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. 24-haftada ketadigan tinglovchi beshta portfolio ishi va nazorat natijasini oladi; nazorat kamida 71 ball bo'lsa, guvohnoma ham beriladi. Yakuniy imtihonga soatning kamida yarmiga, ya'ni 120 soatga qatnashgan tinglovchi qo'yiladi (markaz qoidasi). Nazoratni qoldirgan yoki 71 balldan kam olgan tinglovchi uni keyingi haftada, dars oldidan qayta topshiradi.
+Har nazorat 100 ballik shkalada baholanadi. Yakuniy imtihon bali: tinglash 20 (yozma qismdagi savollar 15, tinglovchi varag'i 5), o'qish 20, grammatika va leksika 20, yozish 20 (imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi), gapirish 20 (chiqish va juftlik suhbati bitta mezon bilan).
+
+Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi: bu markazning ichki qoidasi. 24-haftada ketadigan tinglovchi beshta portfolio ishi va nazorat natijasini oladi; nazorat kamida 71 ball bo'lsa, guvohnoma ham beriladi. Yakuniy imtihonga soatning kamida yarmiga, ya'ni 120 soatga qatnashgan tinglovchi qo'yiladi (markaz qoidasi). Nazoratni qoldirgan yoki 71 balldan kam olgan tinglovchi uni keyingi haftada, dars oldidan qayta topshiradi.
 
 Talab hammaga bir xil, bajarish yo'li qulayiga moslanadi: yozish o'rniga klaviatura yoki ovoz bilan kiritish, ko'proq vaqt.
 
@@ -92,14 +94,15 @@ Talab hammaga bir xil, bajarish yo'li qulayiga moslanadi: yozish o'rniga klaviat
 - Yozma ish klaviaturada yoki ovoz bilan kiritiladi: `Win+H`, internet kerak (manba: 7). O'zbekcha izoh klaviaturada yoki og'zaki beriladi.
 - Bir qo'l bilan ishlashga yopishqoq tugmalar (`Shift` besh marta) va ekran klaviaturasi (`Win+Ctrl+O`) yordam beradi (manba: 8).
 - Sichqoncha o'rniga klaviatura ishlatiladi; kartochka taglikda turadi, juftlik joyida tuziladi.
-- Tanaffus 5 daqiqa, dars vaqti ichida; yozma ish ikki bo'lakda bajariladi.
+- Tanaffus 5 daqiqa, dars vaqti ichida; yozma ish ikki bo'lakda bajariladi. Internet uzilsa, ish qog'ozda yoki og'zaki bajariladi.
 - Himoyada tinglovchi o'tirib gapiradi, slayd o'rniga bir betlik varaq ko'rsatishi mumkin.
 - Yozma nazoratda kerak bo'lsa, 20 daqiqagacha qo'shimcha vaqt beriladi.
 
 ## O'qituvchiga talablar
 
-- Chet tilini bilish darajasi to'g'risida amaldagi sertifikat: rasmiy talab — kamida B2 (manba: 11, 6-ilova, 9-band, «m»), markaz talabi — C1.
-- Har uch yilda malaka oshirish (o'sha band, «n»).
+- Chet tilini bilish darajasi to'g'risida amaldagi sertifikat: kamida B2 (manba: 11, 6-ilova, 9-band, «m»); C1 bo'lgani ma'qul (markaz tavsiyasi).
+- Pedagogik oliy ma'lumot yoki qayta tayyorlash kursi (manba: 20, 3-modda).
+- Har uch yilda malaka oshirish (manba: 11, o'sha band, «n»).
 - Kattalar guruhida B1 yoki undan yuqori darajada dars bergan tajriba (markaz talabi).
 - Mashqni turli ish usuliga moslay oladi, hurmatli tilda gapiradi (markaz talabi).
 
