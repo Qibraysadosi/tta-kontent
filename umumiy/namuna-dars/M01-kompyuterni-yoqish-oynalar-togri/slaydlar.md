@@ -9,8 +9,9 @@ mashgulot_turi: aralash
 holat: qoralama
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
-  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilova: kompyuterda ishlash yo'riqnomasi (tekshirilgan: 2026-12-22)"
-  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-band (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-band, 2027-yil 14-martgacha (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-8667602 — 0113-26-son SanQvaN, 28-band, 2027-yil 15-martdan (tekshirilgan: 2026-12-22)"
   - "https://support.microsoft.com/ru-ru/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc (tekshirilgan: 2026-12-22)"
 ---
 
@@ -50,10 +51,11 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 - Sherigingiz bilan 2 daqiqa suhbat: ismi va yaxshi biladigan ishi
 - Uni guruhga bir gapda tanishtiring
 - So'rov varag'i: har qatorga bitta belgi, 4 daqiqa
+- Menyu tarjimasi varag'i sizda qoladi, har darsda kerak
 
 **Tasvir:** ikki odam yonma-yon o'tirib gaplashyapti, stolda varaq va ruchka
 
-**O'qituvchi izohi:** Tanishuv va so'rov, 10 daqiqa: 2 suhbat, 4 tanishtirish, 4 so'rov. Vaqtni ovoz chiqarib aytib turing, tanishtirish cho'zilsa, har kishiga 15 soniya eslatiladi.
+**O'qituvchi izohi:** Tanishuv va so'rov, 10 daqiqa: 2 suhbat, 4 tanishtirish, 4 so'rov. Vaqtni ovoz chiqarib aytib turing: tanishtirishda har kishiga 15 soniya. Guruh ikkiga bo'lingan bo'lsa (13–15 kishi), shu slayd 20 daqiqa ochiq qoladi, 4- va 5-slaydlardagi gaplar ish joyida, slaydsiz aytiladi.
 
 ## Slayd 4
 
@@ -67,7 +69,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 
 **Tasvir:** to'rtta kichik rasm: yorilgan sim, klaviatura yonidagi piyola, ochiq blok, tutun; har birining ustida qizil chiziq
 
-**O'qituvchi izohi:** Yo'l-yo'riq, 3 daqiqa. Slayd fonda turadi, qoidalar ish joyining o'zida, buyumni ko'rsatib aytiladi. Yong'in bo'lsa — 112. Savol: «Sherigingiz choyini klaviatura yoniga qo'ydi. Nima deysiz?» Javob: boshqa stolga olib qo'ying.
+**O'qituvchi izohi:** Yo'l-yo'riq, 3 daqiqa. Slayd fonda turadi, har qoida ish joyining o'zida, buyumni ko'rsatib aytiladi. Olov chiqsa, xonadan chiqib, 112 ga qo'ng'iroq qilinadi: chiqish eshigini ham ko'rsating.
 
 ## Slayd 5
 
@@ -78,9 +80,9 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 - Ko'z charchasa: sekin yumamiz, uzoqqa qaraymiz
 - Ikki soatda bir marta 15 daqiqa tanaffus
 
-**Tasvir:** yon tomondan ko'rinish: stulda o'tirgan odam qo'lini ekranga uzatgan, masofa yoyi ustida 60–70 sm yozuvi
+**Tasvir:** yon tomondan ko'rinish: stulda o'tirgan odam qo'lini ekranga uzatgan, ko'zdan ekrangacha chiziq, ustida 60–70 sm yozuvi
 
-**O'qituvchi izohi:** Yo'l-yo'riq davomi, 5 daqiqa: 2 daqiqada hamma stul va ekranini to'g'rilaydi, 1 daqiqa savol, 2 daqiqa imzo. Imzodan oldin har kim bitta qoidani aytadi.
+**O'qituvchi izohi:** Yo'l-yo'riq davomi, 5 daqiqa. Avval hamma stul va ekranini to'g'rilaydi — 2 daqiqa. Keyin choy va kuyindi hidi haqidagi ikki savol — 1 daqiqa, imzo — 2 daqiqa. Imzodan oldin har kim bitta qoidani aytadi.
 
 ## Slayd 6
 
@@ -93,7 +95,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 
 **Tasvir:** kichik do'kon ofisi: Malika kompyuter yonida daftar ushlab turibdi, Gulnora opa tizim blokini ko'rsatyapti
 
-**O'qituvchi izohi:** Ko'rsatib berishga kirish, 1 daqiqa. Savol: «Siz Malikaning o'rnida bo'lsangiz, birinchi nimaga qarardingiz?» Kutilgan javob: sim, vilka, stol. Jim qolishsa: «Boya imzodan oldin nima dedingiz?»
+**O'qituvchi izohi:** Ko'rsatib berishga kirish, 1 daqiqa. Vaziyat slayddan o'qilmaydi, hikoya qilib aytiladi. Gulnora opaning topshirig'ini keyin sinfning o'zi bajaradi.
 
 ## Slayd 7
 
@@ -137,15 +139,15 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 
 ## Slayd 10
 
-**Nomi:** O'n qadam, uch bo'lak
+**Nomi:** O'n qadam bir qarashda
 
-- Tayyorlanish: sim, vilka, stol, stul
-- Yoqish: monitor, blok, ish stolini kutish
-- Oyna: Savat va Kalkulyatorni ochish, yopish
-- O'chirish: Boshlash, quvvat belgisi, Ishni tugatish
-- Tamom: blok chirog'i o'chgach, monitor
+- 1: sim, vilka, stol; to'g'ri o'tirish
+- 2–3: monitor, keyin blok; ish stolini kutish
+- 4–6: Savat va Kalkulyatorni ochish, «×» bilan yopish
+- 7–9: Boshlash, quvvat belgisi, Ishni tugatish
+- 10: blok chirog'i o'chgach, monitor
 
-**Tasvir:** raqamlangan o'nta kichik rasm bir qatorda, har bo'lagi alohida rangda
+**Tasvir:** raqamlangan o'nta kichik rasm bir qatorda; yoqish, oyna va o'chirish qadamlari uch xil rangda
 
 **O'qituvchi izohi:** Faqat «varaqqa qarab» navbatida, 14 daqiqa ochiq turadi. Aylanib yurganda: «Kompyuter tayyor bo'lganini nimadan bildingiz?» Javob: ish stoli va yorliqlar chiqdi.
 
@@ -154,7 +156,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 **Nomi:** Ko'pchilik adashadigan joylar
 
 - Ekran qorong'i — tugmani yana bosmaymiz, kutamiz
-- Ekran o'chdi — kompyuter hali o'chmagan, chiroqqa qaraymiz
+- Ekran qoraydi — kompyuter hali yoniq bo'lishi mumkin, chiroqqa qaraymiz
 - «×» o'rniga chiziqcha — oyna pastdagi tasmada qoladi
 - Перезагрузка — o'chirib, yana yoqadi
 
@@ -182,7 +184,7 @@ Slaydlar ham o'qituvchi kompyuteridan ko'rsatiladi. 8-slayddan keyin taqdimot yo
 - Har biriga xulosa va sababi: «joyida» yoki «o'zgartirish kerak»
 - Kompyuterni o'chirish qadamlari — yoddan, daftarga
 - Keyingi dars: ikki oyna yonma-yon
-- Qadam varag'i va daftarni olib keling
+- Qadam varag'i, menyu tarjimasi va daftarni olib keling
 
 **Tasvir:** daftar beti: uch qatorli jadval va raqamlangan to'rt qadam
 

@@ -9,8 +9,9 @@ mashgulot_turi: aralash
 holat: qoralama
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
-  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-, 7.5- va 7.6-bandlar (tekshirilgan: 2026-12-22)"
-  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilova: kompyuterda ishlash yo'riqnomasi, 8-, 10-, 16- va 26-bandlar (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-band, 2027-yil 14-martgacha (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-8667602 — 0113-26-son SanQvaN, 28-band, 2027-yil 15-martdan (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi, 8-, 10-, 11-, 16-, 19-, 20- va 26-bandlar (tekshirilgan: 2026-12-22)"
   - "https://lex.uz/uz/docs/-6945899 — 304-son qaror: 112 raqami (tekshirilgan: 2026-12-22)"
   - "https://support.microsoft.com/ru-ru/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc (tekshirilgan: 2026-12-22)"
 ---
@@ -47,11 +48,11 @@ Ish joyida rahbarni yoki mutaxassisni chaqirasiz. Olov yoki tutun ko'rinsa, xona
 
 Stol ostida yoki yonida turgan quti — **tizim bloki** (системный блок). Dasturlar shuning ichida ishlaydi, monitor (монитор) esa tasvirni ko'rsatadi, xolos. Ikkalasining tugmasi ham, chirog'i ham alohida. Monitorni o'chirsangiz, faqat tasvir yo'qoladi, blok ishlab turaveradi. Noutbukda blok alohida turmaydi: quvvat tugmasi klaviatura yonida bo'ladi.
 
-Kompyuter yongach, **ish stoli** (рабочий стол) ochiladi. Undagi har bir kichik rasmcha — yorliq (ярлык), ya'ni dasturga kiradigan eshik. Ekran pastidagi tasma vazifalar paneli (панель задач) deyiladi, ochiq dasturlar shu yerda ko'rinadi.
+Kompyuter yongach, **ish stoli** (рабочий стол) ochiladi. Undagi har bir kichik rasmcha — yorliq (ярлык), ya'ni dasturga kiradigan eshik. Shulardan biri — Savat (корзина): o'chirilgan fayllar vaqtincha shu yerda turadi. Ekran pastidagi tasma vazifalar paneli (панель задач) deyiladi, unda ochiq dasturlar ko'rinadi.
 
 *[Tasvir: ish stoli; chap chetda Savat va Kalkulyator yorliqlari, o'rtada ochiq oyna, uning o'ng yuqori burchagidagi «×» qizil doirada, eng pastda vazifalar paneli]*
 
-**Sichqonchani** (мышь) stol ustida sursangiz, ekrandagi oq strelka — ko'rsatkich ham suriladi. Kaftingiz sichqoncha ustida, ko'rsatkich barmog'ingiz chap tugmada tursin. Chap tugmani bir marta bosib, qo'yib yuborish — bosish (щелчок). Ikki marta bosish (двойной щелчок) tez bo'ladi, orada to'xtalmaydi. Yorliq bir marta bosilsa, faqat ajralib ko'rinadi. Ikki marta bosilsa, dastur ochiladi.
+**Sichqoncha** (мышь) kaftga sig'adi, ustida ikki tugmasi bor. Uni stolda sursangiz, ekrandagi oq strelka — ko'rsatkich (указатель) ham suriladi. Kaftingizni ustiga qo'ying, ko'rsatkich barmog'ingiz chap tugmada tursin. Chap tugmani bir marta bosib, qo'yib yuborish — bosish (щелчок). Ikki marta bosish (двойной щелчок) tez bo'ladi, orada to'xtalmaydi. Yorliq bir marta bosilsa, faqat ajralib ko'rinadi. Ikki marta bosilsa, dastur ochiladi.
 
 Ochilgan dastur to'rtburchak ichida turadi, bu — **oyna** (окно). O'ng yuqori burchakdagi «×» uni yopadi. Oyna yopilsa, dastur ishini tugatadi, kompyuter esa yoniq qoladi.
 
@@ -61,9 +62,9 @@ Ochilgan dastur to'rtburchak ichida turadi, bu — **oyna** (окно). O'ng yuq
 
 Do'kon kechqurun qanday yopiladi? Kassa sanaladi, mol joyiga qo'yiladi, eshik eng oxirida qulflanadi. Kompyuterning ham shunday tartibi bor: u avval dasturlarni yopadi, ma'lumotni xotiraga yozadi, keyin o'chadi. Menyudan o'chirsangiz, shu ishlarini bitirib oladi.
 
-Vilkani sug'urish yoki quvvat tugmasini bosib turish esa kassani sanamay, do'konni ochiq tashlab ketgandek gap. Saqlanmagan ish yo'qoladi, fayllar buzilishi mumkin.
+Vilkani sug'urish yoki quvvat tugmasini bosib turish esa kassani sanamay, do'konni ochiq tashlab ketgandek gap. Saqlanmagan ish yo'qoladi, fayllar buzilishi mumkin. Tugma bir marta bosilsa ham natijasi har xil: sozlamaga qarab, kompyuter o'chadi yoki uxlab qoladi. Menyuda esa nima bo'lishini o'zingiz tanlaysiz.
 
-O'chirish ro'yxatida, odatda, uchta yozuv turadi. Avval o'qing, keyin bosing:
+O'chirish ro'yxatida, odatda, uchta ruscha yozuv turadi. Avval menyu tarjimasi varag'ingizdan o'zbekchasini toping, keyin bosing:
 
 | Yozuv | Nima bo'ladi | Qachon tanlanadi |
 |---|---|---|
@@ -83,12 +84,12 @@ Sinfda shu o'n qadam bilan ishlaysiz. Uyda kompyuter bo'lmasa, qadamlarni ikki m
 2. Monitor tugmasini bir marta bosing. U ekranning pastki chetida yoki orqasida bo'ladi. Kichik chiroq yonadi. Ekranga «Нет сигнала» (signal yo'q) degan yozuv chiqishi mumkin: blok hali o'chiq, shunday bo'lishi kerak. Chiroq oldindan yonib turgan bo'lsa, tugmani bosmang.
 3. Blokdagi quvvat tugmasini (кнопка питания) bir marta bosing va kuting. U blokning oldida yoki tepasida, belgisi — aylana va tik chiziqcha. Chiroq yonadi, ekranda nuqtalar aylanadi, bir-ikki daqiqada ish stoli ochiladi. Kutmay yana bossangiz, kompyuter yarim yo'lda o'chib qolishi mumkin. Soat va rasm chiqsa, sichqonchaning chap tugmasini bir marta bosing, keyin `Oquvchi` nomi ostidagi **Kirish** (Войти) tugmasini bosing.
 4. Ko'rsatkichni **Savat** (Корзина) yorlig'iga olib boring va ikki marta tez bosing. Oyna ochiladi, ichi bo'sh bo'lsa ham to'g'ri. Yorliq faqat ajralib ko'rinsa, klaviaturaning o'ng tomonidagi katta `Enter` tugmasini bosing: oyna baribir ochiladi.
-5. Oynaning o'ng yuqori burchagidagi «×» ni bir marta bosing, bu — **Yopish** (Закрыть) tugmasi. Oyna yo'qoladi, ish stoli qoladi. Yonidagi chiziqcha bosilib ketsa, oyna yopilmaydi, pastdagi tasmaga yashirinadi. Tasmadagi rasmchasini bosing, oyna qaytadi, keyin «×» ni bosing.
+5. Oynaning o'ng yuqori burchagidagi «×» ni bir marta bosing, bu — **Yopish** (Закрыть) tugmasi. Oyna yo'qoladi, ish stoli qoladi. Shu qatordagi chiziqcha bosilib ketsa, oyna yopilmaydi, pastdagi tasmaga yashirinadi. Tasmadagi rasmchasini bosing, oyna qaytadi, keyin «×» ni bosing.
 6. **Kalkulyator** (Калькулятор) yorlig'ini ham ikki marta bosib oching va «×» bilan yoping. Raqamli tugmalar chiqsa, to'g'ri ochgansiz. Boshqa dastur ochilib ketsa, uni yoping va qaytadan boshlang.
 7. **Boshlash** (Пуск) tugmasini bir marta bosing. U pastdagi tasmada: to'rtta ko'k katakcha. Menyu ochiladi. Menyu o'zi yopilib qolsa, tugmani yana bosing.
 8. Menyuning o'ng pastki burchagidagi quvvat belgisini bosing. Blokdagi tugmada ham shunday belgi bor. Kichik ro'yxat chiqadi. Boshqa narsa ochilsa, uni yoping va 7-qadamga qayting.
 9. Ro'yxatdan **Ishni tugatish** (Завершение работы) ni bosing. Ekran qorayadi. Yozuvda «Обновить» (yangilash) so'zi ham bo'lsa, shuni bosavering: kompyuter yangilanadi va o'zi o'chadi, faqat ko'proq kutasiz.
-10. Blokdagi chiroq o'chishini kuting, keyin monitor tugmasini bosing. Ikkala chiroq ham o'chadi. Blok chirog'i yonib yoki lipillab turgan bo'lsa, kompyuter o'chmagan: sichqonchani qimirlating va 7-qadamdan qaytaring.
+10. Blokdagi chiroq o'chishini kuting, keyin monitor tugmasini bosing. Ikkala chiroq ham o'chadi. Blok chirog'i ikki daqiqadan keyin ham yonib yoki lipillab tursa, kompyuter o'chmagan: sichqonchani qimirlating va 7-qadamdan qaytaring.
 
 Chiqmasa nima qilinadi:
 
@@ -97,9 +98,9 @@ Chiqmasa nima qilinadi:
 
 ## Hayotdan misol
 
-2027-yil 11-yanvar, dushanba. «Nihol» do'konida (o'quv misoli) Malikaning birinchi ish kuni. Rahbar Gulnora opa unga ofis kompyuterini topshirdi.
+2027-yil 11-yanvar, dushanba, soat 09:00. Malika «Nihol» do'koniga (o'quv misoli) ish yurituvchi yordamchisi bo'lib keldi. Gulnora opa ofis eshigini ochib berdi: «Mana stolingiz, mana kompyuteringiz».
 
-Malika monitor tugmasini bosgan edi, shu zahoti ish stoli chiqdi. Blokka esa hali qo'l tekkizmagan. Qarasa, blokning chirog'i yonib turibdi. Sardor peshonasiga urdi: «Shanba kuni ekranni o'chirib, ketaveribman».
+Malika monitor tugmasini bosgan edi, shu zahoti ish stoli chiqdi. Blokka esa hali qo'l tekkizmagan. Qarasa, uning chirog'i yonib turibdi. Sardor peshonasiga urdi: «Shanba kuni ekranni o'chirib, ketaveribman».
 
 Malika hisoblab ko'rdi. Shanba 18:00 dan yakshanba 18:00 gacha — 24 soat, dushanba 09:00 gacha — yana 15 soat. 24 + 15 = 39 soat kompyuter bekorga ishlagan.
 

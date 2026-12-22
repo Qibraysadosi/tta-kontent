@@ -69,9 +69,9 @@
     {
       "id": "NAMUNA-A3-M01-Q08",
       "savol": "Sardor Kalkulyator yorlig'ini bir marta bosdi. Yorliq ajralib ko'rindi, dastur esa ochilmadi. Sababi nima?",
-      "variantlar": ["Kalkulyator kompyuterdan o'chib ketgan", "Avval Savat oynasini yopish kerak edi", "Sichqonchaning chap tugmasi ishlamayapti", "Bir marta bosish yorliqni faqat ajratadi"],
+      "variantlar": ["Kalkulyator kompyuterdan o'chib ketgan", "Avval Savat oynasini yopish kerak edi", "Sichqonchaning chap tugmasi ishlamayapti", "Yorliqni tez ikki marta bosish kerak edi"],
       "togri": 3,
-      "izoh": "Yorliq ikki marta tez bosilganda ochiladi. Yorliq ajralib ko'ringan bo'lsa, sichqoncha tugmasi ishlayapti: endi Enter tugmasini bossa ham bo'ladi.",
+      "izoh": "Bir marta bosilgan yorliq faqat ajralib ko'rinadi. U ajralgan bo'lsa, sichqoncha tugmasi ishlayapti: endi Enter tugmasini bossa ham dastur ochiladi.",
       "daraja": "orta",
       "natija": "N2"
     },

@@ -9,8 +9,9 @@ mashgulot_turi: aralash
 holat: qoralama
 mutaxassis_tekshiruvi: tavsiya
 manbalar:
-  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilova: kompyuterda ishlash yo'riqnomasi, 8-, 10-, 11-, 16- va 26-bandlar (tekshirilgan: 2026-12-22)"
-  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-band (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-7942768 — 819-son qaror, 3-ilovadagi nizomning 8-ilovasi: kompyuterda ishlash yo'riqnomasi, 8-, 10-, 11-, 16- va 26-bandlar (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/docs/1886332 — sanitariya qoidasi 0224-07, 4.14-band, 2027-yil 14-martgacha (tekshirilgan: 2026-12-22)"
+  - "https://lex.uz/uz/docs/-8667602 — 0113-26-son SanQvaN, 28-band, 2027-yil 15-martdan (tekshirilgan: 2026-12-22)"
 ---
 
 # Amaliy ish: kompyuterni ikki marta yoqish va menyudan o'chirish
@@ -24,7 +25,7 @@ Juftlikda ishlaysiz, lekin har kim o'z kompyuterida. Biringiz bajarasiz, sherigi
 ## Kerakli narsalar
 
 - kompyuter, klaviatura va sichqoncha — har o'quvchiga bittadan
-- shu varaq va ruchka — har o'quvchiga bittadan
+- shu varaq, menyu tarjimasi varag'i va ruchka — har o'quvchiga bittadan
 - ish stolida Savat va Kalkulyator yorliqlari (o'qituvchi tayyorlab qo'ygan)
 
 ## Bosqichlar
@@ -73,8 +74,8 @@ Varag'ingizda «1-marta» ustuni to'la, «2-marta» ustunida kamida 8 ta belgi b
 |---|---|
 | A'lo | «2-marta» ustunida 10 ta belgi bor; o'quvchi nega menyudan o'chirishini aytib beradi |
 | Yaxshi | «2-marta» ustunida 8–9 ta belgi bor, qolgan joyida og'zaki eslatma yetdi |
-| Qoniqarli | belgi 8 tadan kam, lekin 3- va 9-qadam bajarildi: kompyuterni o'zi yoqdi va menyudan o'chirdi, varaqqa qarab bo'lsa ham |
-| Qayta ishlash kerak | 3- yoki 9-qadam chiqmadi yoki xavfsizlik qoidasi buzildi; shu qadamlar o'qituvchi bilan qaytariladi |
+| Qoniqarli | belgi 8 tadan kam, lekin 3-, 4-, 5- va 9-qadamlar bajarildi: kompyuterni o'zi yoqdi, oynani ochib-yopdi, menyudan o'chirdi, varaqqa qarab bo'lsa ham |
+| Qayta ishlash kerak | shu to'rt qadamdan birortasi chiqmadi yoki xavfsizlik qoidasi buzildi; o'sha qadam o'qituvchi bilan qaytariladi |
 
 ## Xavfsizlik
 
