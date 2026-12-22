@@ -7,6 +7,8 @@
     python3 tools/boshqaruv.py qabul dasturlar/A1-…/darslar/M07-…   # tekshir.py + tekshiruv.json; joyida bo'lsa holat: tekshirildi
     python3 tools/boshqaruv.py yamoq dasturlar/A1-…/darslar/M07-…   # tekshiruv.json dagi tayyor yamoqlarni qo'llash;
                                                              # --sinov — yozmasdan ko'rish, --fayl — boshqa hukm fayli
+    python3 tools/boshqaruv.py darslar [--filtr A1]          # har dasturda nechta dars tayyor, qaysi biri qaysi bosqichda, keyingisi
+    python3 tools/boshqaruv.py yakunla dasturlar/A1-…/darslar/M07-…  # yamoq + tekshir.py + qabul + navbat belgisi + commit va push
     python3 tools/boshqaruv.py belgi T2-A1-M07 x             # navbatda belgilash: x — tayyor, ! — chiqmadi, _ — qaytarish
     python3 tools/boshqaruv.py navbat-toldir T2              # kalendar-rejalardan T2 (yoki T3) bandlarini aylanma tartibda qo'shish
     python3 tools/boshqaruv.py bank-yig B1                   # bank/blok-*.json larni 03-nazariy-test-banki.json ga yig'ish
@@ -20,7 +22,9 @@ Boshqa sessiya (soatlik davomchi) ham shu vositalardan foydalanadi: TZ.md 7.4-si
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import re
@@ -1138,6 +1142,82 @@ def holat(ishchi: str, joriy: str | None) -> None:
     print("\n".join(qarash[1:5]))
 
 
+def band_idsi(dars: Path) -> str:
+    """Dars papkasidan navbatdagi band ID si: dasturlar/A1-…/darslar/M05-… → T2-A1-M05."""
+    kod = dars.parent.parent.name.split("-")[0]
+    return f"{'T2' if kod.startswith('A') else 'T3'}-{kod}-{dars.name.split('-')[0]}"
+
+
+def dars_holati(dars: Path, belgilar: dict[str, str]) -> str:
+    """Bitta dars papkasi navbatning qaysi bosqichida turibdi."""
+    if belgilar.get(band_idsi(dars)) == "x":
+        return "tayyor"
+    if belgilar.get(band_idsi(dars)) == "!":
+        return "chiqmadi"
+    f = dars / "tekshiruv.json"
+    if not f.exists():
+        return "tekshiruvga" if len([x for x in dars.iterdir() if x.suffix in (".md", ".json")]) >= 6 else "yozilyapti"
+    d = json.loads(f.read_text(encoding="utf-8"))
+    ochiq = [k for k in d.get("kamchiliklar", []) if not k.get("yamaldi")]
+    if d.get("hukm") == "otdi":
+        return "qabulga" if not ochiq else f"qabulga ({len(ochiq)} ochiq kamchilik)"
+    return "qayta tekshiruvga" if not ochiq else f"tuzatishga ({len(ochiq)} ochiq kamchilik)"
+
+
+def darslar(filtr: str | None) -> None:
+    """Hamma dasturning darslari: nechtasi tayyor, qaysi biri qaysi bosqichda, keyingi yoziladigani."""
+    belgilar = {i: b for b, i in ((m.group(1), m.group(2)) for m in BAND.finditer(NAVBAT.read_text(encoding="utf-8")))}
+    for papka in sorted((ILDIZ / "dasturlar").glob("[ACD]*-*")):
+        kod = papka.name.split("-")[0]
+        if filtr and not kod.startswith(filtr):
+            continue
+        rejada = reja(kod)
+        bor = {p.name.split("-")[0]: p for p in (papka / "darslar").glob("M*-*")} if (papka / "darslar").exists() else {}
+        holatlar = {n: dars_holati(p, belgilar) for n, p in sorted(bor.items())}
+        tayyor = sum(h == "tayyor" for h in holatlar.values())
+        keyingisi = next((r for r in rejada if r["belgi"] not in bor), None)
+        qolgan = "; ".join(f"{n}: {h}" for n, h in holatlar.items() if h != "tayyor")
+        print(f"{kod}: {tayyor}/{len(rejada)} tayyor · keyingi: {keyingisi['belgi'] + ' (' + str(keyingisi['modul']) + '-modul)' if keyingisi else 'hammasi yozilgan'}" + (f" · {qolgan}" if qolgan else ""))
+
+
+def yakunla(yollar: list[str], baribir: bool) -> int:
+    """Tekshirilgan darslarni bir yo'la yopadi: yamoqlar, tekshir.py, qabul, navbat belgisi, commit va push."""
+    kod = 0
+    for yol in yollar:
+        dars = (ILDIZ / yol).resolve()
+        bid, f = band_idsi(dars), dars / "tekshiruv.json"
+        print(f"— {bid}")
+        if not f.exists():
+            print("  hukm fayli yo'q"); kod = 1
+            continue
+        nisbiy = str(dars.relative_to(ILDIZ))
+        with contextlib.redirect_stdout(io.StringIO()):
+            yamoq(nisbiy, "tekshiruv.json", False)
+        d = json.loads(f.read_text(encoding="utf-8"))
+        ochiq = [(i, k) for i, k in enumerate(d.get("kamchiliklar", []), 1) if not k.get("yamaldi")]
+        jiddiy = sum(k.get("ogirlik") == "jiddiy" for k in d.get("kamchiliklar", []))
+        print(f"  hukm: {d.get('hukm')} · kamchilik: {len(d.get('kamchiliklar', []))} (jiddiy {jiddiy}) · yamalmagani: {len(ochiq)}")
+        for i, k in ochiq:
+            print(f"    {i}. [{k.get('ogirlik')}] {k.get('fayl')} · {str(k.get('joy'))[:90]} — {str(k.get('tuzatish'))[:260]}")
+        mavzu = next((r["mavzu"] for r in reja(bid.split("-")[1]) if r["belgi"] == bid.split("-")[2]), dars.name)
+        yollari = [nisbiy]
+        if d.get("hukm") == "otdi" and (not ochiq or baribir):
+            if qabul(nisbiy):
+                kod = 1
+                continue
+            belgi([bid], "x")
+            if bid.startswith("T2-A3-"):
+                subprocess.run([sys.executable, str(ILDIZ / "tools/kirill_varaq.py"), "A3", str(int(bid[-2:]))], check=False)
+                yollari.append("chiqish")
+            xabar, yollari = f"{bid}: {mavzu} (tekshiruvdan o'tdi)", yollari + ["NAVBAT.md", "holat/bajarildi.jsonl"]
+        else:
+            xabar = f"{bid}: tekshiruv bo'yicha tuzatildi" + (" (qayta tekshiruvga)" if not ochiq else ", davomi yozuvchida")
+            print("  → " + ("qayta tekshiruvga" if not ochiq else "yozuvchiga (yuqoridagi ro'yxat)"))
+        r = subprocess.run([str(ILDIZ / "tools/yubor.sh"), xabar, *yollari], cwd=ILDIZ, capture_output=True, text=True)
+        print("  " + (r.stdout.strip().splitlines() or [r.stderr.strip()[-300:]])[-1])
+    return kod
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="TTA kontent: boshqaruv vositasi")
     sp = ap.add_subparsers(dest="buyruq", required=True)
@@ -1152,6 +1232,8 @@ def main() -> int:
     sp.add_parser("ijara-holat")
     p = sp.add_parser("jurnal"); p.add_argument("ishchi"); p.add_argument("matn")
     p = sp.add_parser("holat"); p.add_argument("ishchi"); p.add_argument("--hozir")
+    p = sp.add_parser("darslar"); p.add_argument("--filtr")
+    p = sp.add_parser("yakunla"); p.add_argument("yollar", nargs="+"); p.add_argument("--baribir", action="store_true")
     a = ap.parse_args()
     if a.buyruq == "keyingi":
         keyingi(a.n, a.filtr)
@@ -1180,6 +1262,10 @@ def main() -> int:
         jurnal(a.ishchi, a.matn)
     elif a.buyruq == "holat":
         holat(a.ishchi, a.hozir)
+    elif a.buyruq == "darslar":
+        darslar(a.filtr)
+    elif a.buyruq == "yakunla":
+        return yakunla(a.yollar, a.baribir)
     return 0
 
 
