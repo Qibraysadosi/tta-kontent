@@ -1,7 +1,7 @@
 ---
 dastur: A3-kompyuter-savodxonligi
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -9,7 +9,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 60 ta dars bitta kichik do'kon atrofida qurilgan. Pastdagi ism, raqam, sana, fayl nomi va katak manzili hamma darsda aynan shunday yoziladi. Bu yerda bor narsaning boshqa varianti o'ylab topilmaydi.
 
-Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli», «Dars vaqti», «Xavfsizlik chegaralari» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli», «Yozish qoidalari», «Dars vaqti», «Darslar o'rtasidagi bog'liqlik» boshidagi «Papka» va «Nom», «Xavfsizlik chegaralari» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
 
 ## Doimiy o'quv misoli
 
@@ -106,7 +106,7 @@ Mahsulotlar tartibi hamma jadvalda shunday turadi (saralash mashqidan tashqari).
 «Nihol» do'koni ikkinchi do'konga **ish yurituvchi yordamchisi** qidiradi.
 
 - **Vazifalari:** xat va e'lon yozish; narx va savdo jadvalini yuritish; elektron pochtaga javob berish; hujjatlarni chop etish, skanerlash va saqlash.
-- **Talablar:** 18 yoshdan; Word va Excel'da ishlash; o'zbek lotin va kirill yozuvida tez terish; tartib va xushmuomalalik. Tajriba shart emas.
+- **Talablar:** 18 yoshdan; Word va Excel'da ishlash; o'zbek lotin yozuvida tez terish, kirill yozuvida matn terish; tartib va xushmuomalalik. Tajriba shart emas.
 - **Sharoit:** dushanba–juma, 09:00–18:00; sinov muddati bir oy; ish haqi oyiga 3 500 000 so'm (o'quv raqami).
 - **Murojaat:** rezyume va xat 2027-yil 16-aprelgacha nihol@example.com manziliga.
 
@@ -135,8 +135,8 @@ Kurs bitiruvchisi uyda matn terish xizmatini boshlaydi. «Nihol» unga 10 betlik
 | Brauzer | Microsoft Edge (Windows tarkibida) | Firefox yoki Chrome | 38–47, 51, 52, 54 |
 | Pochta va bulut | Gmail va Google Drive, markaz ochgan o'quv akkauntlari | markaz tanlagan boshqa bepul xizmat | 40, 41, 45, 47 |
 | Sun'iy intellekt yordamchisi | markaz tanlagan bitta xizmat, 8 akkaunt: har juftlikka alohida | o'qituvchi ekranida umumiy ish va javobning chop etilgan namunasi | 51, 52 |
-| Printer va skaner | ko'p vazifali qurilma, 1 dona | skaner o'rniga telefon kamerasi | 24, 25, 36, 57 |
-| Fleshka | 8 GB, raqamlangan, har o'quvchiga bittadan, o'qituvchida saqlanadi | — | 6, 8, 19, 23, 24, 54, 57, 58, 60 va har modul oxirida |
+| Printer va skaner | ko'p vazifali qurilma, 1 dona; o'qituvchi kompyuteriga USB sim bilan ulanadi va sinf tarmog'ida umumiy qilinadi; tarmoq bo'lmasa, o'quvchi faylini fleshkada olib kelib, shu kompyuterdan navbat bilan chop etadi, qolganlar bu payt ko'rish oynasi va PDF ustida ishlaydi | skaner o'rniga telefon kamerasi | 24, 25, 36, 57 |
+| Fleshka | 8 GB, raqamlangan, har o'quvchiga bittadan, o'qituvchida saqlanadi | — | 6, 8, 19, 23, 24, 54, 55, 57, 58, 60 va har modul oxirida |
 | Klaviatura varag'i | A4, haqiqiy o'lchamdagi tugmalar | — | 3, 9–14 va uyda |
 | Menyu tarjimasi varag'i | A4, «Menyu nomlari» jadvalining nusxasi | — | 1-darsda beriladi, keyin hamma darsda |
 | Ko'rsatish ekrani | proyektor yoki katta ekran, 1 dona | — | 1–60 |
@@ -155,7 +155,7 @@ Yozish qoidalari:
 
 | Qayerda | Yagona nomi (ekrandagi ruscha yozuv) |
 |---|---|
-| Windows | Boshlash (Пуск), Ishni tugatish (Завершение работы), Qayta yuklash (Перезагрузка), Uyqu rejimi (Спящий режим), Vazifalar paneli (Панель задач), Fayllar oynasi (Проводник), Hujjatlar (Документы), Yuklanmalar (Загрузки), Bu kompyuter (Этот компьютер), Savat (Корзина), Tiklash (Восстановить), Sozlamalar (Параметры), Yozuv kattaligi (Масштаб), Yorqinlik (Яркость), Chiqarish (Извлечь), Defender bilan tekshirish (Сканировать с помощью Microsoft Defender) |
+| Windows | Boshlash (Пуск), Ishni tugatish (Завершение работы), Qayta yuklash (Перезагрузка), Uyqu rejimi (Спящий режим), Vazifalar paneli (Панель задач), Fayllar oynasi (Проводник), Hujjatlar (Документы), Yuklanmalar (Загрузки), Bu kompyuter (Этот компьютер), Savat (Корзина), Savatni bo'shatish (Очистить корзину), Tiklash (Восстановить), Kirish (Войти), Qo'shimcha buyruqlar (Показать дополнительные параметры), Sozlamalar (Параметры), Yozuv kattaligi (Масштаб), Yorqinlik (Яркость), Chiqarish (Извлечь), Defender bilan tekshirish (Сканировать с помощью Microsoft Defender) |
 | Oyna | Yig'ish (Свернуть), Kattalashtirish (Развернуть), Yopish (Закрыть) |
 | Hamma ofis dasturi | Fayl (Файл), Ochish (Открыть), Saqlash (Сохранить), Boshqa nom bilan saqlash (Сохранить как), Chop etish (Печать), Asosiy (Главная), Qo'shish (Вставка), Ko'rinish (Вид), Tekshirish (Рецензирование), Nusxa olish (Копировать), Kesib olish (Вырезать), Joylashtirish (Вставить), Bekor qilish (Отменить) |
 | Word | Sahifa tartibi (Макет), Hoshiyalar (Поля), Yo'nalish (Ориентация), Topish (Найти), Almashtirish (Заменить), Belgi (Символ), Statistika (Статистика), Jadval (Таблица), Rasmlar (Рисунки) |
@@ -325,14 +325,14 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn turadi:
 |---|---|
 | Sim, vilka va rozetkaga ho'l qo'l bilan tegmang. Sim yorilgan bo'lsa yoki kuyindi hidi chiqsa, hech narsani ushlamang, o'qituvchini chaqiring. | 1, 6 |
 | Ekran ko'zdan 60–70 sm uzoqda tursin. Ko'z charchasa, bir necha marta sekin yuming va uzoqqa qarang, yelkangizni bo'shating. | 1, 7, 9, 14 |
-| Begona fleshkadagi faylni tekshirmasdan ochmang: unda virus bo'lishi mumkin. Avval o'qituvchini chaqiring. O'z fleshkangizni avval menyudan chiqaring, keyin sug'uring, aks holda fayl buziladi. | 6, 8 |
+| Begona fleshkadagi faylni tekshirmasdan ochmang: unda virus bo'lishi mumkin. Avval o'qituvchini chaqiring. O'z fleshkangizni avval menyudan chiqaring, keyin sug'uring, aks holda fayl buziladi. | 6, 8, 39 |
 | Qog'oz tiqilib qolsa, tortmang. Printer ichidagi qizigan qismga tegmang: qurilmani o'chirib, o'qituvchini chaqiring. | 24, 25, 36 |
 | Mashqda haqiqiy pasport, JShShIR, karta raqami va parolni yozmang. Faqat varaqdagi o'ylab topilgan ma'lumotni ishlating. | 18, 23, 25, 40, 42, 45, 51, 52, 55 |
 | SMS kod faqat o'zingiz boshlagan to'lov sahifasiga yoki bank ilovasiga yoziladi. SMS kod va PIN-kodni odamga, qo'ng'iroqqa yoki xabarga javob qilib aytmang, «bank xodimi»ga ham: bank zararni qoplamaydi. | 43, 44 |
 
 Oxirgi matn 15-manbaning 14-bandiga tayanadi.
 
-Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat o'z nusxasiga, sinfdan tashqarida yozadi. Rezyume va xat dars oxirida o'quvchining raqamli fleshkasiga ko'chiriladi va kompyuterdan o'chiriladi. Sun'iy intellektda har juftlik alohida akkauntda ishlaydi yoki ish o'qituvchi ekranida umumiy bajariladi. 60-darsdan keyin o'quvchi to'plamni o'zi bilan oladi, `Ism_ish` papkasi sinf kompyuteridan o'chiriladi. O'qituvchi pochta, bulut va suhbatlarni tozalaydi, akkaunt parollarini almashtiradi, o'quvchi fayllarini olgach, fleshkani tozalaydi.
+Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat o'z nusxasiga, sinfdan tashqarida yozadi. Rezyume va xat dars oxirida o'quvchining raqamli fleshkasiga ko'chiriladi va kompyuterdan o'chiriladi, Savat ham bo'shatiladi. Sun'iy intellektda har juftlik alohida akkauntda ishlaydi yoki ish o'qituvchi ekranida umumiy bajariladi. 60-darsdan keyin o'quvchi to'plamni o'zi bilan oladi, `Ism_ish` papkasi sinf kompyuteridan o'chiriladi, Savat ham bo'shatiladi. O'qituvchi pochta, bulut va suhbatlarni tozalaydi, akkaunt parollarini almashtiradi, o'quvchi fayllarini olgach, fleshkani tozalaydi.
 
 ## Har modul bo'yicha eslatma
 

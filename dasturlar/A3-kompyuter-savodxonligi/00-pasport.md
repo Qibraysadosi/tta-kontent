@@ -3,7 +3,7 @@ dastur: A3-kompyuter-savodxonligi
 tur: pasport
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 

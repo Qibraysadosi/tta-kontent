@@ -1,7 +1,7 @@
 ---
 dastur: A3-kompyuter-savodxonligi
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -148,7 +148,7 @@ Daromad raqami yozilmadi: rasmiy statistika tekshirilmagan.
 | Cyber Security | 42–44-mashg'ulotlar |
 | AI Essentials | 51–52-mashg'ulotlar |
 
-Farqi: bizda o'zbek lotin va kirill yozuvida tez terish, davlat xizmatlari portali va ish topish hujjatlari alohida o'rgatiladi. ICDL ro'yxatida bunday alohida modul ko'rinmadi.
+Farqi: bizda o'zbek lotin yozuvida tez terish, kirill yozuvida matn terish, davlat xizmatlari portali va ish topish hujjatlari alohida o'rgatiladi. ICDL ro'yxatida bunday alohida modul ko'rinmadi.
 
 ## Manbalar jadvali
 

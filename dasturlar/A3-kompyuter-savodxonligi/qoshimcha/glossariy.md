@@ -1,7 +1,7 @@
 ---
 dastur: A3-kompyuter-savodxonligi
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -25,9 +25,11 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | bir martalik kod | одноразовый код | kirish yoki to'lovni tasdiqlash uchun SMS bilan keladigan raqam | SMS parol | 42 |
 | biriktirilgan fayl | вложение | xat bilan birga yuboriladigan hujjat yoki surat | vlojeniye | 41 |
 | bosish | щелчок | sichqonchaning chap tugmasini bir marta bosib, qo'yib yuborish | klik qilish | 1 |
+| bo'lim | вкладка | dastur tepasidagi tugmalar guruhi: Asosiy, Qo'shish, Ko'rinish | vkladka | 15 |
 | brauzer | браузер | internet sahifalarini ochadigan dastur | internet | 38 |
 | bulut | облако | fayllar internetdagi xotirada turadigan xizmat | cloud | 45 |
-| bo'lim | вкладка | dastur tepasidagi tugmalar guruhi: Asosiy, Qo'shish, Ko'rinish | vkladka | 15 |
+| chekinish | отступ | abzas birinchi satrining ichkariroqdan boshlanishi | otstup | 17 |
+| chop etish | печать | hujjatni printerda qog'ozga chiqarish | raspechatka | 24 |
 | diagramma | диаграмма | sonlarni ustun, doira yoki chiziq bilan ko'rsatadigan chizma | grafik | 35 |
 | disk | диск | kompyuter ichidagi doimiy xotira, fayllar shu yerda turadi | — | 6 |
 | ekranni bloklash | блокировка экрана | ishni yopmasdan ekranni begona odamdan berkitib qo'yish | qulflash | 7 |
@@ -40,6 +42,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | fleshka | флешка | kompyuterga ulanadigan kichik ko'chma xotira | USB, disk | 6 |
 | formula | формула | `=` belgisidan boshlanib, natijani o'zi hisoblaydigan yozuv | — | 29 |
 | funksiya | функция | formula ichida nomi bilan chaqiriladigan tayyor hisob: SUM, AVERAGE | — | 30 |
+| g'ildirak | колёсико мыши | sichqoncha o'rtasidagi aylanadigan qism, sahifani yuqoriga va pastga suradi | skroll | 2 |
 | havola | ссылка | bosilganda sahifa yoki faylni ochadigan matn yoki tugma | link, ssilka | 38 |
 | hoshiya | поля | matn bilan qog'oz cheti orasidagi bo'sh joy | polya | 21 |
 | ikki bosqichli himoya | двухэтапная аутентификация | paroldan keyin yana bitta kod so'raladigan kirish tartibi | ikki faktorli himoya | 42 |
@@ -49,8 +52,9 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | katak manzili | адрес ячейки | ustun harfi va qator raqami, masalan, C4 | koordinata | 27 |
 | klaviatura tartibi | раскладка клавиатуры | harflarning tugmalarga joylashuvi: lotin yoki kirill | raskladka | 7 |
 | kompyuter virusi | компьютерный вирус | faylni buzadigan yoki ma'lumot o'g'irlaydigan zararli dastur | — | 6 |
-| ko'rish huquqi | доступ на чтение | faylni ochib o'qish mumkin, o'zgartirish mumkin emas | — | 45 |
 | ko'chirish | перемещение | faylni eski joyidan olib, yangi joyga o'tkazish | — | 5 |
+| ko'rish huquqi | доступ на чтение | faylni ochib o'qish mumkin, o'zgartirish mumkin emas | — | 45 |
+| ko'rsatkich | указатель | sichqoncha surilganda ekranda yuradigan belgi, odatda oq strelka | strelka, kursor | 1 |
 | manzil satri | адресная строка | brauzer tepasidagi, sayt manzili yoziladigan joy | poisk | 38 |
 | monitor | монитор | kompyuter tasvirini ko'rsatadigan qurilma | — | 1 |
 | murojaat xati | сопроводительное письмо | rezyume bilan yuboriladigan, nega mosligingizni aytadigan bir betlik xat | soprovoditelniy xat | 19 |
@@ -59,6 +63,9 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | operativ xotira | оперативная память | ish paytidagi vaqtinchalik xotira, kompyuter o'chsa, bo'shaydi | RAM | 6 |
 | operatsion tizim | операционная система | kompyuterni boshqaradigan asosiy dastur, masalan, Windows | — | 2 |
 | oyna | окно | dastur ochilganda chiqadigan to'rtburchak ish joyi | darcha | 1 |
+| o'n barmoqlab yozish | десятипальцевая печать | klaviaturaga qaramasdan, hamma barmoq bilan terish | ko'r-ko'rona yozish | 9 |
+| o'ng tugma menyusi | контекстное меню | sichqonchaning o'ng tugmasini bosganda chiqadigan buyruqlar ro'yxati | — | 2 |
+| o'zini o'zi band qilgan shaxs | самозанятый | soliq organida ro'yxatdan o'tib, xodimsiz, o'zi ishlaydigan odam | — | 56 |
 | papka | папка | fayllar tartib bilan saqlanadigan joy | jild, katalog | 4 |
 | parol | пароль | kompyuter yoki akkauntga kirish uchun faqat egasi biladigan yozuv | — | 7 |
 | printer | принтер | hujjatni qog'ozga chiqaradigan qurilma | — | 6 |
@@ -67,19 +74,23 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | qator | строка | jadvalda chapdan o'ngga ketgan kataklar, Excel'da raqam bilan belgilanadi | stroka | 20 |
 | qidiruv so'rovi | поисковый запрос | qidiruv maydoniga yoziladigan so'z yoki savol | zapros | 38 |
 | qotirilgan katak | абсолютная ссылка | formula ko'chirilganda o'zgarmaydigan manzil, `$` belgisi bilan yoziladi | absolyut adres | 32 |
+| quvvat tugmasi | кнопка питания | kompyuter yoki monitorni yoqadigan tugma, belgisi — aylana va tik chiziqcha | yoqish knopkasi | 1 |
 | raqam formati | числовой формат | sonning ko'rinishi: minglar ajratilgan, foiz yoki so'm bilan | — | 28 |
 | rezyume | резюме | ish izlovchining tajribasi, ko'nikmalari va o'qishi yozilgan bir betlik hujjat | obyektivka | 19 |
 | saqlash | сохранение | ishni nom bilan xotiraga yozib qo'yish | soxranit qilish | 4 |
 | saralash | сортировка | qatorlarni alifbo, son yoki sana tartibiga solish | sortirovka | 33 |
 | satr oralig'i | межстрочный интервал | matn satrlari orasidagi masofa | interval | 17 |
 | savat | корзина | o'chirilgan fayllar vaqtincha turadigan joy, fayl undan tiklanadi | korzina | 1 |
+| shaxsiy kabinet | личный кабинет | saytda ma'lumot va arizalaringiz turadigan, faqat siz kiradigan bo'lim | — | 46 |
+| shaxsiy ma'lumot | персональные данные | odamni aniqlash mumkin bo'lgan ma'lumot: ism, telefon, hujjat raqami | — | 18 |
+| shrift | шрифт | harflarning ko'rinishi, masalan, Times New Roman | font | 16 |
 | sichqoncha | мышь | ekrandagi ko'rsatkichni yurgizadigan qo'l qurilmasi | mishka | 1 |
 | skaner | сканер | qog'oz hujjatni kompyuterga rasm qilib oladigan qurilma | — | 6 |
 | slayd | слайд | taqdimotning bitta sahifasi | bet | 48 |
 | sozlamalar | параметры | kompyuter yoki dasturni o'zingizga moslaydigan joy | nastroyka | 7 |
+| so'rov | запрос | sun'iy intellekt yordamchisiga yoziladigan topshiriq matni | prompt | 51 |
 | sudrash | перетаскивание | chap tugmani bosib turib, narsani boshqa joyga surish | — | 2 |
 | sun'iy intellekt yordamchisi | ИИ-помощник | savolga matn bilan javob yozadigan dastur, xato qilishi mumkin | neyroset, chat-bot, AI | 51 |
-| so'rov | запрос | sun'iy intellekt yordamchisiga yoziladigan topshiriq matni | prompt | 51 |
 | taqdimot | презентация | odamlarga ko'rsatib gapirish uchun slaydlardan tuzilgan hujjat | prezentatsiya | 48 |
 | tashqi qurilma | периферийное устройство | kompyuterga ulanadigan jihoz: klaviatura, printer, skaner | — | 6 |
 | tizim bloki | системный блок | kompyuterning asosiy qismlari joylashgan quti | protsessor | 1 |
@@ -95,18 +106,9 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | yig'ish | сворачивание | oynani yopmasdan vazifalar paneliga tushirib qo'yish | svernut qilish | 2 |
 | yorliq | ярлык | dastur yoki faylni ochadigan kichik belgi; o'zi o'chsa, dastur o'chmaydi | ikonka, belgi | 1 |
 | yozuv kattaligi | масштаб | ekrandagi yozuv va tugmalar qanchalik katta ko'rinishi, foizda: 100, 125 | masshtab | 7 |
-| yuklab olish | скачивание | faylni internetdan o'z kompyuteringizga olish | skachat qilish | 39 |
 | yo'nalish tugmalari | клавиши со стрелками | matn ichida yuqoriga, pastga, chapga va o'ngga yurgizadigan to'rt tugma | strelka | 3 |
+| yuklab olish | скачивание | faylni internetdan o'z kompyuteringizga olish | skachat qilish | 39 |
 | zaxira nusxa | резервная копия | faylning boshqa joyda saqlanadigan ikkinchi nusxasi | bekap | 6 |
-| o'n barmoqlab yozish | десятипальцевая печать | klaviaturaga qaramasdan, hamma barmoq bilan terish | ko'r-ko'rona yozish | 9 |
-| o'ng tugma menyusi | контекстное меню | sichqonchaning o'ng tugmasini bosganda chiqadigan buyruqlar ro'yxati | — | 2 |
-| o'zini o'zi band qilgan shaxs | самозанятый | soliq organida ro'yxatdan o'tib, xodimsiz, o'zi ishlaydigan odam | — | 56 |
-| g'ildirak | колёсико мыши | sichqoncha o'rtasidagi aylanadigan qism, sahifani yuqoriga va pastga suradi | skroll | 2 |
-| shaxsiy kabinet | личный кабинет | saytda ma'lumot va arizalaringiz turadigan, faqat siz kiradigan bo'lim | — | 46 |
-| shaxsiy ma'lumot | персональные данные | odamni aniqlash mumkin bo'lgan ma'lumot: ism, telefon, hujjat raqami | — | 18 |
-| shrift | шрифт | harflarning ko'rinishi, masalan, Times New Roman | font | 16 |
-| chekinish | отступ | abzas birinchi satrining ichkariroqdan boshlanishi | otstup | 17 |
-| chop etish | печать | hujjatni printerda qog'ozga chiqarish | raspechatka | 24 |
 
 ## Qisqartmalar
 

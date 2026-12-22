@@ -1,7 +1,7 @@
 ---
 dastur: A3-kompyuter-savodxonligi
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -34,7 +34,7 @@ Ikkala standartda qidiruv, davlat xizmatlari, taqdimot va sun'iy intellekt yo'q.
 | A4.01.3 | Elektron fayllarni belgilangan tartibda nomlash va saqlash | 1, 3, 7 | 4, 8, 25, 57 | N4 | 1-oraliq nazorat, loyiha |
 | A4.02.3 | Fayllar va papkalarni yaratish, ko'chirish va tartibga solish | 1, 7 | 5, 6, 8, 57 | N4 | 1-oraliq nazorat, tezkor amaliy sinov |
 | A4.03.3 | Elektron ma'lumotlarni belgilangan manzillarga uzatish | 5 | 41, 45, 47 | N11 | 5-oraliq nazorat |
-| A4.04.3 | Axborot va kompyuter xavfsizligi talablariga rioya qilish | 1, 5 | 6, 7, 39, 40, 42–44, 47 | N2, N12 | vaziyat tahlili, 5-oraliq nazorat, yakuniy test |
+| A4.04.3 | Axborot va kompyuter xavfsizligi talablariga rioya qilish | 1, 5 | 6, 7, 39, 40, 42–44, 47 | N1, N2, N11, N12 | vaziyat tahlili, 5-oraliq nazorat, yakuniy test |
 | A1.5 | Tashkilot faoliyatini hujjatlar bilan ta'minlash (boshlang'ich hajmda) | 3, 5, 7 | 18, 19, 25, 26, 41, 57 | N4, N6, N7 | 3-oraliq nazorat, loyiha |
 | DC 1.1 | Ma'lumotni qidirish va saralash | 5, 7 | 38, 54 | N10 | amaliy ish, 5-oraliq nazorat |
 | DC 1.2 | Ma'lumotning ishonchliligini baholash | 5, 6 | 39, 52 | N10, N14 | amaliy ish, yakuniy test |

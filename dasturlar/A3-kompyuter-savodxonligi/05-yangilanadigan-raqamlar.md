@@ -1,7 +1,7 @@
 ---
 dastur: A3-kompyuter-savodxonligi
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: tavsiya
 ---
 
@@ -37,7 +37,7 @@ BHM, eng kam ish haqi va soliq stavkalari bo'yicha 2026-yil 22-dekabr holatiga e
 
 | Ko'rsatkich | 2026-yil oxirigacha | 2027-yil 1-yanvardan | Manba | Yangilanadigan fayllar |
 |---|---|---|---|---|
-| Kompyuterda ishlash sanitariya qoidasi | 0224-07-son qoida, 15-qatordagi qiymatlar | 2027-yil 15-martdan 0224-07 bekor, o'rniga 0113-26-son SanQvaN: ekran 600–700 mm (28-band), har ish joyiga 6 m² (2-band); tanaffus bandi yo'q | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: https://lex.uz/uz/docs/-8667602 | `darslar/M01-…`, `darslar/M07-…`, `darslar/M09-…`, `darslar/M14-…`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
+| Kompyuterda ishlash sanitariya qoidasi | 0224-07-son qoida, 15-qatordagi qiymatlar | 2027-yil 15-martdan 0224-07 bekor, o'rniga 0113-26-son SanQvaN: ekran 600–700 mm (28-band), har ish joyiga 6 m² (2-band); tanaffus endi 819-son qarordan: 2 soatdan keyin 15 daqiqa (3-ilovadagi nizomning 8-ilovasi, 20-band, https://lex.uz/uz/docs/-7942768) | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: https://lex.uz/uz/docs/-8667602 | `darslar/M01-…`, `darslar/M07-…`, `darslar/M09-…`, `darslar/M14-…`, `01-oquv-dasturi.md`, `06-yozuvchi-yoriqnomasi.md` |
 | O'zbek lotin alifbosi | 26 harf (O' va G' ham shular ichida) va 3 harf birikmasi: Sh, Ch, Ng | 2027-yil 22-apreldan 28 harf va tutuq belgisi: Ö, Ğ, Ş, Ç | O'RQ-1184-son Qonun, 1- va 4-moddalar: https://lex.uz/uz/docs/-8548754 | `darslar/M03-…`, `darslar/M09-…` dan `darslar/M12-…` gacha, `darslar/M22-…`, `darslar/M52-…`; hamma matn imlosi skript bilan o'tkaziladi |
 | Windows 11, 25H2 versiyasi | xizmat ko'rsatiladi | 2027-yil oktabrda xizmat tugaydi | 12-qatordagi manba | `darslar/M07-…`, `06-yozuvchi-yoriqnomasi.md` |
 
@@ -48,6 +48,6 @@ Yangi harflar uchun rasmiy klaviatura tartibi 2026-yil 22-dekabr holatiga e'lon 
 1. Har yil yanvar va iyulda jadvaldagi har manba qayta ochiladi.
 2. Raqam o'zgargan bo'lsa, avval shu jadval, keyin «Qayerda ishlatilgan» dagi fayllar tuzatiladi.
 3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi.
-4. 2027-yil 15-martda 0224-07 ga havolalar 0113-26-son SanQvaN ga almashtiriladi; tanaffus vaqti markaz qoidasi deb yoziladi.
+4. 2027-yil 15-martda 0224-07 ga havolalar 0113-26-son SanQvaN ga almashtiriladi; tanaffus uchun 819-son qarorning 20-bandi (3-ilovadagi nizomning 8-ilovasi) ko'rsatiladi.
 5. 2027-yil aprelda alifbo va klaviatura tartibi alohida tekshiriladi: tartib e'lon qilingan bo'lsa, 11- va 12-darslar yangilanadi.
 6. BHM o'zgarsa, unga bog'langan 3–7-qatorlar qayta hisoblanadi.
