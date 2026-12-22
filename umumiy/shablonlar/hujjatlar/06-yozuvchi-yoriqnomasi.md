@@ -9,6 +9,10 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 
 <Darslarni bir vaqtda, bir-birini ko'rmasdan yozadigan ishchilar shu faylga tayanadi. Shuning uchun tayyor ma'lumot yozing: ism, raqam, fayl nomi, mashg'ulot raqami. «Mos misol tanlang» kabi umumiy gap yozilmaydi. Hajmi 5 000 so'zgacha (C2–C5 va D2 da «Darslar xaritasi» hisobga kirmaydi); mashg'ulotga xos ma'lumot modul bo'limida turadi: dars yozuvchi o'quv misoli, xavfsizlik va o'z modulini o'qiydi, qolganini raqam bo'yicha qidiradi.>
 
+Hamma yozuvchi o'qiydi: «Doimiy o'quv misoli», «Dars vaqti», «Moslashtirish», «Xavfsizlik chegaralari», «Vakolat chegarasi» va o'z modulining eslatmasi.
+
+<Yuqoridagi gap shart: `tools/boshqaruv.py topshiriq` o'qiladigan bo'limlarni shundan oladi. Bo'lim nomi sarlavhadagidek, qo'shtirnoqda. Faylda yo'q bo'lim gapdan ham olib tashlanadi.>
+
 ## Doimiy o'quv misoli
 
 <Hajmi 2–3 gap: korxona nima qiladi, qahramonlarga bu ko'nikmalar nega kerak. Nom o'ylab topilgan, darsda birinchi marta uchraganda `(o'quv misoli)` deb belgilanadi.>
@@ -38,6 +42,10 @@ mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya
 | Matn muharriri | Microsoft Word (Microsoft 365), menyusi rus tilida | LibreOffice Writer | 9–18 |
 
 <Har dastur, asbob va material bitta aniq variantda: versiyasi, o'lchami, menyu tili. Bu ro'yxatda yo'q narsa darsda talab qilinmaydi. Menyu nomi matnda qanday berilishini ham ayting: o'zbekchasi qalin, ruschasi qavsda.>
+
+### Dars vaqti
+
+<Vaqt `umumiy/shablonlar/README.md` 5-bo'limidagidan farq qilsa, jadval: har dars turi, 1-mashg'ulot, nazorat va imtihon kunlariga bittadan qator, yig'indisi 80. Navbat, tanaffus va ekran vaqti ham shu yerda. Farq bo'lmasa, sarlavhasi bilan o'chiriladi.>
 
 ## Atamalar
 

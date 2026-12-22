@@ -83,7 +83,7 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 ## Xona, jihoz va sarf materiallari
 
 - **Xona:** <O'rinlar soni, yorug'lik, elektr, internet; me'yor bo'lsa, manba raqami bilan>
-- **Jihoz:** <Asosiy 5–10 nom, 15 kishilik guruhga, soni bilan; to'liq ro'yxat `qoshimcha/jihozlar.md` da>
+- **Jihoz:** <Asosiy 5–10 nom, 15 kishilik guruhga, soni bilan; to'liq ro'yxat `01-oquv-dasturi.md` ning 5-bo'limida>
 - **Dasturlar:** <Nomi va versiyasi; pullik bo'lsa, yonida bepul muqobili>
 - **Sarf materiallari:** <Nomi va miqdori, bir tinglovchiga hisoblab>
 

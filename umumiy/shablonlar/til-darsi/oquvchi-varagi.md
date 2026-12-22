@@ -81,7 +81,7 @@ Listen to your teacher twice. Do not look at the script.
 
 ## 7. Writing
 
-<Janri, kimga yozilishi va hajmi. A2 — 40–60 so'z, darsda yoziladi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, to'liq matn uy vazifasida tugatiladi. Reja 3–4 bandda. Namunaviy javob bu yerda emas, dars ishlanmasida.>
+<Hajm darsning asosiy ko'nikmasiga bog'liq (`06`, «Darslar xaritasi»). Asosiy ko'nikma yozish bo'lsa: janri, kimga yozilishi, 3–4 bandli reja va hajmi. A2 — 40–60 so'z, darsda tugaydi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, davomi — uy vazifasi. Portfolio darsida to'liq qoralama darsda yoziladi. Boshqa darsda 2–4 gap yoki xaritadagi qisqa ish (ro'yxat, savollar, jadval), u darsda tugaydi. `06` da shu dars uchun boshqa tartib yozilgan bo'lsa, o'sha ustun. Namunaviy javob bu yerda emas, dars ishlanmasida.>
 
 ## 8. Check yourself
 

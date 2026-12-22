@@ -14,7 +14,7 @@ manbalar:
 
 # Amaliy ish: kompyuterni yoqish, dastur ochish va to'g'ri o'chirish
 
-<Butun fayl 250–700 so'z. O'quvchi shu varaqqa qarab, qo'shimcha so'ramasdan ishlaydi. Topshiriq oddiy sinfda, 10–15 kishilik guruhda, pasportdagi jihoz bilan bajariladi.>
+<Butun fayl 250–700 so'z. O'quvchi shu varaqqa qarab, qo'shimcha so'ramasdan ishlaydi. Topshiriq oddiy sinfda, 10–15 kishilik guruhda, `01-oquv-dasturi.md` 5-bo'limidagi jihoz bilan bajariladi.>
 
 ## Vazifa sharti
 

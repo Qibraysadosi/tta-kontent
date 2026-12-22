@@ -28,7 +28,7 @@ Dars oxirida o'quvchi:
 
 ## Kerakli jihoz va tayyorgarlik
 
-- **Jihoz:** <Nima va nechta — 10–15 kishilik guruhga; faqat pasportdagi ro'yxatdan>
+- **Jihoz:** <Nima va nechta — 10–15 kishilik guruhga; faqat `01-oquv-dasturi.md` 5-bo'limidagi ro'yxatdan>
 - **Material:** <Tarqatma, namuna, sarf materiali — soni bilan; `amaliy.md` dagi ro'yxatga mos>
 - **Darsdan oldin:** <O'qituvchining 10–15 daqiqalik tayyorgarligi: 3–5 ta aniq ish, masalan «har kompyuterda Mashq papkasini oching»>
 - **Biror narsa yetmasa:** <Muqobil yo'l: jihoz kam, internet yo'q yoki tok o'chgan holatda dars qanday davom etadi>
@@ -45,11 +45,11 @@ Dars oxirida o'quvchi:
 | 01:15–01:20 | 5 | Yakun va uy vazifasi | <Natijani qaytaradi, uy vazifasi va keyingi darsni aytadi> | <Vazifani yozib oladi, «bugun nima qila oldim» savoliga javob beradi> |
 | Jami | 80 | | | |
 
-<Vaqt — dars boshidan, soat va daqiqa. `Daqiqa` — faqat butun son, yig'indisi 80. Yuqoridagi taqsimot aralash dars uchun; nazariy, amaliy va C1 darsniki (tanaffus qatori bilan) `umumiy/shablonlar/README.md` 5-bo'limida, nazorat mashg'ulotiniki — 8-bo'limida. Amaliy va aralash darsda amaliy ish kamida 30 daqiqa. Bosqich nomlari saqlanadi (skript amaliy vaqtni shu nomdan sanaydi); uzun bosqichni ikki qatorga bo'lish mumkin.>
+<Vaqt — dars boshidan, soat va daqiqa. `Daqiqa` — faqat butun son, yig'indisi 80. Yuqoridagi taqsimot aralash dars uchun; nazariy, amaliy va C1 darsniki (tanaffus qatori bilan) `umumiy/shablonlar/README.md` 5-bo'limida, nazorat mashg'ulotiniki — 8-bo'limida. Amaliy va aralash darsda amaliy ish kamida 30 daqiqa. Bosqich nomlari saqlanadi (skript amaliy vaqtni shu nomdan sanaydi); uzun bosqichni ikki qatorga bo'lish mumkin. `06` da «Dars vaqti» yoki «Vaqt hisobi» jadvali bo'lsa, daqiqalar o'shandan olinadi. D1 da jadval ostiga bitta gap yoziladi: 40-daqiqadan keyin 15 daqiqa tanaffus (80 daqiqaga kirmaydi) va kompyuterda jami necha daqiqa ishlanishi.>
 
 <Kamida bitta faol usul bo'lsin (juftlikda ish, vaziyat tahlili, rolli mashq, kichik loyiha) va qanday o'tkazilishi katakda aniq yozilsin.>
 
-<1-mashg'ulotda «Takrorlash» o'rnida tanishuv, boshlang'ich bilim so'rovi va xavfsizlik yo'l-yo'rig'i bo'ladi: o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`). Vaqt yetmasa, yangi mavzu shunga qisqaradi. Amaliyot stendda yoki korxonada bo'lsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi (819-son qaror, 2-ilova, 8-band).>
+<1-mashg'ulotda «Takrorlash» o'rnida tanishuv, boshlang'ich bilim so'rovi va xavfsizlik yo'l-yo'rig'i bo'ladi: o'quvchi imzo varag'iga qo'l qo'yadi. So'rov va imzo varag'ining shakli shu faylda, «Kerakli jihoz va tayyorgarlik» bo'limida to'liq turadi. Vaqt yetmasa, yangi mavzu shunga qisqaradi. 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi: amaliyot stendda yoki korxonada bo'lsa, bu rasmiy talab (819-son qaror, 2-ilova, 8-band), boshqa kursda — markaz qoidasi.>
 
 ## Tayanch matn
 
@@ -77,7 +77,7 @@ Dars oxirida o'quvchi:
 
 ### Yakun va uy vazifasi
 
-<Hajmi 3–4 gap: bugun nima qila olgani, uy vazifasi nimadan iborat va nega kerak, keyingi dars mavzusi.>
+<Hajmi 3–5 gap: bugun nima qila olgani, uyga nima berilgani (konspekt, test), uy vazifasi nimadan iborat va nega kerak, keyingi dars mavzusi.>
 
 ## Ko'rsatib berish qadamlari
 
@@ -141,4 +141,4 @@ Keyingi darsning «Takrorlash» bosqichida eng ko'p xato qilingan 1–2 savol ko
 
 ## Keyingi darsga ko'prik
 
-<Hajmi 2–3 gap: keyingi mavzu nomi, bugungi natija unda qayerda ishlatiladi, o'quvchi nima olib keladi yoki saqlab qo'yadi.>
+<Hajmi 2–3 gap: keyingi mavzu nomi, bugungi natija unda qayerda ishlatiladi, o'quvchi nima olib keladi yoki saqlab qo'yadi. Oxirgi mashg'ulotda — kursdan keyingi birinchi qadam: hujjat qachon beriladi, ish qidirish nimadan boshlanadi.>

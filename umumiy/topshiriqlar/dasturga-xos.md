@@ -107,7 +107,7 @@ Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yoz
 - `Mavzu` ustuni inglizcha, 3–7 so'z (papka nomi shundan yasaladi), «qila oladi» va uy vazifasi o'zbekcha. `Turi` — odatda `amaliy` yoki `aralash`.
 - Har modul: 12–16 dars, oxirida bo'lim testi; 72-mashg'ulotda 24-hafta nazorati; 118-mashg'ulotda yakuniy imtihonning yozma qismi, 119–120 da loyiha himoyasi va gapirish (`umumiy/ingliz-tili-xaritasi.md`, 3- va 5-bo'limlar).
 - `06` ning «Darslar xaritasi» bo'limida har mashg'ulotga bitta qator: grammatika · leksik mavzu (8–12 so'z) · asosiy ko'nikma · matn turi va uzunligi. Dars yozuvchi shu qatorga qarab yozadi, takror bo'lmaydi.
-- B1–C1 darajasida «Writing» bor darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).
+- B1–C1 darajasida asosiy ko'nikmasi yozish bo'lgan darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa).
 - Mavzular ish, IT, kundalik hayot. Nashr etilgan darslik tuzilmasi, qahramoni, matni takrorlanmaydi.
 - Yakuniy hujjatda «xalqaro sertifikat» deyilmaydi: bu markaz guvohnomasi.
 

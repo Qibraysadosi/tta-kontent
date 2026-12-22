@@ -61,7 +61,7 @@ Manba: Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori bilan tasdiq
 |---|---|---|---|
 | Vazifa bajarilgani | hamma band ochilgan, matnni o'qigan yoki gapni tinglagan odam kerakli ma'lumotni oladi | asosiy bandlar bor, bittasi tushib qolgan | mavzuga oid bir necha gap bor, vazifa bajarilmagan |
 
-<Yozish uchun 4 mezon: vazifa, izchillik, so'z boyligi, grammatika. Gapirish uchun 4 mezon: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 5 balldan, jami 20; ball 5 ga ko'paytirilib, 100 ballik shkalaga o'tkaziladi.>
+<Yozish uchun 4 mezon: vazifa, izchillik, so'z boyligi, grammatika. Gapirish uchun 4 mezon: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 5 balldan, jami 20. Bo'lim testi va yakuniy imtihonda bu 20 ball o'zicha qo'shiladi: besh qism × 20 = 100. Portfolioda sakkiz ishning o'rtachasi 5 ga ko'paytiriladi. Ulushlar: bo'lim testlari 30, portfolio 20, yakuniy imtihon 50 foiz; yuqoridagi jadval shunga moslanadi.>
 
 ## Qayta topshirish va norozilik
 

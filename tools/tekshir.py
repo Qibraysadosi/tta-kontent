@@ -67,7 +67,9 @@ DARS_SARLAVHA_MAYDONLARI = [
 HUJJAT_SARLAVHA_MAYDONLARI = ["dastur", "tur", "holat"]
 DARAJALAR = {"oson", "orta", "qiyin"}
 TAQIQLANGAN_VARIANTLAR = re.compile(
-    r"(hammasi\s+to.?g.?ri|barchasi\s+to.?g.?ri|hech\s+biri|yuqoridagilarning\s+(hammasi|barchasi))",
+    r"(hammasi\s+to.?g.?ri|barchasi\s+to.?g.?ri|hech\s+biri|yuqoridagilarning\s+(hammasi|barchasi)"
+    r"|^\s*[abcd]\s+va\s+[abcd](\s+(javob|variant)\w*)?(\s+to.?g.?ri)?\W*$"
+    r"|\b(all|none)\s+of\s+the\s+above\b|^\s*(both\s+)?[abcd]\s+and\s+[abcd]\W*$)",
     re.IGNORECASE,
 )
 # +998 dan keyin 9 raqam; "00" bilan boshlanadigan operator kodi mavjud emas — sintetik deb qabul qilinadi
@@ -91,6 +93,12 @@ MAJBURIY_SARLAVHALAR = {
         "Xavfsizlik", "Murakkabroq variant",
     ],
     "video-ssenariy.md": ["Kirish", "Reja", "Kadrlar jadvali", "Yakun va amaliy chaqiriq"],
+    "oquvchi-varagi.md": [
+        "Today you will", "1. Warm-up", "2. New words", "3. Reading", "4. Grammar", "5. Listening", "6. Speaking",
+        "7. Writing", "8. Check yourself",
+    ],
+    "tinglash-matni.md": ["Before you listen", "Script", "Questions", "Answers", "O'qituvchi uchun eslatma"],
+    "gapirish-kartochkalari.md": ["Useful phrases", "Card 1", "Card 6"],
 }
 # 5.4-band: hamma darsida mutaxassis ko'rib chiqishi shart bo'lgan dastur va kasblar
 MUTAXASSIS_SHART = ("A5", "A6", "A9", "B3")
@@ -270,6 +278,35 @@ def pasport_kodlari(papka: Path | None) -> set[str]:
     return _KOD_KESHI[papka]
 
 
+_REJA_KESHI: dict[Path, dict[int, dict[str, str]]] = {}
+
+
+def reja_qatori(fayl: Path) -> dict[str, str]:
+    """Dars faylining kalendar-rejadagi qatori (ustun nomi -> katak). Namuna dars va ruscha tarjimada bo'sh lug'at."""
+    papka = dastur_papkasi(fayl)
+    m = re.match(r"^M(\d{2,3})-", fayl.parent.name)
+    if papka is None or m is None or "ru" in fayl.resolve().relative_to(papka).parts:
+        return {}
+    if papka not in _REJA_KESHI:
+        _REJA_KESHI[papka] = {}
+        f = papka / "02-kalendar-reja.md"
+        for bosh, qatorlar in jadvallar(sarlavha_va_matn(f.read_text(encoding="utf-8"))[1]) if f.exists() else []:
+            u = {n: ustun_raqami(bosh, n) for n in ("№", "Modul", "Mavzu", "Turi", "Soat", "Natijalar")}
+            if None in u.values():
+                continue
+            for q in qatorlar:
+                n = son(q[u["№"]]) if len(q) >= len(bosh) else None
+                if n is not None:
+                    _REJA_KESHI[papka][int(n)] = {k: q[i] for k, i in u.items()}
+            break
+    return _REJA_KESHI[papka].get(int(m.group(1)), {})
+
+
+def sodda(matn: object) -> str:
+    """Solishtirish uchun: belgilash va qo'shtirnoqlarsiz, kichik harfda, bitta bo'sh joy bilan."""
+    return re.sub(r"\s+", " ", re.sub(r"[*`\"«»“”]", "", str(matn or ""))).strip().lower()
+
+
 def belgi_tekshiruvi(fayl: Path | str, matn: str, h: Hisobot) -> None:
     """Apostrof, kirill-lotin aralash so'z, karta, pasport, pochta, taqiqlangan ibora, ko'p uchraydigan imlo xatosi."""
     toza = kodsiz(matn)
@@ -326,6 +363,11 @@ def dars_fayli_tekshiruvi(fayl: Path, sarlavha: dict, tanasi: str, h: Hisobot) -
     tur = sarlavha.get("mashgulot_turi")
     if tur and tur not in MASHGULOT_TURLARI:
         h.xato(fayl, f"mashgulot_turi «{tur}» — faqat {sorted(MASHGULOT_TURLARI)}")
+    for maydon, ustun in (("mavzu", "Mavzu"), ("modul", "Modul"), ("mashgulot_turi", "Turi")):
+        rejada = sodda(reja_qatori(fayl).get(ustun))
+        rejada = (re.findall(r"\d+", rejada) or [""])[0] if maydon == "modul" else rejada
+        if rejada and sarlavha.get(maydon) and sodda(sarlavha[maydon]) != rejada:
+            h.xato(fayl, f"sarlavhada {maydon} «{str(sarlavha[maydon])[:60]}» — kalendar-rejada «{rejada[:60]}»")
     if kod in MUTAXASSIS_SHART and sarlavha.get("mutaxassis_tekshiruvi") != "shart":
         h.xato(fayl, "bu dasturda mutaxassis_tekshiruvi: shart bo'lishi kerak (5.4-band)")
     for m in sarlavha.get("manbalar") or []:
@@ -486,6 +528,26 @@ def hukm_tekshiruvi(fayl: Path, h: Hisobot) -> str | None:
         h.xato(fayl, "bandlar da 1 dan 12 gacha hamma band bo'lishi kerak")
     elif hukm == "otdi" and not all(v is True for v in bandlar.values()):
         h.xato(fayl, "hukm «otdi», lekin false band bor")
+    elif hukm == "otmadi" and all(v is True for v in bandlar.values()):
+        h.ogoh(fayl, "hukm «otmadi», lekin hamma band true — o'tmagan bandni false qiling")
+    kamchiliklar = d.get("kamchiliklar")
+    if not isinstance(kamchiliklar, list):
+        h.xato(fayl, "«kamchiliklar» ro'yxati yo'q (kamchilik bo'lmasa, bo'sh ro'yxat)")
+        kamchiliklar = []
+    for i, k in enumerate(kamchiliklar, 1):
+        if not isinstance(k, dict):
+            h.ogoh(fayl, f"{i}-kamchilik obyekt emas (format: umumiy/tekshiruv-royxati.md, 5-bo'lim)")
+            continue
+        yoq = [x for x in ("joy", "muammo", "tuzatish") if not str(k.get(x) or "").strip()]
+        yamoqlar = k.get("yamoq") or []
+        if yoq:
+            h.ogoh(fayl, f"{i}-kamchilikda bo'sh: {', '.join(yoq)}")
+        if k.get("ogirlik") not in ("jiddiy", "mayda"):
+            h.ogoh(fayl, f"{i}-kamchilik ogirlik «{k.get('ogirlik')}» — faqat jiddiy yoki mayda")
+        elif k["ogirlik"] == "jiddiy" and hukm == "otdi":
+            h.ogoh(fayl, f"hukm «otdi», lekin {i}-kamchilik jiddiy")
+        if not isinstance(yamoqlar, list) or not all(isinstance(y, dict) and {"eski", "yangi"} <= set(y) for y in yamoqlar):
+            h.ogoh(fayl, f"{i}-kamchilikdagi yamoq shakli noto'g'ri: [{{fayl, eski, yangi}}] bo'lishi kerak")
     return hukm
 
 
@@ -649,6 +711,23 @@ def test_tekshir(fayl: Path, h: Hisobot, dars_testi: bool) -> int:
             h.xato(joy, "bank savolida «modul», «mehnat_funksiyasi» yoki «natija» bo'lishi kerak")
         umumiy_matn_tekshiruvi(fayl, json.dumps(s, ensure_ascii=False), h)
     n = len(savollar)
+    rejada = reja_qatori(fayl) if dars_testi else {}
+    if rejada:
+        if sodda(d.get("mavzu")) != sodda(rejada["Mavzu"]):
+            h.xato(fayl, f"mavzu «{str(d.get('mavzu'))[:60]}» — kalendar-rejada «{rejada['Mavzu'][:60]}»")
+        sanoq = {k: 0 for k in NATIJA_KODI.findall(rejada["Natijalar"])}
+        begona = set()
+        for s in (x for x in savollar if isinstance(x, dict)):
+            for k in NATIJA_KODI.findall(str(s.get("natija"))):
+                if k in sanoq:
+                    sanoq[k] += 1
+                else:
+                    begona.add(k)
+        if begona:
+            h.ogoh(fayl, f"savoldagi {', '.join(sorted(begona))} rejada shu darsga yozilmagan (rejada: {', '.join(sanoq)})")
+        kam = [k for k, soni in sanoq.items() if soni < (2 if len(sanoq) < 5 else 1)]
+        if kam:
+            h.ogoh(fayl, f"{', '.join(kam)} bo'yicha savol kam — har kodga kamida {2 if len(sanoq) < 5 else 1} ta")
     if dars_testi and n == 10:
         if max(indekslar) > 4:
             h.xato(fayl, f"to'g'ri javoblar bir indeksda to'plangan {indekslar} — bitta indeks 4 martadan ko'p bo'lmasin")

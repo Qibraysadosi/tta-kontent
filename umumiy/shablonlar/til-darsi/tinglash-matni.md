@@ -14,7 +14,7 @@ manbalar:
 
 # Listening: the first day at work
 
-<Butun fayl 200–500 so'z. Skript yangi yoziladi, nutq tabiiy: qisqartmalar (I'm, don't), qisqa savol va javob, darajaga mos so'zlar. Audio yo'q — skriptni o'qituvchi o'qib beradi. O'quvchiga skript faqat topshiriqdan keyin ko'rsatiladi.>
+<Butun fayl 200–500 so'z, B2 va C1 darajasida 600 gacha. Skript yangi yoziladi, nutq tabiiy: qisqartmalar (I'm, don't), qisqa savol va javob, darajaga mos so'zlar. Audio yo'q — skriptni o'qituvchi o'qib beradi. O'quvchiga skript faqat topshiriqdan keyin ko'rsatiladi.>
 
 ## Before you listen
 

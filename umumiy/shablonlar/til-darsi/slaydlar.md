@@ -142,7 +142,7 @@ manbalar:
 
 - <Kimga, nima yoziladi>
 - <Hajmi, uch bandli reja>
-- Time: 8 minutes (A2: full text; B1–C1: plan and first part)
+- <Vaqti va hajmi, varaqdagidek, masalan: «Time: 8 minutes, 2–4 sentences»>
 
 **Tasvir:** <Yozma ish shakli: xat, xabar yoki e'lon ko'rinishi>
 
@@ -154,7 +154,7 @@ manbalar:
 
 - <Birinchi natija, «I can …» bilan>
 - <Ikkinchi natija, «I can …» bilan>
-- <Homework, bitta gap>
+- <Homework va uyda yechiladigan test, bitta gap>
 
 **Tasvir:** <Belgilangan ro'yxat>
 

@@ -156,3 +156,9 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: markazning videograf o'qituvchisi ro'yxat bo'yicha bir marta suratga oladi.
 - Javob:
 
+### 32. Repo'ni yopiq (private) qilasizmi? Baholash savollari shuni kutyapti
+- Nega kerak: malaka tizimini rivojlantirish instituti qo'llanmasi (31–32-betlar, https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf) imtihon savollari, topshiriqlari va kalitini maxfiy saqlashni talab qiladi. Repo esa hozir ochiq: yozilgan savol tarixda ham qoladi, keyin yashirib bo'lmaydi.
+- Nima qilish kerak: GitHub'da repo → Settings → General → Danger Zone → Change visibility → Private. Ishimizga ta'sir qilmaydi.
+- Hozirgi taxmin: repo yopilguncha B1–B3 ning savol banki va amaliy topshiriqlari yozilmaydi; darslar davom etadi.
+- Javob:
+

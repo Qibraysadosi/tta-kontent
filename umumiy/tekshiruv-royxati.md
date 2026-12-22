@@ -33,12 +33,12 @@ Mustaqil tekshiruvchi uchun mezonlar va hukm formati (`TZ.md` 5.8-band). Tekshir
 | 1 | Fayllar to'liq | 6 fayl bor, `tekshir.py` xatosiz | fayl yetishmaydi yoki XATO bor |
 | 2 | Mavzu rejaga mos | kalendar-rejadagi qator, oldingi va keyingi dars | mavzu boshqa; oldingi dars takrorlangan; keyin kerak bo'ladigan narsa tashlab ketilgan |
 | 3 | Natijalar o'lchanadi va o'rgatiladi | «qila oladi» fe'llari; tushuntirish + mashq + tekshiruv bormi | natija e'lon qilingan, lekin darsda mashqi yo'q |
-| 4 | Vaqt | daqiqalar yig'indisi 80; amaliyot ulushi; topshiriq shu vaqtga sig'adimi; taqsimot `umumiy/shablonlar/README.md` 5-bo'limidagidek, nazorat mashg'ulotida — 8-bo'limidagidek | yig'indi 80 emas; amaliy yoki aralash darsda amaliyotga 30 daqiqadan kam |
+| 4 | Vaqt | daqiqalar yig'indisi 80; amaliyot ulushi; topshiriq shu vaqtga sig'adimi; taqsimot dasturning `06` faylidagi «Dars vaqti» yoki «Vaqt hisobi» jadvalidagidek, u yerda yo'q bo'lsa — `umumiy/shablonlar/README.md` 5-bo'limidagidek, nazorat mashg'ulotida — 8-bo'limidagidek; D da jadval ostida 15 daqiqalik tanaffus aytilgan | yig'indi 80 emas; amaliy yoki aralash darsda amaliyotga 30 daqiqadan kam |
 | 5 | Faktlar | manba bor, havola ishlaydi, raqam to'g'ri; `[TEKSHIRILSIN]` o'rinli | manbasiz me'yor yoki raqam; manbada boshqacha yozilgan; hisob xato |
-| 6 | Xavfsizlik | bo'lim bor, shu darsning haqiqiy xavflari haqida; 5.4-band qoidalari | bo'lim yo'q, umumiy gap, xavfli ko'rsatma; 5.4-dagi dasturda `mutaxassis_tekshiruvi: shart` yo'q; A6 yoki A9 darsida vakolat chegarasi yoki xavfli belgilar yo'q; A5–A9 da konspekt, uy vazifasi yoki video o'quvchini uyda xavfli ishga chorlaydi |
+| 6 | Xavfsizlik | bo'lim bor, shu darsning haqiqiy xavflari haqida; 5.4-band qoidalari | bo'lim yo'q, umumiy gap, xavfli ko'rsatma; A5, A6, A9 ning har darsida, A7 va A8 ning kimyoviy vosita yoki sanitariya bo'lgan darsida `mutaxassis_tekshiruvi: shart` yo'q; A6 yoki A9 darsida vakolat chegarasi yoki xavfli belgilar yo'q; A5–A9 da konspekt, uy vazifasi yoki video o'quvchini uyda xavfli ishga chorlaydi |
 | 7 | Til | sodda, «siz»lab, imlo, atamalar glossariy va uslub qo'llanmasiga mos | tushunarsiz gaplar, atama har xil, beshtadan ko'p xato |
 | 8 | Test | bitta to'g'ri javob, javob konspektdan (ingliz tilida — o'quvchi varag'i yoki tinglash matnidan) topiladi, chalg'ituvchilar ishonarli, ishora yo'q | ikki to'g'ri javob, noto'g'ri kalit, javobi darsda yo'q |
-| 9 | Amaliy topshiriq | oddiy sinfda, 10–15 kishilik guruhda, pasportdagi jihoz bilan bajariladi; uy vazifasi uyda bor narsa bilan 30–40 daqiqada bajariladi (D da 20–30) | jihoz yo'q, vaqt yetmaydi, natijasi tekshirib bo'lmaydi |
+| 9 | Amaliy topshiriq | oddiy sinfda, pasportdagi guruh hajmida (odatda 10–15 kishi, C2–C5 da 10–12), `01-oquv-dasturi.md` 5-bo'limidagi jihoz bilan bajariladi; uy vazifasi uyda bor narsa bilan 30–40 daqiqada bajariladi (D da 20–30) | jihoz yo'q, vaqt yetmaydi, natijasi tekshirib bo'lmaydi |
 | 10 | Originallik | darslik yoki sayt matniga o'xshash bo'laklar, tarjima izi | ko'chirma belgisi bor |
 | 11 | Shaxsiy ma'lumot | real odam, telefon, manzil, karta, hujjat raqami | bittasi bo'lsa ham bor |
 | 12 | Tayyorlik | o'qituvchi qo'shimcha tayyorlanmasdan dars o'ta oladimi: tayanch matn, ko'rsatish qadamlari, javoblar; kamida bitta faol usul bor va qanday o'tkazilishi yozilgan | «o'qituvchi tushuntiradi» deb qoldirilgan joy bor, kerakli namuna yoki javob berilmagan, faol usul yo'q |
@@ -114,14 +114,16 @@ Dars papkasida (yoki dastur, kasb papkasida) `tekshiruv.json`:
 - `joy` — sarlavha nomi, jadval qatori yoki savol `id` si; «butun fayl» deb yozilmaydi.
 - `yamoq` — tayyor almashtirish: boshqaruvchi uni skript bilan qo'llaydi (`tools/boshqaruv.py yamoq`). Aniq matn bilan tuzatsa bo'ladigan har kamchilikka yoziladi, jiddiysiga ham; shunda dars tuzatuvchini kutmaydi.
   - `eski` — fayldan aynan ko'chirilgan bo'lak, faylda bir marta uchraydigan: odatda bitta gap yoki jadval katagi. Qator boshidagi belgilar va qalin yozuv yulduzchalari ham aynan. `yangi` — to'liq tayyor matn. O'chirish kerak bo'lsa, `yangi` bo'sh; qo'shish kerak bo'lsa, `eski` — yonidagi gap, `yangi` — shu gap va davomi.
-  - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin.
+  - Bitta kamchilik bir necha faylga tegsa, har joyga alohida yamoq. `test.json` da ham shunday, JSON buzilmasin. Ikki kamchilik bitta gapga tegsa, tuzatish bitta yamoqqa yig'iladi.
+  - `fayl` — tekshirilgan papka ichidagi yo'l. Papkadan tashqaridagi fayl (`06-yozuvchi-yoriqnomasi.md`, `qoshimcha/glossariy.md`) yamalmaydi: o'zgarish `tuzatish` da aytiladi.
+  - `yamaldi` kalitini vosita qo'yadi, tekshiruvchi yozmaydi. U hukmni o'zgartirmaydi: «otmadi» faqat qayta tekshiruvda «otdi» bo'ladi.
   - Katta qayta ishlash kerak bo'lsa (vaqt jadvali, yangi bo'lim, boshqa topshiriq), yamoq yozilmaydi: `tuzatish` da aniq ko'rsatma beriladi, uni yozuvchi bajaradi.
 
 ## 6. Qayta tekshiruv
 
-Yozuvchi tuzatgach, boshqa tekshiruvchi butun to'plamni qayta ko'radi: avvalgi kamchiliklar tuzatilganini ham, tuzatish yangi xato qo'shmaganini ham. Ikki marta «otmadi» bo'lsa, band `[!]` qilinadi va sababi `JURNAL.md` ga yoziladi.
+Yamoqlar qo'llanib, qolganini yozuvchi tuzatgach, boshqa tekshiruvchi butun to'plamni qayta ko'radi: avvalgi kamchiliklar tuzatilganini ham, tuzatish yangi xato qo'shmaganini ham. Ikki marta «otmadi» bo'lsa, band `[!]` qilinadi va sababi `JURNAL.md` ga yoziladi.
 
-«Otdi» hukmida qolgan mayda kamchiliklar `umumiy/topshiriqlar/tuzatish.md` bo'yicha tuzatiladi. Qayta tekshiruv shart emas, faqat `tekshir.py` yana ishga tushiriladi.
+«Otdi» hukmida qolgan mayda kamchiliklarga avval yamoq qo'llanadi (`tools/boshqaruv.py yamoq`), yamoqsizi `umumiy/topshiriqlar/tuzatish.md` bo'yicha tuzatiladi. Qayta tekshiruv shart emas, faqat `tekshir.py` yana ishga tushiriladi.
 
 ## 7. T4 materiallari uchun 12 band
 

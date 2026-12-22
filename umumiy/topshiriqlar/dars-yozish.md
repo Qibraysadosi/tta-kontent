@@ -14,15 +14,15 @@ Boshqaruvchi sizga beradi: `KOD` va mashg'ulot raqami `N`. Qolgan hammasi shu ye
 1. `umumiy/ishchi-yoriqnoma.md` va `umumiy/uslub-qollanma.md` — to'liq.
 2. `python3 tools/boshqaruv.py topshiriq <KOD> <N>` — mavzu, papka nomi, qo'shni darslar, natija kodlari, o'quv dasturidagi shu mavzu matni, `06` dan shu darsga tegishli qatorlar va yangilanadigan raqamlar. **Fayllar aynan shu ko'rsatilgan papkaga yoziladi.**
 3. `dasturlar/<papka>/06-yozuvchi-yoriqnomasi.md` ni to'liq o'qish shart emas: 2-banddagi buyruq oxirida «TO'LIQ O'QILADIGAN BO'LIMLAR» qator oralig'i bilan chiqadi — `Read` ga `offset` va `limit` berib, aynan shularni o'qing. Qolgan jadvallardan darsingizga tegishli qatorlar buyruq chiqishida turibdi; biror kelishuv noaniq bo'lsa, faylda qidiring.
-4. `dasturlar/<papka>/04-manbalar.md` — «Manbalar jadvali» va mavzuga oid bo'lim; `00-pasport.md` — «Xona, jihoz va sarf materiallari». Fakt faqat shu manbalardan yoki rasmiy saytlardan.
+4. `dasturlar/<papka>/04-manbalar.md` — «Manbalar jadvali» va mavzuga oid bo'lim; `01-oquv-dasturi.md` ning 5-bo'limi — jihoz va materiallarning to'liq ro'yxati. Fakt faqat shu manbalardan yoki rasmiy saytlardan.
 5. `dasturlar/<papka>/qoshimcha/glossariy.md` — faqat shu mavzu atamalari.
 6. `umumiy/namuna-dars/` — sifat namunasi. Tuzilmani va chuqurlikni oling, matnni ko'chirmang. Hajmni undan olmang: u 1-mashg'ulot; me'yor — uslub qo'llanmasining 10-bo'limi.
 7. `umumiy/shablonlar/README.md` 3–8-bo'limlar (nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'lim albatta) va `umumiy/shablonlar/dars/` — shu yozayotgan faylingiz shabloni.
-8. Oldingi mashg'ulot papkasi yozilgan bo'lsa, uning `konspekt.md` va `amaliy.md` fayllarini ko'zdan kechiring: takrorlamang, unga tayaning.
+8. Oldingi mashg'ulot papkasi yozilgan bo'lsa, uning `konspekt.md` va `amaliy.md` fayllarini ko'zdan kechiring: takrorlamang, unga tayaning. «Takrorlash» uchun `test.json` faylini va ishlanmaning «Uy vazifasi» bo'limini ham oling.
 
 ## Yozing
 
-`dars-ishlanma.md`, `konspekt.md`, `amaliy.md`, `test.json`, `slaydlar.md`, `video-ssenariy.md` — aynan shu 6 fayl.
+`dars-ishlanma.md`, `konspekt.md`, `amaliy.md`, `test.json`, `slaydlar.md`, `video-ssenariy.md` — aynan shu 6 fayl. Tarqatma uchun alohida fayl ochilmaydi. O'quvchi ish paytida ishlatadigan jadval yoki karta `amaliy.md` ning «Bosqichlar» bo'limida turadi. O'qituvchi tarqatadigan so'rov, imzo varag'i va kartochkalar `dars-ishlanma.md` ning «Kerakli jihoz va tayyorgarlik» bo'limida, `###` sarlavha ostida to'liq matni bilan yoziladi.
 
 Tavsiya tartib: avval amaliy topshiriq va dars natijasini o'ylang (o'quvchi nima qilib ko'rsatadi), keyin konspekt, keyin dars ishlanma, oxirida slaydlar, test va video.
 
@@ -58,4 +58,4 @@ Tavsiya tartib: avval amaliy topshiriq va dars natijasini o'ylang (o'quvchi nima
 - `python3 tools/tekshir.py --tuzat <dars papkasi>` — XATO qolmasin, asosli OGOH lar tuzatilsin.
 - Har faylni bir marta boshidan o'qib chiqing: imlo, takror, bo'sh gaplar.
 - Yangi qonun raqami yoki stavka kerak bo'lib qolsa va u `04-manbalar.md` da bo'lmasa: rasmiy manbadan tekshiring, bo'lmasa `[TEKSHIRILSIN: …]`. Veb-chaqiruvlar 6 tadan oshmasin.
-- Boshqaruvchiga 100 so'zgacha javob: papka yo'li, `tekshir.py` natijasi, `[TEKSHIRILSIN]` lar soni, glossariyga qo'shish kerak bo'lgan yangi atamalar, `05-yangilanadigan-raqamlar.md` ga kiritiladigan yangi raqamlar (bo'lsa).
+- Boshqaruvchiga 100 so'zgacha javob: papka yo'li, `tekshir.py` natijasi, `[TEKSHIRILSIN]` lar soni, glossariyga qo'shish kerak bo'lgan yangi atamalar, `05-yangilanadigan-raqamlar.md` ga kiritiladigan yangi raqamlar va `04-manbalar.md` ga qo'shiladigan yangi manbalar, havolasi bilan (bo'lsa).

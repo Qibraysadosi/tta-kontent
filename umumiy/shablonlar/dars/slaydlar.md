@@ -153,7 +153,7 @@ manbalar:
 **Nomi:** Uy vazifasi va keyingi dars
 
 - <Uy vazifasi, bitta gap>
-- <Vaqti, natijasi>
+- <Vaqti, natijasi; uyga beriladi: konspekt va test>
 - <Keyingi dars mavzusi, nima olib kelinadi>
 
 **Tasvir:** <Uy vazifasining tayyor ko'rinishi>

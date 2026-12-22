@@ -154,10 +154,11 @@ Ingliz tili darsida bosqichlar boshqa:
 | D2 | 8 | 7 | 15 | 20 | — | 20 | 5 | 5 |
 | C2–C5 | 7 | 6 | 15 | 18 | 5 | 19 | 5 | 5 |
 
-- Aralash dars taqsimoti `TZ.md` 4.7-banddan; qolgan ikki tur 30/70 nisbatni ushlash uchun shundan chiqarilgan. C-dasturlarda tanaffus dars vaqtining ichida (`TZ.md` 3.3-band) va jadvalda alohida qator bo'ladi.
+- Aralash dars taqsimoti `TZ.md` 4.7-banddan; qolgan ikki tur 30/70 nisbatni ushlash uchun shundan chiqarilgan. C-dasturlarda tanaffus dars vaqtining ichida (`TZ.md` 3.3-band) va jadvalda alohida qator bo'ladi. D-dasturlarda 40-daqiqadan keyin 15 daqiqa tanaffus bor. U 80 daqiqaga kirmaydi, jadvalga qator qilib yozilmaydi, jadval ostida bitta gap bilan aytiladi. D1 da o'quvchi bir mashg'ulotda kompyuterda jami 30 daqiqagacha, uzluksiz 20 (9-sinfda 15) daqiqagacha ishlaydi (`umumiy/meyoriy-baza.md`, 11-bo'lim).
 - Dars testi 80 daqiqaga kirmaydi va uy vazifasi hisoblanmaydi: o'quvchi `test.json` ni uyda, o'zini tekshirish uchun yechadi. Darsdagi 2–3 savol ishlanmaning «Mustahkamlash» qismida turadi.
 - 120 soatda 36 + 84 nisbat, masalan, shunday chiqadi: 4 nazariy, 28 aralash, 28 amaliy mashg'ulot.
 - Nazariy darsda 40 daqiqa ikki bo'lakka bo'linadi, orada mashq yoki savol-javob turadi.
+- Dasturning `06` faylida «Dars vaqti» yoki «Vaqt hisobi» jadvali bo'lsa, o'sha ustun: u navbat, yuvish, ekran vaqti va portfolio kunlarini hisobga oladi. Yig'indi baribir 80, amaliy va aralash darsda amaliy ish kamida 30 daqiqa.
 
 ## 6. To'plam ichidagi moslik
 
@@ -176,11 +177,11 @@ Ingliz tili darsida bosqichlar boshqa:
 JSON da izoh yozib bo'lmaydi, shuning uchun ko'rsatma shu yerda. Savol yozish qoidalari — uslub qo'llanmasining 11-bo'limi va `TZ.md` B-ilovasi.
 
 - Kalitlar nomi va tartibi o'zgarmaydi, yangi kalit qo'shilmaydi. Savollarning hammasi yangisiga almashtiriladi.
-- `test.json`: `natija` — shu darsning kodlaridan biri; har kodga kamida 2 savol.
+- `test.json`: `natija` — shu darsning kodlaridan biri; har kodga kamida 2 savol (mashg'ulotda 4 tadan ko'p kod bo'lsa, kamida bittadan).
 - `yakuniy-test-banki.json`: har savolda `modul` va `natija`; modul ulushi uning soatiga mutanosib; daraja: 40 foiz oson, 40 foiz o'rta, 20 foiz qiyin.
 - `03-nazariy-test-banki.json` va `bank/blok-<K>.json`: `mehnat_funksiyasi` — kasbiy standartdagi vazifa kodi; son va daraja taqsimoti `02-test-spetsifikatsiyasi.md` dagidek.
 - `onlinekurs.json`: `title` — 200, `short_description` — 300 belgigacha; `position` 1 dan boshlanadi; faqat birinchi ikki darsda `is_free_preview: true`.
-- `tekshiruv.json`: namunada `otmadi` hukmi. `otdi` namunasi `umumiy/tekshiruv-royxati.md` 5-bo'limida; unda 12 bandning hammasi `true`.
+- `tekshiruv.json`: namunada `otmadi` hukmi. `otdi` namunasi `umumiy/tekshiruv-royxati.md` 5-bo'limida; unda 12 bandning hammasi `true`. Kamchilikda `yamoq` ham bo'lishi mumkin (qoidasi o'sha bo'limda), `yamaldi` kalitini vosita qo'shadi.
 
 ## 8. Nazorat, imtihon va o'tish sharti
 
@@ -218,6 +219,11 @@ Bu mashg'ulot uchun ham 6 fayl yoziladi:
 | `video-ssenariy.md` | imtihonga qanday tayyorlaniladi |
 
 Ingliz tilida ham shunday: o'quvchi varag'i — takrorlash mashqlari, tinglash matni va kartochkalar — sinov namunasi. Haqiqiy topshiriq va kalitlar `baholash/` papkasida turadi.
+
+- Imtihon bir necha kun davom etsa, har kunning to'plami shu kun ishiga yoziladi: test kuni — takrorlash rejasi va sinov testi, amaliy ish kuni — sinov topshirig'i, himoya kuni — chiqish rejasi va ko'p beriladigan savollar. Kunlar taqsimoti — dasturning `02` va `06` fayllarida.
+- Konspekt, sinov topshirig'i, sinov testi va video oldingi mashg'ulotda beriladi: imtihon kuni kech bo'ladi. Sinov topshirig'ining «Vaqt» jadvali haqiqiy imtihondagidek. U ixtiyoriy mashq, uy vazifasi hisoblanmaydi.
+- Imtihon jadvalda «Amaliy ish: yakuniy imtihon» deb yoziladi, «Takrorlash» va «Yangi mavzu» bo'lmasligi mumkin; jami 80. Ingliz tilida bosqich va daqiqalar — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim.
+- Shablondagi sarlavhalar o'zgarmaydi. «Qadam-baqadam» da tayyorgarlik qadamlari, «Yangi atamalar» da kursda ko'p adashtirilgan 5–8 atama turadi. Oxirgi mashg'ulotda «Keyingi darsga ko'prik» — kursdan keyingi birinchi qadam.
 
 ### O'tish sharti va yakuniy hujjat
 

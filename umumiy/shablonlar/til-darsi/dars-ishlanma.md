@@ -28,7 +28,7 @@ Dars oxirida o'quvchi:
 ## Kerakli jihoz va tayyorgarlik
 
 - **Material:** `oquvchi-varagi.md` — har o'quvchiga bittadan; `gapirish-kartochkalari.md` — juftlikka bir to'plam, qirqilgan
-- **Jihoz:** <Doska, marker, ekran; faqat pasportdagi ro'yxatdan. Audio yo'q: tinglash matnini o'qituvchi o'qiydi>
+- **Jihoz:** <Doska, marker, ekran; faqat `01-oquv-dasturi.md` 5-bo'limidagi ro'yxatdan. Audio yo'q: tinglash matnini o'qituvchi o'qiydi>
 - **Darsdan oldin:** <Tayyorgarlik, 10–15 daqiqa: 3–4 ta aniq ish, masalan «dialogni bir marta ovoz chiqarib o'qing»>
 - **Biror narsa yetmasa:** <Muqobil yo'l: ekran yo'q, varaq kam yoki o'quvchilar soni toq bo'lganda nima qilinadi>
 
@@ -41,14 +41,14 @@ Dars oxirida o'quvchi:
 | 00:13–00:28 | 15 | Yangi mavzu | <Yangi so'z va grammatikani vaziyat ichida ochadi, qoidani savol bilan chiqartiradi> | <Misollardan qoidani topadi, birga takrorlaydi> |
 | 00:28–00:46 | 18 | Boshqariladigan mashq: o'qish, tinglash | <Matn va dialog bilan ishlash tartibi, 3-, 4-, 5-topshiriqlar> | <O'qiydi, tinglaydi, belgilaydi, juftlikda tekshiradi> |
 | 00:46–00:51 | 5 | Tanaffus | <Xonani shamollatadi, keyingi mashq uchun joylarni tayyorlaydi> | <Dam oladi, qo'l va ko'z uchun yengil mashq qiladi> |
-| 00:51–01:10 | 19 | Erkin nutq: gapirish, yozish | <2–3 kartochkani tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin 8 daqiqada A2 da to'liq matnni, B1–C1 da reja va birinchi qismni yozadi> |
+| 00:51–01:10 | 19 | Erkin nutq: gapirish, yozish | <2–3 kartochkani tarqatadi, eshitib yuradi, xatolarni yozib boradi — gapni bo'lmaydi> | <Rolli suhbat o'tkazadi, keyin yozadi. Asosiy ko'nikma yozish bo'lsa: A2 da to'liq matn, B1–C1 da reja va birinchi qism; boshqa darsda 2–4 gap> |
 | 01:10–01:15 | 5 | Xatolar ustida ishlash | <Eshitilgan 3–4 gapni ismsiz doskaga yozadi> | <Xatoni o'zi topib tuzatadi> |
 | 01:15–01:20 | 5 | Yakun va uy vazifasi | <Natijani so'raydi, uy vazifasini tushuntiradi> | <«I can …» ro'yxatini belgilaydi, vazifani yozib oladi> |
 | Jami | 80 | | | |
 
-<Mantiq: chigilyozdi (warm-up), yangi til (presentation), boshqariladigan mashq (practice), erkin nutq (production), xatolar ustida ishlash (feedback). Bosqich nomlari o'zgarmaydi, daqiqalar 2–5 taga siljishi mumkin; yig'indi 80, mashq va erkin nutq birga kamida 35. To'rt ko'nikmaning har biri jadvalda ko'rinsin. Yuqoridagi taqsimot C2–C5 uchun; D2 da «Tanaffus» qatori yo'q, daqiqalari — `umumiy/shablonlar/README.md`, 5-bo'lim. Bo'lim testi mashg'ulotida taqsimot — `baholash/oraliq.md` shablonidagidek.>
+<Mantiq: chigilyozdi (warm-up), yangi til (presentation), boshqariladigan mashq (practice), erkin nutq (production), xatolar ustida ishlash (feedback). Bosqich nomlari o'zgarmaydi, daqiqalar 2–5 taga siljishi mumkin; yig'indi 80, mashq va erkin nutq birga kamida 35. To'rt ko'nikmaning har biri jadvalda ko'rinsin. Yuqoridagi taqsimot C2–C5 dagi oddiy dars uchun. `06` dagi «Dars vaqti» jadvalida shu dars yoki shu tur uchun alohida qator bo'lsa, o'sha ustun. D2 da «Tanaffus» qatori yo'q, daqiqalari — `umumiy/shablonlar/README.md`, 5-bo'lim; 40-daqiqadan keyingi 15 daqiqalik tanaffus (80 daqiqaga kirmaydi) jadval ostida bitta gap bilan aytiladi. Bo'lim testi mashg'ulotida taqsimot — `baholash/oraliq.md` shablonidagidek.>
 
-<1-mashg'ulotda «Takrorlash» o'rnini tanishuv, kurs tartibi va daraja uchun 5 ta og'zaki savol egallaydi. Kurs tartibi ichida xona xavfsizligi ham aytiladi: o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`).>
+<1-mashg'ulotda «Takrorlash» o'rnini tanishuv, kurs tartibi va daraja uchun 5 ta og'zaki savol egallaydi. Kurs tartibi ichida xona xavfsizligi ham aytiladi: o'quvchi imzo varag'iga qo'l qo'yadi. Varaq shakli shu faylda, «Kerakli jihoz va tayyorgarlik» bo'limida to'liq turadi.>
 
 ## Tayanch matn
 
@@ -80,7 +80,7 @@ Dars oxirida o'quvchi:
 
 ### Yakun va uy vazifasi
 
-<Hajmi 3–4 gap: bugun nima qila olgani, uy vazifasi, keyingi dars mavzusi.>
+<Hajmi 3–4 gap: bugun nima qila olgani, uyga nima olib ketishi (varaq, test), uy vazifasi, keyingi dars mavzusi.>
 
 ## Ko'rsatib berish qadamlari
 
@@ -147,8 +147,8 @@ Keyingi darsning «Takrorlash» bosqichida eng ko'p xato qilingan 1–2 savol ko
 
 ## Uy vazifasi
 
-<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa, D2 da 20–30), keyingi darsda qanday tekshiriladi. B1–C1 da odatda shu darsdagi yozma ish tugatiladi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
+<Kalendar-rejadagi vazifaning to'liq matni: nima qilinadi, hajmi, vaqti (30–40 daqiqa, D2 da 20–30), keyingi darsda qanday tekshiriladi. B1–C1 da asosiy ko'nikma yozish bo'lsa, vazifa — shu matnni tugatish. Boshqa darsda rejadagi vazifaning o'zi beriladi, ikkinchi yozma ish qo'shilmaydi. Uyda bor narsa bilan bajariladi, internet shart bo'lmasin.>
 
 ## Keyingi darsga ko'prik
 
-<Hajmi 2–3 gap: keyingi mavzu, bugungi so'z va shakl unda qayerda ishlatiladi, o'quvchi nima olib keladi.>
+<Hajmi 2–3 gap: keyingi mavzu, bugungi so'z va shakl unda qayerda ishlatiladi, o'quvchi nima olib keladi. Oxirgi mashg'ulotda — kursdan keyingi birinchi qadam: hujjat qachon beriladi, tilni qanday saqlab turadi.>

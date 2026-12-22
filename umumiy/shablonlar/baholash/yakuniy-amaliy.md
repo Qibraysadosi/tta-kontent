@@ -20,7 +20,7 @@ mutaxassis_tekshiruvi: tavsiya   # A5, A6, A9 — shart; A7, A8 — kimyoviy vos
 
 <Vaqtni guruhga hisoblang va hisobini ko'rsating. Namuna: 59-mashg'ulotda 40 daqiqa test va 30 daqiqa ish, 60-mashg'ulotda 15 × 5 = 75 daqiqa himoya. Ish ko'proq vaqt talab qilsa (shchit yig'ish, massaj, turmak), kalendar-rejada imtihonga yana mashg'ulot ajratiladi. Mazmun `TZ.md` 3-bo'limidagi yakuniy loyihaga mos. Yakuniy hujjat sharti bu yerda takrorlanmaydi: u `baholash-mezonlari.md` da.>
 
-<Ingliz tilida: yozma ish (ikki topshiriq) va juftlikda gapirish; tinglash, o'qish va grammatika yakuniy testda. Mezon — `baholash-mezonlari.md`, «Yozish va gapirishni baholash»; kuzatuv varag'i o'rnida shu mezon turadi.>
+<Ingliz tilida imtihon besh qism, 20 balldan: tinglash, o'qish, grammatika va leksika, yozish, gapirish. Yozma qism 118-mashg'ulotda (D2 da 71), loyiha himoyasi va juftlik suhbati 119- va 120-mashg'ulotlarda (D2 da himoya 72, suhbat 69 va 70). Vaqti va ballari — `umumiy/ingliz-tili-xaritasi.md`, 5-bo'lim. Mezon — `baholash-mezonlari.md`, «Yozish va gapirishni baholash»; kuzatuv varag'i o'rnida shu mezon turadi.>
 
 ## Topshiriq
 

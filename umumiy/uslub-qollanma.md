@@ -80,7 +80,7 @@ Umumiy atamalar (hamma dasturda bir xil):
 | tinglovchi | rasmiy hujjatlarda (pasport, o'quv dasturi) | kursant, student |
 | o'quvchi | dars materiallarida | tinglovchi, kursant |
 | o'qituvchi | hamma joyda | ustoz, trener, pedagog |
-| mashg'ulot | rasmiy hujjatlarda, raqam bilan (7-mashg'ulot) | para, lektsiya |
+| mashg'ulot | rasmiy hujjatlarda, raqam bilan (7-mashg'ulot) | para, leksiya |
 | dars | dars materiallarida | leksiya |
 | uy vazifasi | hamma joyda | uy ishi, mustaqil ish topshirig'i |
 | amaliy ish | darsdagi mashq | praktika |
@@ -124,7 +124,7 @@ Umumiy atamalar (hamma dasturda bir xil):
 - Fayl YAML sarlavha bilan boshlanadi (`TZ.md` 4.2-band). Qiymatida `:` yoki `#` bor matn qo'shtirnoqqa olinadi.
 - Bitta `#` sarlavha — fayl nomi yoki mavzu; bo'limlar `##`, ichki bo'limlar `###`. To'rtinchi daraja ishlatilmaydi.
 - Shablondagi `##` sarlavhalar nomi va tartibi o'zgartirilmaydi: skript va o'qituvchi ularni nomidan topadi.
-- Qalin yozuv — faqat asosiy atama va ajratilgan blok nomi uchun, paragrafda bittadan oshmasin.
+- Qalin yozuv — faqat asosiy atama, menyu nomi, blok yoki band nomi uchun. Atama paragrafda bittadan oshmasin.
 - Jadval — solishtirish va qadamlar uchun. Jadval katagida uzun paragraf yozilmaydi (dars borishi va kadrlar jadvali bundan mustasno).
 - Ajratilgan bloklar faqat uch xil:
 
@@ -150,7 +150,7 @@ Umumiy atamalar (hamma dasturda bir xil):
 | `slaydlar.md` | 10–15 slayd | o'qituvchi, ekran | slaydda 3–5 qisqa band, har biri 12 so'zdan oshmaydi |
 | `video-ssenariy.md` | ovoz matni 600–900 so'z, butun fayl 1 100 so'zgacha | kadrdagi o'qituvchi | og'zaki nutq, qisqa gap |
 | `oquvchi-varagi.md` | 400–900 so'z, B2 va C1 darajasida 1 200 gacha | o'quvchi | ingliz tilida, daraja lug'ati bilan |
-| `tinglash-matni.md` | 200–500 so'z | o'qituvchi; o'quvchiga topshiriqdan keyin | tabiiy ingliz nutqi |
+| `tinglash-matni.md` | 200–500 so'z, B2 va C1 darajasida 600 gacha | o'qituvchi; o'quvchiga topshiriqdan keyin | tabiiy ingliz nutqi |
 | `gapirish-kartochkalari.md` | 150–400 so'z | o'quvchi | savol va vaziyatlar |
 
 ## 11. Test savollari
