@@ -9,6 +9,8 @@ mutaxassis_tekshiruvi: tavsiya
 
 60 ta dars bitta kichik do'kon atrofida qurilgan. Pastdagi ism, raqam, sana, fayl nomi va katak manzili hamma darsda aynan shunday yoziladi. Bu yerda bor narsaning boshqa varianti o'ylab topilmaydi.
 
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli», «Dars vaqti», «Xavfsizlik chegaralari» va o'z modulingiz eslatmasi. Qolgan jadvallarga mashg'ulot raqami bo'yicha qaraysiz.
+
 ## Doimiy o'quv misoli
 
 «Nihol» — maktab yonidagi o'quv anjomlari do'koni, nusxa ko'chirish xizmati ham bor (o'quv misoli). Rahbar Gulnora opa ish yurituvchi yordamchisi qilib Malikani oldi, Malika esa kompyuterni birinchi marta ushlayapti. O'quvchi har darsda Malika bilan birga do'konning bitta ishini bajaradi. 7-modulda o'quvchining o'zi «Nihol»ning ikkinchi do'koniga ishga murojaat qiladi.
@@ -91,10 +93,13 @@ Mahsulotlar tartibi hamma jadvalda shunday turadi (saralash mashqidan tashqari).
 
 | Qayerda | Davr | Qatorlar: miqdor × narx = summa | Jami | O'rtacha |
 |---|---|---|---|---|
-| 37-dars, `amaliy.md` | 1–7-mart | daftar 48 varaq 420 × 6 000 = 2 520 000; daftar 96 varaq 180 × 11 000 = 1 980 000; ruchka 750 × 3 000 = 2 250 000; qalam 500 × 2 000 = 1 000 000; nusxa 2 900 × 500 = 1 450 000 | 9 200 000 | 1 840 000 |
-| `baholash/oraliq-4.md` | 15–21-mart | ofis qog'ozi 45 × 55 000 = 2 475 000; rasm albomi 110 × 15 000 = 1 650 000; marker 80 × 24 000 = 1 920 000; chizg'ich 140 × 4 000 = 560 000; chop etish 1 300 × 1 000 = 1 300 000 | 7 905 000 | 1 581 000 |
+| 37-dars, `amaliy.md` | 1-mart | daftar 48 varaq 70 × 6 000 = 420 000; ruchka 125 × 3 000 = 375 000 | 795 000 | — |
+| `baholash/oraliq-4.md`, qayta topshirish varianti | 1–7-mart | daftar 48 varaq 420 × 6 000 = 2 520 000; daftar 96 varaq 180 × 11 000 = 1 980 000; ruchka 750 × 3 000 = 2 250 000; qalam 500 × 2 000 = 1 000 000; nusxa 2 900 × 500 = 1 450 000 | 9 200 000 | 1 840 000 |
+| `baholash/oraliq-4.md`, asosiy variant | 15–21-mart | ofis qog'ozi 45 × 55 000 = 2 475 000; rasm albomi 110 × 15 000 = 1 650 000; marker 80 × 24 000 = 1 920 000; chizg'ich 140 × 4 000 = 560 000; chop etish 1 300 × 1 000 = 1 300 000 | 7 905 000 | 1 581 000 |
 | 59-dars, `amaliy.md` | 8–14-mart | rasm albomi 90 × 15 000 = 1 350 000; marker 70 × 24 000 = 1 680 000; chizg'ich 120 × 4 000 = 480 000; chop etish 1 100 × 1 000 = 1 100 000 | 4 610 000 | 1 152 500 |
 | 59-dars tezkor sinovi, `baholash/` | 22–28-mart | daftar 96 varaq 160 × 11 000 = 1 760 000; qalam 620 × 2 000 = 1 240 000; ruchka 640 × 3 000 = 1 920 000; nusxa 2 760 × 500 = 1 380 000 | 6 300 000 | 1 575 000 |
+
+4-oraliq nazoratda 10 foiz chegirma ustuni va saralash ham bor. Chegirma jami: asosiy variantda 790 500, qayta topshirishda 920 000 so'm. Summa kamayish tartibida: asosiy — ofis qog'ozi, marker, rasm albomi, chop etish, chizg'ich; qayta topshirish — daftar 48 varaq, ruchka, daftar 96 varaq, nusxa, qalam.
 
 ### Vakansiya e'loni (19-, 23-, 54-, 55-, 57-, 60-darslar)
 
@@ -129,10 +134,11 @@ Kurs bitiruvchisi uyda matn terish xizmatini boshlaydi. «Nihol» unga 10 betlik
 | Taqdimot dasturi | Microsoft PowerPoint (Microsoft 365), menyusi rus tilida | LibreOffice Impress 26.8 | 48–50, 53, 57, 58, 60 |
 | Brauzer | Microsoft Edge (Windows tarkibida) | Firefox yoki Chrome | 38–47, 51, 52, 54 |
 | Pochta va bulut | Gmail va Google Drive, markaz ochgan o'quv akkauntlari | markaz tanlagan boshqa bepul xizmat | 40, 41, 45, 47 |
-| Sun'iy intellekt yordamchisi | markaz tanlagan bitta xizmat, markaz akkaunti bilan | o'qituvchi ekranida umumiy ish va javobning chop etilgan namunasi | 51, 52 |
+| Sun'iy intellekt yordamchisi | markaz tanlagan bitta xizmat, 8 akkaunt: har juftlikka alohida | o'qituvchi ekranida umumiy ish va javobning chop etilgan namunasi | 51, 52 |
 | Printer va skaner | ko'p vazifali qurilma, 1 dona | skaner o'rniga telefon kamerasi | 24, 25, 36, 57 |
-| Fleshka | 8 GB, raqamlangan, har o'quvchiga bittadan | — | 6, 8, keyin har modul oxirida |
+| Fleshka | 8 GB, raqamlangan, har o'quvchiga bittadan, o'qituvchida saqlanadi | — | 6, 8, 19, 23, 24, 54, 57, 58, 60 va har modul oxirida |
 | Klaviatura varag'i | A4, haqiqiy o'lchamdagi tugmalar | — | 3, 9–14 va uyda |
+| Menyu tarjimasi varag'i | A4, «Menyu nomlari» jadvalining nusxasi | — | 1-darsda beriladi, keyin hamma darsda |
 | Ko'rsatish ekrani | proyektor yoki katta ekran, 1 dona | — | 1–60 |
 | Quloqchin | mikrofonli, guruhga 4 dona, navbat bilan | — | 7, 55 |
 
@@ -149,7 +155,7 @@ Yozish qoidalari:
 
 | Qayerda | Yagona nomi (ekrandagi ruscha yozuv) |
 |---|---|
-| Windows | Boshlash (Пуск), Ishni tugatish (Завершение работы), Qayta yuklash (Перезагрузка), Uyqu rejimi (Спящий режим), Vazifalar paneli (Панель задач), Fayllar oynasi (Проводник), Hujjatlar (Документы), Yuklanmalar (Загрузки), Bu kompyuter (Этот компьютер), Savat (Корзина), Tiklash (Восстановить), Sozlamalar (Параметры), Chiqarish (Извлечь) |
+| Windows | Boshlash (Пуск), Ishni tugatish (Завершение работы), Qayta yuklash (Перезагрузка), Uyqu rejimi (Спящий режим), Vazifalar paneli (Панель задач), Fayllar oynasi (Проводник), Hujjatlar (Документы), Yuklanmalar (Загрузки), Bu kompyuter (Этот компьютер), Savat (Корзина), Tiklash (Восстановить), Sozlamalar (Параметры), Yozuv kattaligi (Масштаб), Yorqinlik (Яркость), Chiqarish (Извлечь), Defender bilan tekshirish (Сканировать с помощью Microsoft Defender) |
 | Oyna | Yig'ish (Свернуть), Kattalashtirish (Развернуть), Yopish (Закрыть) |
 | Hamma ofis dasturi | Fayl (Файл), Ochish (Открыть), Saqlash (Сохранить), Boshqa nom bilan saqlash (Сохранить как), Chop etish (Печать), Asosiy (Главная), Qo'shish (Вставка), Ko'rinish (Вид), Tekshirish (Рецензирование), Nusxa olish (Копировать), Kesib olish (Вырезать), Joylashtirish (Вставить), Bekor qilish (Отменить) |
 | Word | Sahifa tartibi (Макет), Hoshiyalar (Поля), Yo'nalish (Ориентация), Topish (Найти), Almashtirish (Заменить), Belgi (Символ), Statistika (Статистика), Jadval (Таблица), Rasmlar (Рисунки) |
@@ -157,37 +163,39 @@ Yozish qoidalari:
 | PowerPoint | Slayd yaratish (Создать слайд), Maket (Макет), Dizayn (Конструктор), Slayd namoyishi (Слайд-шоу) |
 | Brauzer, pochta, bulut | Manzil satri (Адресная строка), Varaqcha (Вкладка), Xatcho'p (Закладка; Edge brauzerida — Избранное), Yozish (Написать), Mavzu (Тема), Biriktirish (Прикрепить файлы), Yuborish (Отправить), Javob berish (Ответить), Uzatish (Переслать), Ulashish (Поделиться), Ko'ruvchi (Читатель), Chiqish (Выйти) |
 
-Dastur yangilanganda yozuv o'zgarishi mumkin. Shuning uchun har darsning tayyorgarlik bo'limida o'qituvchi sinf kompyuteridagi nomlarni oldindan ko'rib chiqishi yoziladi.
+Jadval chop etilib, 1-darsda har o'quvchiga beriladi; ko'rsatganda tugmaning joyi va belgisi ham aytiladi. Dastur yangilanganda yozuv o'zgarishi mumkin. Shuning uchun har darsning tayyorgarlik bo'limida o'qituvchi sinf kompyuteridagi nomlarni oldindan ko'rib chiqishi yoziladi.
 
 ### Dars vaqti
 
 | Dars | Tashkiliy qism | Takrorlash | Yangi mavzu | Amaliy ish | Mustahkamlash | Yakun | Jami |
 |---|---|---|---|---|---|---|---|
 | aralash (1-dars ham) | 5 | 10 | 20 | 35 | 5 | 5 | 80 |
-| amaliy | 5 | 10 | 10 | 45 | 5 | 5 | 80 |
-| oraliq nazorat: 8, 14, 26, 37, 47, 53 | 5 | 5 | 10: test va topshiriq sharti | 45 | 10: natija tahlili | 5 | 80 |
+| amaliy | 5 | 5: uy vazifasi va savollar | 10 | 50: 15-darsdan boshlab birinchi 5 daqiqasi tez yozish mashqi | 5 | 5 | 80 |
+| oraliq nazorat: 8, 14, 26, 37, 47, 53 | 5 | 5: tayyorlov mashqi (`amaliy.md`) | — | 55: savollar 10, topshiriq 45 | 10: xatolar tahlili | 5 | 80 |
 | 59 | 5 | — | — | 35 test + 30 tezkor sinov | 5 | 5 | 80 |
 | 60 | 5 | — | — | 65 himoya, bir kishiga 4 daqiqagacha | 5 | 5 | 80 |
 
-15-darsdan «Takrorlash» ikki qismga bo'linadi: 5 daqiqa tez yozish mashqi, 5 daqiqa uy vazifasi va savollar. Oraliq nazorat kunida faqat yozish mashqi qoladi. Haqiqiy nazorat varag'i `baholash/oraliq-1.md` va keyingi fayllarda turadi, darsning `amaliy.md` faylida shunga o'xshash mashq varianti beriladi.
+Aralash darsda 15-darsdan «Takrorlash» ikki qismga bo'linadi: 5 daqiqa tez yozish mashqi, 5 daqiqa uy vazifasi va savollar. Test darsda yechilmaydi; smartfoni yo'q o'quvchiga savollar qog'ozda beriladi.
+
+Oraliq nazorat kuni tez yozish mashqi bo'lmaydi. `amaliy.md` da nazoratga o'xshash mashq turadi: sinfda 5 daqiqalik qismi bajariladi, davomi — qayta topshiradigan o'quvchi uchun, uyda, daftarda bajarsa bo'ladigan shaklda. Haqiqiy varaq faqat `baholash/oraliq-1.md` va keyingi fayllarda. Sinfdagi 5 daqiqalik mashqlar: 8 — papka ochib, ichiga bitta fayl saqlash; 14 — bir daqiqa terish va xato foizini hisoblash; 26 — tayyor xat jadvaliga bitta qator qo'shib, PDF saqlash; 37 — ikki qatorda summa va jami; 47 — ikki xabardan firibgarini topish; 53 — bitta slaydni 30 soniyada so'zlash.
 
 ### Tez yozish mashqi
 
-Tartibi: 1 daqiqa qo'l holati, 3 daqiqa terish, 1 daqiqa hisob. Matn har darsning `amaliy.md` faylida tayyor beriladi, 300–350 belgi. Har qator oxirida qavs ichida shu joygacha bo'lgan belgilar soni yoziladi: o'quvchi to'xtagan joyiga qarab hisoblaydi. Raqami 4 ga bo'linadigan darslarda (16, 20, 24 … 56) matn kirill yozuvida, qolganida lotin yozuvida.
+Tartibi: 1 daqiqa qo'l holati, 3 daqiqa terish, 1 daqiqa hisob. Matn har darsning `amaliy.md` faylida tayyor beriladi, 300–350 belgi. Har qator oxirida qavs ichida shu joygacha bo'lgan belgilar soni yoziladi: o'quvchi to'xtagan joyiga qarab hisoblaydi. Raqami 4 ga bo'linadigan darslarda (16, 20, 24 … 56) matn kirill yozuvida, qolganida lotin yozuvida. Kirillda klaviaturaga qarash mumkin.
 
-| Darslar | Matn nimadan iborat | Modul oxiridagi maqsad, daqiqasiga belgi |
-|---|---|---|
-| 9–14 | harf qatorlari, so'z va qisqa gaplar | 14-darsda 40 |
-| 15–26 | ariza va xat iboralari | 26-darsda 50 |
-| 27–37 | mahsulot nomi, miqdor va narx, raqamlar qatori | 37-darsda 60 |
-| 38–47 | pochta iboralari, manzil belgilari: @, nuqta, tire | 47-darsda 70 |
-| 48–53 | taqdimot nutqidan gaplar | 53-darsda 75 |
-| 54–58 | rezyume va suhbat iboralari | 59-darsda 80 |
+| Darslar | Matn nimadan iborat | Lotinda maqsad, daqiqasiga belgi | Kirillda maqsad |
+|---|---|---|---|
+| 9–14 | harf qatorlari, so'z va qisqa gaplar | 14-darsda 40 | 20 |
+| 15–25 | ariza va xat iboralari | 26-darsgacha 50 | 22 |
+| 27–36 | mahsulot nomi, miqdor va narx, raqamlar qatori | 37-darsgacha 60 | 25 |
+| 38–46 | pochta iboralari, manzil belgilari: @, nuqta, tire | 47-darsgacha 70 | 27 |
+| 48–52 | taqdimot nutqidan gaplar | 53-darsgacha 75 | 28 |
+| 54–58 | rezyume va suhbat iboralari | 59-darsda 80 | 30 |
 
 - Tezlik = terilgan belgilar soni (bo'sh joylar bilan) ÷ daqiqa. Xato foizi = xato belgilar ÷ terilgan belgilar × 100.
 - Misol: 5 daqiqada 215 belgi, 9 xato. 215 ÷ 5 = 43 belgi; 9 ÷ 215 × 100 = 4,2 foiz.
 - Belgi sonini Word'da **Tekshirish → Statistika** oynasidan ham ko'rish mumkin (3-moduldan boshlab).
-- Kurs yakunidagi talab — kamida 60 belgi, xato 5 foizgacha (N5). Jadvaldagi 70–80 — intilish uchun mo'ljal, past chiqsa, ball kamaytirilmaydi.
+- Kurs yakunidagi talab (N5) — lotinda kamida 60, kirillda kamida 30 belgi, xato 5 foizgacha. Lotindagi 70–80 — intilish uchun mo'ljal, past chiqsa, ball kamaytirilmaydi.
 
 ## Atamalar
 
@@ -208,21 +216,22 @@ Yagona ro'yxat — `qoshimcha/glossariy.md`. Yozuvchi atamani o'sha yerdan oladi
 
 ## Darslar o'rtasidagi bog'liqlik
 
-**Papka.** Har o'quvchida bitta asosiy papka: **Hujjatlar** ichida `Ism_ish`, uning ichida `Matnlar`, `Jadvallar`, `Taqdimotlar`. Har modul oxirida shu papka o'quvchining raqamli fleshkasiga nusxalanadi.
+**Papka.** Har o'quvchida bitta asosiy papka: **Hujjatlar** ichida `Ism_ish`, uning ichida `Matnlar`, `Jadvallar`, `Taqdimotlar`. Har modul oxirida shu papka o'quvchining raqamli fleshkasiga nusxalanadi. Rezyume, xat va `Loyiha` papkasi faqat fleshkada turadi.
 
-**Nom.** `Ism` o'rnida o'quvchining ismi turadi: lotin harflarida, apostrofsiz (O'g'iloy — `Ogiloy`). Bir xil ism bo'lsa, familiya harfi qo'shiladi: `Malika_E`. Nomda bo'sh joy o'rniga pastki chiziq qo'yiladi. Qoidada `Ism_ariza.docx`, misolda `Malika_ariza.docx` deb yoziladi.
+**Nom.** `Ism` o'rnida o'quvchining ismi turadi: lotin harflarida, apostrofsiz (O'g'iloy — `Ogiloy`). Bir xil ism bo'lsa, familiya harfi qo'shiladi: `Malika_E`. Nomda bo'sh joy o'rniga pastki chiziq qo'yiladi, u 4-darsda ko'rsatiladi. Qoidada `Ism_ariza.docx`, misolda `Malika_ariza.docx` deb yoziladi.
 
 | Mashg'ulot | Nima yaratiladi, qanday nomlanadi | Keyin qayerda ishlatiladi | Kelmagan o'quvchiga nima beriladi |
 |---|---|---|---|
 | 1 | xavfsizlik imzo varag'i | hamma dars | yo'l-yo'riq dars oldidan alohida o'tkaziladi, imzosiz kompyuter yoqilmaydi |
 | 4 | `Ism_tanishuv.txt`, Hujjatlar papkasida | 5, 6 | uch gapni dars boshida terib saqlaydi, 5 daqiqa |
 | 5 | `Ism_ish` va uchta ichki papka | 6 dan boshlab hamma dars | papkalarni dars boshida 3 daqiqada yaratadi |
-| 13 | `Ism_narxlar.txt`: mahsulot va narx, sakkiz qator | 20, 27 | `Narxlar_namuna.txt` |
-| 14 | tezlik varag'i (qog'ozda) | 15–59, har dars to'ldiriladi | sinovni 15-dars oldidan topshiradi |
+| 13 | `Ism_narxlar.txt`: mahsulot va narx, narxlar jadvalidagi birinchi sakkiztasi, ikki xizmatsiz; eski narx — ruchka, qalam va marker to'plamida | 20, 27 | `Narxlar_namuna.txt` |
+| 14 | tezlik varag'i (qog'ozda) | 15–59, yozish mashqi bor har darsda to'ldiriladi | sinovni 15-dars oldidan topshiradi |
 | 15 | `Ism_nihol.docx`: do'kon haqida bir abzas | 16 | `Nihol_namuna.docx` |
 | 18 | `Ism_ariza.docx` | 24 — chop etiladi, 25 — skanerlanadi | `Ariza_namuna.docx` |
 | 19 | `Ism_xat.docx`: ishga murojaat xati | 24, 54, 57, 60 | e'lon va xat rejasi; uyda daftarga yozib, 22-darsgacha teradi |
 | 23 | `Ism_rezyume.docx` | 24, 54, 57, 60 | `Rezyume_andoza.docx`, 54-darsgacha to'ldiradi |
+| 24, 25 | kuzatuv varag'i, o'qituvchida: «chop etdi», «skanerladi» | 26, nazorat bahosi | 26-dars oldidan bitta betni chop etib, skanerlab ko'rsatadi |
 | 26 | `Ism_taklif.docx` va `Ism_taklif.pdf` | 41 | `Taklif_namuna.pdf` |
 | 27, 28 | `Ism_narxlar.xlsx`, `Narxlar` varag'i | 29 | `Narxlar_namuna.xlsx` |
 | 29, 30 | `Ism_hisobot.xlsx`, `Savdo` varag'i | 31, 33–36 | `Hisobot_namuna.xlsx`, 30-dars oxiridagi holatda |
@@ -251,6 +260,7 @@ Katak manzillari hamma darsda bir xil.
 | `Ism_hisobot.xlsx`, `Saralash` (33) | `Savdo` dagi A1:E11 nusxasi; jami qatori ko'chirilmaydi | saralash va filtr shu nusxada, `Savdo` o'zgarmaydi |
 | o'sha fayl, `Savdo` (34, 35) | G1 Toifa, H1 Summasi; G2–G4 — uch toifa, G5 Jami | H2 `=SUMIF($B$2:$B$11;G2;$E$2:$E$11)`; H5 = E12 = 66 000 000; diagramma G1:H4 dan |
 | o'sha fayl, `Hisobot` (36) | bir bet: sarlavha, haftalar jadvali, jami, diagramma, uch gaplik xulosa | `Ism_hisobot.pdf` |
+| `Ism_nazorat_4.xlsx` (37) | A Mahsulot, B Miqdori, C Narxi, D Summasi, E Chegirma; 2–6-qatorlar — besh mahsulot, 7-qator Jami, 8-qator O'rtacha; H1 Foiz, H2 — 10 % | D7 `=SUM(D2:D6)`; D8 `=AVERAGE(D2:D6)`; E2 `=D2*$H$2`; saralanadigan qism — A1:E6 |
 
 ### O'qituvchi tayyorlaydigan fayllar
 
@@ -260,17 +270,21 @@ Ish stolida `Nihol_mashq` papkasi turadi. Fayl matni shu darsning `dars-ishlanma
 |---|---|---|
 | Kalkulyator yorlig'i ish stolida | Boshlash menyusidan chiqarib qo'yiladi | 1 |
 | `Mashq_5` papkasi | oltita kichik fayl: `Ariza_matni.txt`, `Elon_matni.txt`, `Narxlar_yanvar.txt`, `Savdo_yanvar.txt`, `Taqdimot_rejasi.txt`, `Keraksiz.txt`. Javobi: ikkitasi `Matnlar`ga, ikkitasi `Jadvallar`ga, bittasi `Taqdimotlar`ga; `Keraksiz.txt` o'chiriladi; `Elon_matni.txt` o'chirilib, savatdan tiklanadi | 5 |
+| Word va PowerPoint sozlamasi | qo'shtirnoq almashtirish hamma kompyuterda o'chiriladi: 3-modul eslatmasi | 15, 48 |
 | `Mashq_17.docx` | do'konni ochish va yopish tartibi: o'n qadam bitta abzasda | 17 |
 | `Rasmlar` papkasi | uchta surat: peshtaxta, daftarlar, printer; o'qituvchi o'zi oladi, odam tushmaydi | 21, 49 |
 | `Mashq_22.docx` | xaridorlarga xat, 120–150 so'z: o'nta xato; beshta joyda «mijoz» so'zi, u «xaridor»ga almashtiriladi | 22 |
 | `Rezyume_andoza.docx` | to'rt bo'lim: maqsad, tajriba, ko'nikmalar, o'qish | 23 |
 | `Mashq_24.docx` | uch bet: narxlar, ish tartibi, e'lon | 24 |
+| `Mashq_26.docx` | qisqa xat, ichida ikki qatorli narxlar jadvali | 26 |
 | qog'oz namunalar | sakkizta xabar (43), to'lov sahifasi chizmasi (44), sun'iy intellekt javobi (52) | 43, 44, 52 |
 | to'rtta xat o'quv pochtasida | bittasi firibgar | 47 |
 
 Bog'liqlik jadvalining oxirgi ustunidagi `…_namuna` fayllar ham shu papkada turadi.
 
-Uy vazifasi uchun tarqatma varaqlar matni ham `dars-ishlanma.md` da to'liq beriladi, «Uy vazifasi» bo'limida: 8 va 47 — o'zini baholash varag'i, o'nta ko'nikma; 10 — o'nta so'z; 19 — o'nta og'zaki jumla; 27 — beshta katak manzili; 32 — beshta chegirma e'loni; 33 — 12 mahsulot; 41 — uchta xat; 57 — tekshirish mezonlari; 58 — 20 ta takrorlash savoli.
+Uy vazifasi uchun tarqatma varaqlar matni ham `dars-ishlanma.md` da to'liq beriladi, «Uy vazifasi» bo'limida: 8 va 47 — o'zini baholash varag'i, o'nta ko'nikma; 10 — o'nta so'z; 12 — kirill yozuvida besh gap; 19 — o'nta og'zaki jumla; 27 — beshta katak manzili; 32 — beshta chegirma e'loni; 33 — 12 mahsulot; 41 — uchta xat; 57 — tekshirish mezonlari; 58 — 20 ta takrorlash savoli.
+
+Smartfoni yo'q o'quvchi uchun qog'oz varianti ham shu bo'limda turadi: 2 — ikki oynali ekran chizmasi; 4 — o'nta surat tavsifi; 7 — sozlamalar oynasi chizmasi; 31 — yetti kunlik harorat; 38 — bitta savolga uch so'rov va chiqqan natijalar; 39 — muallifi, sanasi, sayti yozilgan yangilik va ikkinchi manba; 42 — o'ylab topilgan telefonning besh band bo'yicha holati; 45 — surat saqlash sozlamasi chizmasi. 25-darsda uch xil chop etilgan surat beriladi, 36-, 50- va 55-darslarda ovoz yozish o'rniga yaqin odamga aytib beriladi.
 
 ## Yakuniy loyiha bosqichlari
 
@@ -296,8 +310,8 @@ Himoya nutqi: o'zim va qaysi ishga murojaat qilyapman — 30 soniya; hisobotdagi
 
 | O'rgatiladi | O'rgatilmaydi | Shunday holat chiqsa |
 |---|---|---|
-| kompyuterni menyudan o'chirish; sim, vilka va rozetkani ko'z bilan ko'rish | blok qopqog'ini ochish, sim yoki rozetkani ta'mirlash | kuyindi hidi yoki uchqun chiqsa, hech kim tegmaydi, o'qituvchi tokni uzadi; yong'in bo'lsa — 112 (manba: 8, 28) |
-| klaviatura, sichqoncha, fleshkani ulash; sim va quvvatni tekshirish, qayta yoqish | Windows o'rnatish, qurilma ichini ochish | to'rtta tekshiruv yordam bermasa, mutaxassis chaqiriladi |
+| kompyuterni menyudan o'chirish; sim, vilka va rozetkani ko'z bilan ko'rish | blok qopqog'ini ochish, sim yoki rozetkani ta'mirlash | kuyindi hidi yoki uchqun chiqsa, hech kim tegmaydi, o'qituvchi tokni uzadi (markaz qoidasi); yong'in bo'lsa — 112 (manba: 28) |
+| klaviatura, sichqoncha, fleshkani ulash, printer simini o'qituvchi bilan ulash; sim va quvvatni tekshirish, qayta yoqish | Windows o'rnatish, qurilma ichini ochish | to'rtta tekshiruv yordam bermasa, mutaxassis chaqiriladi |
 | printerga qog'oz qo'yish, navbatni bekor qilish | kartrij almashtirish, qizigan qismga tegish | qurilma o'chiriladi, qog'ozni o'qituvchi chiqaradi |
 | parol iborasini o'ylab topilgan namunada tuzish | haqiqiy parolni yozish, aytish, sinf brauzerida saqlash | varaq yirtiladi, o'quvchiga parolini shu kuni almashtirish aytiladi |
 | firibgar xabarni belgisidan tanish | havolasini «sinab ko'rish», firibgarga javob yozish, soxta xabar yasash | havola ochilmaydi; karta ma'lumoti ketgan bo'lsa, bankka darhol qo'ng'iroq (manba: 14) |
@@ -311,14 +325,14 @@ Tayyor ogohlantirishlar — «Xavfsizlik» blokida aynan shu matn turadi:
 |---|---|
 | Sim, vilka va rozetkaga ho'l qo'l bilan tegmang. Sim yorilgan bo'lsa yoki kuyindi hidi chiqsa, hech narsani ushlamang, o'qituvchini chaqiring. | 1, 6 |
 | Ekran ko'zdan 60–70 sm uzoqda tursin. Ko'z charchasa, bir necha marta sekin yuming va uzoqqa qarang, yelkangizni bo'shating. | 1, 7, 9, 14 |
-| Begona fleshkani ulamang: unda virus bo'lishi mumkin. O'z fleshkangizni avval menyudan chiqaring, keyin sug'uring, aks holda fayl buziladi. | 6, 8 |
+| Begona fleshkadagi faylni tekshirmasdan ochmang: unda virus bo'lishi mumkin. Avval o'qituvchini chaqiring. O'z fleshkangizni avval menyudan chiqaring, keyin sug'uring, aks holda fayl buziladi. | 6, 8 |
 | Qog'oz tiqilib qolsa, tortmang. Printer ichidagi qizigan qismga tegmang: qurilmani o'chirib, o'qituvchini chaqiring. | 24, 25, 36 |
 | Mashqda haqiqiy pasport, JShShIR, karta raqami va parolni yozmang. Faqat varaqdagi o'ylab topilgan ma'lumotni ishlating. | 18, 23, 25, 40, 42, 45, 51, 52, 55 |
-| SMS kod va PIN-kodni hech kimga aytmang, «bank xodimi»ga ham. Kodni o'zingiz aytsangiz, bank zararni qoplamaydi. | 43, 44 |
+| SMS kod faqat o'zingiz boshlagan to'lov sahifasiga yoki bank ilovasiga yoziladi. SMS kod va PIN-kodni odamga, qo'ng'iroqqa yoki xabarga javob qilib aytmang, «bank xodimi»ga ham: bank zararni qoplamaydi. | 43, 44 |
 
 Oxirgi matn 15-manbaning 14-bandiga tayanadi.
 
-Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat o'z nusxasiga, sinfdan tashqarida yozadi. 60-darsdan keyin o'quvchi to'plamni o'zi bilan oladi, `Ism_ish` papkasi sinf kompyuteridan o'chiriladi.
+Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat o'z nusxasiga, sinfdan tashqarida yozadi. Rezyume va xat dars oxirida o'quvchining raqamli fleshkasiga ko'chiriladi va kompyuterdan o'chiriladi. Sun'iy intellektda har juftlik alohida akkauntda ishlaydi yoki ish o'qituvchi ekranida umumiy bajariladi. 60-darsdan keyin o'quvchi to'plamni o'zi bilan oladi, `Ism_ish` papkasi sinf kompyuteridan o'chiriladi. O'qituvchi pochta, bulut va suhbatlarni tozalaydi, akkaunt parollarini almashtiradi, o'quvchi fayllarini olgach, fleshkani tozalaydi.
 
 ## Har modul bo'yicha eslatma
 
@@ -335,12 +349,12 @@ Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat
 | 7 | Botir aka yozuvni ko'rolmayapti, ovoz esa juda baland | rolli mashq: foydalanuvchi va yordamchi |
 | 8 | Gulnora opa yanvar hujjatlarini tartib bilan saqlashni so'raydi | yakka nazorat |
 
-- **Albatta kiradi:** xavfsizlik yo'l-yo'rig'i, imzo varag'i, yoqish va o'chirish (1); bosish, ikki marta bosish, sudrash, o'ng tugma, g'ildirak, ikki oyna yonma-yon (2); tugma guruhlari (3); saqlashda avval joy, keyin nom (4); nusxalash va ko'chirish farqi, savatdan tiklash (5); qurilmalar, fleshka, to'rt qadamli tekshiruv: sim, quvvat, qayta yoqish, mutaxassis (6); masshtab, yorqinlik, ovoz, `Win+Space`, `Win+L` (7). Sinf kompyuterida parol yo'q, shuning uchun 7-darsda ish joyida parol bilan ochilishi aytiladi.
-- **Boshqa modulga qoldiriladi:** o'n barmoqlab yozish — 9-darsga; `Ctrl+C` va boshqa tezkor tugmalar — 13-darsga, 5-darsda o'ng tugma menyusi yetadi; o' va g' harflari — 11-darsga, 3-darsning namuna matnida ular bo'lmaydi; printer va skaner — 24- va 25-darslarga; parol — 42-darsga.
+- **Albatta kiradi:** xavfsizlik yo'l-yo'rig'i, imzo varag'i, yoqish va o'chirish (1); bosish, ikki marta bosish, sudrash, o'ng tugma, g'ildirak, ikki oyna yonma-yon (2); tugma guruhlari (3); saqlashda avval joy, keyin nom, pastki chiziq — `Shift` va tire tugmasi (4); nusxalash va ko'chirish farqi, savatdan tiklash, faylni nomining bir qismi bo'yicha qidirib topish (5); qurilmalar, fleshka, to'rt qadamli tekshiruv: sim, quvvat, qayta yoqish, mutaxassis (6); yozuv kattaligi, yorqinlik, ovoz, `Win+Space`, `Win+L` (7). Mijoz fleshka olib kelsa (6), avval o'qituvchi chaqiriladi; muqobili — faylni elektron pochta orqali so'rash. 7-darsda yorqinlik surgichi ko'rinmasa, u monitorning o'z tugmasidan sozlanadi (manba: 34): o'qituvchi dars oldidan qaysi yo'l borligini tekshiradi. Sinf kompyuterida parol yo'q, shuning uchun 7-darsda ish joyida parol bilan ochilishi aytiladi.
+- **Boshqa modulga qoldiriladi:** o'n barmoqlab yozish — 9-darsga; `Ctrl+C` va boshqa tugmalar birikmasi — 13-darsga, 5-darsda o'ng tugma menyusi yetadi; o' va g' ning bir xil belgisi va yangi harflar — 11-darsga, 3-darsda faqat apostrof tugmasi (`Enter` yonida) ko'rsatiladi: `o` va `'`; printer va skaner — 24- va 25-darslarga; parol — 42-darsga.
 - **Ko'p qiynaladigan joy:** ikki marta bosish chiqmaydi — bir marta bosib, `Enter` tugmasi bosiladi. Yopish bilan yig'ish aralashadi — vazifalar panelidan qaytarib ko'rsatiladi. Fayl qayerga saqlangani esdan chiqadi — saqlashdan oldin joy ovoz chiqarib aytiladi. Bloknot ba'zi kompyuterda yopilganda so'ramaydi va eski matnni qayta ochadi: 4-darsda ikkala holat ham yoziladi.
-- **Oraliq nazorat:** 8-mashg'ulot. `Ism_nazorat_1` papkasida `Xatlar`, `Narxlar`, `Boshqa` ichki papkalari ochiladi. Bloknotda ikki qatorlik uchta fayl teriladi: `Ism_xat_1`, `Ism_narx_1`, `Ism_eslatma_1`. Ular joylashtiriladi, papka fleshkaga nusxalanadi, fleshka xavfsiz chiqariladi.
+- **Oraliq nazorat:** 8-mashg'ulot. `Ism_nazorat_1` papkasida `Xatlar`, `Narxlar`, `Boshqa` ichki papkalari ochiladi. Bloknotda ikki qatorlik uchta fayl teriladi: `Ism_xat_1`, `Ism_narx_1`, `Ism_eslatma_1`. Ular joylashtiriladi, papka fleshkaga nusxalanadi, fleshka xavfsiz chiqariladi. Yozuv kattaligi 125 foizga o'zgartirilib, asliga qaytariladi. Testning 2 savoli N3 bo'yicha.
 
-**1-dars — butun loyihaning namunasi.** Quruq kirish yo'q: o'quvchi shu darsning o'zida kompyuterni ikki marta yoqib-o'chiradi, birinchisida qadam varag'iga qarab, ikkinchisida yoddan. Ochib yopiladigan oynalar — Savat va Kalkulyator, ikkalasi ish stolida turadi. Takrorlash o'rnida 10 daqiqalik tanishuv va so'rov varag'i bo'ladi. So'rovda oltita ko'nikma yoniga «qila olaman», «yordam bilan», «hali yo'q» deb belgi qo'yiladi. Yana ikki savol bor: qaysi yozuvda o'qish qulay va kursdan keyin qanday ish kerak. Yangi mavzuning 8 daqiqasi — yo'l-yo'riq va imzo, 12 daqiqasi — ko'rsatib berish. Guruh 12 kishidan katta bo'lsa, yarmi so'rov to'ldiradi, yarmi yo'l-yo'riq oladi, 10 daqiqadan keyin almashadi; ko'rsatib berishga 10 daqiqa qoladi. Xavfsizlik ish joyining o'zida ko'rsatiladi: sim, rozetka, suyuqlik, ekran masofasi, o'tirish (manba: 8, 9).
+**1-dars — butun loyihaning namunasi.** Quruq kirish yo'q: o'quvchi shu darsning o'zida kompyuterni ikki marta yoqib-o'chiradi, birinchisida qadam varag'iga qarab, ikkinchisida yoddan. Ochib yopiladigan oynalar — Savat va Kalkulyator, ikkalasi ish stolida turadi. Takrorlash o'rnida 10 daqiqalik tanishuv va so'rov varag'i bo'ladi, menyu tarjimasi varag'i ham shu payt tarqatiladi. So'rovda oltita ko'nikma yoniga «qila olaman», «yordam bilan», «hali yo'q» deb belgi qo'yiladi. Yana ikki savol bor: qaysi yozuvda o'qish qulay va kursdan keyin qanday ish kerak. Yangi mavzuning 8 daqiqasi — yo'l-yo'riq va imzo, 12 daqiqasi — ko'rsatib berish. Guruh 12 kishidan katta bo'lsa, yarmi so'rov to'ldiradi, yarmi yo'l-yo'riq oladi, 10 daqiqadan keyin almashadi; ko'rsatib berishga 10 daqiqa qoladi. Xavfsizlik ish joyining o'zida ko'rsatiladi: sim, rozetka, suyuqlik, ekran masofasi, o'tirish (manba: 8, 9, 31).
 
 ### 2-modul. Klaviaturada tez yozish (9–14-mashg'ulotlar)
 
@@ -350,13 +364,13 @@ Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat
 | 10 | mahsulot nomlari katta va kichik harf bilan aralash yozilgan | juftlikda diktant: biri aytadi, biri teradi |
 | 11 | do'kon e'lonida o' harfi uch xil belgi bilan yozilgan | vaziyat tahlili: uch namunadan to'g'risini topish |
 | 12 | Botir akaga tovarlar ro'yxati kirill yozuvida kerak | juftlikda: bir matn, ikki yozuv |
-| 13 | ro'yxatda uchta narx eskirgan, ularni sichqonchasiz tuzatish kerak | tezkor tugma kartochkalari bilan musobaqa |
+| 13 | ro'yxatda uchta narx eskirgan, ularni sichqonchasiz tuzatish kerak | tugmalar birikmasi kartochkalari bilan musobaqa |
 | 14 | Gulnora opa Malikaning tezligini bilmoqchi | yakka sinov, juftlikda xato sanash |
 
-- **Albatta kiradi:** qo'l holati, A S D F va J K L tugmalari, F va J dagi chiziqcha (9); uchala qator, `Shift`, nuqta, vergul, so'roq (10); bitta apostrof belgisi `'` va to'rt yangi harf Ö, Ğ, Ş, Ç (11); ў, қ, ғ, ҳ (12); raqamlar, foiz, qavs va sakkizta tezkor tugma: `Ctrl+A`, `Ctrl+C`, `Ctrl+X`, `Ctrl+V`, `Ctrl+Z`, `Ctrl+S`, `Ctrl+F`, `Ctrl+P` (13).
+- **Albatta kiradi:** qo'l holati, A S D F va J K L ; tugmalari, F va J dagi chiziqcha (9); uchala qator, `Shift`, nuqta, vergul, so'roq (10); bitta apostrof belgisi `'` (`;` ning o'ng yonida, o'ng jimjiloq bilan bosiladi) va to'rt yangi harf Ö, Ğ, Ş, Ç (11); ў, қ, ғ, ҳ (12); raqamlar, foiz, qavs va sakkizta tugmalar birikmasi: `Ctrl+A`, `Ctrl+C`, `Ctrl+X`, `Ctrl+V`, `Ctrl+Z`, `Ctrl+S`, `Ctrl+F`, `Ctrl+P` (13).
 - **Boshqa modulga qoldiriladi:** Word — 15-darsga, bu modulda hamma matn Bloknotda teriladi; yangi harflarni hujjatga qo'yish va eski matnni o'tkazish — 22-darsga.
 - **Ko'p qiynaladigan joy:** klaviaturaga qarash — qo'l ustiga varaq yopiladi. Tezlikka berilib xato qilish — avval aniqlik, tezlik keyin keladi. 9-darsda asosiy qatordan tuziladigan so'zlar: asal, dala, aka, dada, kasal, shakl, fasl, kalla, hal, salla. 13-darsda ro'yxat avval uchta eski narx bilan teriladi: ruchka 2 500, qalam 1 500, marker to'plami 22 000 so'm; keyin ular jadvaldagi hozirgi narxga tuzatiladi. 11-darsda yangi harflar sana bilan aytiladi: 2027-yil 22-aprel (manba: 17); rasmiy klaviatura tartibi hali e'lon qilinmagan. 12-dars yozuvchisi ў, қ, ғ, ҳ tugmalarining joyini Microsoft'ning klaviatura tartiblari sahifasidan tekshiradi, taxmin qilib yozmaydi.
-- **Oraliq nazorat:** 14-mashg'ulot. Besh daqiqa lotin, besh daqiqa kirill matni teriladi, tezlik va xato foizi hisoblanadi, natija tezlik varag'iga yoziladi. Shu varaq kurs oxirigacha to'ldiriladi.
+- **Oraliq nazorat:** 14-mashg'ulot. Ikki urinish: lotin 5 + 5, kirill 5 + 5 daqiqa, yaxshisi hisobga olinadi — 20 daqiqa; juftlikda xato sanash — 15; hisob va tezlik varag'i — 10. Shu varaq kurs oxirigacha to'ldiriladi.
 
 ### 3-modul. Word'da ish hujjatlari (15–26-mashg'ulotlar)
 
@@ -375,10 +389,10 @@ Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat
 | 25 | imzolangan arizani elektron saqlash kerak | uch stansiya: skaner, telefon kamerasi, fayl nomlash |
 | 26 | «Ziyo» maktabiga taklif xati | yakka nazorat |
 
-- **Albatta kiradi:** Saqlash va Boshqa nom bilan saqlash farqi (15); abzas, satr oralig'i, chekinish (17); arizaning ikki turi (18): ishdagi ariza — Mehnat kodeksi, 241-modda (manba: 11), tashkilotga murojaat — ism, yashash joyi, mazmun, imzo (manba: 10, 6-modda); xatning to'rt qismi (19); hoshiya, yo'nalish, bet raqami (21); «mijoz» so'zini «xaridor»ga almashtirish, keyin nusxada o' va g' ni Ö va Ğ ga o'tkazish (22); rezyumeda yozilmaydigan ma'lumot: yosh, millat, oilaviy holat, hujjat raqami (23); arizani chop etish, uch betdan faqat ikkinchisini ikki nusxada chiqarish (24).
+- **Albatta kiradi:** Saqlash va Boshqa nom bilan saqlash farqi (15); abzas, satr oralig'i, chekinish (17); arizaning ikki turi (18): ishdagi ariza — Mehnat kodeksi, 241-modda (manba: 11), tashkilotga murojaat — ism, yashash joyi, mazmun, imzo (manba: 10, 6-modda); xatning to'rt qismi (19); hoshiya, yo'nalish, bet raqami (21); «mijoz» so'zini «xaridor»ga almashtirish, keyin nusxada o' va g' ni Ö va Ğ ga o'tkazish (22); rezyumeda yozilmaydigan ma'lumot: yosh, millat, oilaviy holat, hujjat raqami (23); printerning USB simini o'qituvchi bilan ulash va Windows uni ko'rganini tekshirish, arizani chop etish, uch betdan faqat ikkinchisini ikki nusxada chiqarish (24); kim o'zi chop etgani va skanerlagani kuzatuv varag'iga belgilanadi (24, 25).
 - **Boshqa modulga qoldiriladi:** hisob-kitob — 4-modulga, 20- va 26-darslarda summalar tayyor beriladi; xatni pochtada yuborish — 40- va 41-darslarga; rezyumeni vakansiyaga moslash — 54-darsga; sun'iy intellekt yordami — 51-darsga.
-- **Ko'p qiynaladigan joy:** sarlavhani probel bilan surish — tekislash tugmasi ko'rsatiladi. Yangi betga `Enter` bilan o'tish — `Ctrl+Enter` ko'rsatiladi. Har saqlaganda yangi nusxa ochilishi — sarlavhadagi fayl nomi tekshiriladi. Word saqlash uchun bulutni taklif qilsa, **Bu kompyuter → Hujjatlar** tanlanadi. Word'ning o'zbekcha imlo tekshiruvi sinfda bo'lmasligi mumkin: 22-darsda qo'lda tekshirish ro'yxati albatta turadi.
-- **Oraliq nazorat:** 26-mashg'ulot. «Ziyo» maktabiga bir betlik taklif xati: uch qatorli narxlar jadvali, jami 12 000 000 so'm, yetkazish 10-martda. `Ism_taklif.docx` va PDF nusxasi topshiriladi.
+- **Ko'p qiynaladigan joy:** sarlavhani probel bilan surish — tekislash tugmasi ko'rsatiladi. Yangi betga `Enter` bilan o'tish — `Ctrl+Enter` ko'rsatiladi. Har saqlaganda yangi nusxa ochilishi — sarlavhadagi fayl nomi tekshiriladi. Word saqlash uchun bulutni taklif qilsa, **Bu kompyuter → Hujjatlar** tanlanadi. 15-darsdan oldin o'qituvchi hamma kompyuterda Word'ning avtomatik almashtirish sozlamasidan (Параметры автозамены → Автоформат при вводе) qo'shtirnoq almashtirishni o'chiradi, aks holda `'` egri belgiga aylanadi (manba: 32). Word o'zbek lotin yozuvida imloni tekshiradi, kirill va grammatikani tekshirmaydi (manba: 33): o'zbek tili o'rnatilgani 22-darsdan oldin ko'riladi, qo'lda tekshirish ro'yxati baribir turadi.
+- **Oraliq nazorat:** 26-mashg'ulot. «Ziyo» maktabiga bir betlik taklif xati: uch qatorli narxlar jadvali, jami 12 000 000 so'm, yetkazish 10-martda. `Ism_taklif.docx` va PDF nusxasi topshiriladi. Chop etish va skanerlash belgisi kuzatuv varag'idan olinadi.
 
 ### 4-modul. Excel'da jadval va hisobot (27–37-mashg'ulotlar)
 
@@ -399,7 +413,7 @@ Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat
 - **Albatta kiradi:** katak manzili (27); son bilan matn farqi, ming ajratkich (28); formula `=` belgisidan boshlanadi, natija qo'lda tekshiriladi (29); cho'zib ko'chirish (30); `$` belgisi (32); butun jadvalni belgilab saralash (33); toifalar yig'indisi jamiga teng chiqishi, filtrlangan kataklar yig'indisini Excel oynasining pastki qatoridan o'qish (34); diagramma nomi va o'lchov birligi (35); bir betga sig'dirish (36).
 - **Boshqa modulga qoldiriladi:** IF, VLOOKUP va yig'ma jadval kursga kirmaydi; diagrammani slaydga qo'yish — 49-darsga; hisobotni bulutda ulashish — 45-darsga.
 - **Ko'p qiynaladigan joy:** katakka «6 000 so'm» deb yozish — faqat son yoziladi, ko'rinishi formatdan beriladi. `#` belgilari chiqishi — ustun kengaytiriladi. Faqat bitta ustunni saralash — nusxada qilinadi va `Ctrl+Z` bilan qaytariladi. Summasi o'zgarmaydigan jadval — formula o'rniga son terilgan bo'ladi.
-- **Oraliq nazorat:** 37-mashg'ulot. Yangi haftaning besh qatori: jadval, summa, jami, o'rtacha va diagramma. Mashq raqamlari — yuqoridagi jadvalda, haqiqiy nazorat varag'i `baholash/oraliq-4.md` da boshqa raqamlar bilan.
+- **Oraliq nazorat:** 37-mashg'ulot. Yangi haftaning besh qatori: jadval, summa, jami, o'rtacha, 10 foiz chegirma ustuni, summa bo'yicha saralash va diagramma. Chegirma sababi: Gulnora opa aksiya haftasida qancha kam tushishini bilmoqchi. Raqamlar — «Nazorat va sinov raqamlari» jadvalida.
 
 ### 5-modul. Internet, elektron pochta va xavfsizlik (38–47-mashg'ulotlar)
 
@@ -416,14 +430,14 @@ Shaxsiy ma'lumot tartibi: rezyumedagi haqiqiy telefon va manzilni o'quvchi faqat
 | 46 | Botir akaga yashash joyi haqida ma'lumotnoma kerak | juftlikda: biri so'raydi, biri portaldan topadi |
 | 47 | Gulnora opa bitta davlat xizmati haqida ma'lumot so'raydi | yakka nazorat |
 
-- **Albatta kiradi:** manzil satri va qidiruv farqi (38); to'rt savol: kim, qachon, qaysi sayt, boshqa manba nima deydi (39); xatning to'rt qismi va bitta aniq mavzu (40); fayl biriktirish, ZIP arxiv (41); parol iborasi, ikki bosqichli himoya joyi (42); firibgarlikning besh belgisi: shoshiltirish, qo'rqitish, sovg'a, begona havola, kod so'rash (43); ko'rish huquqi va ruxsatni bekor qilish (45); ochiq qism, shaxsiy kabinet nima ekani, QR-kod bilan tekshirish (46).
+- **Albatta kiradi:** manzil satri va qidiruv farqi (38); to'rt savol (kim, qachon, qaysi sayt, boshqa manba nima deydi), yuklangan fayl yoki fleshkani ochishdan oldin Microsoft Defender bilan tekshirish (39; manba: 35); kartochkadagi nom va parol bilan kirish, xatning to'rt qismi va bitta aniq mavzu (40); fayl biriktirish, ZIP arxiv (41); parol iborasi, ikki bosqichli himoya joyi (42); firibgarlikning besh belgisi: shoshiltirish, qo'rqitish, sovg'a, begona havola, kod so'rash (43); ko'rish huquqi va ruxsatni bekor qilish (45); ochiq qism, shaxsiy kabinet nima ekani, QR-kod bilan tekshirish, lex.uz va soliq xizmati saytini ochib ko'rish, kabinetga kirilmaydi (46).
 - **Boshqa modulga qoldiriladi:** sun'iy intellekt — 51- va 52-darslarga; ish e'lonlari — 54-darsga; o'zini o'zi band qilishni ro'yxatdan o'tkazish — 56-darsga; taqdimot — 6-modulga.
 - **Ko'p qiynaladigan joy:** faylni biriktirishni unutish — avval fayl, keyin matn yoziladi. Havola ochilmasligi — ruxsat turi tekshiriladi. Akkauntdan chiqmay ketish — har dars «Chiqish» bilan tugaydi. 46- va 47-dars yozuvchisi xizmat nomi va shartini portalning ochiq qismidan tekshiradi, topilmasa, «tekshirilsin» belgisini qo'yadi.
 - **Oraliq nazorat:** 47-mashg'ulot. Berilgan davlat xizmati haqida bir betlik `Ism_malumot.docx`: nomi, kimga, nima kerak, muddati, manba havolasi va sanasi. Fayl bulutga yuklanadi, havolasi xat bilan yuboriladi. To'rtta xat orasidan firibgari topiladi.
 
 43-darsdagi sakkiz xabar: uchtasi haqiqiy (poliklinika qabul vaqti, «Ziyo» maktabining buyurtma tasdig'i, internet tarifi tugashi — uchalasida havola ham, kod so'rash ham yo'q). Beshtasi firibgar: karta bloklandi; telefon yutdingiz, yetkazish pullik; tanish nomidan qarz so'rash; subsidiya uchun karta raqamini kiriting; `Taklifnoma.apk` fayli.
 
-44-darsdagi to'rt belgi: manzil harfma-harf to'g'ri; sahifaga xabardagi havoladan emas, o'zingiz kirgansiz; summa va oluvchi ko'rinib turibdi; PIN-kod so'ralmaydi. Qulf belgisi yolg'iz o'zi yetarli emas: uni soxta sahifa ham ko'rsatishi mumkin. Karta yo'qolganda tartib — 14-manba.
+44-darsdagi to'rt belgi: manzil harfma-harf to'g'ri; sahifaga xabardagi havoladan emas, o'zingiz kirgansiz; summa va oluvchi ko'rinib turibdi; PIN-kod so'ralmaydi. Haqiqiy sahifa ham SMS kod so'raydi: farqi — to'lovni o'zingiz boshlagansiz. Shu farq 43-darsda ham aytiladi. Qulf belgisi yolg'iz o'zi yetarli emas: uni soxta sahifa ham ko'rsatishi mumkin. Karta yo'qolganda tartib — 14-manba.
 
 ### 6-modul. Taqdimot va sun'iy intellekt (48–53-mashg'ulotlar)
 
@@ -450,7 +464,7 @@ Slaydlar hamma darsda shunday:
 - **Albatta kiradi:** bitta slayd — bitta fikr, ko'pi bilan to'rt band (48, 49); rasm manbasi (49); uch daqiqalik nutq, har slaydga 30 soniya (50); so'rovning to'rt qismi: vazifa, vaziyat, shakl, namuna (51); shaxsiy ma'lumotsiz so'rov, qonundagi cheklov va jarima (52; manba: 13, miqdori `05-yangilanadigan-raqamlar.md` da).
 - **Boshqa modulga qoldiriladi:** loyiha himoyasi — 58- va 60-darslarga; murakkab animatsiya va video qo'yish kursga kirmaydi; sun'iy intellekt bilan rezyume yozdirish tavsiya qilinmaydi, faqat gapni tuzatishda ishlatiladi.
 - **Ko'p qiynaladigan joy:** slaydga hamma gapni yozish — gap nutqqa, slaydga raqam yoki rasm. Yordamchi javobiga ishonib qolish — har raqam manbadan tekshiriladi. Internet yoki akkaunt bo'lmasa, 51- va 52-darslar qog'oz namuna bilan o'tadi.
-- **Oraliq nazorat:** 53-mashg'ulot. 15 kishilik guruhda har kishiga 3 daqiqa: 2 daqiqada slaydlar ko'rsatiladi, 1 daqiqada savolga javob beriladi va slayddagi raqam jadvaldan topiladi. To'liq uch daqiqalik nutq 50- va 60-darslarda.
+- **Oraliq nazorat:** 53-mashg'ulot. 15 kishilik guruhda har kishiga 3 daqiqa: 2 daqiqada slaydlar ko'rsatiladi, 1 daqiqada savolga javob beriladi va slayddagi raqam jadvaldan topiladi. To'liq uch daqiqalik nutq 50- va 60-darslarda. Testning 4 savoli N14 bo'yicha.
 
 52-darsdagi javob namunasi: «Murojaatga 30 kunda javob beriladi. Eng kam ish haqi — 1 360 000 so'm. Yangi lotin harflari 2027-yil 1-yanvardan ishlatiladi». To'g'risi: 15 kun, o'rganish kerak bo'lsa bir oygacha (manba: 10, 28-modda); ish haqi raqami to'g'ri (2026-yil holatiga, `05-yangilanadigan-raqamlar.md`); yangi harflar 2027-yil 22-apreldan (manba: 17).
 
@@ -470,4 +484,4 @@ Slaydlar hamma darsda shunday:
 - **56-darsda huquqiy qism:** ikki maqom farqi — `umumiy/meyoriy-baza.md`, 10-bo'lim jadvali: qayerda ro'yxatdan o'tiladi, narxi, xodim yollash, soliq. Raqamlar `05-yangilanadigan-raqamlar.md` dan, yonida «(2026-yil holatiga)». Faoliyat turi — 61-raqam, matnni yaratish va ishlov berish (manba: 29). «Yuz million so'mgacha soliq yo'q» deb yozilmaydi: amaldagi qoida — 1 foiz. Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi (davlat fuqarolik xizmatchisidan tashqari), lekin aynan shu yo'nalishda ish beruvchisi bo'lmasligi kerak (manba: 29, 3-band).
 - **Boshqa modulga qoldiriladi:** yangi dastur o'rgatilmaydi; 57- va 58-darslarda faqat yig'ish, tekshirish va tuzatish bo'ladi. Daromad va'dasi yozilmaydi.
 - **Ko'p qiynaladigan joy:** «tajribam yo'q» deb uyalish — uydagi va mahalladagi ishlar ko'nikma sifatida yoziladi. Narx aytishdan tortinish — narx varag'ini ko'rsatib aytish mashqi. Himoyada shoshib gapirish — sekundomer bilan uch marta mashq.
-- **Oraliq nazorat:** alohida oraliq nazorat yo'q. 59-mashg'ulot — 40 savolli yakuniy test (35 daqiqa) va tezkor sinov (30 daqiqa): `Ism_sinov` papkasi, 5 daqiqalik terish, formulali kichik jadval. 60-mashg'ulot — himoya. Haqiqiy topshiriqlar `baholash/` papkasida turadi, darsda sinov varianti beriladi.
+- **Oraliq nazorat:** alohida oraliq nazorat yo'q. 59-mashg'ulot — 40 savolli yakuniy test (35 daqiqa) va tezkor sinov (30 daqiqa): `Ism_sinov` papkasi, 5 daqiqalik terish (3 daqiqa lotin, 2 daqiqa kirill), formulali kichik jadval. 60-mashg'ulot — himoya. Haqiqiy topshiriqlar `baholash/` papkasida turadi, darsda sinov varianti beriladi.

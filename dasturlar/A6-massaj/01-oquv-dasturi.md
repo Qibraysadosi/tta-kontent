@@ -23,7 +23,7 @@ Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'z
 
 ### 1.1. Dastur kimga mo'ljallangan
 
-Dastur 18 yoshdan katta, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. Oldindan tibbiy yoki kasbiy bilim talab qilinmaydi: o'qish, yozish va telefon sekundomeridan foydalanish yetarli. Kurs sog'lom kattalarga dam beruvchi, sog'lomlashtiruvchi klassik massaj qilishga tayyorlaydi. Kasallikni davolash, tibbiy, sport, nuqtali va bolalar massaji dasturga kirmaydi.
+Dastur 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan (yosh chegarasi — markaz qoidasi). Oldindan tibbiy yoki kasbiy bilim talab qilinmaydi: o'qish, yozish va telefon sekundomeridan foydalanish yetarli. Kurs sog'lom kattalarga dam beruvchi, sog'lomlashtiruvchi klassik massaj qilishga tayyorlaydi. Kasallikni davolash, tibbiy, sport, nuqtali va bolalar massaji dasturga kirmaydi.
 
 Amaliy mashqlarni tinglovchilar bir-birida, o'zaro rozilik bilan bajaradi. 18 yoshga to'lmagan tinglovchi model sifatida qatnashmaydi. Model bo'lishni istamagan tinglovchi mulyajda yoki faqat qo'l va oyoq mashqlarida ishlaydi.
 
@@ -53,9 +53,11 @@ Vazifalar:
 
 Dastur mashg'ulotlar milliy klassifikatoridagi 32550006-kodli «Massajchi» kasbi standartining G1.5 funksiyasiga — klassik va gigiyenik massajga — tayanadi. Shu standartning terapevtik va maxsus massaj funksiyalari (G2.5, G3.5) dasturga kirmaydi.
 
+**Standart doirasi.** Standart sog'liqni saqlash tizimidagi reabilitatsiya va fizioterapiya bo'linmalarida ishlaydigan o'rta va kichik tibbiyot xodimlari uchun yozilgan. Uning maqsadi — shifokor ko'rsatmasi bilan bemorga muolaja qilish. Dastur bu doiraga mos emas va tibbiyot xodimini tayyorlamaydi: unda xizmat sog'lom katta odamga ko'rsatiladi. Standartdan faqat ish usullari, tozalik va ehtiyot talablari olindi.
+
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
-Dastur 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa). Mashg'ulotlar haftasiga uch marta o'tadi, kurs 20 hafta davom etadi. Nazariy qism 36 soat (30 foiz), amaliy qism 84 soat (70 foiz). Guruhda 10–15 kishi, amaliyot juftlikda, har juftlikka bitta massaj stoli. Tinglovchilar jinsi bo'yicha ajratilmaydi, juftlik o'zaro rozilik bilan tuziladi.
+Dastur 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa). Mashg'ulotlar haftasiga uch marta o'tadi, kurs 20 hafta davom etadi. Nazariy qism 36 soat (30 foiz), amaliy qism 84 soat (70 foiz). Guruhda 10–15 kishi, amaliyot juftlikda, har juftlikka bitta massaj stoli. Tinglovchilar jinsi bo'yicha ajratilmaydi, juftlik o'zaro rozilik bilan tuziladi. Guruh soni toq bo'lsa, 20 daqiqa va undan uzun seans bajariladigan kunlari bitta qo'shimcha model qatnashadi: 18 yoshga to'lgan, sog'lom va rozi odam.
 
 Birinchi mashg'ulotda xavfsizlik yo'l-yo'rig'i o'tkaziladi, har tinglovchi imzo varag'iga qo'l qo'yadi. 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi. Amaliyot qarshi ko'rsatmalar va gigiyena o'rganilgandan keyin boshlanadi. Har amaliy ish qisqa savollar, rozilik, qaror va qo'l yuvishdan boshlanadi. Juftlikda ish, vaziyat tahlili, rolli mashq va loyiha usullari qo'llanadi. Video darslar uyda ko'riladigan qo'shimcha material bo'lib, sinf soatiga kirmaydi.
 
@@ -75,7 +77,7 @@ Yakuniy testdan kamida 71 ball olgan tinglovchiga vaucher guruhida sertifikat (v
 
 Bitiruvchi sog'lom katta odamga sog'lomlashtiruvchi klassik massaj qiladi. U tashxis qo'ymaydi, kasallikni davolamaydi, insult, jarohat yoki operatsiyadan keyingi odamga, homilador ayolga va bolaga massaj qilmaydi. Tibbiy faoliyat faqat litsenziyasi bor yuridik shaxsda va tibbiyot diplomi bor odamga ruxsat etilgan («Fuqarolar sog'lig'ini saqlash to'g'risida»gi Qonun, 11- va 41-moddalar). Qarshi ko'rsatma bo'lsa, bitiruvchi massajni boshlamaydi va mijozni shifokorga yuboradi, xavfli belgi chiqsa, 103 ga qo'ng'iroq qiladi.
 
-Kurs hujjati faqat kurs tugaganini tasdiqlaydi. U tibbiyot diplomi, 5-malaka darajasi yoki litsenziya o'rnini bosmaydi. Mustaqil ish boshlamoqchi bo'lgan bitiruvchi litsenziya kerakligini Sog'liqni saqlash vazirligining litsenziyalash markazidan, faoliyat turini esa soliq organidan oldindan yozma aniqlaydi.
+Kurs hujjati faqat kurs tugaganini tasdiqlaydi. U tibbiyot diplomi, 5-malaka darajasi yoki litsenziya o'rnini bosmaydi va tibbiyot muassasasida massajchi bo'lib ishlash huquqini bermaydi. 5-daraja imtihoniga borish uchun professional ta'lim diplomi kerak, maktab ma'lumoti yetmaydi. Mustaqil ish boshlamoqchi bo'lgan bitiruvchi litsenziya kerakligini Sog'liqni saqlash vazirligining litsenziyalash markazidan, faoliyat turini esa soliq organidan oldindan yozma aniqlaydi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -144,7 +146,7 @@ Kurs hujjati faqat kurs tugaganini tasdiqlaydi. U tibbiyot diplomi, 5-malaka dar
 
 **1.2. Kasbiy odob, rozilik va shaxsiy chegara** (2 soat, 2-mashg'ulot). Rozilik: nima qilinishini oldindan aytish, javobni kutish, istalgan paytda rad etish huquqi. Kasbiy chegara: gap, nigoh, tegish, surat olish, ijtimoiy tarmoqda yozish. Mijoz chegaradan chiqsa, hurmatli rad javobi va seansni tugatish. Juftlik tanlash qoidasi va model bo'lmaslik huquqi. Tinglovchi rozilik suhbatini olti savol bo'yicha rolli mashqda o'tkazadi.
 
-**1.3. Vakolat chegarasi: sog'lomlashtiruvchi va tibbiy massaj** (2 soat, 3-mashg'ulot). Klassik, gigiyenik, terapevtik, sport, nuqtali va bolalar massajining farqi. Tibbiy faoliyat kimga ruxsat etilgani: litsenziya va diplom talabi. «Massajchi» kasbi standartining uch funksiyasi va kursga faqat birinchisi kirishi. Aytilmaydigan so'zlar: «davolayman», «umurtqani joyiga solaman», «dori kerak emas». Tinglovchi o'n ikki ish nomini vakolat bo'yicha uch ustunga ajratadi.
+**1.3. Vakolat chegarasi: sog'lomlashtiruvchi va tibbiy massaj** (2 soat, 3-mashg'ulot). Klassik, gigiyenik, terapevtik, sport, nuqtali va bolalar massajining farqi. Tibbiy faoliyat kimga ruxsat etilgani: litsenziya va diplom talabi. «Massajchi» kasbi standarti tibbiyot xodimlari uchun yozilgani va uning uch funksiyasidan kursga faqat birinchisi kirishi. Aytilmaydigan so'zlar: «davolayman», «umurtqani joyiga solaman», «dori kerak emas». Tinglovchi o'n ikki ish nomini vakolat bo'yicha uch ustunga ajratadi.
 
 **1.4. Qo'l gigiyenasi va ish o'rnini tayyorlash** (4 soat, 4- va 5-mashg'ulotlar). Qo'l qachon yuviladi: mijozga tegishdan oldin va keyin, panjaga yoki ifloslangan narsaga tekkandan keyin. Tirsakkacha iliq suv va sovun, keyin antiseptik; har birining vaqti va tartibi. Kalta tirnoq, taqinchoqsiz qo'l, toza kiyim. Xona harorati, yorug'lik, shamollatish, shirma. Massaj stoli mustahkamligi va balandligi, toza va ishlatilgan choyshab yo'li, yuzani ishlab chiqaruvchi yo'riqnomasi bo'yicha dezinfeksiya qilish. Tinglovchi ish o'rnini o'n bandli nazorat varag'i bo'yicha tayyorlaydi.
 
@@ -152,7 +154,7 @@ Kurs hujjati faqat kurs tugaganini tasdiqlaydi. U tibbiyot diplomi, 5-malaka dar
 
 **1.6. Mijoz bilan suhbat va so'rovnoma. 1-oraliq nazorat** (4 soat, 8- va 9-mashg'ulotlar). So'rovnomaning o'n ikki savoli, ularni betaraf va xushmuomala berish. Avtomat tonometr bilan qon bosimini o'lchash va raqamni yozish; tashxis aytilmaydi. Sog'liq haqidagi ma'lumot — shaxsiy ma'lumot, unga yozma rozilik va maxfiylik kerak. Qarorni mijozga tushuntirish, shifokorga yuborish so'zlari. Tinglovchi beshta mijoz kartasi bo'yicha qaror qiladi.
 
-Oraliq nazorat: 9-mashg'ulot, 35 daqiqa — qisqa test va mijoz kartalari bo'yicha yozma qaror.
+Oraliq nazorat: 9-mashg'ulot, 35 daqiqa — qisqa test, ish o'rnidagi kamchiliklarni nazorat varag'i bo'yicha topish va mijoz kartalari bo'yicha yozma qaror.
 
 ### 2-modul. Tana tuzilishi va ish holati (16 soat)
 
@@ -182,7 +184,7 @@ Oraliq nazorat: 17-mashg'ulot, 45 daqiqa — qisqa test, tana xaritasi va ish ho
 
 **3.7. To'rt usulni bog'lash, ritm va vaqt. 3-oraliq nazorat** (6 soat, 26–28-mashg'ulotlar). Ketma-ketlik: silash, ishqalash, uqalash, titratish, yakuniy silash. O'n daqiqalik tartib: 2, 2, 3, 1 va 2 daqiqa. Bir usuldan ikkinchisiga qo'lni tanadan uzmasdan o'tish, bir xil ritm, vaqtni devor soatidan kuzatish. Yelka va bosh barmoqqa dam berish usullari. Tinglovchi tartibni avval o'qituvchi sanog'ida, keyin mustaqil bajaradi.
 
-Oraliq nazorat: 28-mashg'ulot, 50 daqiqa — qisqa test va to'rt usulni kuzatuv varag'i bo'yicha bajarish.
+Oraliq nazorat: 28-mashg'ulot, 50 daqiqa — qisqa test, yorliq bo'yicha vosita tanlash va to'rt usulni kuzatuv varag'i bo'yicha bajarish.
 
 ### 4-modul. Orqa, bo'yin va yelka massaji (18 soat)
 
@@ -194,7 +196,7 @@ Oraliq nazorat: 28-mashg'ulot, 50 daqiqa — qisqa test va to'rt usulni kuzatuv 
 
 **4.4. Bo'yin-yelka va orqa massaji: 15 va 20 daqiqalik tartib** (4 soat, 34- va 35-mashg'ulotlar). O'tirgan, kiyimli mijozga 15 daqiqalik moysiz massaj: yelka kamari, bo'yinning orqa tomoni, qo'lning yuqori qismi. Yotgan mijozga 20 daqiqalik orqa massaji: silash, bel, orqaning o'rta qismi, kurak atrofi va yelka kamari, titratish, yakuniy silash. Kirish va yakun so'zi. Tinglovchi ikki tartibni vaqtida bajaradi va kechikkan bosqichini yozib qo'yadi.
 
-**4.5. Seansni to'xtatish va birinchi yordam** (2 soat, 36-mashg'ulot). Seans qachon to'xtatiladi: kuchli og'riq, uvishish, bosh aylanishi, nafas qisishi, ko'krak og'rig'i, terida tez tarqalgan qizarish. Hushdan ketgan odamni yotqizish va oyog'ini ko'tarish. Allergik shok va ko'krak og'rig'ida 103 chaqirish, odamni yolg'iz qoldirmaslik. Dori berilmaydi, tashxis aytilmaydi. Hodisani yozib qo'yish va rahbarga xabar berish. Mashg'ulot tibbiyot xodimi ishtirokida rolli mashq shaklida o'tadi.
+**4.5. Seansni to'xtatish va birinchi yordam** (2 soat, 36-mashg'ulot). Seans qachon to'xtatiladi: kuchli og'riq, uvishish, bosh aylanishi, nafas qisishi, ko'krak og'rig'i, terida tez tarqalgan qizarish. Hushdan ketgan odamni yotqizish va oyog'ini ko'tarish. O'ziga kelmasa, 103 chaqiriladi va nafasi tekshiriladi: nafas olayotgan odam yonbosh yotqiziladi, nafasi yo'q yoki normal bo'lmasa, navbatchi ko'rsatmasi bilan ko'kragi bosiladi. Allergik shok va ko'krak og'rig'ida 103 chaqirish, odamni yolg'iz qoldirmaslik. Dori berilmaydi, tashxis aytilmaydi. Hodisani yozib qo'yish va rahbarga xabar berish. Mashg'ulot tibbiyot xodimi ishtirokida rolli mashq shaklida o'tadi.
 
 **4.6. Orqa, bo'yin va yelka massaji ko'rigi. 4-oraliq nazorat** (2 soat, 37-mashg'ulot). Tinglovchi ko'rik, qaror, rozilik, yopish va 20 daqiqalik orqa massajini boshidan oxirigacha mustaqil bajaradi. Sherik bosim va qulaylikni varaqqa yozadi. Xatolar tahlil qilinadi, har tinglovchi uchta yaxshilash qadamini belgilaydi.
 
@@ -212,7 +214,7 @@ Oraliq nazorat: 37-mashg'ulot, 60 daqiqa — qisqa test va 20 daqiqalik orqa mas
 
 **5.5. Qo'l va oyoq massajini birlashtirish. 5-oraliq nazorat** (4 soat, 45- va 46-mashg'ulotlar). Chalqancha qism: oyoqlarning old tomoni 8, qo'llar 10, ko'krakning yuqori qismi 2 daqiqa. Bir sohadan ikkinchisiga o'tishda avval yopish, keyin ochish. Panjadan keyin antiseptik. Tinglovchi 20 daqiqalik qismni uzluksiz bajaradi, keyingi mashg'ulotda oyoq yoki qo'l tartibini nazorat uchun ko'rsatadi.
 
-Oraliq nazorat: 46-mashg'ulot, 50 daqiqa — qisqa test, bitta oyoq yoki ikki qo'l massaji (10 daqiqa), to'xtash belgilari bo'yicha savollar.
+Oraliq nazorat: 46-mashg'ulot, 50 daqiqa — qisqa test, bitta oyoq yoki ikki qo'l massaji (10 daqiqa), qo'l gigiyenasi, to'xtash belgilari bo'yicha yozma javob.
 
 ### 6-modul. Umumiy massaj seansi (12 soat)
 
@@ -244,7 +246,7 @@ Yakuniy test — 58-mashg'ulotda, 40 savol, 40 daqiqa. Yakuniy amaliy imtihon �
 
 | Kod | O'qitish natijasi | Baholash usuli | Qaysi nazoratda |
 |---|---|---|---|
-| N1 | ish o'rnini tayyorlaydi: xona, massaj stoli, tayanch va toza choyshabni nazorat varag'i bo'yicha tekshiradi | nazorat varag'i bo'yicha amaliy topshiriq | 1-oraliq nazorat |
+| N1 | ish o'rnini tayyorlaydi: xona, massaj stoli, tayanch va toza choyshabni nazorat varag'i bo'yicha tekshiradi | nazorat varag'i bo'yicha topshiriq | 1-oraliq nazorat |
 | N2 | qo'lini massajdan oldin va keyin qoida bo'yicha yuvadi, ishlatilgan choyshab va yuzalarni tozalaydi | amaliy topshiriqni kuzatish | 5-oraliq nazorat |
 | N3 | mijozdan rozilik so'raydi, tanani yopib, faqat ishlanadigan sohani ochadi va kasbiy chegarani saqlaydi | rolli mashq va kuzatuv varag'i | 4-oraliq nazorat, yakuniy amaliy imtihon |
 | N4 | so'rovnoma, ko'rik va o'z vakolati asosida qaror qiladi: seans mumkin, cheklov bilan mumkin, avval shifokor yoki darhol 103 | mijoz kartalari bo'yicha qaror, test | 1-, 4- va 6-oraliq nazorat, yakuniy test, yakuniy amaliy imtihon |
@@ -278,6 +280,7 @@ Yakuniy test — 58-mashg'ulotda, 40 savol, 40 daqiqa. Yakuniy amaliy imtihon �
 | Massaj mulyaji | orqa va qo'l shaklida | 2 ta |
 | Plakatlar | suyaklar, mushaklar, qon va limfa oqimi | har xonaga 3 ta |
 | Doska, proyektor, devor soati | soat soniya ko'rsatkichi bilan | har xonaga 1 tadan |
+| Videoyozuv qurilmasi | ovozli; faqat o'qituvchi stolini oladi, yozuv kamida bir oy saqlanadi | har xonaga 1 ta |
 | Choyshab va sochiq | har mashg'ulotga yuvilgan; kishi boshiga 2 ta choyshab, 1 ta katta sochiq | 30 ta choyshab, 15 ta sochiq va shuncha almashinuv to'plami |
 | Qopqoqli idish | toza va ishlatilgan choyshab uchun alohida | har xonaga 2 ta |
 | Massaj vositasi | hidsiz kosmetik moy yoki krem, talk; yorlig'i to'liq, yong'oq va efir moyisiz | moy 5,25 l, talk 0,75 kg |
@@ -285,7 +288,7 @@ Yakuniy test — 58-mashg'ulotda, 40 savol, 40 daqiqa. Yakuniy amaliy imtihon �
 | Yuza dezinfeksiyasi | ishlab chiqaruvchi yo'riqnomasi bor vosita, qo'lqop | har xonaga 1 to'plam |
 | Tarqatma materiallar | tana xaritasi, so'rovnoma va rozilik varag'i, mijoz kartasi, kuzatuv varag'i | har tinglovchiga to'plam |
 
-Sarf bir tinglovchiga hisoblangan: moy 350 ml, talk 50 g, antiseptik 500 ml, suyuq sovun 250 ml, qog'oz sochiq 250 dona, qoplama 35 dona.
+Sarf bir tinglovchiga hisoblangan: moy 350 ml, talk 50 g, antiseptik 500 ml, suyuq sovun 250 ml, qog'oz sochiq 250 dona, qoplama 35 dona. Dars ikki xonada o'tsa, har xonada bittadan o'qituvchi bo'ladi.
 
 ## 6. Adabiyotlar va manbalar
 

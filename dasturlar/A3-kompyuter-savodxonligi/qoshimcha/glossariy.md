@@ -16,9 +16,10 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | abzas | абзац | bir fikrga bag'ishlangan matn bo'lagi, yangisi `Enter` bilan boshlanadi | xatboshi, paragraf | 15 |
 | akkaunt | аккаунт | xizmatdagi shaxsiy joyingiz, nom va parol bilan kiriladi | hisob, profil | 40 |
 | andoza | шаблон | to'ldirish uchun oldindan tayyorlangan hujjat | shablon | 23 |
+| apostrof | апостроф | `'` belgisi, `Enter` yonidagi tugma; o' va g' harflari shu belgi bilan teriladi | — | 3 |
 | ariza | заявление | rahbar yoki tashkilotga yoziladigan rasmiy iltimos | zayavleniye | 18 |
 | arxiv fayl | архив | bir nechta fayl siqib joylangan bitta fayl | papka | 41 |
-| asosiy qator | основной ряд | barmoqlar turadigan o'rta qator: A S D F va J K L | — | 9 |
+| asosiy qator | основной ряд | barmoqlar turadigan o'rta qator: A S D F va J K L ; | — | 9 |
 | avtoto'ldirish | автозаполнение | katak burchagidan cho'zib, formulani qo'shni kataklarga ko'chirish | — | 30 |
 | belgilash | выделение | matn, fayl yoki katakni ish qilishdan oldin ajratib olish | videlit qilish | 5 |
 | bir martalik kod | одноразовый код | kirish yoki to'lovni tasdiqlash uchun SMS bilan keladigan raqam | SMS parol | 42 |
@@ -61,6 +62,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | papka | папка | fayllar tartib bilan saqlanadigan joy | jild, katalog | 4 |
 | parol | пароль | kompyuter yoki akkauntga kirish uchun faqat egasi biladigan yozuv | — | 7 |
 | printer | принтер | hujjatni qog'ozga chiqaradigan qurilma | — | 6 |
+| probel | пробел | so'zlar orasida bo'sh joy qoldiradigan eng uzun tugma | — | 3 |
 | protsessor | процессор | kompyuterda buyruqlarni bajaradigan va hisoblaydigan asosiy qism | — | 6 |
 | qator | строка | jadvalda chapdan o'ngga ketgan kataklar, Excel'da raqam bilan belgilanadi | stroka | 20 |
 | qidiruv so'rovi | поисковый запрос | qidiruv maydoniga yoziladigan so'z yoki savol | zapros | 38 |
@@ -80,8 +82,8 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | so'rov | запрос | sun'iy intellekt yordamchisiga yoziladigan topshiriq matni | prompt | 51 |
 | taqdimot | презентация | odamlarga ko'rsatib gapirish uchun slaydlardan tuzilgan hujjat | prezentatsiya | 48 |
 | tashqi qurilma | периферийное устройство | kompyuterga ulanadigan jihoz: klaviatura, printer, skaner | — | 6 |
-| tezkor tugma | сочетание клавиш | buyruqni tez bajaradigan tugmalar birikmasi, masalan, `Ctrl+C` | goryachiy klavish | 7 |
 | tizim bloki | системный блок | kompyuterning asosiy qismlari joylashgan quti | protsessor | 1 |
+| tugmalar birikmasi | сочетание клавиш | buyruqni tez bajarish uchun birga bosiladigan tugmalar, masalan, `Ctrl+C` | tezkor tugma, goryachiy klavish | 7 |
 | ulashish | предоставление доступа | faylni boshqa odam ham ocha olishi uchun ruxsat berish | sher qilish | 45 |
 | ustun | столбец | jadvalda tepadan pastga ketgan kataklar, Excel'da harf bilan belgilanadi | kolonka | 20 |
 | vakansiya | вакансия | bo'sh ish o'rni yoki u haqdagi e'lon | — | 54 |
@@ -92,7 +94,9 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 | yakka tartibdagi tadbirkor | индивидуальный предприниматель | yuridik shaxs ochmasdan ish yuritish uchun ro'yxatdan o'tgan odam | IP | 56 |
 | yig'ish | сворачивание | oynani yopmasdan vazifalar paneliga tushirib qo'yish | svernut qilish | 2 |
 | yorliq | ярлык | dastur yoki faylni ochadigan kichik belgi; o'zi o'chsa, dastur o'chmaydi | ikonka, belgi | 1 |
+| yozuv kattaligi | масштаб | ekrandagi yozuv va tugmalar qanchalik katta ko'rinishi, foizda: 100, 125 | masshtab | 7 |
 | yuklab olish | скачивание | faylni internetdan o'z kompyuteringizga olish | skachat qilish | 39 |
+| yo'nalish tugmalari | клавиши со стрелками | matn ichida yuqoriga, pastga, chapga va o'ngga yurgizadigan to'rt tugma | strelka | 3 |
 | zaxira nusxa | резервная копия | faylning boshqa joyda saqlanadigan ikkinchi nusxasi | bekap | 6 |
 | o'n barmoqlab yozish | десятипальцевая печать | klaviaturaga qaramasdan, hamma barmoq bilan terish | ko'r-ko'rona yozish | 9 |
 | o'ng tugma menyusi | контекстное меню | sichqonchaning o'ng tugmasini bosganda chiqadigan buyruqlar ro'yxati | — | 2 |
@@ -110,7 +114,7 @@ Atama birinchi marta uchraganda ruschasi qavsda beriladi, keyin faqat o'zbekchas
 |---|---|---|
 | A4 | qog'oz o'lchamining nomi | ofis printerida ishlatiladigan odatiy varaq |
 | BHM | bazaviy hisoblash miqdori | boj, soliq va jarima shu miqdorga qarab hisoblanadi; amaldagisi `05-yangilanadigan-raqamlar.md` da |
-| Ctrl, Alt, Esc, Win | Control, Alternate, Escape, Windows | klaviaturadagi yordamchi tugmalar, tezkor tugmalar shular bilan tuziladi |
+| Ctrl, Alt, Esc, Win | Control, Alternate, Escape, Windows | klaviaturadagi yordamchi tugmalar, tugmalar birikmasi shular bilan tuziladi |
 | HTTPS | HyperText Transfer Protocol Secure | sahifa bilan aloqa himoyalangan; saytning halol ekanini bildirmaydi |
 | JShShIR | jismoniy shaxsning shaxsiy identifikatsiya raqami | hujjatdagi 14 xonali raqam; mashqda faqat nollar bilan yoziladi |
 | PDF | Portable Document Format | har qanday qurilmada bir xil ko'rinadigan hujjat turi |

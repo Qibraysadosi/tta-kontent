@@ -90,6 +90,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: massaj stoli
 | yelka | плечо | yelka uchidan tirsakkacha bo'lgan qo'l qismi | — | 13 |
 | yelka kamari | надплечье | bo'yin tagidan yelka uchigacha bo'lgan soha | yelka | 12 |
 | yengil zarb | поколачивание | hovuch kaft yoki qo'l qirrasi bilan qisqa, yumshoq urish | urish | 25 |
+| yonbosh holat | устойчивое боковое положение | o'ziga kelmagan, lekin nafas olayotgan odamni yoni bilan yotqizish | — | 36 |
 | yopish | укрывание | ishlanmayotgan joyni choyshab bilan berkitib turish | — | 2 |
 | yorliq | этикетка | idishdagi tarkib, muddat va ogohlantirish yozuvi | etiketka | 10 |
 | yuz o'rni | отверстие для лица | massaj stolidagi yuz qo'yiladigan yumshoq halqa | — | 5 |

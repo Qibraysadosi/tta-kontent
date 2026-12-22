@@ -9,7 +9,18 @@ mutaxassis_tekshiruvi: shart
 
 ## Asos
 
-Asosiy hujjat — «Tibbiy reabilitatsiya va fizioterapiya muolajalarini bajaruvchilar» kasbiy standarti, UZ-KS-2026-T1.0-0058 (manba: 5). Undan 32550006 «Massajchi» kasbining bitta funksiyasi olindi: G1.5 «Klassik va gigiyenik massaj turlarini bajarish», uch vazifasi bilan. Standart tibbiyot xodimlari uchun yozilgan, kurs esa faqat sog'lom kattalar bilan ishlashga tayyorlaydi. Shuning uchun terapevtik va maxsus massaj funksiyalari (G2.5, G3.5) oxirgi jadvalga chiqarildi.
+Asosiy hujjat — «Tibbiy reabilitatsiya va fizioterapiya muolajalarini bajaruvchilar» kasbiy standarti, UZ-KS-2026-T1.0-0058 (manba: 5). Undan 32550006 «Massajchi» kasbining bitta funksiyasi olindi: G1.5 «Klassik va gigiyenik massaj turlarini bajarish», uch vazifasi bilan.
+
+**Standart doirasi.** Standart sog'liqni saqlash tizimidagi reabilitatsiya va fizioterapiya bo'linmalarida ishlaydigan o'rta va kichik tibbiyot xodimlari uchun yozilgan. Kurs bu doiraga mos emas:
+
+| Savol | Standartda (manba: 5) | Kursda |
+|---|---|---|
+| Kim ishlaydi | o'rta yoki kichik tibbiyot xodimi | kurs bitiruvchisi, tibbiyot ma'lumoti shart emas |
+| Kimga va nima asosida | bemorga, shifokor ko'rsatmasi bilan | sog'lom katta odamga, uning o'z so'rovi bilan |
+| Qayerda | reabilitatsiya yoki fizioterapiya bo'linmasida | tibbiyot muassasasidan tashqarida, ish beruvchi rahbarligida |
+| Natijasi | 5-daraja, malaka imtihonidan keyin | kurs hujjati; u darajani ham, tibbiyot muassasasida massajchi bo'lib ishlash huquqini ham bermaydi |
+
+Shuning uchun quyidagi jadvalda dastur kasbga emas, ayrim ko'nikmalarga bog'langan: ish usuli, tozalik, ehtiyot chorasi. Terapevtik va maxsus massaj funksiyalari (G2.5, G3.5) oxirgi jadvalga chiqarildi.
 
 M kodlari — dastur topshirig'idagi majburiy mazmun. Standartdagi vazifa nomi qavsda, aynan standartdagidek; undan oldingi matn o'z so'zimiz bilan qisqartirilgan. Manba raqamlari `04-manbalar.md` jadvalidan.
 

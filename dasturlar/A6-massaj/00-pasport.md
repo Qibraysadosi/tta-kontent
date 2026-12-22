@@ -18,8 +18,9 @@ mutaxassis_tekshiruvi: shart
 | Dastur nomi va kodi | Massaj, A6: sog'lom kattalar uchun sog'lomlashtiruvchi klassik massaj |
 | Tashkilot | «Toshkent ta'lim akademiyasi» nodavlat ta'lim muassasasi |
 | MMK-2025 bo'yicha kasb kodi va nomi | 32550006, «Massajchi» (manba: 5, 6). Kurs uning bitta funksiyasiga — klassik va gigiyenik massajga (G1.5) — amaliy asos beradi |
-| Malaka darajasi | kasb 5-darajada turadi (manba: 5). Kurs darajani bermaydi: uni malakani baholash markazi beradi (manba: 1) |
+| Malaka darajasi | kasb 5-darajada turadi (manba: 5). Kurs darajani bermaydi: uni malakani baholash markazi imtihondan keyin beradi (manba: 1). Imtihonga professional ta'lim diplomi kerak, maktab ma'lumoti yetmaydi (manba: 5) |
 | Kasbiy standart | «Tibbiy reabilitatsiya va fizioterapiya muolajalarini bajaruvchilar», UZ-KS-2026-T1.0-0058; tarmoq kengashining 2026-yil 23-yanvardagi 1-son bayoni, Institutning 2026-yil 24-fevraldagi KS-0086-son xulosasi (manba: 5) |
+| Standart doirasi | sog'liqni saqlash tizimidagi reabilitatsiya va fizioterapiya bo'linmalarining o'rta va kichik tibbiyot xodimlari uchun; maqsadi — shifokor ko'rsatmasi bilan bemorga muolaja qilish (manba: 5). **Kurs bu doiraga mos emas:** u sog'lom katta odamga gigiyenik massajni o'rgatadi, tibbiyot muassasasida massajchi bo'lib ishlash huquqini bermaydi |
 | Hajmi | 120 akademik soat: 60 mashg'ulot, har biri 2 akademik soat (80 daqiqa) |
 | Davomiyligi | 20 hafta, haftasiga 3 mashg'ulot |
 | O'qitish shakli va tili | kunduzgi, o'quv markazida; o'zbek tili |
@@ -31,7 +32,7 @@ Vaucher guruhida vazirlik bilan kelishilgan dastur majburiy (manba: 2, 3- va 18-
 
 ## Tinglovchilar va kirish talablari
 
-Kurs 18 yoshdan katta, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. Oldindan bilim so'ralmaydi. 18 yosh — markaz talabi, chunki tinglovchilar bir-birida mashq qiladi. 17 yoshli odam vaucher bilan kelsa, ota-onasining yozma roziligi bilan o'qiydi, lekin model bo'lmaydi.
+Kurs 18 yoshga to'lgan, ishlamaydigan va o'qimaydigan odamlarga mo'ljallangan. Oldindan bilim so'ralmaydi. Yosh chegarasi — markaz qoidasi, chunki tinglovchilar bir-birida mashq qiladi. 17 yoshli odam vaucher bilan kelsa, ota-onasining yozma roziligi bilan o'qiydi, lekin model bo'lmaydi.
 
 Kasb jismoniy chidamlilik, qo'l kuchi va barmoq sezgisini talab qiladi (manba: 5). Qo'lida yiringli yara yoki yuqumli teri kasalligi bor tinglovchi tuzalguncha amaliyotga kirmaydi (asosi — manba: 10, 2387-son nizom ilovasi, 12-qator). Model bo'lish majburiy emas: mulyajda yoki faqat qo'l-oyoq mashqida ishlash mumkin. Qabulda ochiq aytiladi: rasmiy bazadagi massajchi e'lonlari o'rta maxsus ma'lumot so'raydi (manba: 25).
 
@@ -48,7 +49,7 @@ Dasturni tugatgan tinglovchi:
 | N1 | ish o'rnini tayyorlaydi: xona, massaj stoli, tayanch va toza choyshabni nazorat varag'i bo'yicha tekshiradi | 1–3 | nazorat varag'i, 1-oraliq nazorat |
 | N2 | qo'lini massajdan oldin va keyin qoida bo'yicha yuvadi, ishlatilgan choyshab va yuzalarni tozalaydi | 1, 5 | kuzatuv, 5-oraliq nazorat |
 | N3 | mijozdan rozilik so'raydi, tanani yopib, faqat ishlanadigan sohani ochadi va kasbiy chegarani saqlaydi | 1–7 | rolli mashq, 4-oraliq nazorat, yakuniy amaliy imtihon |
-| N4 | so'rovnoma, ko'rik va o'z vakolati asosida qaror qiladi: seans mumkin, cheklov bilan mumkin, avval shifokor yoki darhol 103 | 1, 2, 4, 6, 7 | mijoz kartalari, 1-, 4- va 6-oraliq nazorat, yakuniy test |
+| N4 | so'rovnoma, ko'rik va o'z vakolati asosida qaror qiladi: seans mumkin, cheklov bilan mumkin, avval shifokor yoki darhol 103 | 1, 2, 4, 6, 7 | mijoz kartalari, 1-, 4- va 6-oraliq nazorat, yakuniy test, yakuniy amaliy imtihon |
 | N5 | xavfli belgi chiqsa, seansni to'xtatadi, birinchi yordam tartibini bajaradi va tez yordam chaqiradi | 1, 4, 5, 7 | vaziyat mashqi, 1- va 5-oraliq nazorat, yakuniy test |
 | N6 | tana xaritasida suyak mo'ljali, mushak, massaj yo'nalishi va bosilmaydigan sohani ko'rsatadi | 2–5, 7 | tana xaritasi, 2-oraliq nazorat, yakuniy test |
 | N7 | stolni bo'yiga moslaydi, kuchni tana og'irligi bilan uzatadi va qo'lini asrash mashqlarini bajaradi | 2–6 | kuzatuv varag'i, 2-oraliq nazorat |
@@ -85,7 +86,7 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 ## Xona, jihoz va sarf materiallari
 
 - **Xona:** ikki xona, har biri kamida 30 m² va 4 stolga, yoki bitta 60 m² li xona; yorug'lik 400 lyuks (manba: 4, 9-band), harorat 20–22 °C, shamollatish, issiq va sovuq suvli qo'l yuvish joyi (manba: 5).
-- **Dars videosi:** dars jarayoni ovozli videoga yozilishi shart (manba: 4, 9-band). Kamera faqat o'qituvchi stolini oladi: `[TEKSHIRILSIN: amaliy darsni yozish va tinglovchi maxfiyligi tartibi]`.
+- **Dars videosi:** dars jarayoni ovozli videoga yoziladi, yozuv kamida bir oy saqlanadi (manba: 4, 9-band). Kamera faqat o'qituvchi stolini oladi: `[TEKSHIRILSIN: amaliy darsni yozish va tinglovchi maxfiyligi tartibi]`.
 - **Jihoz:** massaj stoli, g'ildirakli stul, valik, uchburchak tayanch, shirma — 8 tadan; avtomat tonometr — 4; massaj mulyaji, birinchi yordam qutisi — 2 tadan; anatomiya plakatlari.
 - **Dasturlar:** pullik dastur kerak emas; telefon sekundomeri, kalkulyatori va brauzeri yetarli.
 - **Sarf materiallari (bir tinglovchiga):** hidsiz moy — 350 ml, talk — 50 g, antiseptik — 500 ml, suyuq sovun — 250 ml, qog'oz sochiq — 250 dona, 2 ta choyshab va 1 ta sochiq.
@@ -95,13 +96,13 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 - Tibbiyot ma'lumoti va massajchi sifatida kamida 3 yil tajriba (markaz talabi; kasbning ta'lim talabi — manba: 5).
 - Birinchi yordamni o'qigan; 7- va 36-mashg'ulotlar tibbiyot xodimi ishtirokida o'tadi (markaz talabi).
 - Rozilik va maxfiylik tartibini yuritadi: tinglovchining sog'liq haqidagi javobini guruhda aytmaydi (markaz talabi; asosi — manba: 11).
-- Kattalarni o'qitgan; 12 kishidan katta guruhda yordamchi o'qituvchi bor, aralash guruhda biri ayol, biri erkak bo'lgani ma'qul (markaz talabi).
+- Kattalarni o'qitgan (markaz talabi). Guruh 12 kishidan katta bo'lsa yoki ikki xonada ishlansa, yordamchi o'qituvchi shart; aralash guruhda biri ayol, biri erkak bo'lgani ma'qul.
 
 ## Bitiruvchi qayerda ishlay oladi
 
 Imkoniyat bitiruvchining asosiy ma'lumotiga bog'liq.
 
-- Tibbiyot kolleji yoki texnikumini bitirgan bo'lsa: poliklinika, shifoxona, tibbiyot markazi — massajchi (manba: 7, 41-modda; 25).
+- Tibbiyot kolleji yoki texnikumini bitirgan bo'lsa: poliklinika, shifoxona, tibbiyot markazi — massajchi. Bu huquqni diplom beradi, kurs emas (manba: 5; 7, 41-modda; 25).
 - O'rta maxsus ma'lumoti bo'lsa: sport tashkiloti — massajchi, ish beruvchi talabiga qarab (manba: 25).
 - Hammom va sauna — xizmat ko'rsatuvchi xodim, oddiy massaj bilan (manba: 6, 514-guruh).
 - Go'zallik saloni, SPA, sog'lomlashtirish markazi — massaj xonasi yordamchisi: `[TEKSHIRILSIN: hamkor ish beruvchidan]`.

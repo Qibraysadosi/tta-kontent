@@ -15,7 +15,7 @@ Bu yerda qonun yoki qaror bilan o'zgaradigan raqamlar turadi. Tibbiy chegaralar 
 |---|---|---|---|---|---|---|
 | 1 | Bazaviy hisoblash miqdori (BHM) | 440 000 so'm | 2026-yil 1-sentabr | Prezidentning 2026-yil 23-iyundagi PF-115-son Farmoni, 3-band: https://lex.uz/uz/docs/-8283656 | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
 | 2 | Aylanmadan olinadigan soliq: o'zini o'zi band qilgan shaxs va YaTT | 1 % | 2026-yil 1-yanvar | Soliq kodeksi, 467-modda: https://lex.uz/uz/docs/-4674902 | 2026-12-22 | `darslar/M53-xizmatlar-royxati-narx-hisobi/`, `darslar/M56-ozini-ozi-band-qilish-yatt/` |
-| 3 | Shu soliq qo'llanadigan yillik daromad chegarasi | 1 000 000 000 so'm | 2026-yil 1-yanvar | Soliq kodeksi, 461-modda | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
+| 3 | Shu soliq qo'llanadigan yillik daromad chegarasi | BHM ning 12 000 baravari — 5 280 000 000 so'm | 2026-yil 1-iyun; so'mdagi miqdor BHM bilan birga o'zgaradi | Prezidentning 2026-yil 26-maydagi PF-100-son Farmoni, 2-band: https://lex.uz/uz/docs/-8236831 | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
 | 4 | Ijtimoiy soliq, o'zini o'zi band qilgan shaxs: ixtiyoriy, mehnat staji uchun | yiliga kamida 1 BHM — 440 000 so'm | BHM bilan birga o'zgaradi | Soliq kodeksi, 408-modda | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
 | 5 | Ijtimoiy soliq, YaTT: majburiy | oyiga kamida 1 BHM — 440 000 so'm | BHM bilan birga o'zgaradi | Soliq kodeksi, 408-modda | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
 | 6 | YaTT sifatida ro'yxatdan o'tish davlat boji | 1 BHM — 440 000 so'm; davlat xizmatlari portali orqali 396 000 so'm; kamida olti oy o'zini o'zi band qilgan odamdan olinmaydi | BHM bilan birga o'zgaradi | «Davlat boji to'g'risida»gi Qonun, 15-modda, ilovadagi 7-band: https://lex.uz/uz/docs/-4680944 | 2026-12-22 | `darslar/M56-ozini-ozi-band-qilish-yatt/` |
@@ -30,9 +30,11 @@ Hisob namunasi (o'quv misoli, daromad va'dasi emas): o'zini o'zi band qilgan mas
 
 > **Diqqat.** «100 million so'mgacha soliq yo'q» degan qoida 2026-yil 1-yanvardan amal qilmaydi. O'quvchi so'rasa, shuni tushuntiring.
 
+> **Diqqat.** Soliq kodeksining 461-moddasida hali eski chegara — 1 000 000 000 so'm yozilgan. Darsda PF-100-son Farmondagi yangi chegara olinadi: 12 000 × 440 000 = 5 280 000 000 so'm.
+
 ## 2027-yil 1-yanvardan o'zgaradigan raqamlar
 
-2026-yil 22-dekabr holatiga e'lon qilingan o'zgarish topilmadi. Soliq kodeksining 2027-yil 1-yanvardagi tahriri solishtirildi: 408-, 461-, 465- va 467-moddalar matni bir xil. BHM ning 2027-yilgi miqdori hali e'lon qilinmagan. 80-son qaror va litsenziyalash haqidagi qonunning kelgusi tahrirlari ochilmadi, ular birinchi guruhdan oldin tekshiriladi.
+2026-yil 22-dekabr holatiga e'lon qilingan o'zgarish topilmadi. Soliq kodeksining 2027-yil 1-yanvardagi tahriri solishtirildi: 408-, 461-, 465- va 467-moddalar matni bir xil. Farmondagi yangi chegara kodeksning shu tahririga ham hali kiritilmagan. BHM ning 2027-yilgi miqdori hali e'lon qilinmagan. 80-son qaror va litsenziyalash haqidagi qonunning kelgusi tahrirlari ochilmadi, ular birinchi guruhdan oldin tekshiriladi.
 
 ## Qanday yangilanadi
 

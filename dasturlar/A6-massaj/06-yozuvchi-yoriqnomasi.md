@@ -69,6 +69,10 @@ Bu besh qaror hamma darsda bir xil.
 | Choyshab va sochiq | kishi boshiga 2 ta choyshab, 1 ta katta sochiq, yuvilgan | — | massaj stoli bor hamma darsda |
 | Valik, uchburchak tayanch | to'piq, tizza yoki ko'krak ostiga | o'ralgan sochiq | 19–33, 35–52, 57, 59, 60 |
 | Shirma | har stolga alohida | parda | 19 dan boshlab |
+| Sovun, antiseptik, qog'oz sochiq | qo'l yuvish joyi yonida | — | 4, 5; 11 dan boshlab har amaliy ishda |
+| Bir martalik qoplama, yuza dezinfeksiyasi vositasi, qo'lqop | yuz o'rniga; stolga, har mijozdan keyin | — | 5; 19 dan boshlab |
+| Birinchi yordam qutisi, termometr | muddati o'tmagan | — | 1, 5, 7, 36; hamma darsda xonada turadi |
+| Devor soati | soniya ko'rsatkichi bilan | telefon sekundomeri | 26–52, 57–60 |
 | Hidsiz massaj moyi | 10 ml bir mashqqa, 20 ml to'liq seansga | krem, talk yoki vositasiz | 10 (sinov), 18, 20–33, 35, 37–46, 49–52, 57, 59, 60 |
 | Avtomat tonometr | yelkaga taqiladigan; ishlab chiqaruvchi yo'riqnomasi bo'yicha | — | 8, 9, 49–52, 59, 60 |
 | Tana xaritasi | old va orqa ko'rinish, A4 varaq | qo'lda chizilgan xarita | 11–15, 17, 25, 33, 37, 44, 47, 58 |
@@ -142,7 +146,7 @@ Loyiha — 45 daqiqalik umumiy massaj seansi va sakkiz hujjatli papka (H1–H8).
 | umurtqaning ikki yonidagi mushak bilan ishlash | umurtqa ustiga bosish, «qirsillatish», bo'yinni burish yoki tortish | darhol to'xtash; uvishish bo'lsa, shifokor |
 | 3–6 bosim | 7 va undan yuqori bosim, «chidang» deyish | bosim kamayadi, ijrochi savolni qayta beradi |
 | sinalgan hidsiz moy, krem, talk | dori, malham, efir moyi, inyeksiya | vosita yuviladi, vositasiz davom etiladi |
-| 18 yoshdan katta, sog'lom, rozi model | homilador, voyaga yetmagan yoki majburlangan model | mulyaj yoki kuzatuvchi roli |
+| 18 yoshga to'lgan, sog'lom, rozi model | homilador, voyaga yetmagan yoki majburlangan model | mulyaj yoki kuzatuvchi roli |
 | bosim raqamini yozish, 103 chaqirish, odamni yotqizish | tashxis aytish, dori berish yoki bekor qilish | «Shifokoringizga ko'rsating» |
 
 ### Har amaliy darsning boshlanishi
@@ -153,7 +157,7 @@ Loyiha — 45 daqiqalik umumiy massaj seansi va sakkiz hujjatli papka (H1–H8).
 2. **Qaror.** Dastlabki to'rt savoldan bittasiga «ha» bo'lsa, bu o'quvchi bugun model emas. Sababi guruhda so'ralmaydi va yozilmaydi.
 3. **Toza qo'l** va «Besh mashq»dan bittasi (1 daqiqa).
 
-Ish navbati: amaliy darsda har ijrochiga 20 daqiqa, aralash darsda 13–14 daqiqa, orada qo'l yuvish, choyshab va qoplamani almashtirish. Guruh soni toq bo'lsa, uch kishi ishlaydi: ijrochi, model, kuzatuvchi. Juftlikni o'quvchilar o'zlari tanlaydi, guruh jinsi bo'yicha ajratilmaydi (manba: 4, 9-band). Dars videosi faqat o'qituvchi stolini oladi, o'quvchilar suratga olmaydi.
+Ish navbati: amaliy darsda har ijrochiga 20 daqiqa, aralash darsda 13–14 daqiqa, orada qo'l yuvish, choyshab va qoplamani almashtirish. Guruh soni toq bo'lsa, uch kishi ishlaydi: ijrochi, model, kuzatuvchi; amaliy darsda har ijrochiga 13, aralash darsda 9 daqiqa. 35-, 37-, 41-, 45-, 49-, 50-, 52-, 59- va 60-darslarda uchinchi navbatga vaqt yetmaydi. Shu kunlari bitta qo'shimcha model kerak: yordamchi o'qituvchi yoki 18 yoshga to'lgan, sog'lom, rozi odam. U ham H3 ni to'ldiradi. Juftlikni o'quvchilar o'zlari tanlaydi, guruh jinsi bo'yicha ajratilmaydi (manba: 4, 9-band). Dars videosi faqat o'qituvchi stolini oladi, o'quvchilar suratga olmaydi.
 
 ### Qaror jadvali
 
@@ -161,7 +165,7 @@ Ish navbati: amaliy darsda har ijrochiga 20 daqiqa, aralash darsda 13–14 daqiq
 |---|---|---|
 | YASHIL | sog'lom katta odam: charchash, taranglik hissi, dam olish istagi | seans mumkin |
 | YASHIL, CHEKLOV BILAN | kichik tirnalish, xol, eski chandiq; ko'rinib turgan varikoz tomir; moy yoki hidga allergiya; yupqa teri, keksa yosh; hayz davri | shu joy chetlanadi, vosita almashadi yoki bosim 2–3 ga tushadi; hayz davrida belga ham tegilmaydi |
-| SARIQ | isitma, yuqumli kasallik; toshma, yara, kuyish, sababsiz shish yoki tugun; qon bosimi 140/90 va undan yuqori; yurak-qon tomir kasalligi, o'tkazilgan insult; homiladorlik; yangi jarohat, sinish, operatsiya; saraton; qon ivishi buzilishi yoki qon suyultiruvchi dori; sezgisi yo'qolgan joy; bir oyoqda shish va og'riq; sababsiz yoki haftalab davom etgan og'riq; mastlik | bugun seans yo'q, avval shifokor. Bir oyoqda shish bo'lsa — shu kuni. Keyin faqat yozma ruxsat bilan |
+| SARIQ | isitma, yuqumli kasallik; toshma, yara, kuyish, sababsiz shish yoki tugun; qon bosimi 140/90 va undan yuqori; yurak-qon tomir kasalligi, o'tkazilgan insult; homiladorlik; yangi jarohat, sinish, operatsiya; saraton; qon ivishi buzilishi yoki qon suyultiruvchi dori; sezgisi yo'qolgan joy; bir oyoqda shish va og'riq; sababsiz yoki haftalab davom etgan og'riq; mastlik | bugun seans yo'q, avval shifokor. Bir oyoqda shish bo'lsa yoki bosim 180/120 va undan yuqori bo'lsa — shu kuni. Keyin faqat yozma ruxsat bilan |
 | QIZIL | ko'krak og'rig'i, nafas qisishi; yuz qiyshayishi, bir qo'l kuchsizligi, nutq buzilishi; bosim 180/120 va undan yuqori, ustiga kuchli bosh og'rig'i, ko'rish buzilishi yoki chalkashlik; bel og'rig'i bilan ikki oyoq uvishishi, chov sezgisi yo'qolishi, peshob yoki ichak nazorati buzilishi; lab, til yoki tomoq shishi; bir daqiqada o'ziga kelmagan odam; oyoq shishi ustiga nafas qisishi | massaj to'xtaydi, 103 |
 
 Asosi — manba: 16, 17, 20, 21, 23. Qon bosimi raqami — Jahon sog'liqni saqlash tashkilotidan, «bugun massaj yo'q» degan qoida — kursniki. Darsda qisqartirsa bo'ladi, guruhini o'zgartirib bo'lmaydi.
@@ -181,7 +185,7 @@ Asosi — manba: 22, limfa tugunlari — manba: 5. Uvishish, sanchiq yoki «tok 
 | X0 | > **Xavfsizlik.** Bu usullarni uyda birovda nazoratsiz sinamang. Qarshi ko'rsatmalar ro'yxatidan bitta belgi ham bo'lsa, massaj qilinmaydi: avval shifokor. | hamma konspekt |
 | X1 | > **Xavfsizlik.** Avval besh savol, rozilik va toza qo'l. Sherigingiz «to'xta» desa, sababini so'ramasdan qo'lingizni oling. | 11–52, 57 |
 | X2 | > **Xavfsizlik.** Umurtqa ustiga, bo'yinning oldi va yoniga, buyrak sohasiga, tizza orqasiga bosmang. Uvishish yoki sanchiq sezilsa, to'xtang. | 15, 25, 29–37, 40, 41, 49, 50 |
-| X3 | > **Xavfsizlik.** Ko'krak og'rig'i, nafas qisishi, yuz qiyshayishi, tomoq shishi, hushdan ketish — to'xtang va 103 ga qo'ng'iroq qiling. Odamni yolg'iz qoldirmang. | 7, 9, 36, 48, 58 |
+| X3 | > **Xavfsizlik.** Ko'krak og'rig'i, nafas qisishi, yuz qiyshayishi, tomoq shishi yoki bir daqiqada o'ziga kelmagan odam — to'xtang va 103 ga qo'ng'iroq qiling. Odamni yolg'iz qoldirmang. | 7, 9, 36, 48, 58 |
 | X4 | > **Xavfsizlik.** Yorlig'i yo'q vositani surtmang. Qizarish yoki qichish chiqsa, yuvib tashlang. Lab yoki til shishsa, nafas qiynalsa — 103. | 10, 18, 20, 51 |
 | X5 | > **Xavfsizlik.** Bir oyoqda shish, og'riq, qizarish yoki issiqlik bo'lsa, unga tegmang: shu kuni shifokorga. Nafas qisishi qo'shilsa — 103. | 38–41, 45, 46 |
 | X6 | > **Xavfsizlik.** Bel og'rig'i bilan ikki oyoq uvishsa yoki peshob ushlash qiyinlashsa, massaj mumkin emas: darhol 103. | 9, 29–31, 35 |
@@ -198,11 +202,13 @@ Asosi — manba: 22, limfa tugunlari — manba: 5. Uvishish, sanchiq yoki «tok 
 | 47–52 | ko'krak og'rig'i; nafas qisishi; hushdan ketish; nutq buzilishi; tomoq shishi | umumiy seans o'tkazadi, kartani yozadi / tavsiyada dori, parhez va tashxis aytmaydi |
 | 53–60 | o'sha besh belgi | kurs hujjatini ko'rsatadi / «tibbiy massajchi» deb tanishtirmaydi, davolashni va'da qilmaydi |
 
+«Hushdan ketish» hamma darsda bir xil tushuntiriladi: odam bir daqiqada o'ziga kelmasa — 103; o'ziga kelsa, seans tugaydi va u shu kuni shifokorga boradi (kurs qoidasi).
+
 **Video.** Oxirgi chaqiriq faqat kuzatish, sanash, chizish yoki o'z qo'lida mashq: birovga massaj qilishga chaqirilmaydi. **Kadr:** odam tanasi o'rniga kiyimli model, qo'l, mulyaj yoki chizma.
 
 ## Vakolat chegarasi
 
-Kurs tibbiyot ma'lumoti, 5-malaka darajasi yoki litsenziya o'rnini bosmaydi. To'liq jadval:
+Kurs tibbiyot ma'lumoti, 5-malaka darajasi yoki litsenziya o'rnini bosmaydi. Massajchi standarti (0058) sog'liqni saqlash tizimidagi reabilitatsiya va fizioterapiya bo'linmalarining o'rta va kichik tibbiyot xodimlari uchun yozilgan (manba: 5). Kurs bu doiraga mos emas: bitiruvchi tibbiyot muassasasida massajchi bo'lib ishlash huquqini olmaydi. To'liq jadval:
 
 | Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
 |---|---|---|---|
@@ -226,16 +232,16 @@ Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim
 - **Albatta kiradi:** yo'l-yo'riq va imzo (1); rozilik, rad javobi (2); kim nimaga haqli (3); qo'l yuvish (4); H1 (5); qarshi ko'rsatma (6); xavfli belgi va 103 (7); so'rovnoma, bosim o'lchash (8); besh qaror (9).
 - **Boshqa modulga qoldiriladi:** moy tanlash — 18-darsga; birinchi yordamning to'liq mashqi — 36-darsga; narx va reklama — 7-modulga.
 - **Ko'p qiynaladigan joy:** mijozga «yo'q» deyish. Tayyor gapni jadvaldan olib, uch marta ovoz chiqarib aytish yordam beradi.
-- **Oraliq nazorat:** 9-mashg'ulot, 35 daqiqa: 10 savol va yangi mijoz kartalari bo'yicha yozma qaror. Darsdagi besh karta nazoratda qaytarilmaydi.
+- **Oraliq nazorat:** 9-mashg'ulot, 35 daqiqa: 10 savol — 10, ish o'rni rasmidagi kamchiliklarni H1 bo'yicha topish — 5, yangi mijoz kartalari bo'yicha yozma qaror — 20 daqiqa. Savollarga N1, N4 va N5 kiradi. Darsdagi besh karta nazoratda qaytarilmaydi.
 
 Darslar uchun tayyor ma'lumot:
 
 - **1.** Tashkiliy qismdan keyin tanishuv, olti savollik bilim so'rovi (baho qo'yilmaydi), yo'l-yo'riq, imzo. 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi. Dars videosi qayerni olishi shu yerda aytiladi.
 - **2.** Olti rozilik savoli: nima qilishimni aytsam maylimi; shu joyni ochsam bo'ladimi; necha daqiqa kerakligi ma'qulmi; bu vositaga qarshi emasmisiz; istagan payt to'xtatishingiz mumkin, xo'pmi; boshlaymizmi?
-- **3.** O'n ikki ish. Bajaradi: orqa, qo'l, o'tirgan holatdagi va umumiy dam beruvchi massaj. Shifokorga yuboradi: insultdan keyin, homiladorlikda, sababsiz shishda, uzoq bel og'rig'ida. Bajarmaydi: umurtqani «solish», go'dak massaji, nuqtali davolash, dori surtish.
+- **3.** Standart kim uchun yozilgani va kurs unga nega mos emasligi — «Vakolat chegarasi» bo'limidan. O'n ikki ish. Bajaradi: orqa, qo'l, o'tirgan holatdagi va umumiy dam beruvchi massaj. Shifokorga yuboradi: insultdan keyin, homiladorlikda, sababsiz shishda, uzoq bel og'rig'ida. Bajarmaydi: umurtqani «solish», go'dak massaji, nuqtali davolash, dori surtish.
 - **4.** Iliq suv va sovun — 40–60 soniya, spirtli antiseptik — 20–30 soniya (manba: 20), tirsakkacha (manba: 5). Tirnoq kalta, uzuk va soat yechiladi. Qo'lda ko'rinadigan kir bo'lsa, faqat suv va sovun.
 - **6.** O'n sakkiz kartochka. Mumkin: charchagan yelka; uzoq o'tirish; dam olish istagi; bosimi 118/76 sog'lom odam; sayrdan keyingi charchoq. Cheklov bilan: eski chandiq; varikoz tomir; yong'oqqa allergiya; 67 yosh, yupqa teri; bilakda tirnalish. Avval shifokor: isitma 38 °C; toshma; bosim 150/95; homiladorlik; ikki hafta oldingi operatsiya; qon suyultiruvchi dori; sababsiz tugun; bir oyoqda shish.
-- **7.** Sakkiz vaziyat. Darhol 103: ko'krak og'rig'i; yuzi qiyshaygan va gapi buzilgan odam; Anvar aka; moydan keyin til shishi; bir daqiqada o'ziga kelmagan odam. 103 emas: odatiy charchoq; Rahima opaning bosimi; nafasi joyida, bir oyog'i shishgan odam (shu kuni shifokorga). Xabar tartibi: manzil, nima bo'ldi, hushi va nafasi, telefon; navbatchi aytmaguncha go'shak qo'yilmaydi.
+- **7.** Sakkiz vaziyat. Darhol 103: ko'krak og'rig'i; yuzi qiyshaygan va gapi buzilgan odam; Anvar aka; moydan keyin til shishi; bir daqiqada o'ziga kelmagan odam. 103 emas: odatiy charchoq; Rahima opaning bosimi; nafasi joyida, bir oyog'i shishgan odam (shu kuni shifokorga). Birinchi harakat: qo'lni olish, o'qituvchini chaqirish, hushi ketgan odamni yotqizish; to'liq mashq — 36-darsda. Xabar tartibi: manzil, nima bo'ldi, hushi va nafasi, telefon; navbatchi aytmaguncha go'shak qo'yilmaydi.
 - **8.** H3 ning 12 savoli: bugungi maqsad; isitma va yuqumli kasallik; teri; allergiya; qon bosimi va yurak; qon laxtasi va varikoz; jarohat va operatsiya; saraton; doimiy dori; uvishish va kuchli og'riq; homiladorlik; tegilmaydigan joy. Ikki imzo: massajga rozilik va sog'liq ma'lumotiga rozilik (manba: 11). O'quvchining bosim raqami ovoz chiqarib aytilmaydi; 140/90 va undan yuqori chiqsa, o'qituvchi yakka aytadi va shifokorga borishni maslahat beradi.
 
 ### 2-modul. Tana tuzilishi va ish holati (10–17-mashg'ulotlar)
@@ -243,7 +249,7 @@ Darslar uchun tayyor ma'lumot:
 - **Albatta kiradi:** teri belgilari va moy sinovi (10); 10 mo'ljal (11); 5 va 7 mushak (12, 13); yo'nalish (14); 12 xavfli soha (15); ish holati (16).
 - **Boshqa modulga qoldiriladi:** massaj usullari — 3-modulga; tomir belgilarini tekshirish — 39-darsga. Lotincha nom yodlatilmaydi.
 - **Ko'p qiynaladigan joy:** mushakni kiyim ustidan topish. Sherik shu mushak bilan harakat qiladi, qo'l uni sezadi.
-- **Oraliq nazorat:** 17-mashg'ulot, 45 daqiqa: 10 savol, xaritada 10 soha, sherikda 5 mo'ljal va ish holati.
+- **Oraliq nazorat:** 17-mashg'ulot, 45 daqiqa: 10 savol — 10, xaritada 10 soha — 10, sherikda 5 mo'ljal va ish holati — 25 daqiqa. Baholovchi har o'quvchiga 2–3 daqiqa ajratadi, guruh 12 kishidan katta bo'lsa, ikki kishi baholaydi.
 
 Darslar uchun tayyor ma'lumot:
 
@@ -259,7 +265,7 @@ Darslar uchun tayyor ma'lumot:
 - **Albatta kiradi:** vosita tanlash (18); yotqizish va yopish (19); to'rt usul (20, 22–25); bosim shkalasi (21); 10 daqiqalik tartib (26, 27). Mashq sohasi — faqat bilak va orqaning yuqori qismi.
 - **Boshqa modulga qoldiriladi:** bel, bo'yin va kurak atrofi — 4-modulga; oyoq — 5-modulga.
 - **Ko'p qiynaladigan joy:** kuch bilan bosish va bosh barmoqni zo'riqtirish — Farrux xatosi. Kaft va tana og'irligi bilan ishlash tuzatadi.
-- **Oraliq nazorat:** 28-mashg'ulot, 50 daqiqa: 10 savol, ikki navbat 20 daqiqadan: 5 tayyorgarlik, 10 ijro, 5 izoh.
+- **Oraliq nazorat:** 28-mashg'ulot, 50 daqiqa: 10 savol (uchtasi yorliq va vosita tanlash bo'yicha), ikki navbat 20 daqiqadan: 5 tayyorgarlik, 10 ijro, 5 izoh.
 
 Darslar uchun tayyor ma'lumot:
 
@@ -291,14 +297,14 @@ Darslar uchun tayyor ma'lumot:
 - **29.** Sakkiz belgi: toshma, yara, ko'karish, shish, issiq qizargan joy, xol, yangi chandiq, shakl o'zgarishi.
 - **31.** Besh savol: qachon boshlandi; oyoqqa o'tadimi; uvishish yoki kuchsizlik bormi; peshob yoki ichak ishi o'zgardimi; jarohat yoki isitma bo'ldimi? Belda bosim 3–5, zarb yo'q (kurs qoidasi).
 - **33.** Bosim 3–4. Bosh burilmaydi va tortilmaydi, barmoq bo'yin oldiga o'tmaydi. Bosh aylansa, to'xtaladi.
-- **36.** Tibbiyot xodimi bilan (manba: 21). Hushdan ketish: yotqizish, oyog'ini ko'tarish; bir daqiqada o'ziga kelmasa, nafasi buzilsa yoki tutqanoq bo'lsa — 103. Allergik shok: 103, yotgan holat, turg'azmaslik. Ko'krak og'rig'i: 103, tinch holat. Dori berilmaydi, odam yolg'iz qolmaydi, hodisa vaqti bilan yoziladi.
+- **36.** Tibbiyot xodimi bilan (manba: 21). Hushdan ketish: yotqizish, oyog'ini ko'tarish; bir daqiqada o'ziga kelmasa, nafasi buzilsa yoki tutqanoq bo'lsa — 103. Keyin ikki yo'l: nafas olyapti — yonbosh holat va nafasini kuzatish; nafasi yo'q yoki normal emas — 103 navbatchisi ko'rsatmasi bilan ko'krakni bosish. Ikkinchi yo'l faqat aytiladi, sherikda mashq qilinmaydi (asosi — `04-manbalar.md`, mutaxassis ro'yxati, 9-band). Allergik shok: 103, yotgan holat, turg'azmaslik. Ko'krak og'rig'i: 103, tinch holat. Dori berilmaydi, odam yolg'iz qolmaydi, hodisa vaqti bilan yoziladi.
 
 ### 5-modul. Oyoq, qo'l va ko'krak qafasi massaji (38–46-mashg'ulotlar)
 
 - **Albatta kiradi:** panja va gigiyena (38); tomir belgilari (39); son chegarasi (40); oyoq tartibi (41); kaft, bilak, qo'l (42, 43); alohida rozilik (44); chalqancha qism (45).
 - **Boshqa modulga qoldiriladi:** yuztubandan chalqanchaga o'tkazish — 47-darsga; to'liq seans — 6-modulga.
 - **Ko'p qiynaladigan joy:** oyoqdagi shishni «charchoq» deb o'tkazib yuborish. Avval ikki oyoq yonma-yon solishtiriladi.
-- **Oraliq nazorat:** 46-mashg'ulot, 50 daqiqa: 10 savol, ikki navbat 20 daqiqadan: 3 tayyorgarlik, 10 bitta oyoq yoki ikki qo'l, 5 to'xtash belgilari, 2 yakun.
+- **Oraliq nazorat:** 46-mashg'ulot, 50 daqiqa: 10 savol, ikki navbat 20 daqiqadan: 3 tayyorgarlik, 10 bitta oyoq yoki ikki qo'l, 5 to'xtash belgilari bo'yicha yozma javob, 2 yakun. Qo'l tozaligi (N2) ham baholanadi: massajdan oldin, panjadan keyin va oxirida.
 
 Darslar uchun tayyor ma'lumot:
 
@@ -372,7 +378,7 @@ Darslar uchun tayyor ma'lumot. 53, narx hisobi (so'm):
 |---|---|---|
 | Ro'yxatdan o'tish | bepul, muddatsiz | boj 440 000 so'm, portal orqali 396 000 so'm |
 | Ishchi yollash | mumkin emas | mumkin |
-| Aylanma soliq | 1 %, yiliga 1 mlrd so'mgacha | xuddi shunday |
+| Aylanma soliq | 1 %, yillik daromad BHM ning 12 000 baravarigacha, ya'ni 5 280 000 000 so'mgacha | xuddi shunday |
 | Ijtimoiy soliq | ixtiyoriy, yiliga kamida 440 000 so'm | majburiy, oyiga kamida 440 000 so'm |
 
 - **56, savollar.** Litsenziyalash markaziga: sog'lom kattalarga dam beruvchi massaj tibbiy faoliyatga kiradimi? Soliq organiga: bu xizmat qaysi faoliyat turi bilan yoziladi? Sanitariya organiga: xona va tibbiy ko'rik talabi qanday? Javobi hali yo'q (`04-manbalar.md`, 4-bo'lim), taxmin yozilmaydi.

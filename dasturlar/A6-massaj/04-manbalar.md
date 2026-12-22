@@ -18,13 +18,17 @@ Matndagi (manba: 5) yozuvi oxirgi jadvalning 5-qatorini bildiradi. Hamma manba 2
 
 Massajchi klassifikatorda tibbiyot guruhida turadi: 3255, «Fizioterapiya yordamchi xodimlari va mutaxassislari» (manba: 5, 6). Shu bilan birga, 514-guruh — sartaroshlar, kosmetologlar va shunga o'xshash faoliyat — vazifalari orasida hammomga kelganlarga yordam berish va oddiy massaj ham bor (manba: 6). Demak, klassifikator tibbiy muolajani va oddiy massajni ikki joyda ko'rsatadi. Lekin ikkinchisiga alohida kasb kodi bermaydi.
 
-Pasportga 32550006 kodi yozildi, chunki kasbiy standart faqat shu kod uchun tuzilgan. Kurs 5-darajani bermaydi. Bitiruvchi hujjatda ham, reklamada ham «5-darajali massajchi» deb atalmaydi.
+Pasportga 32550006 kodi yozildi, chunki massajchi uchun kasbiy standart faqat shu kod bo'yicha bor. Kurs 5-darajani bermaydi. Bitiruvchi hujjatda ham, reklamada ham «5-darajali massajchi» deb atalmaydi.
 
 ## 2. Kasbiy standart
 
 «Tibbiy reabilitatsiya va fizioterapiya muolajalarini bajaruvchilar», UZ-KS-2026-T1.0-0058 — tasdiqlangan. Asoslari: Sog'liqni saqlash va farmatsevtika tarmoq kengashining 2026-yil 23-yanvardagi 1-son bayoni; Milliy malaka tizimini rivojlantirish institutining 2026-yil 24-fevraldagi KS-0086-son xulosasi (manba: 5). Keyingi qayta ko'rish muddati — 2031-yil 13-fevral.
 
-Standartni Sog'liqni saqlash vazirligi ishlab chiqqan. U shifokor ko'rsatmasi bilan muolaja qiladigan o'rta va kichik tibbiyot xodimlariga mo'ljallangan. Massajchidan o'rta maxsus professional ta'lim so'raladi. Boshlang'ich yoki o'rta professional ta'limi bor odam yana norasmiy ta'lim yoki amaliy tajribani ko'rsatadi. Ish staji talab qilinmaydi.
+**Standart doirasi.** Standartni Sog'liqni saqlash vazirligi ishlab chiqqan. U sog'liqni saqlash tizimidagi reabilitatsiya va fizioterapiya bo'linmalarida ishlaydigan o'rta va kichik tibbiyot xodimlari uchun yozilgan. Maqsadi — shifokor ko'rsatmasi bilan bemorga muolaja qilish (manba: 5, 4-bet).
+
+**Kurs bu doiraga mos emas.** U sog'lom katta odamga gigiyenik massaj ko'nikmasini beradi. Bitiruvchi tibbiyot muassasasida massajchi bo'lib ishlash huquqini olmaydi. Standartdan faqat ish usullari, tozalik va ehtiyot talablari olindi, chunki sog'lomlashtiruvchi massaj uchun alohida standart topilmadi.
+
+**5-daraja imtihoni.** Massajchidan o'rta maxsus professional ta'lim so'raladi. Boshlang'ich yoki o'rta professional ta'limi bor odam yana norasmiy ta'lim yoki amaliy tajribani ko'rsatadi. Ish staji talab qilinmaydi. Demak, maktab ma'lumoti va shu kurs imtihonga yetmaydi. Qaysi yo'nalish diplomi o'tishi aniqlanmadi: `[TEKSHIRILSIN: tibbiyotdan boshqa yo'nalish diplomi bilan massajchi imtihoniga qo'yiladimi]`.
 
 | Kod | Mehnat funksiyasi |
 |---|---|
@@ -35,15 +39,15 @@ Standartni Sog'liqni saqlash vazirligi ishlab chiqqan. U shifokor ko'rsatmasi bi
 | G2.5 | Terapevtik massajni bajarish |
 | G3.5 | Maxsus massaj turlarini qo'llash |
 
-Kursga G1.5 to'liq kiradi. G2.5 va G3.5 o'rgatilmaydi: ular shifokor tashxisi, insult yoki jarohatdan keyingi holat, sport, nuqtali va bolalar massaji bilan bog'liq. Kursda faqat bular nima ekani va mijoz kimga yuborilishi aytiladi. Shu standartdagi «Fizioterapiya texnigi» kasbidan bitta talab qo'shimcha olindi: ishdan oldin tushuntirish va rozilik so'rash (F11.01.5, F11.02.5).
+Kursga G1.5 ning uch vazifasi kiradi, lekin ikki farq bilan: mijoz — sog'lom katta odam, qorin, dumba va yuz esa massaj qilinmaydi. G2.5 va G3.5 o'rgatilmaydi: ular shifokor tashxisi, insult yoki jarohatdan keyingi holat, sport, nuqtali va bolalar massaji bilan bog'liq. Kursda faqat bular nima ekani va mijoz kimga yuborilishi aytiladi. Shu standartdagi «Fizioterapiya texnigi» kasbidan bitta talab qo'shimcha olindi: ishdan oldin tushuntirish va rozilik so'rash (F11.01.5, F11.02.5).
 
 ## 3. Qisqa muddatli kasbga o'qitish talablari
 
-- **Vaucher guruhi.** Dasturni Respublika kasbiy ko'nikmalar markazi tuzadi, vazirlik kelishadi. O'zgartirish kerak bo'lsa, markaz vazirlikka taklif yuboradi (manba: 2, 527-son nizom, 3- va 18-bandlar).
+- **Vaucher guruhi.** Vazirlikning 2025-yil yanvardagi vaucher kasblari ro'yxatida «Massajchi» bor (`SAVOLLAR.md`, 11-savol; ro'yxat yangilik saytidan olingan). Dasturni Respublika kasbiy ko'nikmalar markazi tuzadi, vazirlik kelishadi. O'zgartirish kerak bo'lsa, markaz vazirlikka taklif yuboradi (manba: 2, 527-son nizom, 3- va 18-bandlar).
 - **Namunaviy dastur.** Massaj kursi uchun ochiq manbada **topilmadi**: `[TEKSHIRILSIN: ecosys.mehnat.uz dagi massaj kursi namunaviy dasturi — mavzulari va soati]`. U olingach, mavzu va soatlar solishtiriladi.
 - **Yakuniy test.** Kamida 71 ball kerak (nizom, 25-band). Me'yoriy soatning 50 foizidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi (29-band); 120 soatlik kursda bu 60 soat.
 - **Qayta topshirish.** Vaucher nizomida bunday tartib yo'q, shuning uchun u markazning ichki qoidasi bo'ladi. Namuna — ishsizlarni o'qitish nizomi: qo'shimcha mashg'ulot, keyin qayta imtihon (manba: 2, 183-son qaror, 3-ilova, 41-band).
-- **Standartga bog'lash.** Nodavlat markaz kasb dasturini kasbiy standart asosida tuzadi (manba: 1, 369-son, 3-band). Bog'lanish `03-kompetensiya-matritsasi.md` da.
+- **Standartga bog'lash.** Nodavlat markaz kasb dasturini kasbiy standart asosida tuzadi (manba: 1, 369-son, 3-band). Sog'lomlashtiruvchi massajning o'z standarti topilmadi, shuning uchun eng yaqin funksiya — G1.5 olindi: `[TEKSHIRILSIN: vazirlik yoki Institut shu yechimni qabul qiladimi]`. Bog'lanish `03-kompetensiya-matritsasi.md` da.
 - **Davomiyligi.** Haftasiga uch mashg'ulot — 20 hafta. Bu o'rta muddatli kurs: 5–25 hafta (manba: 3, O'RQ-642, 67-modda).
 - **Guruh va xona.** Tinglovchini jinsiga qarab ajratib o'qitish mumkin emas, bu qo'pol buzish hisoblanadi. Ustaxona kamida 30 m², yorug'ligi 400 lyuks. Dars jarayoni ovozli videoga yoziladi, yozuv kamida bir oy saqlanadi (manba: 4, 9-band).
 - **Yakuniy hujjat.** Vaucher guruhida — sertifikat (manba: 2, 1-ilova), pullik guruhda — qo'shimcha ta'lim olganlik haqida guvohnoma (manba: 4, 9-band).
@@ -83,6 +87,7 @@ Kursga G1.5 to'liq kiradi. G2.5 va G3.5 o'rgatilmaydi: ular shifokor tashxisi, i
 | Reklama | litsenziya kerak bo'lgan faoliyat reklamasida litsenziya so'raladi; ruxsat etilmagan usul bilan davolash reklamasi taqiqlangan | 12: O'RQ-776, 12- va 45-moddalar |
 | Yo'l-yo'riq | ishlab chiqarish amaliyotiga kelgan o'quvchi kirish yo'l-yo'rig'idan o'tadi, guruh 12 kishidan oshmaydi, jurnal yuritiladi; kursda shu tartib namuna qilib olindi | 15: 819-son, 2-ilova, 8-band |
 | Tez yordam | 103 — tez tibbiy yordam, 112 — yagona raqam | 15: 304-son |
+| Yosh | 18 yoshgacha taqiqlangan ishlar ro'yxatida massaj uchramaydi; kursdagi 18 yosh chegarasi — markaz qoidasi, chunki tinglovchilar bir-birida mashq qiladi | 26 |
 
 **Nimani va'da qilmaymiz.** AQSH milliy markazi sharhiga ko'ra, massajning bel va bo'yin og'rig'iga ta'siri asosan qisqa muddatli, dalillar kuchsiz (manba: 19). Og'ir asorat kam uchraydi, lekin bo'lgan: qon laxtasi, nerv shikasti, suyak sinishi. Shuning uchun darslarda «davolaydi» emas, «dam beradi, bo'shashtiradi» deb yoziladi.
 
@@ -110,7 +115,7 @@ Pullik dastur bu kursda kerak emas.
 Kasbegasi.uz bazasidan massajga aniq mos 9 ta e'lon topildi, ular 2026-yil iyul ma'lumoti (manba: 25). Hammasi tibbiyot yoki sport tashkilotida, hammasida o'rta maxsus ma'lumot so'raladi. Faqat maktab ma'lumoti va shu kurs bunday ishga yetmaydi. Buni tinglovchiga qabul paytida va 55-mashg'ulotda ochiq aytamiz.
 
 - Poliklinika, shifoxona, ilmiy tibbiyot instituti — massajchi, tibbiyot ma'lumoti bilan (manba: 25; manba: 7, 41-modda).
-- Xususiy tibbiyot markazi — massajchi, shu shart bilan (manba: 25).
+- Xususiy tibbiyot markazi — massajchi, shu shart bilan (manba: 25). Ikkala joyda ham huquqni diplom beradi, kurs emas.
 - Sport tashkiloti — massajchi, o'rta maxsus ma'lumot bilan (manba: 25).
 - Hammom va sauna — mijozga xizmat ko'rsatuvchi xodim, oddiy massaj bilan (manba: 6, 514-guruh; manba: 10, 2387-son nizom).
 - Go'zallik saloni, SPA, sog'lomlashtirish markazi — massaj xonasi yordamchisi: `[TEKSHIRILSIN: rasmiy bazada bunday e'lon topilmadi, hamkor ish beruvchidan so'raladi]`.
@@ -151,7 +156,7 @@ Avstraliya birligi bilan qisqa solishtirish:
 | 11 | «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun, O'RQ-547, 2019-yil 2-iyul | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | so'rovnomadagi sog'liq ma'lumoti (21-, 25-moddalar) |
 | 12 | «Iste'molchilarning huquqlarini himoya qilish to'g'risida»gi Qonun, 221-I, 1996-yil 26-aprel; «Reklama to'g'risida»gi Qonun, O'RQ-776, 2022-yil 7-iyun | https://lex.uz/uz/docs/-4704; https://lex.uz/uz/docs/-6052631 | 2026-12-22 | narx va xizmat haqida ma'lumot, zarar uchun javobgarlik, e'lon matni |
 | 13 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori; Vazirlar Mahkamasining 2020-yil 23-dekabrdagi 806-son qarori | https://lex.uz/uz/docs/-4849607; https://lex.uz/uz/docs/-5182451 | 2026-12-22 | o'zini o'zi band qilish: faoliyat ro'yxati va tartibi |
-| 14 | Soliq kodeksi; Prezidentning 2026-yil 23-iyundagi PF-115-son Farmoni; «Davlat boji to'g'risida»gi Qonun, O'RQ-600; Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori | https://lex.uz/uz/docs/-4674902; https://lex.uz/uz/docs/-8283656; https://lex.uz/uz/docs/-4680944; https://lex.uz/uz/docs/-3111347 | 2026-12-22 | soliq, bazaviy hisoblash miqdori, YaTT boji va ro'yxatdan o'tish |
+| 14 | Soliq kodeksi; Prezidentning 2026-yil 26-maydagi PF-100-son va 23-iyundagi PF-115-son farmonlari; «Davlat boji to'g'risida»gi Qonun, O'RQ-600; Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori | https://lex.uz/uz/docs/-4674902; https://lex.uz/uz/docs/-8236831; https://lex.uz/uz/docs/-8283656; https://lex.uz/uz/docs/-4680944; https://lex.uz/uz/docs/-3111347 | 2026-12-22 | soliq, uning yillik daromad chegarasi (PF-100, 2-band), bazaviy hisoblash miqdori, YaTT boji va ro'yxatdan o'tish |
 | 15 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori; 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova | https://lex.uz/uz/docs/-6945899; https://lex.uz/uz/docs/-7942768 | 2026-12-22 | 103 va 112 raqamlari; yo'l-yo'riq va jurnal |
 | 16 | Jahon sog'liqni saqlash tashkiloti. Tuina amaliyoti me'yorlari, 2020; tuina bo'yicha o'qitish me'yorlari, 2020 | https://www.who.int/publications/i/item/9789240016903; https://www.who.int/publications/i/item/9789240017986 | 2026-12-22 | qarshi ko'rsatmalar, rozilik, tozalik, nojo'ya holatda harakat; o'qitish soatlari |
 | 17 | Avstraliya kasbiy ta'lim reyestri. SHBBBOS008 Provide body massages, baholash talablari | https://training.gov.au/TrainingComponentFiles/SHB/SHBBBOS008_AssessmentRequirements_R1.pdf | 2026-12-22 | massaj to'xtatiladigan va moslanadigan holatlar, solishtirish |
@@ -163,6 +168,7 @@ Avstraliya birligi bilan qisqa solishtirish:
 | 23 | Amerika dermatologlar akademiyasi (AAD). How to test skin care products; MyHealth Alberta. Homiladorlikda massaj | https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products; https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=tn10070 | 2026-12-22 | moyni terida sinash; homilador mijoz |
 | 24 | Friedman va boshqalar. JOEM, 2022, 64(5); Kanada hukumati. Ergonomika va mushak-skelet shikastlari qo'llanmasi | https://stacks.cdc.gov/view/cdc/230671; https://www.canada.ca/en/employment-social-development/services/health-safety/reports/ergonomics/module1.html | 2026-12-22 | massajchining o'z sog'lig'i, ish holati |
 | 25 | Kasbegasi.uz vakansiyalar bazasi, «massaj» qidiruvi | https://kasbegasi.uz/vakansiyalar?q=massaj | 2026-12-22 | 6-bo'lim, 55-mashg'ulot |
+| 26 | Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori: 18 yoshgacha taqiqlangan ishlar ro'yxati | https://lex.uz/uz/docs/-6533020 | 2026-12-22 | massaj ro'yxatda bor-yo'qligini aniqlash |
 
 ## Topilmagan ma'lumotlar
 
@@ -170,6 +176,7 @@ Avstraliya birligi bilan qisqa solishtirish:
 |---|---|---|---|
 | Sog'lomlashtiruvchi massajga litsenziya kerakmi | lex.uz: O'RQ-701, 80-son qaror, 3303- va 3111-son hujjatlar, 265-I Qonun | 2026-12-22 | `[TEKSHIRILSIN]` qo'yildi, egasiga savol; kurs faqat sog'lom kattalarga dam beruvchi massaj bilan cheklandi |
 | SPA yoki sog'lomlashtiruvchi massajchi uchun alohida kod va kasbiy standart | MMK-2025 ochiq qismi, mmtri.uz reyestri | 2026-12-22 | 32550006 kasbining G1.5 funksiyasi asos qilindi |
+| Tibbiyotdan boshqa yo'nalish diplomi 5-daraja imtihoniga yaraydimi | 0058-standart; 369-son qaror nizomi, 23-band (diplom so'raladi, yo'nalishi aytilmagan) | 2026-12-22 | 2-bo'limda `[TEKSHIRILSIN]`; qabulda «professional ta'lim diplomi kerak» deyiladi |
 | Massaj xonasi, go'zallik saloni uchun alohida sanitariya qoidasi | lex.uz nom qidiruvi: massaj, sartarosh, go'zallik, kosmetologiya, SPA | 2026-12-22 | umumiy sanitariya qonuni, standartdagi xona talabi va xalqaro gigiyena qoidalari olindi |
 | Massaj o'zini o'zi band qilish ro'yxatining qaysi bandiga kiradi | PQ-4742 ilovasi: 21-band — xalq tabobati, 34-band — kosmetolog va shunga o'xshash xizmatlar | 2026-12-22 | `[TEKSHIRILSIN]`, 56-mashg'ulotda savol sifatida o'rgatiladi |
 | Vaucher guruhi uchun namunaviy dastur | 527-son qaror, lex.uz, veb-qidiruv | 2026-12-22 | mavzular dastur topshirig'i va standartdan olindi |
@@ -187,7 +194,7 @@ Avstraliya birligi bilan qisqa solishtirish:
 6. Moyni terida sinash muddati 7–10 kun (manba: 23) va sinov kimga mumkin emasligi.
 7. Homilador mijozga massaj qilinmaydi: bitiruvchi uni shifokorga va shu yo'nalishda o'qigan mutaxassisga yuboradi (manba: 16, 23).
 8. Stol balandligi uchun boshlang'ich belgi — tik turganda musht balandligi. Bu kurs kelishuvi, amalda bo'yga moslanadi.
-9. Hushdan ketish, allergik shok va ko'krak og'rig'ida birinchi harakatlar tartibi (manba: 21).
+9. Hushdan ketish, allergik shok va ko'krak og'rig'ida birinchi harakatlar tartibi (manba: 21). Yonbosh holat va ko'krakni bosish qoidasi A5 dasturining 12-manbasiga tayanadi (Qizil Xoch federatsiyasi, 2020); 36-mashg'ulotda uni tibbiyot xodimi ko'rsatadi.
 10. Anatomiya: teri, yelka kamari va qo'l mushaklari ochiq darslikdan (manba: 22). Bel, son va boldir mushaklari uchun shu darslikning 11.3- va 11.6-bo'limlari dars yozilayotganda ochiladi.
 11. Dumba, qorin va yuz massaji kursga kiritilmadi: qisqa kursda xavf va noqulaylik foydadan ko'p, yuz esa kosmetolog ishi. Mutaxassis bu chegarani tasdiqlaydi.
 12. Amaliy darsni videoga yozish talabi va tinglovchi maxfiyligi: kamera faqat o'qituvchi ko'rsatadigan joyni oladi. Tartibni egasi va yurist tasdiqlaydi.
