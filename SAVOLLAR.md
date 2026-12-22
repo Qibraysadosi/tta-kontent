@@ -125,3 +125,23 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: hech qaysisi va'da qilinmaydi.
 - Javob:
 
+### 26. Ingliz tilini umuman bilmaydigan yoshlar uchun kirish kursi (A1) ochilsinmi?
+- Nega kerak: eng past dasturimiz A2, unga kirish uchun A1 bilimi kerak. Noldan boshlaydigan odam qiynaladi va kursni tashlab ketishi mumkin.
+- Hozirgi taxmin: kirish testidan o'tmagan odam qabul qilinmaydi; A1 dasturi doiraga kirmagan. «Ha» desangiz, 2–3 oylik kirish kursi navbatga qo'shiladi.
+- Javob:
+
+### 27. Maktab to'garaklarida dars o'rtasida 15 daqiqa tanaffusga jadval imkon beradimi?
+- Nega kerak: sanitariya qoidasi (0063-24-son SanQvaN, 73-band) har akademik soatdan keyin 15 daqiqa tanaffus so'raydi: mashg'ulot 95 daqiqa bo'ladi. Kompyuter xonasida Wi-Fi emas, kabel kerak (36-band), 15 o'quvchi va o'qituvchiga kamida 64 m² (25-band).
+- Hozirgi taxmin: 40 + 15 + 40 daqiqa. Qoida nodavlat markazga tegishlimi va haftalik «2 soat» butun darsga taalluqlimi — hududiy sanitariya bo'limidan yozma javob olish kerak: butun darsga tegishli bo'lsa, haftasiga 2 × 80 daqiqa sig'maydi.
+- Javob:
+
+### 28. Bolalarni himoya qilish bo'yicha mas'ul shaxs kim va ichki tartib tasdiqlanganmi?
+- Nega kerak: O'RQ-996-son Qonun (27-, 44-moddalar) nodavlat ta'lim tashkilotidan ham ichki tartib va mas'ul shaxs so'raydi. Yuristga ikkinchi savol: ota-ona dars videosiga rozilik bermasa, shartnoma tuzmaslik mumkinmi (365-son nizom, 37-band)?
+- Hozirgi taxmin: hujjatlarda «mas'ul shaxs» deb yoziladi, ismi ko'rsatilmaydi; rozilik bermagan ota-onaga muqobil taklif qilinadi.
+- Javob:
+
+### 29. Ingliz tili o'qituvchilaringizda qanday sertifikat bor?
+- Nega kerak: 88-son qaror (6-ilova, 9-band) kamida B2 sertifikatini so'raydi; C1 darajasidagi kursga (C5) kamida C1 darajali o'qituvchi kerak.
+- Hozirgi taxmin: C2–C4 va D2 ga B2, C5 ga C1 sertifikatli o'qituvchi topiladi.
+- Javob:
+

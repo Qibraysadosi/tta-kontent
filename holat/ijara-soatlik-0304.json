@@ -1,8 +1,8 @@
 {
   "ishchi": "soatlik-0304",
   "boshlandi": "2026-12-22T04:01:25Z",
-  "yangilandi": "2026-12-22T06:18:32Z",
-  "tugadi": false,
+  "yangilandi": "2026-12-22T06:48:42Z",
+  "tugadi": true,
   "bandlar": [
     "T1-C2",
     "T1-C3",
@@ -12,5 +12,5 @@
     "T1-D2",
     "umumiy/ingliz-tili-xaritasi.md"
   ],
-  "izoh": "Egasi soatlik chatga «Davom et» deb yozdi, asosiy ishchi esa faol. Shuning uchun asosiy ijara (holat/ijara.json) o'zgartirilmadi, faqat navbat oxiridagi bo'sh bandlar parallel olindi. Asosiy ishchi: bu bandlarni boshlamang; tugadi: true bo'lgach, qolgani sizniki."
+  "izoh": "Tugadi: T1-C2, C3, C4, C5, D1, D2 qabul qilindi, navbatda [x]. Bu sessiya boshqa band olmaydi; qolgan bandlar umumiy navbatda."
 }
