@@ -94,3 +94,28 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz (GitHub'da qalam bel
 - Hozirgi taxmin: dasturda «bitiruvchi baholash markazida imtihon topshiradi» deb yoziladi, markaz nomi ko'rsatilmaydi.
 - Javob:
 
+### 20. Xavfsizlik bilan bog'liq kurslarni qaysi mutaxassislar ko'rib beradi?
+- Nega kerak: bu kurslarda har dars `mutaxassis_tekshiruvi: shart` belgisi bilan chiqadi va mutaxassis imzosisiz guruhga berilmaydi. Kerak bo'ladigan odamlar: elektromontyor — IV guruhli elektrik; massaj — shifokor yoki fizioterapevt; vizaj va sartaroshlik — sanitariya mutaxassisi va tajribali usta; hamshiralik — shifokor yoki hamshira.
+- Hozirgi taxmin: nomlar `[EGASI TO'LDIRADI]`; ish ularsiz davom etadi, faqat tasdiqlangan deb belgilanmaydi.
+- Javob:
+
+### 21. Massaj kursi: sog'lom odamga oddiy massajga litsenziya kerakmi?
+- Nega kerak: qonun matnida to'g'ridan-to'g'ri javob topilmadi. Sog'liqni saqlash vazirligining litsenziyalash markazidan yozma javob olsangiz, bitiruvchiga «o'z xonangizni ochishingiz mumkin» deb aytish mumkinmi, aniq bo'ladi.
+- Hozirgi taxmin: kurs faqat sog'lom kattalarga dam beruvchi massajni o'rgatadi; bitiruvchi ish beruvchi rahbarligida ishlaydi, o'z xonasini javob kelguncha ochmaydi.
+- Javob:
+
+### 22. Vizaj kursi: 8 ta ish o'rni va 24 ta shaxsiy asbob to'plami bormi? Salondagi makiyaj o'rni «kosmetika kabineti» hisoblanadimi?
+- Nega kerak: sanitariya qoidasi «kosmetika kabineti» xodimidan tibbiy ma'lumot so'raydi (0306-12, 2.3-band), kasbiy standart esa vizajistdan so'ramaydi. Javobni Sanitariya qo'mitasi beradi.
+- Hozirgi taxmin: 16 kishilik guruh juft bo'lib ishlaydi, 8 ta o'rin; bitiruvchi alohida makiyaj o'rnida ishlaydi.
+- Javob:
+
+### 23. O'quv akkauntlarini kim ochib beradi?
+- Nega kerak: kompyuter kursida o'quv pochtasi va bulut akkauntlari, marketing kursida to'lov usuli ulanmagan alohida reklama kabineti ko'rsatiladi. Ishlaydigan akkauntingiz ekranga chiqarilmaydi.
+- Hozirgi taxmin: akkauntlarni markaz ochadi; bo'lmasa, dars maket va qog'oz varaq bilan o'tadi.
+- Javob:
+
+### 24. Elektromontyor kursida ikkinchi elektrotexnik xodim topiladimi?
+- Nega kerak: 44- va 55-darslarda izolyatsiya qarshiligini megaommetr bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi (texnik xavfsizlik qoidalari, 10-ilova, 113-band). O'qituvchining o'zi yetmaydi.
+- Hozirgi taxmin: shu ikki darsga ikkinchi xodim chaqiriladi; topilmasa, o'lchov videoda ko'rsatiladi.
+- Javob:
+
