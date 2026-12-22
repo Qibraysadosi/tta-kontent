@@ -1,7 +1,7 @@
 ---
 dastur: A8-sartaroshlik
 tur: yozuvchi-yoriqnomasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -110,9 +110,9 @@ Hamma darsda shu o'lcham va nomlar yoziladi.
 | 24 | chap yarmida 12 sm dan uzun tutam uchi | oxirgi 3 sm | uzunlik o'zgarmaydi |
 | 26 | bir xil qatlam, chap yarmi | 90°, ko'chma | 8 |
 
-**Nega kamida 50 sm.** Tepa nuqtadan bo'yin chizig'igacha bosh ustidan 22–24 sm (markaz hisobi). Demak, ensada 25 sm li bir tekis qirqim uchun tepadagi soch 22–24 + 25 = 47–49 sm bo'lishi kerak. O'qituvchi 18-darsdan oldin bitta manekenni santimetr lenta bilan o'lchab, qirqib ko'radi; soch chiziqqa yetmasa, ensadagi uzunlik hammada bir xil qisqartiriladi.
+**Nega kamida 50 sm.** Tepa nuqtadan bo'yin chizig'igacha bosh ustidan 22–24 sm (markaz hisobi). Demak, ensada 25 sm li bir tekis qirqim uchun tepadagi soch 22–24 + 25 = 47–49 sm bo'lishi kerak. O'qituvchi 18-darsdan oldin bitta manekenni santimetr lenta bilan o'lchab, qirqib ko'radi; soch chiziqqa yetmasa, ensadagi uzunlik hammada bir xil qisqartiriladi, 19-darsdagi «past» soni va A, D, E, H loyiha kartalari ham shunga moslanadi. 2-maneken 25-darsgacha, kartalar tarqatilishidan oldin, lenta bilan o'lchanadi.
 
-Tenglik besh nuqtada o'lchanadi: tepa, chakka, quloq orti, ensa do'mbog'i, bo'yin chizig'i. Farq 1 sm gacha.
+Tenglik besh nuqtada o'lchanadi: tepa, chakka, quloq orti, ensa do'mbog'i, bo'yin chizig'i. Farq 1 sm gacha. 59 da uzayib boruvchi kartaning nuqtalari boshqa: «Yakuniy loyiha bosqichlari»da.
 
 Yuz shakli: uzunlik, peshona, yonoq va jag' kengligi o'lchanadi. Yonoq qolgan ikkisidan 2 sm va ko'proq keng — olmossimon. Bo'lmasa, peshona jag'dan 2 sm va ko'proq keng — yuraksimon. Ikkalasi ham bo'lmasa, uzunlik yonoqqa bo'linadi: 1,4 va undan katta — oval; kichik bo'lsa, jag' yumshoq — yumaloq, burchakli — to'rtburchak.
 
@@ -147,7 +147,7 @@ Ro'yxatda yo'q narsa talab qilinmaydi, brend nomi aytilmaydi. Hisob 15 kishiga.
 | Bo'yash to'plami | 16 ta: plastik idish, cho'tka, yopinchiq; tarozi (1 g) — 8 ta; folga | — | 35–41, 44, 45, 57 |
 | Bo'yoq va oksidant | tonlovchi, 6-daraja, uch tus: faqat maneken uchun; 44 dagi modelga — tabiiy darajasidagi tus; yo'riqnomasida ta'sir vaqti 20 daqiqagacha | — | 36 (faqat o'qituvchi), 37, 39, 40, 44, 57 |
 | O'quv kremi | oddiy konditsioner | — | 38, 41, 45; bo'yoqqa tegmaydigan o'quvchiga 37, 39, 40, 44, 57 |
-| Namunalar | palitra — 3 ta; sog'lom, oqartirilgan va kuygan tutam; lupa — 8 ta; mashq tutamlari (22-, 26-darslarda qirqilgan sochdan) | — | 9, 34–37, 40–43, 57, 59 |
+| Namunalar | palitra — 3 ta; sog'lom, oqartirilgan va kuygan tutam; lupa — 8 ta; mashq tutamlari (22-, 26-darslarda qirqilgan sochdan) | — | 9, 34–38, 40–45, 57, 59 |
 | Himoya vositalari | nitril qo'lqop, fartuk, ko'zoynak, himoya kremi, qo'l kremi | — | 4, 8, 12–14, 36–45, 57 |
 | Dezinfeksiya burchagi | IV xavf sinfi, tayyor eritma, 2 qopqoqli idish, yopiladigan kurakcha | — | 4, 8; har amaliy ishdan keyin yordamchi |
 | Taymer, sochiq, yoqalik | taymer — 4 ta, sochiq — 30 ta; bir martalik yoqalik, yopinchiq, salfetka | telefon taymeri | amaliy ishli hamma dars |
@@ -163,7 +163,7 @@ Ro'yxatda yo'q narsa talab qilinmaydi, brend nomi aytilmaydi. Hisob 15 kishiga.
 3. Bo'yoqli darsda ventilyatsiya 10 daqiqa oldin yoqiladi, har idishni o'qituvchi tekshiradi.
 4. Kamera faqat o'qituvchi stolini oladi, undagi modeldan yozma rozilik olinadi. Karta va yuvish joyi kadrga tushmaydi.
 5. «Yakun»da soch yopiladigan kurakchaga yig'iladi, asbob «ishlatilgan» qutiga tushadi, shpilkani o'quvchining o'zi oladi.
-6. Yordamchi o'qituvchi (keyin — yordamchi) amaliy ishi bor har darsda va imtihonda qatnashadi: 18 yoshdan katta, eritma bilan ishlash yo'rig'idan o'tgan. Darsdan keyin u asbobni dezinfeksiya qiladi, lak yoki krem qolgan manekenni yuvadi, shtativda quritib, keyingi darsga tarab qo'yadi.
+6. Yordamchi o'qituvchi (keyin — yordamchi) amaliy ishi bor har darsda va imtihonda qatnashadi: 18 yoshdan katta, eritma bilan ishlash yo'rig'idan o'tgan. Darsdan keyin u asbobni dezinfeksiya qiladi (homilador yoki emizikli bo'lsa, bu ishni o'qituvchi bajaradi; manba: 5, 10.6.5-band), lak, krem yoki niqob qolgan manekenni yuvadi, shtativda quritib, keyingi darsga tarab qo'yadi.
 
 ### Vaqt hisobi: navbat va to'lqin
 
@@ -191,6 +191,7 @@ Hisob 15 kishi, 8 ish o'rni, 3 yuvish joyi va 2 qo'l yuvish rakovinasiga. «To'l
 | 38 | 5 | 5 | 10 | 50: surtish 24; chayish, 5 to'lqin: 5 × 3 + 4 × 2 = 23; zaxira 3 | 5 | 5 |
 | 39, 40, 44 | 5 | 5 | 10: 1-to'lqin tortadi | 50: 8 bosh, to'lqinlar 20-, 27-, 34-daqiqada: surtish 12, ta'sir 20, yuvish 5; tugashi 57, 64, 71 | 5: oxirgi yuvishning 1 daqiqasi, V6 | 5 |
 | 41 | 5 | 10: 40 dagi rang | 20 | 35: folga 25, tekshirish va ochish 10 | 5 | 5 |
+| 42 | 5 | 10 | 20 | 35: to'rt holat 25 (shu payt o'qituvchi modellar bilan V4 ni to'ldiradi), model sinovi 10 | 5 | 5 |
 | 43 | 5 | 10 | 20 | 35: 4 stansiya, 4 × 8 + 3 × 1 | 5: model sinovi | 5 |
 | 45, nazorat | 5 | 5 | — | 60: test 10, hisob 10, surtish 12, chayish 23 (38 dagidek), zaxira 5 | 5 | 5 |
 | 46 | 5 | 10 | 20 | 35: eskiz 10, asos 25 | 5 | 5 |
@@ -216,7 +217,7 @@ Hisob 15 kishi, 8 ish o'rni, 3 yuvish joyi va 2 qo'l yuvish rakovinasiga. «To'l
 
 **Kim nima qiladi.**
 
-- 12 da juftlikdan bir kishi sherigining sochini yuvadi. 13 da ikkinchisi yuvib, konditsioner surtadi, birinchisi navbat kutayotganda manekeniga niqob surtadi. 14 da hamma yuvadi.
+- 12 da juftlikdan bir kishi sherigining sochini yuvadi. 13 da ikkinchisi yuvib, konditsioner surtadi, birinchisi navbat kutayotganda manekeniga niqob surtadi, uni darsdan keyin yordamchi chayadi. 14 da hamma yuvadi, juftlikning ikki a'zosi bitta to'lqinga tushmaydi. 15 kishida: 1-to'lqinda 1-, 2-, 3-juftlikning A sherigi yuvadi; 2-to'lqinda 4-, 5-, 6-juftlikning A sherigi; 3-to'lqinda 7-juftlikning A sherigi, 1- va 2-juftlikning B sherigi; 4-to'lqinda 3-, 4-, 5-juftlikning B sherigi; 5-to'lqinda 6- va 7-juftlikning B sherigi hamda manekenda ishlaydigan toq o'quvchi. Sochi uzun modellar oldingi to'lqinlarga qo'yiladi: oxirgisida quritishga 12 daqiqa qoladi.
 - Navbat kutayotganda: 12, 27, 28, 30, 33 — V9 bilan kuzatuv; 13 — parvarish rejasi; 14 — sherigining quruq sochini ko'rish va tavsiya; 38, 45 — ajratmalarni tekshirish; 39, 40, 44, 57 — tortish va V6.
 - 31 ning 22 daqiqasi: suhbat va rozilik 4, namlash va ajratish 4, tekislash 8, fen 4, quruq tekshiruv 2. 33 ning 23 daqiqasi: hajm 10, turmak 10, surat 3.
 - 44 da model darsdan 10 daqiqa oldin keladi (V4, sinov joyi, rozilik), 1- yoki 2-to'lqinda bo'yaladi, keyin sochi quritiladi.
@@ -302,7 +303,7 @@ Boshning o'ng yarmi tonlanadi, chap yarmi solishtirish uchun qoladi: baho shu fa
 | G | yumaloq yuz, bitiruv kechasi | uzayib boruvchi, tepada 30 sm | sovuq | silliq past bog'lam |
 | H | yuraksimon yuz, suratga tushish | bir tekis, ensada 25 sm | sovuq | to'lqinli |
 
-Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi: ikki xil qirqimning ishi teng. To'lqin faqat to'rt kartada: 8 ta ployka yetadi. Himoyada komissiya bitta «o'zgarish savoli»ni beradi (masalan, «mijoz ikki kun oldin oqartirgan ekan»). Haqiqiy savollar faqat `baholash/` papkasida turadi.
+Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi. Tepadagi 30 sm li nazoratga faqat yaqin soch yetadi (eng kalta manekenda tepa nuqtadan taxminan 10 sm gacha), shuning uchun 59 da bu kartaning besh nuqtasi boshqa: tepa nuqta va undan 8 sm oldinda, orqada, chapda, o'ngda. Har nuqtadagi tutam tepaga tortilganda 30 sm chizig'iga tushadi, farq 1 sm gacha. To'lqin faqat to'rt kartada: 8 ta ployka yetadi. Himoyada komissiya bitta «o'zgarish savoli»ni beradi (masalan, «mijoz ikki kun oldin oqartirgan ekan»). Haqiqiy savollar faqat `baholash/` papkasida turadi.
 
 ## Xavfsizlik chegaralari
 
@@ -317,9 +318,9 @@ Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi: i
 
 **Bo'yoq va eritmaga tegmaydiganlar.** 18 yoshga to'lmagan, homilador yoki emizikli o'quvchi ikkalasiga ham, bo'yoqdan reaksiya ko'rgan o'quvchi bo'yoqqa tegmaydi. Qoida hammaga birga aytiladi, sababi so'ralmaydi. Ular shu bosqichni o'z manekenida, yarim boshda, o'quv kremi bilan bajaradi (39, 40, 44 da kremni darsdan keyin yordamchi chayadi). Bahosi pasaymaydi: 57 da rang o'rniga surtish tekisligi baholanadi.
 
-**Allergiya sinovi.** Standart bo'yoqqa allergiya sinovini zarur hollarda so'raydi (manba: 4, A1.02.3). Kursda u har bo'yashdan oldin majburiy: bu — markazning xavfsizlik qoidasi. Darslarda u «sezuvchanlik sinovi» deb ataladi. Sakkiz qadam (6-, 42-darslar): 1) oldingi reaksiya so'raladi; 2) joy tanlanadi: tirsak ichi yoki quloq orqasi; 3) teri yuvilib, quritiladi; 4) nima surtilishi (bo'yoqning o'zi yoki aralashma) va yuvilmay qancha turishi yo'riqnomadan o'qiladi; 5) juda ozi yupqa surtiladi; 6) vosita, joy va soat V4 ga yoziladi; 7) natija kamida 48 soatdan keyin ko'riladi; 8) toshma, qizarish yoki qichish chiqsa, bo'yalmaydi (manba: 17). Belgi 72 soatgacha chiqishi mumkin (manba: 18).
+**Allergiya sinovi.** Standart bo'yoqqa allergiya sinovini zarur hollarda so'raydi (manba: 4, A1.02.3). Kursda u har bo'yashdan oldin majburiy: bu — markazning xavfsizlik qoidasi. Darslarda u «sezuvchanlik sinovi» deb ataladi. Sakkiz qadam (6-, 42-darslar): 1) oldingi reaksiya so'raladi; 2) joy tanlanadi: tirsak ichi yoki quloq orqasi; 3) teri yuvilib, quritiladi; 4) nima surtilishi (bo'yoqning o'zi yoki aralashma) va yuvilmay qancha turishi yo'riqnomadan o'qiladi; 5) juda ozi yupqa surtiladi; 6) vosita, joy va soat V4 ga yoziladi, odamga eslatma beriladi: uyda toshma, qizarish yoki qichish chiqsa, joyni yuvib, ustaga xabar beradi, lab yoki til shishsa yoki nafasi qissa, darhol 103; 7) natija kamida 48 soatdan keyin ko'riladi; 8) toshma, qizarish yoki qichish chiqsa, bo'yalmaydi (manba: 17). Belgi 72 soatgacha chiqishi mumkin (manba: 18).
 
-**44-dars modeli.** 18 yoshdan katta, V4 dagi javoblari va bosh terisi toza, sinovi 42-darsda qo'yilgan. V4 ni o'qituvchi yakka to'ldiradi, chunki savollar shaxsiy. Homilador yoki emizikli odam model qilinmaydi (markaz qoidasi). Sinov toza bo'lsa ham, reaksiya bo'lishi mumkin (manba: 17): ish paytida achishish so'rab turiladi. Bo'yoq — sinovdagi vositaning o'zi, darajasi modelning tabiiy darajasiga teng: tonlovchi ochartirmaydi.
+**44-dars modeli.** 18 yoshdan katta, V4 dagi javoblari va bosh terisi toza, sinovi 42-darsda qo'yilgan. Model 41-darsgacha tanlanadi: tabiiy darajasi palitrada aniqlanadi, shu darajadagi bo'yoq 42 ga tayyor turadi. Sochi taxminan 40 sm gacha, o'rta qalinlikda bo'lsin: 100 g aralashma, 12 daqiqa surtish va 5 daqiqa yuvish shunga hisoblangan. V4 ni o'qituvchi yakka to'ldiradi, chunki savollar shaxsiy. Homilador yoki emizikli odam model qilinmaydi (markaz qoidasi). Sinov toza bo'lsa ham, reaksiya bo'lishi mumkin (manba: 17): ish paytida achishish so'rab turiladi. Bo'yoq — sinovdagi vositaning o'zi, darajasi modelning tabiiy darajasiga teng: tonlovchi ochartirmaydi.
 
 **Vaziyatlar jadvali (7-, 8-, 36-, 58-darslar).** Qaror o'zgartirilmaydi.
 
@@ -347,7 +348,7 @@ Uzayib boruvchi kartada pastki chiziq qirqilmaydi, ensa o'z uzunligida qoladi: i
 | Bo'yoq yoki eritma ko'zga tushdi | darhol ko'p oqar suv; 103; navbatchi to'xtatmaguncha, kamida 15–20 daqiqa yuvish. Tomchi tomizilmaydi | 7: 7-ilova; 19 |
 | Yengil reaksiya: faqat bo'yoq tekkan teri qizargan, qichigan yoki achishgan; lab, til, nafas va hushi joyida | ish to'xtaydi; bo'yoq darhol iliq suv va yumshoq shampun bilan yuviladi, qayta surtilmaydi; odam kuzatiladi; o'tmasa — shifokor. Pufak yoki kuchli og'riq — kimyoviy kuyish: suvni to'xtatmasdan 103 | 18, 19 |
 | Og'ir reaksiya, anafilaksiya: lab, og'iz, til yoki tomoq birdan shishadi; nafas tezlashadi, qiyinlashadi yoki xirillaydi; yutish qiyin; teri, lab yoki til ko'karadi yoki oqaradi; birdan chalkashish, bosh aylanishi, hushdan ketish | 1) ish to'xtaydi, odam yuvishga olib borilmaydi; 2) shifokor o'ziga yozib bergan adrenalin shprits-ruchkasi bo'lsa, olib beriladi, u darhol o'zi ishlatadi; 3) 103 ga «og'ir allergik reaksiya, anafilaksiya bo'lishi mumkin» deyiladi; 4) shu joyda yotqiziladi, oyog'ini ko'tarsa bo'ladi; nafasi qiynalsa, yelkasi ko'tariladi yoki sekin o'tqaziladi; homilador chap yonboshiga yotadi; 5) yaxshilansa ham, turg'izilmaydi va yurgizilmaydi; 6) 5 daqiqada yengillashmasa, ikkinchi ruchkasi bo'lsa, uni ham o'zi ishlatadi | 18 |
-| Bug', chang yoki lakdan nafas qisishi | ish to'xtaydi, idish yopiladi, 103; xona shamollatiladi; odam toza havoga chiqadi, hushi joyida bo'lsa, og'iz-burnini suv bilan chayadi; astmasi bo'lsa, o'z ingalyatorini ishlatadi. Lab yoki til shishgan bo'lsa, yurgizilmaydi: og'ir reaksiya tartibi. Faqat yengil yo'tal yoki ko'z achishishi — ish to'xtaydi, toza havo, keyin shifokor | 7: 7-ilova; 18, 19 |
+| Bug', chang yoki lakdan nafas qisishi yoki kuchli yo'tal | ish to'xtaydi, idish yopiladi, darhol 103; xona shamollatiladi; odam toza havoga chiqadi, hushi joyida bo'lsa, og'iz-burnini suv bilan chayadi; astmasi bo'lsa, o'z ingalyatorini ishlatadi. Og'ir reaksiyaning boshqa belgisi bo'lsa yoki sababi noaniq bo'lsa (masalan, boshiga bo'yoq surtilgan mijoz), yurgizilmaydi: og'ir reaksiya tartibi, toza havo eshik va derazani ochib beriladi. Faqat yengil yo'tal yoki ko'z achishishi — ish to'xtaydi, toza havo, keyin shifokor | 7: 7-ilova; 18, 19 |
 | Tok urdi | avval vilka yoki avtomatni uzish, ungacha odamga tegmaslik; 103; hushi va nafasini tekshirish, nafasi yo'q yoki normal bo'lmasa, navbatchi aytganini qilish. O'zini yaxshi his qilsa ham, shifokor ko'radi | 19 |
 
 Odam hushini yo'qotsa, nafasi tekshiriladi va 103 navbatchisi aytgani qilinadi. Shprits-ruchkani ishlatish o'rgatilmaydi.
@@ -369,11 +370,11 @@ Odam hushini yo'qotsa, nafasi tekshiriladi va 103 navbatchisi aytgani qilinadi. 
 |---|---|---|
 | X1 | > **Xavfsizlik.** Qaychini yopiq holda, dastasi bilan uzating, cho'ntakka solmang. Uchi ko'z va quloqqa qaramasin. Uyda birovning sochini qirqmang. | 3, 5, 15, 18–24, 26, 31, 55, 59 |
 | X2 | > **Xavfsizlik.** Ho'l sochga ployka yoki dazmol tekkizmang. Avval bitta tutamda sinang. Kuysa, 20 daqiqa salqin oqar suv: moy ham, krem ham surtmang. | 5, 27, 28, 30, 31, 33, 48, 51, 60 |
-| X3 | > **Xavfsizlik.** Qo'lqop va yopinchiq kiying, ventilyatsiyani yoqing. Sinovsiz yoki bosh terisi shikastlangan odamda bo'yoq ishlatmang. Nisbat va vaqt — yo'riqnomadan. | 35–37, 39, 40, 42, 44, 57 |
+| X3 | > **Xavfsizlik.** Qo'lqop va yopinchiq kiying, aralashma tayyorlayotganda ko'zoynak ham taqing, ventilyatsiyani yoqing. Sinovsiz yoki bosh terisi shikastlangan odamda bo'yoq ishlatmang. Nisbat va vaqt — yo'riqnomadan. | 35–37, 39, 40, 42, 44, 57 |
 | X4 | > **Xavfsizlik.** Bo'yoq yoki eritma ko'zga tushsa, darhol ko'p oqar suv bilan yuving va 103 ga qo'ng'iroq qiling. Navbatchi to'xtatmaguncha yuvavering. | 4, 5, 35–37, 39, 40, 44, 57 |
-| X5 | > **Xavfsizlik.** Teri faqat qizarsa yoki achishsa, bo'yoqni yuving va kuzating. Lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa, xirillasa, odam chalkashsa yoki hushidan ketsa, bu og'ir reaksiya: yuvishga olib bormang. Shifokor o'ziga yozib bergan adrenalin shprits-ruchkasi bo'lsa, olib bering, u o'zi ishlatadi. 103 ga qo'ng'iroq qilib, «anafilaksiya bo'lishi mumkin» deng. Odamni shu joyda yotqizing, nafasi qiynalsa, suyab o'tqazing. Yaxshilansa ham, turg'izmang va yurgizmang. | 6, 7, 36, 39, 40, 42–44, 57 |
+| X5 | > **Xavfsizlik.** Teri faqat qizarsa yoki achishsa, bo'yoqni yuving va kuzating. Lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa, xirillasa, odam chalkashsa yoki hushidan ketsa, bu og'ir reaksiya: yuvishga olib bormang. Shifokor o'ziga yozib bergan adrenalin shprits-ruchkasi bo'lsa, olib bering, u o'zi ishlatadi. Darhol 103 ga qo'ng'iroq qilib, «anafilaksiya bo'lishi mumkin» deng. Odamni shu joyda yotqizing, nafasi qiynalsa, suyab o'tqazing. Yaxshilansa ham, turg'izmang va yurgizmang. | 6, 7, 36, 37, 39, 40, 42–44, 57 |
 | X6 | > **Xavfsizlik.** Eritma bilan qo'lqopda, shamollatilgan joyda ishlang. 18 yoshga to'lmagan, homilador va emizikli odam eritmaga tegmaydi. | 4, 8 |
-| X7 | > **Xavfsizlik.** Lakni yuzdan chetga purkang, xonani shamollating, issiq asbob yonida ishlatmang. Mijozdan astmasi bor-yo'qligini so'rang. | 32, 33, 46–51, 60 |
+| X7 | > **Xavfsizlik.** Lakni yuzdan chetga purkang, xonani shamollating, issiq asbob yonida ishlatmang. Mijozdan astmasi bor-yo'qligini so'rang. Nafasi qissa yoki qattiq yo'talsa, ishni to'xtating va darhol 103 ga qo'ng'iroq qiling. | 32, 33, 46–51, 60 |
 | X8 | > **Xavfsizlik.** Suvni bilagingizda sinang, to'kilganini darhol arting, bo'yin ostiga sochiq qo'ying. Bo'yni og'riydigan yoki boshi aylanadigan odamni yotqizmang. Fenni suvdan uzoqda yoqing. | 12–14, 44 |
 
 `mutaxassis_tekshiruvi: shart` qo'yiladigan darslar — sanitariya, kimyoviy vosita, lak, issiq asbob yoki birinchi jonli ish bor joyda: 1–14, 27, 28, 30–33, 35–52, 57, 58, 60. Qolganida `tavsiya`.
@@ -399,7 +400,7 @@ Daqiqalar — «Vaqt hisobi» jadvalida. Haqiqiy nazorat varag'i faqat `baholash
 ### 1-modul. Kirish, gigiyena va xavfsizlik (1–8-mashg'ulotlar)
 
 - **Albatta kiradi:**
-  - 1 — boshlang'ich so'rov (5 savol, bahosiz), «Kirish yo'l-yo'rig'i» va imzo, bitiruvchining vakolati, 18 yosh va tibbiy ko'rik talabi. Yarim guruh o'qituvchi bilan yo'l-yo'riqda, ikkinchisi yordamchi bilan olti xato ustida, keyin almashadi. Xatolar: sochli taroq, yorliqsiz idish, stoldagi choy; ochiq qaychi, tagliksiz dazmol (tokka ulanmagan), suvga yaqin fen simi.
+  - 1 — boshlang'ich so'rov (5 savol, bahosiz), «Kirish yo'l-yo'rig'i» va imzo («oksidant» va «shprits-ruchka» bir gapda izohlanadi, to'lig'i 35- va 7-darslarda), bitiruvchining vakolati, 18 yosh va tibbiy ko'rik talabi. Yarim guruh o'qituvchi bilan yo'l-yo'riqda, ikkinchisi yordamchi bilan olti xato ustida, keyin almashadi. Xatolar: sochli taroq, yorliqsiz idish, stoldagi choy; ochiq qaychi, tagliksiz dazmol (tokka ulanmagan), suvga yaqin fen simi.
   - 2 — V1; qo'l yuvish plakati (manba: 23); yopiq, sirpanmaydigan poyabzal; kreslo balandligi sozlanadi, usta egilib ishlamaydi; qo'l kremi (manba: 21).
   - 3 — o'n ikki asbob: to'g'ri va siyraklashtiruvchi qaychi, ustara, uch taroq, yumaloq va yassi cho'tka, qisqich, fen, ployka, dazmol. Fenning besh bandi: sim, vilka, korpus, orqa to'r, quruq joy.
   - 4 — yetti qadam: qo'lqop; sochni olib tashlash; oqar suvda yuvish; silkitib quritish; eritma va taymer (yo'riqnomadagi vaqt); chayib quritish; yopiq idish va sana. Eritmani o'qituvchi quyadi; uning vaqti darsga sig'masa, oldindan botirilgan namuna chayiladi. Elektr asbob uzilgan holda nam salfetka bilan artiladi.
@@ -461,10 +462,10 @@ Daqiqalar — «Vaqt hisobi» jadvalida. Haqiqiy nazorat varag'i faqat `baholash
   - 36 — V4 besh mijoz kartasida mashq qilinadi, bir-biridan so'ralmaydi. Tutam sinovini o'qituvchi dars boshida qo'yadi, oxirida natijasini ko'rsatadi; o'quvchi bu darsda bo'yoqqa tegmaydi.
   - 37 — hisob, tarozi, plastik idish; qolgan aralashma saqlanmaydi, yo'riqnoma bo'yicha chiqindiga beriladi.
   - 38 — to'rt zona, 24 daqiqa: ensadan boshlab, 1 sm ajratma, cho'tka yassi, ikki tomoni ham surtiladi.
-  - 39, 40 — soch oldindan yuviladimi, yo'riqnomadan qaraladi; himoya kremi soch chizig'iga; taymer; V6. 39 da A sherikning, 40 da B sherikning manekeni. Rang keyingi dars boshida, quruq sochda palitra bilan solishtiriladi. 39 ning misoli — Saodat opa: unga tabiiy darajasidagi 5 olinadi, manekendagi 6-daraja faqat mashq uchun. Tonlovchi oq sochni to'liq yopmasligi mumkin, buni mijoz oldindan biladi; to'liq yopish — krem-bo'yoq bilan, usta nazoratida.
+  - 39, 40 — soch oldindan yuviladimi, yo'riqnomadan qaraladi; himoya kremi soch chizig'iga; taymer; V6. 39 da A sherikning, 40 da B sherikning manekeni. 39, 40 va 44 da manekenga egasining loyiha kartasidagi tus surtilmaydi (kartasi iliq bo'lsa — sovuq yoki tabiiy): aks holda 57 da bo'yalgan yarmi chap yarmidan ajralmaydi. Rang keyingi dars boshida, quruq sochda palitra bilan solishtiriladi. 39 ning misoli — Saodat opa: unga tabiiy darajasidagi 5 olinadi, manekendagi 6-daraja faqat mashq uchun. Tonlovchi oq sochni to'liq yopmasligi mumkin, buni mijoz oldindan biladi; to'liq yopish — krem-bo'yoq bilan, usta nazoratida.
   - 41 — sakkiz folga ensa zonada, o'quv kremi bilan, uni darsdan keyin yordamchi chayadi; bo'yoqli natija tayyor tutamda. Ombre va balayaj faqat sxemada: ular ochartirishni talab qiladi.
-  - 42 — to'rt holat: sariq (binafsha tus, Munira), to'q sariq (ko'k tus), yashil (qizg'ish tus), kutilganidan to'q (bo'yoq ochartirmaydi: kutish va tajribali usta). Dars oxirida modellarga sinov qo'yiladi.
-  - 43 — to'rt stansiya × 8 daqiqa: yorliq (Formaldehyde, Formalin, Methylene glycol — ishlatilmaydi, manba: 17), shikastlangan tutam, sakkiz vaziyat, himoya va shamollatish. Vaziyat va qaror: 10 kun oldin to'g'rilatgan, endi bo'yatmoqchi; terisi tirnalgan — kutamiz; soch cho'zilganda uziladi; mijoz homilador — qilinmaydi; yorliqda Formalin yoki idish yorliqsiz — vosita ishlatilmaydi; ustaning ko'zi achishdi, yengil yo'taldi — ish to'xtaydi, toza havo, keyin shifokor; nafasi qisdi — ish to'xtaydi, darhol 103, xona shamollatiladi, toza havo (lab yoki til shishgan bo'lsa, yurgizilmaydi); hammasi joyida — tajribali usta bajaradi. Oxirida model sinovi o'qiladi.
+  - 42 — to'rt holat: sariq (binafsha tus, Munira), to'q sariq (ko'k tus), yashil (qizg'ish tus), kutilganidan to'q (bo'yoq ochartirmaydi: kutish va tajribali usta). Modellar «Amaliy ish» boshida keladi: V4 ni o'qituvchi yakka to'ldiradi, har biriga 5 daqiqa, guruhni yordamchi kuzatadi. Oxirgi 10 daqiqada to'rt o'quvchi sinovni bir vaqtda qo'yadi, qolganlar sakkiz qadamni V9 bilan kuzatadi.
+  - 43 — to'rt stansiya × 8 daqiqa: yorliq (Formaldehyde, Formalin, Methylene glycol — ishlatilmaydi, manba: 17), shikastlangan tutam, sakkiz vaziyat, himoya va shamollatish. Vaziyat va qaror: 10 kun oldin to'g'rilatgan, endi bo'yatmoqchi; terisi tirnalgan — kutamiz; soch cho'zilganda uziladi; mijoz homilador — qilinmaydi; yorliqda Formalin yoki idish yorliqsiz — vosita ishlatilmaydi; ustaning ko'zi achishdi, yengil yo'taldi — ish to'xtaydi, toza havo, keyin shifokor; nafasi qisdi — ish to'xtaydi, darhol 103, xona shamollatiladi, toza havo (og'ir reaksiyaning boshqa belgisi ham bo'lsa, yurgizilmaydi); hammasi joyida — tajribali usta bajaradi. Oxirida model sinovi o'qiladi.
   - 44 — 4 tagacha model, qolgan juftliklar A sherikning manekenida.
 - **Boshqa modulga qoldiriladi:** bo'yash narxi — 53 ga; loyiha bo'yashi — 57 ga.
 - **Ko'p qiynaladigan joy:** ensa va quloq orti quruq qoladi. Surtib bo'lgach, ajratmalar ko'ndalang ochib tekshiriladi.

@@ -3,7 +3,7 @@ dastur: A8-sartaroshlik
 tur: kalendar-reja
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -90,7 +90,7 @@ Soat hisobi: nazariy mashg'ulot — 2 + 0, aralash — 1 + 1, amaliy — 0 + 2 a
 
 ## Rejani o'qish uchun izoh
 
-- **Ikki maneken.** Har o'quvchida ikkita tabiiy sochli maneken bor. 1-maneken 12–26-mashg'ulotlarda yuviladi va qirqiladi. 2-maneken 27-mashg'ulotdan oxirigacha turmak, bo'yash va imtihon uchun xizmat qiladi. Ikkalasining sochi tepa nuqtada kamida 50 sm: bir tekis qirqim shuni talab qiladi.
+- **Ikki maneken.** Har o'quvchida ikkita tabiiy sochli maneken bor. 1-maneken 12–26-mashg'ulotlarda yuviladi va qirqiladi, keyin 55-mashg'ulotdagi takrorlash va ochiq qirqim mashqi uchun saqlanadi. 2-maneken 27-mashg'ulotdan oxirigacha turmak, bo'yash va imtihon uchun xizmat qiladi. Ikkalasining sochi tepa nuqtada kamida 50 sm: bir tekis qirqim shuni talab qiladi.
 - **Jonli modelda ish.** Uchta pog'ona bor: ko'rik va yuvish (10–14), soch uchini 2 sm gacha tekislash (31), sezuvchanlik sinovidan keyin tonlash (44). Har birida rozilik shart, 31- va 44-mashg'ulotlarda u yozma olinadi. 18 yoshga to'lmagan o'quvchi uchun ota-onasi ariza kuni yozma rozilik beradi. Rozi bo'lmagan odam model qilinmaydi, uning sherigi manekenda ishlaydi.
 - **Bo'yoq qachon ochiladi.** 38-, 41- va 45-mashg'ulotlarda o'quv kremi ishlatiladi. 36-mashg'ulotda bo'yoqni faqat o'qituvchi ko'rsatadi. Tinglovchi u bilan 37-, 39-, 40-, 44- va 57-mashg'ulotlarda, nazorat ostida ishlaydi. 44-mashg'ulot modellari sinovdan 42-mashg'ulotda o'tadi, natija 43-mashg'ulotda va bo'yashdan oldin yana bir marta o'qiladi.
 - **Bo'yash darslaridagi navbat.** Yuvish joyi uchta, shuning uchun guruh to'lqinlarga bo'linadi. Surtish me'yori hamma darsda bir xil: har zonaga 6 daqiqa. Rang keyingi mashg'ulotda, quruq sochda palitra bilan solishtiriladi. Daqiqama-daqiqa hisobi `06-yozuvchi-yoriqnomasi.md` da.

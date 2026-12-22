@@ -3,7 +3,7 @@ dastur: A8-sartaroshlik
 tur: pasport
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -96,7 +96,7 @@ Imtihonga 120 soatdan kamida 60 soat qatnashgan tinglovchi qo'yiladi: soatlarnin
 
 - Ayollar sartaroshi sifatida kamida 5 yillik tajriba va portfolio (markaz qoidasi).
 - Amaldagi shaxsiy tibbiy daftarcha (manba: 5, 10.2-band; 9).
-- Amaliy ishi bor har mashg'ulotda va imtihonda yordamchi o'qituvchi qatnashadi: 18 yoshdan katta, eritma bilan ishlash yo'rig'idan o'tgan. Ishi — asbob dezinfeksiyasi, manekenni yuvish va quritish, nazoratda ikkinchi baholovchi (markaz qoidasi).
+- Amaliy ishi bor har mashg'ulotda va imtihonda yordamchi o'qituvchi qatnashadi: 18 yoshdan katta, eritma bilan ishlash yo'rig'idan o'tgan. Ishi — asbob dezinfeksiyasi, manekenni yuvish va quritish, nazoratda ikkinchi baholovchi (markaz qoidasi). Homilador yoki emizikli yordamchi eritmaga tegmaydi, bu ishni o'qituvchi bajaradi (manba: 5, 10.6.5-band).
 - 5- va 7-mashg'ulotlarda tibbiyot xodimi qatnashadi (markaz qoidasi).
 - Markaz bo'yicha o'qituvchilar tarkibi 88-son qarorga mos: 50 foizi oliy, 40 foizi o'rta maxsus yoki kasbiy, 10 foizi o'rta ma'lumotli (manba: 3, 9-band).
 

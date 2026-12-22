@@ -1,7 +1,7 @@
 ---
 dastur: A8-sartaroshlik
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

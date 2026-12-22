@@ -1,7 +1,7 @@
 ---
 dastur: A8-sartaroshlik
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -13,7 +13,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 
 | O'zbekcha | Ruscha | Izoh | O'rniga ishlatilmaydi | Birinchi dars |
 |---|---|---|---|---|
-| adrenalin shprits-ruchkasi | шприц-ручка с адреналином | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi | ukol | 5 |
+| adrenalin shprits-ruchkasi | шприц-ручка с адреналином | og'ir allergiyasi bor odamga shifokor yozib beradigan dori; uni egasi ishlatadi | ukol | 1 |
 | ajratish chizig'i | пробор | taroq uchi bilan sochda ochiladigan to'g'ri chiziq | probor | 16 |
 | anafilaksiya | анафилаксия | hayotga xavfli og'ir allergik reaksiya, «allergik shok» ham deyiladi; darhol 103 | allergiya | 5 |
 | aralashma | красящая смесь | tarozida o'lchab qo'shilgan bo'yoq va oksidant | smes | 36 |
@@ -60,7 +60,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 | nisbat | пропорция | bo'yoq va oksidant miqdorining o'zaro o'lchovi, masalan 1 : 1,5 | proporsiya | 37 |
 | nitril qo'lqop | нитриловые перчатки | tarkibida lateks yo'q bir martalik qo'lqop | rezina qo'lqop | 4 |
 | nuqtali qirqish | точечная стрижка | qaychi uchini tik tutib, soch uchini yumshatish | pointing | 24 |
-| oksidant | оксидант | bo'yoqni ishga tushiradigan, vodorod peroksidli vosita | oksid, oksigent | 35 |
+| oksidant | оксидант | bo'yoqni ishga tushiradigan, vodorod peroksidli vosita | oksid, oksigent | 1 |
 | ombre | омбре | to'q ildizdan och uchga o'tgan rang; kursda faqat sxemada | — | 41 |
 | oqartirish | обесцвечивание | tabiiy pigmentni parchalab rangni ochartirish; kursda bajarilmaydi | blondlash | 35 |
 | og'irlik chizig'i | весовая линия | graduatsiyada hajm eng ko'p yig'ilgan joy | — | 17 |
@@ -100,7 +100,7 @@ Dasturning yagona atamalar ro'yxati. Bir tushuncha — bitta atama. «O'rniga is
 | yopinchiq | пеньюар | mijoz kiyimini suv, soch va bo'yoqdan saqlaydigan mato | pelerin, penyuar | 12 |
 | yorliq | этикетка | idishdagi nomi, tarkibi, muddati va ehtiyot chorasi yozuvi | etiketka | 4 |
 | yog' bezi | сальная железа | soch ildizi yonidagi, terini yog'laydigan bez | — | 9 |
-| o'quv kremi | учебный крем | bo'yoq o'rniga mashq uchun surtiladigan oddiy konditsioner | — | 38 |
+| o'quv kremi | учебный крем | bo'yoq o'rniga mashq uchun surtiladigan oddiy konditsioner | — | 37 |
 | o'sish davri | фаза роста | soch uzayadigan, 2–7 yil davom etadigan davr | anagen | 9 |
 | o'zak | сердцевина волоса | soch tolasining ichki yumshoq qismi | medulla | 9 |
 | shpilka | шпилька | ikki uchli qistirg'ich, turmakni ichidan ushlaydi | — | 46 |

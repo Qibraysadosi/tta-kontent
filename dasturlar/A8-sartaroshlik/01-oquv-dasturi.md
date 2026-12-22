@@ -3,7 +3,7 @@ dastur: A8-sartaroshlik
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -53,7 +53,7 @@ Kurs vazifalari:
 
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
-Dastur 60 mashg'ulotdan iborat, har biri 2 akademik soat (80 daqiqa). Haftasiga 3 mashg'ulot o'tkaziladi, kurs 20 hafta davom etadi. Nazariyaga 36 soat, amaliyotga 84 soat ajratilgan. Guruhda 10–15 kishi, erkak va ayol birga o'qiydi. Xavfsizlik yo'l-yo'rig'ida 12 kishidan katta guruh ikkiga bo'linadi. Amaliy ishi bor har mashg'ulotda yordamchi o'qituvchi qatnashadi: u 18 yoshdan katta va eritma bilan ishlash yo'rig'idan o'tgan. Yordamchi asbobni dezinfeksiya qiladi, manekenni yuvib quritadi, nazoratda ikkinchi baholovchi bo'ladi.
+Dastur 60 mashg'ulotdan iborat, har biri 2 akademik soat (80 daqiqa). Haftasiga 3 mashg'ulot o'tkaziladi, kurs 20 hafta davom etadi. Nazariyaga 36 soat, amaliyotga 84 soat ajratilgan. Guruhda 10–15 kishi, erkak va ayol birga o'qiydi. Xavfsizlik yo'l-yo'rig'ida 12 kishidan katta guruh ikkiga bo'linadi. Amaliy ishi bor har mashg'ulotda yordamchi o'qituvchi qatnashadi: u 18 yoshdan katta va eritma bilan ishlash yo'rig'idan o'tgan. Yordamchi asbobni dezinfeksiya qiladi, manekenni yuvib quritadi, nazoratda ikkinchi baholovchi bo'ladi. Homilador yoki emizikli yordamchi eritmaga tegmaydi, bu ishni o'qituvchi bajaradi.
 
 Ko'nikma bosqichma-bosqich o'rganiladi: o'qituvchi ko'rsatadi, tinglovchi o'quv manekenida bajaradi. Soch yuvish, soch uchini tekislash va tonlash rozi bo'lgan modelda ham, o'qituvchi nazoratida bajariladi. Namoyish, juftlikda ish, vaziyat tahlili, rolli suhbat va loyiha usullari qo'llanadi. Video darslar uyda ko'riladi, sinf soatiga kirmaydi.
 
@@ -77,7 +77,7 @@ U sinovsiz bo'yamaydi. Kursda faqat tonlovchi bo'yoq bilan ishlanadi. Doimiy kre
 
 Bitiruvchi bosh terisi kasalligini aniqlamaydi va davolamaydi, dori tavsiya qilmaydi. Yara, yamoq to'kilish yoki yallig'lanish ko'rinsa, xizmatni boshlamaydi va mijozni shifokorga yo'llaydi.
 
-Lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki xirillasa, odam birdan chalkashsa yoki hushidan ketsa, bu — og'ir allergik reaksiya. Bitiruvchi ishni to'xtatadi va odamni yuvish joyiga olib bormaydi. Shifokor odamning o'ziga adrenalin shprits-ruchkasi yozib bergan bo'lsa, uni olib beradi, odam o'zi ishlatadi. Bitiruvchi 103 raqamiga qo'ng'iroq qilib, anafilaksiya bo'lishi mumkinligini aytadi. Odamni shu joyda yotqizadi, nafasi qiynalsa, suyab o'tqazadi va tez yordam kelguncha turg'izmaydi (NHS tartibi). Boshqa dori bermaydi.
+Lab, til yoki tomoq shishsa, lab ko'karsa, nafas qiyinlashsa yoki xirillasa, odam birdan chalkashsa yoki hushidan ketsa, bu — og'ir allergik reaksiya. Bitiruvchi ishni to'xtatadi va odamni yuvish joyiga olib bormaydi. Shifokor odamning o'ziga adrenalin shprits-ruchkasi yozib bergan bo'lsa, uni olib beradi, odam o'zi ishlatadi. Bitiruvchi darhol 103 raqamiga qo'ng'iroq qilib, anafilaksiya bo'lishi mumkinligini aytadi. Odamni shu joyda yotqizadi, nafasi qiynalsa, suyab o'tqazadi va tez yordam kelguncha turg'izmaydi (NHS tartibi). Boshqa dori bermaydi. Bug', chang yoki lakdan nafas qissa ham, ish to'xtaydi va darhol 103 chaqiriladi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -149,7 +149,7 @@ Lab, til yoki tomoq shishsa, nafas qiyinlashsa yoki xirillasa, odam birdan chalk
 
 **1.3. Asbobni yuvish va dezinfeksiya qilish** (2 soat, 4-mashg'ulot). Gigiyena, dezinfeksiya va sterilizatsiya farqi misollarda ko'riladi. Taroq va qaychi yetti qadamda tozalanadi: sochdan tozalash, yuvish, quritish, eritmada ushlash, chayish va yopiq idishda saqlash shu tartibga kiradi. Tinglovchi dezinfeksiya idishining yorlig'ini to'ldiradi. Eritma bilan qo'lqopda, shamollatilgan joyda ishlanadi, tayyor eritmani o'qituvchi quyadi.
 
-**1.4. Kesilish va kuyish: oldini olish va birinchi yordam** (2 soat, 5-mashg'ulot). Qaychi va issiq asbobni uzatish va qo'yish, sim, suv va ho'l pol xavfi ko'rib chiqiladi. Kesilish, issiq asbobdan kuyish, vositaning ko'zga tushishi va tok urishida birinchi yordam tartibi beriladi. Tok urganda avval asbob tokdan uziladi, keyin 103 chaqiriladi va odamning nafasi tekshiriladi. Tinglovchi qadamlarni suv va doka bilan mashq qiladi. Mashg'ulotda tibbiyot xodimi qatnashadi.
+**1.4. Kesilish va kuyish: oldini olish va birinchi yordam** (2 soat, 5-mashg'ulot). Qaychi va issiq asbobni uzatish va qo'yish, sim, suv va ho'l pol xavfi ko'rib chiqiladi. Kesilish, issiq asbobdan kuyish, vositaning ko'zga tushishi, bug' yoki lakdan nafas qisishi va tok urishida birinchi yordam tartibi beriladi. Nafas qissa, darhol 103 chaqiriladi. Tok urganda avval asbob tokdan uziladi, keyin 103 chaqiriladi va odamning nafasi tekshiriladi. Tinglovchi qadamlarni suv va doka bilan mashq qiladi. Mashg'ulotda tibbiyot xodimi qatnashadi.
 
 **1.5. Vosita yorlig'i va sezuvchanlik sinovi** (2 soat, 6-mashg'ulot). Yorliqdagi yetti ma'lumot, ehtiyot belgilari va himoya vositalari o'rganiladi. Sezuvchanlik sinovi bo'yashdan kamida 48 soat oldin o'tkaziladi. Teriga nima surtilishi va u qancha turishi ishlab chiqaruvchi yo'riqnomasidan olinadi. Tinglovchi sinov qadamlarini va natijani o'qishni mashq qiladi, bunda bo'yoq o'rniga suv ishlatiladi.
 
@@ -215,7 +215,7 @@ Oraliq nazorat — 33-mashg'ulotda, 60 daqiqa: 10 daqiqa test, ikki navbatda 23 
 
 **5.5. Kimyoviy jingalak va to'g'rilash xavfsizligi** (2 soat, 43-mashg'ulot). Kimyoviy jingalak va to'g'rilash sochga qanday ta'sir qilishi tayyor tutamda ko'rsatiladi. Tinglovchi yorliqdan formaldegid ajratadigan moddalarni topadi, sakkiz vaziyatda qaror beradi, himoya vositalari va shamollatishni tekshiradi. Bu vositalar sinfda ochilmaydi va mustaqil ishlatish o'rgatilmaydi.
 
-**5.6. Modelda tonlash** (2 soat, 44-mashg'ulot). 18 yoshdan katta, yozma rozilik bergan, sinovi toza va bosh terisi sog'lom ko'pi bilan to'rt model qatnashadi. Qolgan juftliklar shu ishni manekenda bajaradi. Tinglovchi bo'yash kartasini yuritadi: tabiiy daraja, formula, vaqt, natija va tavsiya. Faqat bo'yoq tekkan teri achishsa yoki qizarsa, bo'yoq darhol yuviladi, og'ir reaksiyada 1.6-banddagi tartib bajariladi.
+**5.6. Modelda tonlash** (2 soat, 44-mashg'ulot). 18 yoshdan katta, yozma rozilik bergan, sinovi toza va bosh terisi sog'lom ko'pi bilan to'rt model qatnashadi. Qolgan juftliklar shu ishni manekenda bajaradi. Tinglovchi bo'yash kartasini yuritadi: tabiiy daraja, formula, vaqt, natija va tavsiya. Faqat bo'yoq tekkan teri achishsa yoki qizarsa, bo'yoq darhol yuviladi, og'ir reaksiyada «Vakolat chegarasi» bandidagi (1.6) tartib bajariladi: darhol 103.
 
 **5.7. Oraliq nazorat: bo'yash rejasi va surtish** (2 soat, 45-mashg'ulot). Tinglovchi mijoz kartasi bo'yicha tus tanlaydi, bo'yoq va oksidant miqdorini hisoblaydi, o'quv kremini ikki zonaga (yarim boshga) 12 daqiqada surtadi va chayadi. Hisob loyiha kartasidagi formula uchun asos bo'ladi.
 

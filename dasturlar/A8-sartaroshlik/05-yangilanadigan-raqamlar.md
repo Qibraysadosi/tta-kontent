@@ -1,7 +1,7 @@
 ---
 dastur: A8-sartaroshlik
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
