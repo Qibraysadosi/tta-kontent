@@ -1,0 +1,97 @@
+{
+  "dastur": "A2-mobilografiya",
+  "mashgulot": 1,
+  "mavzu": "Kurs bilan tanishuv va birinchi kadr",
+  "savollar": [
+    {
+      "id": "A2-M01-Q01",
+      "savol": "Kamera ochiq, ekranda narx kartochkasi ko'rinib turibdi. Kartochkadagi yozuvning ustiga bir marta bossangiz, nima bo'ladi?",
+      "variantlar": ["Video yozish shu zahoti boshlanadi", "Kamera shu joyni tiniqlashtiradi", "Kamera shu joyni kattalashtiradi", "Telefon shu joyni suratga oladi"],
+      "togri": 1,
+      "izoh": "Ekranga bosib, kameraga aynan qayer tiniq bo'lishi kerakligini aytamiz: bu fokus. Yozishni esa alohida qizil tugma boshlaydi.",
+      "daraja": "oson",
+      "natija": "N3"
+    },
+    {
+      "id": "A2-M01-Q02",
+      "savol": "Yozish tugmasini bosdingiz. Video chindan yozilayotganini nimadan bilasiz?",
+      "variantlar": ["Ekran bir lahza qorayib oladi", "Yozuv atrofida ramka chiqadi", "Pastda kichik rasmcha turadi", "Ekranda vaqt yura boshlaydi"],
+      "togri": 3,
+      "izoh": "Yozish boshlansa, qizil belgi chiqadi va vaqt yuradi. Ramka fokusni bildiradi, rasmcha esa oldin olingan kadrni ochadi.",
+      "daraja": "oson",
+      "natija": "N3"
+    },
+    {
+      "id": "A2-M01-Q03",
+      "savol": "Dars paytida xonaga tutun kirdi. Birinchi ishingiz nima bo'ladi?",
+      "variantlar": ["Xonadan chiqib, 112 ga qo'ng'iroq qilaman", "Tutun qayerdan chiqayotganini videoga olaman", "Rozetkadagi hamma vilkalarni sug'uraman", "Derazani ochib, joyimda kutib turaman"],
+      "togri": 0,
+      "izoh": "Olov yoki tutunda avval xonadan chiqiladi, keyin 112 ga qo'ng'iroq qilinadi. Simga tegish ham, videoga olish ham vaqtni oladi va xavfli.",
+      "daraja": "oson",
+      "natija": "N1"
+    },
+    {
+      "id": "A2-M01-Q04",
+      "savol": "Birinchi kadrni olayotganda telefon qanday ushlanadi?",
+      "variantlar": ["Bir qo'lda, ikkinchi qo'l tugma ustida", "Ikki qo'lda, qo'llar oldinga cho'zilgan", "Ikki qo'lda, tirsaklar stolga tiralgan", "Bir qo'lda, tirsak tizzaga tiralgan"],
+      "togri": 2,
+      "izoh": "Bitta qo'l tez charchaydi va titraydi. Ikki qo'l va stolga tiralgan tirsaklar telefonni tinch ushlaydi.",
+      "daraja": "oson",
+      "natija": "N6"
+    },
+    {
+      "id": "A2-M01-Q05",
+      "savol": "Tugmani bosib, 12 soniya qimirlamay turdingiz. Kichik rasmchani ochsangiz, video emas, bitta surat chiqdi. Sababi nima?",
+      "variantlar": ["Telefon xotirasida joy qolmagan", "Kamera Surat rejimida turgan", "Yozuvga bosib fokuslanmagan", "Tugma ikki marta bosilgan"],
+      "togri": 1,
+      "izoh": "Surat rejimida tugma bitta surat oladi, vaqt ham yurmaydi. Yozishdan oldin Video rejimi tanlanadi.",
+      "daraja": "orta",
+      "natija": "N3"
+    },
+    {
+      "id": "A2-M01-Q06",
+      "savol": "Sherigingiz ekranga qarab orqaga yura boshladi, ortida esa sumka yotibdi. Nima qilasiz?",
+      "variantlar": ["Kadr tugashini kutib, keyin aytaman", "Sekinroq yurishini so'rayman", "Uni to'xtatib, sumkani olib qo'yaman", "Telefonini olib, o'zim davom ettiraman"],
+      "togri": 2,
+      "izoh": "Ekranga qaragan odam oyog'i ostini ko'rmaydi. Avval harakat to'xtaydi va yo'l bo'shatiladi, kadrni qayta olsa bo'ladi.",
+      "daraja": "orta",
+      "natija": "N1"
+    },
+    {
+      "id": "A2-M01-Q07",
+      "savol": "Kadringiz 12 soniya. O'rtasi tinch, faqat birinchi va oxirgi soniyasida tasvir sal silkingan. Buni nimadan deb bilasiz?",
+      "variantlar": ["Tugmani bosganda telefon qimirlagan", "Kartochka telefonga juda yaqin turgan", "Kartochka ortidan odam o'tib ketgan", "Kamera orqadagi devorni tiniqlashtirgan"],
+      "togri": 0,
+      "izoh": "Tugma kadr boshida va oxirida bosiladi, telefon shu paytda sal silkinadi. Shuning uchun vaqt 12 ga yetguncha kutamiz: o'rtada toza 10 soniya qoladi.",
+      "daraja": "orta",
+      "natija": "N6"
+    },
+    {
+      "id": "A2-M01-Q08",
+      "savol": "Yozuv yirikroq chiqsin deb, telefonni kartochkaga bir qarich qoldirib tutdingiz. Ustiga bosdingiz, yozuv baribir xira. Endi nima qilasiz?",
+      "variantlar": ["Yozishni boshlab, tiniqlashishini kutaman", "Telefonni yana sal yaqinroq suraman", "Tasvirni ikki barmoq bilan kattalashtiraman", "Telefonni uzoqlashtirib, yana bosaman"],
+      "togri": 3,
+      "izoh": "Juda yaqindagi narsani tiniqlashtirish kameraga qiyin. Telefonni ikki qarichgacha uzoqlashtirib, yozuvga yana bossangiz, u tiniqlashadi.",
+      "daraja": "orta",
+      "natija": "N3"
+    },
+    {
+      "id": "A2-M01-Q09",
+      "savol": "Narx kartochkasi to'rt marta olindi. Qaysi kadr uch belgining hammasiga javob beradi?",
+      "variantlar": ["12 soniya, yozuvi o'qiladi, 5-soniyada qattiq silkingan", "7 soniya, yozuvi o'qiladi, boshidan oxirigacha tinch", "12 soniya, yozuvi o'qiladi, oxirgi soniyada silkingan", "14 soniya, yozuvi xira, boshidan oxirigacha tinch"],
+      "togri": 2,
+      "izoh": "Uch belgi birga kerak: tiniq, qimirlamagan, kamida 10 soniya. Oxirgi soniya sanalmaydi, shuning uchun u yerdagi silkinish kadrni buzmaydi.",
+      "daraja": "qiyin",
+      "natija": "N6"
+    },
+    {
+      "id": "A2-M01-Q10",
+      "savol": "Jasur tugmani bosib, ichida 12 gacha sanadi, tugmani yana bosib, telefonni cho'ntagiga soldi. Keyin qarasa, kartochka o'rniga uch daqiqalik qop-qorong'i video turibdi. Nima bo'lgan?",
+      "variantlar": ["Birinchi bosish ishlamagan, ikkinchisi yozishni boshlagan", "Barmoq linzani yopib qo'ygan, kadr boshidan qorong'i chiqqan", "Yozuvga bosilmagan, kamera qorong'i joyni tanlagan", "Kadr tugagach, telefon uni o'zi uzaytirib yuborgan"],
+      "togri": 0,
+      "izoh": "Bitta tugma yozishni boshlaydi ham, to'xtatadi ham. Jasur vaqtga qaramagan: birinchi bosishda vaqt yurmagan, ikkinchisida yurgan va telefon cho'ntakda yozib ketavergan.",
+      "daraja": "qiyin",
+      "natija": "N3"
+    }
+  ]
+}
