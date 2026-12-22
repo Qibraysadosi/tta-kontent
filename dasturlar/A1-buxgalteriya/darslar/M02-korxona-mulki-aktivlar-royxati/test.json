@@ -1,0 +1,97 @@
+{
+  "dastur": "A1-buxgalteriya",
+  "mashgulot": 2,
+  "mavzu": "Korxona mulki: aktivlar ro'yxati",
+  "savollar": [
+    {
+      "id": "A1-M02-Q01",
+      "savol": "Buxgalter «aktiv» deganda nimani tushunadi?",
+      "variantlar": ["Faqat kassadagi va bankdagi pulni", "Korxona mulki, puli va unga qarzlarni", "Korxona boshqalarga to'laydigan pulni", "Korxonada turgan hamma narsani, birovnikini ham"],
+      "togri": 1,
+      "izoh": "Aktiv — korxonadagi mulk, pul va boshqalarning unga qarzi. Birovning narsasi ham, korxonaning o'z qarzi ham bu ro'yxatga kirmaydi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q02",
+      "savol": "«Moviy ip» tikuv sexining (o'quv misoli) mulkidan qaysi biri uzoq muddatli aktiv?",
+      "variantlar": ["Ombordagi 300 metr mato", "Sotishga tayyor 100 dona xalat", "Bankdagi hisobda turgan pul", "Ofisda ishlatiladigan kompyuter"],
+      "togri": 3,
+      "izoh": "Kompyuter yillab xizmat qiladi. Mato sarflanadi, xalat sotiladi, pul esa doim joriy aktiv.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q03",
+      "savol": "Ikki yildan beri ishlayotgan jihozning ro'yxatga yoziladigan summasi qanday topiladi?",
+      "variantlar": ["Olingan narxidan eskirishi ayiriladi", "Olingan narxiga eskirishi qo'shiladi", "Olingan narxi o'zgarishsiz yoziladi", "Yangi jihozning bugungi narxi olinadi"],
+      "togri": 0,
+      "izoh": "Jihoz ishlagani sari qiymatining bir qismini yo'qotadi. Shu qismi — eskirish, u olingan narxdan ayiriladi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q04",
+      "savol": "Nega aktivlar ro'yxatining sarlavhasiga sana yoziladi?",
+      "variantlar": ["Narxlar har kuni qayta belgilangani uchun", "Rahbar ro'yxatni shu kuni imzolagani uchun", "Ro'yxat shu kundagi mulkni ko'rsatgani uchun", "Keyingi ro'yxat qachon tuzilishini bilish uchun"],
+      "togri": 2,
+      "izoh": "Ro'yxat — bir kunning surati. Ertasiga mato sarflanadi, pul keladi, sonlar o'zgaradi.",
+      "daraja": "oson",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q05",
+      "savol": "Choyxona egasi stol-stullarni ijaraga oldi, har oy haqini to'laydi. Ular choyxonaning aktivlar ro'yxatiga yoziladimi?",
+      "variantlar": ["Ha, chunki har kuni ishlatiladi", "Ha, chunki haqi to'lab turiladi", "Yo'q, chunki egasi boshqa odam", "Yo'q, chunki yillab xizmat qiladi"],
+      "togri": 2,
+      "izoh": "Birinchi savol — «Biznikimi?». Ijaradagi narsaning egasi boshqa, shuning uchun foydasi bo'lsa ham yozilmaydi.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q06",
+      "savol": "Qandolatxonada ikkita pech bor, har biri 30 000 000 so'mga olingan. Ikkalasining eskirishi birga 14 000 000 so'm. Ro'yxatga pechlar uchun qancha yoziladi?",
+      "variantlar": ["16 000 000 so'm", "46 000 000 so'm", "32 000 000 so'm", "60 000 000 so'm"],
+      "togri": 1,
+      "izoh": "2 × 30 000 000 = 60 000 000. Eskirish ikkalasiniki birga berilgan, shuning uchun bir marta ayiriladi: 60 000 000 − 14 000 000 = 46 000 000.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q07",
+      "savol": "Mebel ustaxonasi sotish uchun uchta shkaf yasadi. Bittasini yasash 1 500 000 so'mga tushgan, sotish narxi — 2 300 000 so'm. Hali birortasi sotilmagan. Ro'yxatga shkaflar uchun qancha yoziladi?",
+      "variantlar": ["6 900 000 so'm", "2 400 000 so'm", "1 500 000 so'm", "4 500 000 so'm"],
+      "togri": 3,
+      "izoh": "Ro'yxatga o'zimizga tushgan narx yoziladi: 3 × 1 500 000 = 4 500 000. Foyda shkaf sotilgandan keyin paydo bo'ladi.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q08",
+      "savol": "Oshxona noyabrda bir idoraga tushlik yetkazib berdi. Idora 2 000 000 so'mni dekabrda to'laydi. Oshxonaning 30-noyabr holatiga tuzilgan ro'yxatida bu summa bormi?",
+      "variantlar": ["Bor, u joriy aktiv sifatida yoziladi", "Bor, u uzoq muddatli aktiv deb yoziladi", "Yo'q, chunki pul hali kelib tushmagan", "Yo'q, chunki u hozircha idoraning puli"],
+      "togri": 0,
+      "izoh": "Bu — oshxonaga qarz, ya'ni uning aktivi. Bir oyda pul bo'lib keladi, shuning uchun joriy.",
+      "daraja": "orta",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q09",
+      "savol": "Do'kon ro'yxatni 1-mart holatiga tuzyapti. 27-fevralda sotish uchun 10 ta muzlatkich keldi, puli to'lanmagan. 2-martda yana 5 ta keldi, puli to'langan. Ro'yxatga nima yoziladi?",
+      "variantlar": ["15 ta muzlatkich, joriy aktiv", "5 ta muzlatkich, joriy aktiv", "10 ta muzlatkich, joriy aktiv", "10 ta muzlatkich, uzoq muddatli aktiv"],
+      "togri": 2,
+      "izoh": "1-martda faqat birinchi 10 tasi bor edi, puli to'lanmagan bo'lsa ham ular do'konniki. Muzlatkichlar sotish uchun olingan, shuning uchun joriy aktiv.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    },
+    {
+      "id": "A1-M02-Q10",
+      "savol": "Duradgor ustaxonasida dastgoh bor: 40 000 000 so'mga olingan, eskirishi 16 000 000 so'm. Yana yog'och — 5 000 000, bankda — 6 000 000, mijozning kelasi oy to'laydigan qarzi — 2 000 000 so'm. Joriy aktivlar jami va umumiy jami qancha?",
+      "variantlar": ["13 000 000 va 53 000 000 so'm", "13 000 000 va 37 000 000 so'm", "11 000 000 va 35 000 000 so'm", "7 000 000 va 37 000 000 so'm"],
+      "togri": 1,
+      "izoh": "Joriy: 5 000 000 + 6 000 000 + 2 000 000 = 13 000 000. Dastgoh: 40 000 000 − 16 000 000 = 24 000 000. Umumiy jami: 13 000 000 + 24 000 000 = 37 000 000.",
+      "daraja": "qiyin",
+      "natija": "N2"
+    }
+  ]
+}
