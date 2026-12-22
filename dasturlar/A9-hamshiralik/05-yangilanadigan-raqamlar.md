@@ -49,4 +49,4 @@ Soliq raqamlari bo'yicha 2026-yil 22-dekabr holatiga e'lon qilingan o'zgarish to
 1. Har yil yanvar va iyulda jadvaldagi har manba qayta ochiladi.
 2. Raqam o'zgargan bo'lsa, avval shu jadval, keyin «Qayerda ishlatilgan» dagi fayllar tuzatiladi.
 3. Shu raqam qatnashgan misol va test javoblari qayta hisoblanadi.
-4. Har yangi guruhdan oldin `04-manbalar.md` dagi 5-, 9-, 10- va 16–22-manbalar qayta ochiladi: kasbiy standart, ijtimoiy xizmat qoidalari, birinchi yordam va parvarish yo'riqnomalari.
+4. Har yangi guruhdan oldin `04-manbalar.md` dagi 5-, 9-, 10-, 16–22- va 26-manbalar qayta ochiladi: kasbiy standart, ijtimoiy xizmat qoidalari, birinchi yordam va parvarish yo'riqnomalari.

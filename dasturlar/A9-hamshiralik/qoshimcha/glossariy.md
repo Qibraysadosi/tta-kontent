@@ -21,10 +21,11 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: «parvarishl
 | bemor | пациент | parvarish oladigan odam; standartda «ijtimoiy xizmatdan foydalanuvchi» | kasal, mijoz | 1 |
 | bemor kartasi | карта пациента | bemorning holati, odati, yordam turi va chegara raqamlari yozilgan varaq | — | 10 |
 | birinchi yordam | первая помощь | tez yordam kelguncha qilinadigan oddiy va xavfsiz harakatlar | — | 1 |
-| bosuvchi bog'lam | давящая повязка | qonni to'xtatish uchun yara ustidan mahkam qo'yiladigan bint | jgut | 48 |
+| bog'lam | повязка | qon to'xtagach yara ustidan qo'yiladigan bint; kuchli qon ketishda avval qo'l bilan bosiladi | jgut | 48 |
 | defibrillyator | автоматический дефибриллятор | yurak ritmini tekshirib, kerak bo'lsa tok beradigan qurilma; o'zi ovozda yo'l ko'rsatadi | — | 8 |
 | demensiya | деменция | xotira va fikrlash asta pasayadigan kasallik; tashxisni shifokor qo'yadi | marazm | 42 |
 | dezinfeksiya | дезинфекция | yuza va buyumdagi mikroblarni maxsus vosita bilan yo'qotish | — | 6 |
+| dimlanish | застойные явления | uzoq qimirlamay yotganda o'pkada balg'am turib qolishi | — | 20 |
 | dori qabul tartibi | режим приёма лекарств | qaysi dori, qachon va ovqat bilan qanday ichilishi; shifokor yozadi | — | 39 |
 | dori varag'i | лист приёма лекарств | har qabul ichildi, ichilmadi yoki rad etildi deb belgilanadigan jadval | — | 39 |
 | dumg'aza | крестец | bel tagidagi suyak sohasi, yotoq yarasi ko'p chiqadigan joy | — | 33 |
@@ -43,17 +44,18 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: «parvarishl
 | infuziya (tomchi dori) | инфузия | dorini tomir orqali sekin yuborish; hamshira ishi | sistema | 2 |
 | insult | инсульт | miyada qon aylanishining birdan buzilishi; darhol 103 | paralich | 7 |
 | inyeksiya | инъекция | dorini igna bilan yuborish; hamshira ishi | ukol | 2 |
-| jonlantirish | сердечно-лёгочная реанимация | nafasi yo'q odamda ko'krak bosish va nafas berish | — | 8 |
+| jonlantirish | сердечно-лёгочная реанимация | hushsiz, nafasi yo'q, sekin yoki g'alati odamda ko'krak bosish va nafas berish | — | 8 |
 | kasbiy standart | профессиональный стандарт | kasb egasi bajaradigan ishlar va talablar yozilgan rasmiy hujjat | — | 2 |
 | kateter | катетер | siydik yoki dori uchun qo'yiladigan naycha; parvarishlovchi unga tegmaydi | — | 2 |
 | kelishuv varag'i | соглашение об услугах | oila bilan kelishilgan vazifa, vaqt, narx va qoidalar yozilgan varaq | — | 56 |
+| kontraktura | контрактура | uzoq qimirlamagan bo'g'imning bukilib, qotib qolishi | — | 20 |
 | kunlik parvarish rejasi | план ежедневного ухода | bir kunlik ishlar, vaqti, xavfi va xabar chegarasi yozilgan varaq | — | 53 |
 | kunlik parvarish varag'i | лист ежедневного ухода | har tashrifda ko'rilgan, o'lchangan va qilingan ish yoziladigan varaq | jurnal | 11 |
 | ko'krak bosish | компрессии грудной клетки | jonlantirishda ko'krak o'rtasini bir xil tezlikda bosish; faqat mulyajda mashq qilinadi | — | 8 |
-| ko'chirish | перемещение пациента | odamni to'shakdan stulga yoki aravachaga vosita bilan xavfsiz o'tkazish | ko'tarish | 18 |
+| ko'chirish | перемещение пациента | odamni to'shakdan stulga yoki aravachaga vosita bilan xavfsiz o'tkazish; necha kishi kerakligi qaror jadvalidan olinadi | ko'tarish | 18 |
 | manjeta | манжета | tonometrning yelkaga taqiladigan, havo bilan to'ladigan qismi | — | 14 |
 | maxfiylik | конфиденциальность | bemor haqidagi ma'lumotni uning roziligisiz aytmaslik | — | 3 |
-| mulyaj | манекен | mashq uchun odam shaklidagi o'quv qurilmasi | qo'g'irchoq | 1 |
+| mulyaj | манекен | mashq uchun odam yoki gavda shaklidagi o'quv qurilmasi | qo'g'irchoq | 1 |
 | niqob | медицинская маска | og'iz va burunni yopadigan bir martalik himoya vositasi | — | 5 |
 | nogironlik aravachasi | инвалидная коляска | yurolmaydigan odam o'tirib harakatlanadigan tormozli aravacha | kolyaska | 1 |
 | palliativ yordam | паллиативная помощь | og'ir kasallikda azobni kamaytirish va qulaylik berish; shifokor boshqaradi | — | 43 |
@@ -82,6 +84,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: «parvarishl
 | tiqilish | обструкция дыхательных путей | ovqat yoki buyum nafas yo'lini to'sib qo'yishi | — | 7 |
 | tish protezi | зубной протез | olib qo'yiladigan sun'iy tish | — | 28 |
 | tovon | пятка | oyoq kaftining orqa qismi; yotganda ko'p bosiladi | — | 20 |
+| tromb | тромб | tomir ichida ivib qolgan qon; ko'pincha bir oyoqda shish va og'riq beradi | — | 20 |
 | tutqanoq | судорожный приступ | hush yo'qolib, tananing nazoratsiz tortishishi | — | 48 |
 | tuvak | подкладное судно | yotgan bemorning hojati uchun yassi idish | sudno | 31 |
 | to'rt qismli xabar | сообщение из четырёх частей | kim, nima o'zgardi, raqamlar, nima so'ralmoqda | — | 15 |
@@ -110,7 +113,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: «parvarishl
 | ml | millilitr | suyuqlik hisobi shu birlikda yuritiladi |
 | mm sim. ust. | millimetr simob ustuni | qon bosimi birligi; darsda faqat 130/78 ko'rinishida yoziladi |
 | H1–H11 | loyiha papkasidagi o'n bir hujjat | masalan, H4 — kunlik parvarish varag'i |
-| K1 | tashrif kuzatuv varag'i | 12 band, 57-darsdan boshlab ishlatiladi |
+| K1 | tashrif kuzatuv varag'i | 12 band, 80 ball; 57-darsdan boshlab ishlatiladi |
 | MMK | mashg'ulotlar milliy klassifikatori | kasb nomi va kodi olinadigan hujjat |
 | JSST | Jahon sog'liqni saqlash tashkiloti | qo'l gigiyenasi va qon bosimi qoidalari manbasi |
 | BHM | bazaviy hisoblash miqdori | boj, soliq va kurs narxi shunga qarab hisoblanadi |
@@ -124,7 +127,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: «parvarishl
 | kuzatuv | tashxis | kuzatuv — nima ko'rilgani va o'lchangani, tashxis — kasallik nomi, uni shifokor aytadi |
 | «ko'rdim» | «taxmin qilaman» | ovqatning yarmi qoldi — ko'rilgan narsa, ovqat yoqmadi — taxmin |
 | yonbosh holat | yonboshga ag'darish | birinchisi hushsiz odamni himoya qiladi, ikkinchisi yotgan odamning holatini almashtiradi |
-| hushsiz, nafasi normal | hushsiz, nafasi g'alati | birinchisida yonbosh holat, ikkinchisida jonlantirish; ikkalasida ham 103 |
+| hushsiz, nafasi normal | hushsiz, nafasi yo'q, sekin yoki g'alati | ikkalasida ham avval 103; birinchisida yonbosh holat, ikkinchisida ko'krak bosish |
 | kuchli yo'tal | yo'tala olmaslik | birinchisida yo'talga undaladi, ikkinchisida 103, zarb va qorin siqish kerak |
 | antiseptik | dezinfeksiya vositasi | antiseptik qo'l terisi uchun, dezinfeksiya vositasi yuza va buyum uchun |
 | qo'lqop | toza qo'l | qo'lqop qo'l tozalashning o'rnini bosmaydi: undan oldin ham, keyin ham qo'l tozalanadi |
