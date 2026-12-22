@@ -1,0 +1,161 @@
+{
+  "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+  },
+  "kamchiliklar": [
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "kalendar jadvali, 25-qator, «Mavzu»",
+      "ogirlik": "jiddiy",
+      "muammo": "7-band: inglizcha mavzu nomida grammatik xato. «Three flats: which is better?» — uch narsa solishtirilganda qiyosiy emas, orttirma daraja kerak. Bu dars aynan comparatives va superlatives haqida (06, xarita, 25-qator), glossariyda ham superlative «uch va undan ko'p narsadan bittasini ajratadi» deyilgan. Nom darsning 6 fayliga, papka nomiga va eksportga so'zma-so'z o'tadi: o'quvchi sarlavhadan xato qolipni o'rganadi.",
+      "tuzatish": "«Three flats: which is the best?» deb yozing."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 105-qator, uy vazifasi; 06: «Vakansiya matni (105, 108, 110, 112)» va «Darslar o'rtasidagi bog'liqlik», 105-qator",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: uy vazifasi aytilganidek bajarilmaydi. «E'londagi besh talabni jadvalga yozish» so'ralgan, so'zma-so'z ishlatiladigan vakansiya matnida esa uchta talab bor: basic computer skills, A2 English, careful work. Shu jadval 106-, 108-, 110- va 112-darslarda ham ishlatiladi.",
+      "tuzatish": "02, 105: «E'londagi uch talab va ikki vazifani jadvalga yozish: talab yoki vazifa, menda bormi, misol; ish beruvchiga to'rt savol tuzish». 06, bog'liqlik jadvali, 105: «talablar jadvali (uch talab, ikki vazifa), uy vazifasi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: «Dars vaqti», «Bo'lim testi va 72-dars» bandi; 02: 14-, 28-, 42-, 56-, 88- va 104-qatorlar, uy vazifasi",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: olti uy vazifasi test xatolarini to'g'rilab yozishni so'raydi, 06 bo'yicha esa o'quvchi daftariga faqat xato savollarning raqamini ko'chiradi («uy vazifasi shunga tayanadi»). Test varag'i uyga berilishi aytilmagan, haqiqiy topshiriq faqat `baholash/` da turadi. Raqamning o'zidan gapni to'g'rilab bo'lmaydi.",
+      "tuzatish": "06 da shunday yozing: «Kalitda har raqam yonida to'g'ri shakl yoki so'z va dars raqami turadi (7 — the nearest, 23-dars). O'quvchi xato raqami bilan shuni ham daftariga ko'chiradi: uyda shu shakl yoki so'z bilan yangi to'g'ri gap yozadi»."
+    },
+    {
+      "fayl": "01-oquv-dasturi.md; 06-yozuvchi-yoriqnomasi.md; 00-pasport.md",
+      "joy": "01: 1.5-band, «Har test va imtihon 100 ballik» gapi va 8.7–8.8; 06: 8-modul, «Oraliq nazorat»; 00: «Baholash tizimi»",
+      "ogirlik": "jiddiy",
+      "muammo": "12-band: yakuniy imtihon bali qanday yig'ilishi yozilmagan. Uch hujjat N1, N8 va N12 ni 119- va 120-mashg'ulotlarda tinglovchi varag'i va loyihadagi xat bilan tekshiradi, lekin bu ikki ishga ball ajratilmagan: besh qism 20 balldan deyilgan, xolos. Kelishuvda (umumiy/ingliz-tili-xaritasi.md, 5-bo'lim) tarkib aniq berilgan va yozuvchiga kerak hamma narsa 06 ga ko'chirilishi shart. «Topshirilmagan portfolio ishi — 0» qoidasi ham ko'chmagan. 118–120-darslarni va baholash mezonini yozadigan ishchi xaritani o'qimaydi, guvohnoma esa shu ballga bog'liq.",
+      "tuzatish": "01 ning 1.5-bandiga va 06 ning 8-moduliga qo'shing: «Yakuniy imtihon bali: tinglash 20 (yozma qismdagi savollar 15, tinglovchi varag'i 5), o'qish 20, grammatika va leksika 20, yozish 20 (118-mashg'ulotdagi matn va loyihaga qo'shilgan xatning o'rtachasi), gapirish 20 (chiqish va juftlik suhbati bitta mezon bilan)». 00 va 01, portfolio: «topshirilmagan ish — 0 ball»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md; qoshimcha/glossariy.md",
+      "joy": "02: 15-qator, natija; 06: xarita, 15- va 16-qatorlar, 2-modul, «Albatta kiradi»; glossariy: «ground floor»",
+      "ogirlik": "mayda",
+      "muammo": "8-band: 15-darsda o'quvchi uch e'londan qavatni jadvalga yozadi, ground floor va first floor farqi esa 16-darsda o'rgatiladi. C kvartira — first floor (2-qavat): o'quvchi «1-qavat» deb yozadi.",
+      "tuzatish": "06, xarita: 15-qatorda kitchen o'rniga ground floor, 16-qatorda ground floor o'rniga first floor. 2-modul: «ground floor va first floor farqi (15 da jadvaldan oldin, 16 da qo'ng'iroqda yana)». Glossariyda ground floor — 15-dars."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 17- va 81-qatorlar, natija; 06: xarita, 82-qator, 2-modul eslatmasi",
+      "ogirlik": "mayda",
+      "muammo": "8-band: natija taklif qilishni so'raydi, taklif shakllari (Let's …, Why don't we …) esa 82-darsda o'rgatiladi. 81-dars yozuvchisi keyingi darsning mazmunini olib qo'ya olmaydi, 17-darsda qaysi ibora ishlatilishi aytilmagan.",
+      "tuzatish": "02, 81: «Sherigi bilan bo'sh vaqt haqida ikki daqiqa gaplashadi: savol beradi, qiziqish bildiradi va ikkoviga mos mashg'ulotni topadi» (xaritadagi faol usul ham shu). 06, 2-modul, «Albatta kiradi»: «17-darsda taklif bitta tayyor ibora bilan: Let's put the lamp here»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 112-qator, uy vazifasi; 06: 8-modul, «Boshqa modulga qoldiriladi»",
+      "ogirlik": "mayda",
+      "muammo": "8-band: «to'rt muloyim savol tuzish: Could you tell me …?» savol ichida savol tuzishni talab qiladi (Could you tell me when the job starts?), bu shakl C3 da o'rgatiladi. Tayyor ibora bilan to'rt xil savol chiqmaydi, o'quvchi «Could you tell me what is the salary?» deb yozadi.",
+      "tuzatish": "Ikkala joyda «Could you tell me about …?» deb yozing, keyin faqat ot keladi: the training, the working hours, the trial period."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "120-qator, natija",
+      "ogirlik": "mayda",
+      "muammo": "12-band: vaqt yetmaydi. 10–12 kishining har biri bir daqiqadan gapirsa, 10–12 daqiqa ketadi, yakunga esa 10 daqiqa ajratilgan va natijalar ham shu paytda e'lon qilinadi (06, 8-modul; 01, 8.8).",
+      "tuzatish": "«… keyin kurs natijasini va keyingi qadamini sherigiga bir daqiqada aytadi»: juftlikda hammasiga 2 daqiqa yetadi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Raqamlar va tayyor ma'lumot», «Yo'l (19–21, 24)» bandi; 2-modul, «Albatta kiradi»; xarita, 19-qator",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 19-dars yozuvchisiga ikki zid ko'rsatma berilgan. Yo'l matni 19-darsda ham so'zma-so'z turishi kerak, xaritada esa Laylo metrodan emas, uydan piyoda keladi. Yo'l matni buyruq gaplardan iborat, ular 20-darsda o'rgatiladi.",
+      "tuzatish": "Ikkala joyda 19 ni olib tashlang: «Yo'l (20, 21, 24)», «so'zma-so'z (20, 21)». 19-qatorga qo'shing: «xaritadagi yetti joy: bus stop, bridge, square, car park, traffic lights, pharmacy, bank»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "xarita, 78- va 111-qatorlar, «Hikoya kuni»",
+      "ogirlik": "mayda",
+      "muammo": "12-band: hikoya kuni o'z jadvaliga zid. 78-darsda murabbiy bilan stol tennisi mashg'uloti juma kuni, «Harakat» jadvalida esa stol tennisi faqat seshanba va payshanba. 111-darsda ikki nomzodning suhbati 18-oktabrda eshitiladi, vaqt chizig'ida ish suhbatlari 20–21-oktabrda.",
+      "tuzatish": "78: «Hikoya kuni — 29-iyul, payshanba». 111: «tinglash: mashq suhbati parchalari, 140 so'z — Kamola va Timur nomzod rolida»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Raqamlar va tayyor ma'lumot», «Kvartiralar» jadvali; xarita, 54-qator",
+      "ogirlik": "mayda",
+      "muammo": "12-band: 15-, 16- va 25-darslar o'sha uch kvartirani har xil matnda tasvirlaydi, leksikasida balkon, kir yuvish mashinasi, isitish va konditsioner bor. Jadvalda esa faqat «jihozi bor» deyilgan: uch yozuvchi uch xil kvartira yozadi. 54-darsda Emma hayotidan olti voqea kerak, 06 da uchta sana bor (2008, 2018, 2019).",
+      "tuzatish": "Jadvalga ikki qator qo'shing: «Ichida | oshxona, muzlatkich, kir yuvish mashinasi, balkon yo'q | oshxona, muzlatkich, kir yuvish mashinasi, balkon, konditsioner | oshxona va balkon, mebel ham, muzlatkich ham yo'q»; «Bo'sh bo'ladi | 1-aprel | hozir | 15-mart». Isitish A va C da ijara ichida, B da alohida. Emma: 2004 — maktabni tugatadi, 2008 — hamshira, 2016 — dam olish kunlari pirog sotadi, 2018 — ishdan ketadi, 2019-yil may — kafe ochadi, 2027-yil fevral — sayt buyurtma qiladi."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Dastur va jihozlar» jadvali",
+      "ogirlik": "mayda",
+      "muammo": "12-band: ro'yxatda shahar xaritasi yo'q, ostida esa «bu ro'yxatda yo'q narsa darsda talab qilinmaydi» deyilgan. 19-, 20-, 24-, 27- va 28-darslar xarita bilan o'tadi, «Moslashtirish» A3 xaritani aytadi, 01 ning 5-bo'limida olti dona yozilgan.",
+      "tuzatish": "Qator qo'shing: «Shahar xaritasi, 6 dona | A3, o'quv xaritasi, stolga yopishtiriladi | doskadagi chizma | 19, 20, 24, 27, 28»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: xarita, 8-, 18-, 37-, 44-, 45- va 50-qatorlar, «Yozish qoidalari»; 02: 8- va 45-qatorlar, natija",
+      "ogirlik": "mayda",
+      "muammo": "12-band: bu darslarning asosiy mashqi rasmga tayanadi (varaqdagi odamlar, to'rt xona, sakkiz kiyim, olti rasm). Loyihada rasm fayli qo'yilmaydi (uslub qo'llanmasi, 8-bo'lim), 06 esa rasm o'rnida nima turishini faqat uy vazifasi uchun aytadi.",
+      "tuzatish": "«Yozish qoidalari»ga 8-band qo'shing: «Rasm. Varaqda raqamlangan ramka va ichida o'zbekcha bir qatorli tavsif turadi: 3 — ayol, qo'lida quti. Inglizchasini o'quvchi aytadi. O'qituvchi xohlasa, doskada oddiy chizma qiladi»."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Moslashtirish» jadvali",
+      "ogirlik": "mayda",
+      "muammo": "12-band: jadval aniq, lekin uch holat qolib ketgan. a) Qirqilgan bo'lakni terish va kartochkani juftlash: 31-, 41-, 54-, 59- va 115-darslar. b) 21-darsda eshitib yo'l chizish. c) Nazoratda ovoz bilan yozish: shu 30 daqiqada yonida juftliklar gapiradi, aytilgan matnni boshqalar ham eshitadi.",
+      "tuzatish": "a) «qirqilgan bo'laklar (31, 41, 54, 59, 115) | mayda qog'ozni ushlash, surish | bo'laklar A5, raqamlangan: o'quvchi tartibni raqam bilan aytadi, sherigi suradi». b) Xarita qatoriga 21 ni qo'shing. c) «nazoratda yozish (14, 28, 42, 56, 72, 88, 104, 118) | aytilgan matn boshqalarga eshitiladi | o'quvchi shu vaqtda reja tuzadi, matnni darsdan keyingi qo'shimcha 20 daqiqada aytib yozadi; internet bo'lmasa, o'qituvchi aynan yozib beradi»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "02: 55- va 109-qatorlar, uy vazifasi; 06: «Yozish qoidalari», 6-band",
+      "ogirlik": "mayda",
+      "muammo": "12-band: a) 55- va 109-darslarning uy vazifasi lug'at yoki tarjimonni talab qiladi, lug'at esa sinfda, 4 dona: uyda interneti yo'q o'quvchi bajara olmaydi. b) «Varaqda» ro'yxatida 5-, 6-, 71- va 72-darslar yo'q, ularning vazifasi ham tarqatiladigan varaqqa tayanadi (taqvim, tekshirish, tayyorgarlik, o'zini baholash varag'i).",
+      "tuzatish": "a) 6-bandga qo'shing: «55- va 109-darslarda varaqqa 12 so'zlik inglizcha-o'zbekcha lug'atcha qo'shiladi». b) Ro'yxatga 5, 6, 71, 72 va 109 ni qo'shing."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md",
+      "joy": "xarita, 15-, 115- va 116-qatorlar, leksika",
+      "ogirlik": "mayda",
+      "muammo": "8-band: so'z darajasi mos emas. 15-qatordagi o'nta «yangi» so'zdan beshtasi (flat, kitchen, living room, cupboard, sofa) boshlang'ich kursning birinchi so'zlari, kelishuv esa oldingi daraja uchun oson so'zni yangi qilib bermaslikni aytadi (xarita, 9-bo'lim). 115- va 116-qatorlarda aksincha: layout, font, proofread — dizayner va muharrir so'zlari, A2 o'quvchi ularni o'z gapida ishlatmaydi.",
+      "tuzatish": "15: kitchen → ground floor (16-qator bilan birga, yuqoridagi tuzatish), living room → furnished, sofa → wardrobe. 115: layout → title, font → text size. 116: proofread → read again. Taklif qilingan so'zlar C2–C5 xaritalarida band emas."
+    },
+    {
+      "fayl": "06-yozuvchi-yoriqnomasi.md; 02-kalendar-reja.md",
+      "joy": "06: xarita, 36-, 38- va 102-qatorlar; 02: 94-qator, natija",
+      "ogirlik": "mayda",
+      "muammo": "7-band: noto'g'ri yoki sun'iy birikmalar. a) on sale — britancha «sotuvda bor» degani, 38-darsda esa 20 foizlik chegirma haqida gap boradi. b) safe box — tabiiy birikma emas, mehmonxonada bu safe deyiladi. c) «portfolio ko'rsatuvi» — ko'rsatuv teledasturni bildiradi. d) «bandni tasdiqlaydi» — «band» hujjat bandi deb o'qiladi.",
+      "tuzatish": "a) in the sale. b) in-room safe (yakka safe 22-qatordagi so'z bilan takror chiqadi). c) «portfolio namoyishi». d) «xona band qilinganini tasdiqlaydi»."
+    },
+    {
+      "fayl": "qoshimcha/glossariy.md; 01-oquv-dasturi.md; 02-kalendar-reja.md; 06-yozuvchi-yoriqnomasi.md",
+      "joy": "glossariy: «client» va «customer» qatorlari; 01: 3.3 va 3.7; 02: 33-, 35-, 36- va 39-qatorlar; 06: xarita, 33- va 38-qatorlar, 3-modul eslatmasi",
+      "ogirlik": "mayda",
+      "muammo": "7-band: atama ikki xil. Glossariyda customer — «xaridor», client — «mijoz», va hamma darsda shunday yozilishi aytilgan. 01 va 02 esa kafe va do'kondagi customer ni «mijoz» deydi, 06 ning 33- va 38-qatorlarida ikkalasi aralash.",
+      "tuzatish": "Glossariyni moslang: «customer | xaridor, mijoz | do'kon yoki kafeda sotib oladigan odam; inglizchada client bilan almashtirilmaydi»."
+    },
+    {
+      "fayl": "05-yangilanadigan-raqamlar.md",
+      "joy": "«Amaldagi raqamlar», 8- va 9-qatorlar; «2027-yil 1-yanvardan o'zgaradigan raqamlar»",
+      "ogirlik": "mayda",
+      "muammo": "5-band: a) subsidiya yoshi va miqdori «2022-yil»dan deyilgan, amaldagi matn esa 493-son qaror tahririda, 2024-yil 10-avgustdan (341-son qaror, 1-ilova, 2- va 3-bandlar izohi). b) 88-son qaror 6-ilovasining yangi tahriri e'lon qilingan: 604-son qaror, 2026-yil 31-oktabr, 2027-yil 1-yanvardan kuchga kiradi. 05 buni aytmaydi, kurs esa 2027-yilda boshlanadi.",
+      "tuzatish": "a) Ikkala qatorda «2024-yil 10-avgust (493-son qaror tahriri)». b) Qo'shing: «88-son qaror, 6-ilova: 604-son qaror tahriri 2027-yil 1-yanvardan amal qiladi. Yuridik shaxs uchun 15 m² xona, 400 lyuks, B2 sertifikati, uch yillik malaka oshirish va guvohnoma o'zgarmagan (solishtirilgan: 2026-12-22)»."
+    },
+    {
+      "fayl": "02-kalendar-reja.md",
+      "joy": "«Majburiy mazmun qayerda», «Yakuniy loyiha» qatori; «Grammatika qayerda», past simple va because qatorlari",
+      "ogirlik": "mayda",
+      "muammo": "2-band: 06 ning «Yakuniy loyiha bosqichlari»da 106- va 107-mashg'ulotlar bor, 02 da yo'q. «Grammatika qayerda» jadvalida shakllar bilan raqamlar soni teng emas: ago, last, in 43-darsda o'rgatiladi, jadvalda esa 46 ga to'g'ri kelib qolgan.",
+      "tuzatish": "«12, 48, 60, 106–110, 113 — qismlari». «past simple: be va ago, last, in; regular; irregular; savol va inkor | 43; 44; 45; 46». «because, so, but va first, then, after that; past continuous; when, while; could (o'tmishda) | 47; 49; 50; 52»."
+    }
+  ],
+  "tekshiruvchi_izohi": "Soatlar, natija kodlari, hafta kunlari, hisoblar va to'qqiz qonun havolasining bandlari to'g'ri; so'z va vaziyatlar asosan A2 ga mos va hurmatli, 1-modul A1 ni yangi ish vaziyatida tiklaydi, «Moslashtirish» uch hujjatda bor va aniq. To'xtatgan sabab: bitta xato mavzu nomi, bajarib bo'lmaydigan yetti uy vazifasi va yakuniy imtihon balining yozilmagan tarkibi. Xolislik uchun: qidiruvda umumiy/topshiriqlar/dasturga-xos.md dagi C2–C5 bandi (yozuvchiga ko'rsatma) ko'rinib qoldi, mezon sifatida ishlatilmadi.",
+  "tekshirildi": "2026-12-22"
+}

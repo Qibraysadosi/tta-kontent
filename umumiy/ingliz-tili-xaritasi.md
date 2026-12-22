@@ -37,6 +37,7 @@ Bu yerda A2, B1, B2, C1 — CEFR darajasi. Dastur kodi bilan adashtirmang: C2 da
 | D2 | A1+ yoki A2 | A2 to'liq, B1 boshlangan | maktabda o'tilgan so'z va iboralarni eslaydi | o'zi, maktabi va rejasi haqida gaplashadi, voqea va fikr aytadi |
 
 - **Joylashtirish testi (C2–C5):** ariza kuni, dars soatiga kirmaydi. 40 savol, 30 daqiqa: 20 tasi kirish darajasidan, 20 tasi maqsad darajasidan; keyin 5 daqiqalik suhbat. Kirish savollaridan kamida 12 tasi to'g'ri bo'lsa, o'quvchi guruhga qabul qilinadi. Maqsad savollaridan ham kamida 12 tasi to'g'ri bo'lsa, keyingi dastur tavsiya qilinadi. D2 da faqat 5 daqiqalik suhbat bo'ladi. Hammasi — markaz qoidasi.
+- **O'qituvchi:** chet tili bo'yicha kamida B2 sertifikati (88-son qaror, 6-ilova, 9-band), C5 da markaz talabi — C1; pedagogik oliy ma'lumot yoki qayta tayyorlash kursi (O'RQ-901, 3-modda).
 - **Ingliz tilini umuman bilmaydigan odam** C2 ga qiynaladi: markazda A1 kursi hali yo'q. C2 pasportida shunday yoziladi: «0 dan boshlaydiganlar uchun alohida kirish kursi kerak». Egasiga savol qilib beriladi.
 
 ## 3. Kurs taqvimi: C2–C5 da bir xil
@@ -134,7 +135,7 @@ Kod ma'nosi beshta dasturda bir xil, matni darajaga qarab yoziladi. Pasportda ha
 - Har test va imtihon besh qismdan iborat: tinglash, o'qish, grammatika va leksika, yozish, gapirish — 20 balldan, jami 100.
 - Yozish mezonlari: vazifa, izchillik, so'z boyligi, grammatika. Gapirish mezonlari: vazifa va muloqot, ravonlik, so'z va grammatika, talaffuz. Har biri 0–5 ball.
 - **Portfolio:** har ish 20 ballik, yozish yoki gapirish mezoni bilan; o'rtachasi 5 ga ko'paytiriladi, topshirilmagan ish — 0. D2 da portfolio — ota-onaga ko'rsatiladigan sakkizta ish.
-- **Yakuniy imtihon tarkibi:** tinglash — yozma qismdagi savollar 15 va tinglovchi varag'i 5 ball; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi, 20; gapirish — chiqish va juftlik suhbati bitta mezon bilan, 20.
+- **Yakuniy imtihon tarkibi** (`00`, `01` va `06` ga ko'chiriladi): tinglash — yozma qismdagi savollar 15 va tinglovchi varag'i 5 ball; o'qish — 20; grammatika va leksika — 20; yozish — imtihondagi matn va loyihaga qo'shilgan xatning o'rtachasi, 20; gapirish — chiqish va juftlik suhbati bitta mezon bilan, 20.
 - Yakuniy hujjat yakuniy ball kamida 71 bo'lganda beriladi. 24-haftada ketadigan o'quvchiga — 24-hafta nazorati kamida 71 bo'lsa. Bu markazning ichki qoidasi.
 - Imtihonda talab hammaga bir xil, bajarish yo'li qulayiga moslanadi: yozish o'rniga klaviatura yoki ovoz bilan kiritish, ko'proq vaqt.
 
@@ -160,6 +161,14 @@ Bir juftlikning 20 daqiqasi (119 va 120):
 - **Testdagi hajm** darsdagidan kichik: yozish — A2 40–60, B1 70–90, B2 90–120, C1 120–150 so'z; yakka chiqish — 45 soniya, 1, 1,5 va 2 daqiqa. 118-mashg'ulotda yozish: A2 50–60, B1 80–100, B2 120–140, C1 150–170 so'z. To'liq hajm uy vazifasi va loyihada yoziladi.
 - **Qo'shimcha vaqt** kerak bo'lgan o'quvchi yozishni darsdan keyin yana 20 daqiqagacha davom ettiradi.
 - Himoyani tinglayotganlar bo'sh o'tirmaydi: tinglovchi varag'iga har chiqishning asosiy fikrini va bitta savolni yozadi (N1, N12). Loyiha bilan birga qisqa xat topshiriladi (N8).
+
+### Dars vaqtiga oid umumiy qoidalar
+
+- **Test kuni.** Yakundagi 5 daqiqada o'quvchi tinglash, o'qish va grammatika javoblarini kalit bilan solishtiradi. Kalitda har raqam yonida to'g'ri shakl va dars raqami turadi (`7 — the nearest, 23-dars`), o'quvchi shuni daftariga ko'chiradi; varaq o'qituvchida qoladi. Yozish va gapirish bahosi keyingi darsning «Takrorlash» bosqichida aytiladi. Test kunidagi uy vazifasi shundan boshqa natijaga tayanmaydi.
+- **Yozish asosiy bo'lgan dars.** A2 da matn darsda tugaydi. B1–C1 da darsda reja va birinchi 40–60 so'z yoziladi, to'liq hajm — uy vazifasida; `02` dagi natija ham shunday aytiladi. Portfolio darsi mustasno: to'liq qoralama darsda yoziladi, uyga toza nusxa qoladi. Boshqa darslarda yozuv 2–4 gap.
+- **Og'zaki portfolio darsi.** Har o'quvchining chiqishi eshitiladi va baholanadi, shuning uchun bu darsning vaqti `06` da alohida hisoblanadi. B1 namunasi: chigilyozdi 5, takrorlash 5, namuna va mezon 15, olti chiqish 18, tanaffus 5, olti chiqish 18, xatolar 8, yakun 6 = 80. Boshqa darslardagi yakka chiqish to'rt kishilik guruhlarda bir vaqtda o'tadi.
+- **1-mashg'ulot.** Tanishuv, kurs tartibi, yo'l-yo'riq, imzo va «Sizga nima qulay?» suhbatiga 14–18 daqiqa ajratiladi, taqsimot `06` da beriladi.
+- **D2: ekran va tanaffus.** 40-daqiqadan keyin 15 daqiqalik tanaffus bor, u 80 daqiqaga kirmaydi (`umumiy/meyoriy-baza.md`, 11-bo'lim).
 
 ### Nazoratda qaysi kod tekshiriladi
 
@@ -242,7 +251,7 @@ Yakuniy loyiha: **Job application pack** — tanlangan e'longa moslangan rezyume
 | 4 | Masofaviy ish va frilans | future perfect, future perfect continuous (future continuous — takror); be about to, be due to; by the time, until, as soon as | buyurtma, muddat, narx, shartnoma, bosqich | 48 — Freelance proposal |
 | 5 | Texnologiya va jamiyat: dalil va bahs | concession: despite, even though (57–59); provided that, as long as; mixed conditionals; must have, can't have (might have — takror) | maxfiylik, avtomatlashtirish, ta'sir, xavf, foyda | 60 — For-and-against essay |
 | 6 | O'rganish, diqqat va ish unumi | gerund va infinitive ma'no farqi: remember, stop, try; wish + past simple, wish + would; would rather; participle clauses: having finished, working late | xotira, odat, chalg'ish, reja, charchoq | 84 — Productivity talk |
-| 7 | Biznes, pul va mas'uliyat | reporting verbs: admit, deny, suggest; it is said that; needn't have, didn't need to; phrasal verbs (cut down on, carry out) | byudjet, xarid, investitsiya, ijtimoiy mas'uliyat | 96 — Business report |
+| 7 | Biznes, pul va mas'uliyat | reporting verbs: admit, deny, suggest; it is said that; needn't have, didn't need to; phrasal verbs (cut down on, carry out) | budjet, xarid, investitsiya, ijtimoiy mas'uliyat | 96 — Business report |
 | 8 | Ishga joylashish, yakuniy loyiha va imtihon | cleft sentences: What I need is …; emphatic do; yumshatish: would, could, might, a bit | karyera, muzokara, taklif, shart, fikr-mulohaza | 108 — Cover letter and negotiation e-mails |
 
 Yakuniy loyiha: **Project pitch** — xizmat yoki mahsulot g'oyasi: 5 daqiqalik taqdimot, bir betlik hisobot, savol-javob.
@@ -318,6 +327,7 @@ Tashxis so'ralmaydi. Birinchi darsda bitta savol beriladi: «Sizga qanday ishlas
 - So'zlar to'liq yoziladi (4-bo'limdagi son bo'yicha) va dastur ichida takrorlanmaydi. Oldingi daraja uchun oson so'z yangi so'z qilib berilmaydi.
 - Yangi grammatika bir darsda bitta. Keyingi 2–3 darsda u yangi vazifada qaytadi.
 - Test va imtihon mashg'ulotida yangi so'z yo'q: katakka «takror: 1-modul so'zlari» deb yoziladi.
+- `cover letter` — hamma dasturda «murojaat xati»; `budget` — «budjet».
 - Matn turlari almashib turadi: suhbat, xabar, e'lon, xat, yo'riqnoma, sharh, maqola, hisobot, podkast, qo'ng'iroq.
 - Mavzu nomi (`02` da) inglizcha, 3–7 so'z, har biri boshqa. «Unit 3 review», «Revision», «Part 2» kabi mazmunsiz nom ishlatilmaydi; sharh janri bundan mustasno («Writing an honest product review»). Test nomi: «Unit 1 test: …», yakuniy imtihon: «Final exam: …».
 - Jadval sarlavhasi aynan shunday: `Mashg'ulot`, `Grammatika`, `Leksik mavzu, 8–12 so'z` (son daraja bo'yicha), `Asosiy ko'nikma`, `Matn turi va uzunligi`. Leksik katak: `mavzu nomi: so'z, so'z, …` — ikki nuqtadan keyin faqat so'zlar, vergul bilan.

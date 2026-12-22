@@ -7,7 +7,7 @@ yangilandi: 2026-12-22
 
 # Me'yoriy baza
 
-Bu fayl dastur yozuvchi ishchilar uchun: rasmiy hujjat nimani talab qiladi va shu sababli dasturda nima o'zgaradi. Talablar lex.uz dagi amaldagi tahrirdan o'qilgan. A yo'nalishi 5- va 6-bo'limni, B — 1- va 2-, C — 3-, D — 4-bo'limni o'qiydi. 7–10-bo'limlar hammaga kerak.
+Bu fayl dastur yozuvchi ishchilar uchun: rasmiy hujjat nimani talab qiladi va shu sababli dasturda nima o'zgaradi. Talablar lex.uz dagi amaldagi tahrirdan o'qilgan. A yo'nalishi 5- va 6-bo'limni, B — 1- va 2-, C — 3-, D — 4- va 11-bo'limni o'qiydi. 7–10-bo'limlar hammaga kerak.
 
 Qisqartmalar: VM — Vazirlar Mahkamasi, BHM — bazaviy hisoblash miqdori, YIDXP — Yagona interaktiv davlat xizmatlari portali, YaTT — yakka tartibdagi tadbirkor.
 
@@ -46,6 +46,15 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 25 | Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda | A, C |
 | 26 | VM 2025-yil 18-iyundagi 376-son qarori («Faol hayotga qadam» davlat dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (17.09.2026) | A9, B3: 3-band «a», xizmat ko'rsatuvchidan kamida 36 soatlik kurs sertifikati so'raladi |
 | 27 | Prezidentning 2025-yil 15-sentabrdagi PQ-282-son qarori, 2-ilova (moliyaviy hisobotning milliy standartlariga 2027-yil 1-yanvardan bosqichma-bosqich o'tish) | [7728924](https://lex.uz/uz/docs/-7728924) | 22.12.2026 | amalda | A1, B1 |
+| 28 | Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 19-yanvardagi 34-8/64-son qarori «Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalari, ularning jihozlanishi va axborot-kommunikatsiya texnologiyalaridan foydalanishga qo'yiladigan sanitariya-gigiyena talablarini (0063-24-son SanQvaN) tasdiqlash to'g'risida» | [6787542](https://lex.uz/uz/docs/-6787542) | 22.12.2026 | amalda | D |
+| 29 | 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun | [4396419](https://lex.uz/uz/docs/-4396419) | 22.12.2026 | amalda, o'zgartirilgan (12.09.2026) | D; rozilik va maxfiylik — A, B, C |
+| 30 | 2017-yil 8-sentabrdagi O'RQ-444-son «Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida»gi Qonun | [3333797](https://lex.uz/uz/docs/-3333797) | 22.12.2026 | amalda, o'zgartirilgan (30.12.2025) | D |
+| 31 | VM 2018-yil 22-oktabrdagi 848-son qarori «“Bolalarni ularning sog'lig'iga zarar yetkazuvchi axborotdan himoya qilish to'g'risida”gi O'zbekiston Respublikasi Qonunini amalga oshirish chora-tadbirlari to'g'risida» | [4013413](https://lex.uz/uz/docs/-4013413) | 22.12.2026 | amalda, o'zgartirilgan (08.06.2022) | D |
+| 32 | 2024-yil 14-noyabrdagi O'RQ-996-son «Bolalarni zo'ravonlikning barcha shakllaridan himoya qilish to'g'risida»gi Qonun | [7219502](https://lex.uz/uz/docs/-7219502) | 22.12.2026 | amalda | D |
+| 33 | Mehnat va aholini ijtimoiy muhofaza qilish vazirining 2013-yil 1-martdagi 14-B-son buyrug'i «Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalarini tasdiqlash haqida» (ro'yxat raqami 2446) | [2151165](https://lex.uz/uz/docs/-2151165) | 22.12.2026 | amalda, o'zgartirilgan (14.01.2026) | A, C, D |
+| 34 | VM 2012-yil 21-maydagi 139-son qarori «O'zbekiston Respublikasi ta'lim muassasalarida mobil telefonlardan foydalanishni tartibga solish chora-tadbirlari to'g'risida» | [2013801](https://lex.uz/uz/docs/-2013801) | 22.12.2026 | amalda | D: ixtiyoriy namuna |
+| 35 | Prezidentning 2026-yil 14-oktabrdagi PQ-375-son qarori (bolalarni zo'ravonlikdan himoya qilish; 1246 ishonch telefoni) | [8537977](https://lex.uz/uz/docs/-8537977) | 22.12.2026 | amalda | D |
+| 36 | 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun | [6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda | A, B, C, D |
 
 ## Bir qarashda
 
@@ -250,6 +259,7 @@ Qonunda qisqa muddatli kasbga tayyorlash alohida tur emas. Bizning xulosa: 0 dan
 - Qo'shimcha ta'lim shartlari (6-ilova, 9-band): har tinglovchi bilan shartnoma; to'garakda 40 kishigacha; xona kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, kamida bir oy saqlanadi. Ustaxona — kamida 30 m², studiya — 20 m², laboratoriya — 25 m² («z»).
 - Dasturning o'ziga doir ikki shart: reja va dastur qo'shimcha ta'limga qo'yilgan davlat talabiga mos bo'ladi («a»; kattalar uchun bunday talab topilmadi); tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»).
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50 foiz, o'rta maxsus yoki kasbiy — 40 foiz, o'rta — 10 foiz. Chet tili o'qituvchisida kamida B2 sertifikati bo'ladi va u har uch yilda malaka oshiradi (6-ilova, 9-band).
+- Pedagogning ma'lumoti: pedagogik oliy ma'lumoti bo'lmagan odam qayta tayyorlash kursidan o'tgach dars berishi mumkin; Qonun nodavlat tashkilotga ham tegishli (O'RQ-901, 2-, 3-moddalar).
 - Bino nogironligi bo'lgan odamlarga ham mos bo'ladi, bu C uchun muhim (6-ilova, 9-band «k»).
 - Qayta tayyorlash va malaka oshirishda guruh 30 kishigacha, amaliyot shart (7-ilova, 9-band; Qonun, 35-modda).
 - Ikki akademik soat — 80 daqiqa: kasbiy ta'lim tashkilotlariga ham shunday belgilangan (526-son, 1-ilova, 84-band).
@@ -317,6 +327,45 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 - A1 va A6 da YaTT yo'lini ham ko'rsating va faoliyat turini soliq organidan aniqlashni tavsiya qiling.
 - A9 da 68-raqamni («Hamshiralik ishi») tavsiya qilmang: kursimiz tibbiy ma'lumot bermaydi. Mosi — 3-raqam, bemorga qarash xizmati.
 
+## 11. Maktab o'quvchilari bilan ishlash: xavfsizlik va sanitariya
+
+### Nima haqida
+
+Bo'lim 15–18 yoshli guruhlar uchun: ekran vaqti, xona, shaxsiy ma'lumot va bola xavfsizligi. 0063-24-son SanQvaN (sanitariya qoidalari) maktab, kollej va «maktabdan tashqari ta'lim» tashkilotlariga yozilgan (muqaddima). 2025-yil 24-oktabrdan bu tur qonunda «qo'shimcha ta'lim» deb ataladi ([O'RQ-1091](https://lex.uz/uz/docs/-7788351)). Nodavlat bolalar to'garagi shu turga kiradi va sanitariya qoidalariga mos bo'lishi shart (88-son, 6-ilova, 2-band «a», 9-band «y»). Xulosamiz: SanQvaN D1 va D2 uchun majburiy. Lekin «nodavlat o'quv markazi» unda nomma-nom aytilmagan. [TEKSHIRILSIN: sanitariya qo'mitasi hududiy bo'limining yozma javobi]
+
+### Biz uchun muhim talablar
+
+SanQvaN bo'yicha:
+
+| Kompyuterda | 9-sinf | 10–11-sinf | Band |
+|---|---|---|---|
+| uzluksiz | 15 daqiqa | 20 daqiqa | 61 |
+| bir darsda jami | 30 daqiqa | 35 daqiqa | 62 |
+
+- Darsdan tashqari mashg'ulot haftasiga 2 martagacha, 90 daqiqagacha (66-band). Ekran vaqti dars vaqtining yarmidan oshmaydi (65-band). To'garakda haftasiga jami 2 soatgacha, bevosita kompyuterda ishlash 1 soatgacha (68-band). «2 soat» butun mashg'ulotga tegishli bo'lsa, haftasiga 160 daqiqalik reja sig'maydi: [TEKSHIRILSIN: hududiy sanitariya organidan aniqlash].
+- To'garak maktab darslaridan 50–60 daqiqa keyin boshlanadi (68-band). 18:00 gacha tugatish masofaviy va elektron ta'limga yozilgan (56-band), sinfdagi to'garak uchun soat aytilmagan.
+- Har 15–20 daqiqada ko'z mashqi, har akademik soatdan keyin kamida 15 daqiqa tanaffus (73-band) va shamollatish (11-band).
+- Har ish joyiga 4–6 m² va bir kishilik stol (24-, 25-bandlar), stolda 400 lyuks (3-ilova), ekran ko'zdan 0,6–0,7 m, kamida 0,5 m (53-band).
+- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Quloqchin — uzluksiz 1 soatgacha, ovozi 60 foizgacha (74-band).
+
+Boshqa hujjatlar:
+
+- **2446-raqamli qoidalar** hamma ta'lim muassasasiga yozilgan (1-band): o'qituvchi tokni darhol uza oladi, o't o'chirgich turadi (166-, 167-bandlar). Telefon qoidasi unda yo'q.
+- **Telefon.** 139-son nizom maktab, kollej va oliy ta'lim uchun (1-band). Biz uni ixtiyoriy namuna qilib olamiz: darsda telefon o'chiq, sumkada (7-band).
+- **Rozilik.** 18 ga to'lmagan o'quvchi uchun ota-ona, vasiy yoki homiy yozma yoxud elektron hujjat bilan rozilik beradi, uni shunday qaytarib oladi (O'RQ-547, 21-modda). Keyin ma'lumot yo'q qilinadi (17-modda).
+- **Surat va ovoz** Qonunda nomlanmagan. Bizning talqin: odamni tanitsa — shaxsga doir ma'lumot (4-modda), shaxsni aniqlashga ishlatilsa — biometrik (26-modda). Biometrik ma'lumot O'zbekistonda saqlanadi (27¹-modda).
+- **Axborot.** Yosh belgilari: 0+, 7+, 12+, 16+, 18+ (O'RQ-444, 17-modda). Zararli axborot ta'lim muassasasida tarqatilmaydi (19-modda). Tavsiya qilingan darslikka belgi shart emas, internet himoya dasturi bilan ochiladi (848-son, 3-ilova, 7-, 9-bandlar).
+- **Zo'ravonlik.** O'RQ-996 nodavlat ta'lim tashkilotini ham qamraydi (7-modda). Bolalar uchun tunu kun ishlaydigan ishonch telefoni — 1246 (PQ-375, 7-band). Holat aniqlansa, Ijtimoiy himoya milliy agentligi va ichki ishlar organiga darhol xabar beriladi (27-modda). Ichki tartib tasdiqlanadi (27-modda), mas'ul odam tayinlanadi, kamsituvchi jazo taqiqlanadi (44-modda). 41-moddadagi jinoyatlar uchun hukm qilingan odam bolalar bilan ishlamaydi.
+
+### Dasturlarga ta'siri
+
+- D1: bir mashg'ulotda kompyuterda jami 30 daqiqagacha ishlanadi, uzluksizi 20 daqiqagacha (9-sinfda 15): butun mashg'ulotni bitta dars deb oldik. Haftasiga 2 × 30 = 60 daqiqa, 68-banddagi 1 soatga teng. Qolgan vaqt — qog'oz, juftlik, muhokama.
+- D1: 15 o'quvchi va o'qituvchiga kamida 16 × 4 = 64 m² kerak, 88-son qarordagi 15 m² yetmaydi.
+- D1 va D2: 40 + 15 + 40, ya'ni jadvalda 95 daqiqa (73-band). 15 daqiqalik tanaffus 80 daqiqaga kirmaydi, 144 soat o'zgarmaydi. «Uzluksiz 80 daqiqa» deb yozmang.
+- D2: interfaol doska 30 daqiqagacha (62-band). Telefondagi test o'rniga — varaq. Ovoz yozuvi guruhdan chiqmaydi.
+- Rozilik varag'ida davomat, dars videosi, ovoz va surat alohida belgilanadi. 18 ga to'lgan o'quvchi rozilikni o'zi beradi.
+- Guruhda 15 yoshli bor: video va o'yin 12+ dan oshmasin. Dasturda bullingning oldini oladigan mavzu bo'lsin (O'RQ-996, 44-modda).
+
 ## Topilmagan yoki noaniq narsalar
 
 | Nima | Qayerda qidirildi | Hozircha taxmin |
@@ -329,6 +378,10 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 | Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan | yangi dastur vazirlikka yuboriladi |
 | C va D uchun soat, guruh soni; kelajak.uzedu.uz nomi | 341- va 365-son matnlari | 240 va 144 soat |
 | Uch bosqichli o'qitish amalda boshlanganmi [TEKSHIRILSIN] | PF-126, 1-ilova | hozirgi vaucher tartibi |
+| 0063-24-son SanQvaN nodavlat o'quv markaziga tatbiq etilishi [TEKSHIRILSIN] | SanQvaN muqaddimasi, O'RQ-1091, 88-son 6-ilova: markaz nomma-nom aytilmagan | majburiy deb olamiz, sanitariya qo'mitasidan yozma javob so'raladi |
+| 0341-16-son SanQvaN matni va amaldaligi (0063-24-son, 57-band unga havola qiladi) [TEKSHIRILSIN] | lex.uz: faqat 2022- va 2023-yildagi o'zgartirishlari bor | vaqt 0063-24-son, 61- va 62-bandlardan olinadi |
+| O'zimiz yozgan varaqqa yosh belgisi kerakmi [TEKSHIRILSIN] | 848-son, 3-ilova, 7-band: istisno faqat tavsiya qilingan yoki ruxsat etilgan darslik va qo'llanma uchun | varaq faqat guruh ichida tarqatiladi, mazmuni 12+ dan oshmaydi |
+| To'garakda telefon qoidasi | 2446-raqamli qoidalar, 139-son nizom: to'garak aytilmagan | markazning ichki qoidasi, namuna — 139-son nizom, 7-band |
 
 Kasb kodlari bu yerda yo'q: ular `umumiy/kasblar-klassifikatori.md` da.
 
