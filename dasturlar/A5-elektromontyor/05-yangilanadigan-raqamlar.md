@@ -1,7 +1,7 @@
 ---
 dastur: A5-elektromontyor
 tur: yangilanadigan-raqamlar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 

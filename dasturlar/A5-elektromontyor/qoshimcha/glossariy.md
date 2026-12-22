@@ -1,7 +1,7 @@
 ---
 dastur: A5-elektromontyor
 tur: glossariy
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -50,7 +50,8 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: HO'Q — ShN
 | kabel-kanal | кабель-канал | kabel yotqiziladigan qopqoqli plastik quti | korob | 25 |
 | kasbiy standart | профессиональный стандарт | kasb egasi nima qila olishi kerakligi yozilgan rasmiy hujjat | — | 56 |
 | kesim yuzasi (kesim) | сечение | tolaning ko'ndalang kesimi, kvadrat millimetrda | «kvadrat», sechenie | 17 |
-| kirish avtomati | вводной автомат | butun xonadonni tarmoqdan uzadigan birinchi avtomat | — | 35 |
+| kirish avtomati | вводной автомат | butun xonadonni tarmoqdan uzadigan birinchi avtomat | — | 5 |
+| kirish kabeli | вводной кабель | qavat shchitidan xonadon shchitiga keladigan kabel; kirish avtomati o'chiq bo'lsa ham kuchlanish ostida qoladi | — | 5 |
 | klemma qutisi | клеммная коробка | dvigatel chulg'ami uchlari chiqarilgan quti | — | 45 |
 | kuchlanish | напряжение | tokni zanjir bo'ylab yurgizadigan elektr bosimi, voltda | — | 2 |
 | kuchlanish ko'rsatkichi | указатель напряжения | kuchlanish bor yoki yo'qligini ko'rsatadigan, zavodda yasalgan asbob | indikator, probnik | 4 |

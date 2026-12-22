@@ -3,7 +3,7 @@ dastur: A5-elektromontyor
 tur: oquv-dasturi
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -151,7 +151,7 @@ Kurs hujjati — sertifikat yoki guvohnoma — faqat kurs tugaganini tasdiqlaydi
 
 **1.4. Kuchlanishni o'chirish, qayta ulanishdan himoya va kuchlanish yo'qligini tekshirish** (4 soat, 5–6-mashg'ulotlar). Ish joyini tayyorlash tartibi: o'chirish, qulflash, taqiqlovchi plakat, kuchlanish yo'qligini tekshirish, zarur bo'lsa yerga ulagich va to'siq. Naryad va farmoyish nima uchun kerak. Kuchlanish ko'rsatkichini ishdan oldin va keyin sinash, juft nuqtalar tartibi, nazorat lampasi nega taqiqlangani. Ish joyida ko'rsatkich maxsus asbobda yoki kuchlanishi ma'lum qismda sinaladi; tushib ketgan ko'rsatkich qayta sinalmaguncha ishlatilmaydi. Tinglovchi butun tartibni kuchlanishsiz stendda takrorlaydi, ko'rsatkichni 12 V li o'quv manbaida sinaydi. Ko'rsatkich bilan tekshirish 6-mashg'ulotda kuzatuv varag'i bo'yicha qabul qilinadi.
 
-**1.5. Tok urganda birinchi yordam ko'rsatish** (2 soat, 7-mashg'ulot). Yordam beruvchining o'z xavfsizligi, manbani uzish, uzib bo'lmaganda jabrlanuvchini ajratish. Tez yordamni (103) yoki yagona raqamni (112) chaqirish matni. Nafas ko'pi bilan 10 soniya tekshiriladi, keyin ikki yo'ldan biri tanlanadi. Nafasi yo'q yoki normal emas — yurak-o'pka jonlantirish va bo'lsa, defibrillyator (AED). Normal nafas olyapti — yonbosh holat va kuzatish. Kuygan joyni sovutish. Jabrlanuvchini o'zini yaxshi his qilsa ham shifokor ko'rishi shart. Tinglovchi ikkala yo'lni mashq qiladi, natija kuzatuv varag'i bo'yicha qabul qilinadi.
+**1.5. Tok urganda birinchi yordam ko'rsatish** (2 soat, 7-mashg'ulot). Yordam beruvchining o'z xavfsizligi, manbani uzish, uzib bo'lmaganda jabrlanuvchini ajratish. Tez yordamni (103) yoki yagona raqamni (112) chaqirish matni. Nafas ko'pi bilan 10 soniya tekshiriladi, keyin ikki yo'ldan biri tanlanadi. Nafasi yo'q yoki normal emas — yurak-o'pka jonlantirish va bo'lsa, defibrillyator (AED). Normal nafas olyapti — yonbosh holat va kuzatish. Kuygan joyni sovutish. Jabrlanuvchini o'zini yaxshi his qilsa ham shifokor ko'rishi shart. Tinglovchi jonlantirishni faqat mulyajda, yonbosh holatni rozi bo'lgan sherigida mashq qiladi; natija kuzatuv varag'i bo'yicha qabul qilinadi.
 
 **1.6. Malaka guruhlari va vakolat chegarasi** (2 soat, 8-mashg'ulot). Elektr xavfsizligi bo'yicha I–V guruhlar, ularga qo'yiladigan staj va bilim talablari, II–V guruh guvohnomasi va yillik bilim sinovi. Guruhni kim beradi va nega o'quv markazi bera olmaydi. Naryadni kim beradi, ishga kim ijozat beradi. Tinglovchi o'nta ish vaziyatini vakolat bo'yicha ajratadi. Modul oxirida 1-oraliq nazorat: test va brigadada ish joyini tayyorlash; 6- va 7-mashg'ulotlardagi ko'nikmani topshirmagan tinglovchi shu yerda qayta topshiradi.
 
@@ -231,7 +231,7 @@ Kurs hujjati — sertifikat yoki guvohnoma — faqat kurs tugaganini tasdiqlaydi
 
 **7.5. O'zini o'zi band qilish va yakka tartibdagi tadbirkorlik** (2 soat, 59-mashg'ulot). Ikki maqom farqi: ro'yxatdan o'tish joyi, haqi, soliqlar, xodim yollash imkoni. Elektr montaj ishi uchun ruxsat sharti va ish beruvchisi bor odamga qo'yilgan cheklov. Rasmiy sahifada ro'yxatdan o'tish qadamlari ko'rib chiqiladi, ariza yuborilmaydi. Tinglovchi kerakli ma'lumotlar ro'yxatini to'ldiradi.
 
-**7.6. Yakuniy amaliy imtihon** (2 soat, 60-mashg'ulot). Uch stansiya, har birida taxminan 20 daqiqa. Birinchisida ish joyini tayyorlash va birinchi yordam, ikkinchisida stenddagi ulash yoki nosozlik topshirig'i, uchinchisida loyiha himoyasi. Loyihani brigada birga himoya qiladi, har a'zoga bittadan savol beriladi. Komissiya kuzatuv varag'i bo'yicha baholaydi. Kuchlanish yo'qligini tekshirmasdan ish boshlagan tinglovchi imtihonni qayta topshiradi.
+**7.6. Yakuniy amaliy imtihon** (2 soat, 60-mashg'ulot). Uch stansiya, har birida taxminan 20 daqiqa. Birinchisida ish joyini tayyorlash va birinchi yordam, ikkinchisida stenddagi ulash yoki nosozlik topshirig'i, uchinchisida loyiha himoyasi. Loyihani brigada birga himoya qiladi: har a'zo nutqning o'z qismini aytadi va bittadan savolga javob beradi. Komissiyada kamida to'rt baholovchi bo'ladi: birinchi stansiyada ikki, qolganida bittadan; ular kuzatuv varag'i bo'yicha baholaydi. Kuchlanish yo'qligini tekshirmasdan ish boshlagan tinglovchi imtihonni qayta topshiradi.
 
 ## 4. O'qitish natijalari va ularni baholash usullari
 
@@ -264,7 +264,8 @@ Kurs hujjati — sertifikat yoki guvohnoma — faqat kurs tugaganini tasdiqlaydi
 | O'quv stendi «2 xonali xonadon» | 2,4 × 2,2 m, kirish kabeli uzilgan holatda turadi | 5 dona |
 | Mashq taxtasi | 60 × 80 sm, 220 V ga ulanmaydi | 8 dona |
 | O'quv manbai | 12 V, 2 A; zavodda yasalgan, yopiq korpusli, ajratuvchi transformatorli, qisqa tutashuvdan himoyali; tarmoqqa faqat o'qituvchi ulaydi | 8 dona |
-| O'quv zanjiri buyumlari | 12 V li cho'g'lanma va LED lampalar, 100, 220 va 470 Ohm rezistorlar; o'qituvchida — 220 V yorliqli 3 ta LED lampa | 8 to'plam |
+| O'quv zanjiri buyumlari | uchi tayyor ulash simlari, o'chirgich, lampa patronlari, 12 V li cho'g'lanma va LED lampalar, 100, 220 va 470 Ohm rezistorlar; o'qituvchida — 220 V yorliqli 3 ta LED lampa | 8 to'plam |
+| Kabel namunalari | uch tolali; besh tolali, bitta uzilgan va ikkita tutashgan tolasi bilan; olti xil turdagi kabel va sim; hammasi oldindan kesilgan | 8 to'plam |
 | Raqamli multimetr | CAT III 600 V, butunlik signali bilan | 8 dona |
 | Kuchlanish ko'rsatkichi | zavodda yasalgan, ikki qutbli, 12 V dan ko'rsatadi; sinov sanasi jurnalda | 5 dona |
 | Megaommetr | sinov kuchlanishi 1000 V, faqat o'qituvchi ishlatadi | 1 dona |

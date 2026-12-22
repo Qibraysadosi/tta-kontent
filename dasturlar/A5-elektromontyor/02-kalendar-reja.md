@@ -3,13 +3,13 @@ dastur: A5-elektromontyor
 tur: kalendar-reja
 jami_soat: 120
 mashgulotlar_soni: 60
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
 # Kalendar-mavzu reja: Elektromontyorlik
 
-Hamma amaliy ish kuchlanishsiz taxta va stendda bajariladi. O'quv zanjirlari 12 V li manbadan ishlaydi. Stendga 220 V berish kursning majburiy qismi emas: uni faqat o'qituvchi, alohida tartib bilan beradi. Uy vazifasida o'quvchi rozetka, shchit, sim va hisoblagichga tegmaydi: faqat kuzatadi, hisoblaydi, chizadi va yozadi.
+Hamma amaliy ish kuchlanishsiz taxta va stendda bajariladi. O'quv zanjirlari 12 V li manbadan ishlaydi. Stendga 220 V berish kursning majburiy qismi emas: uni faqat o'qituvchi, alohida tartib bilan beradi. Uy vazifasida o'quvchi rozetka, shchit, sim va hisoblagichga tegmaydi, shchit eshigini ochmaydi: faqat kuzatadi, hisoblaydi, chizadi va yozadi.
 
 | № | Modul | Mavzu | Turi | Soat | Dars oxirida o'quvchi nima qila oladi | Uy vazifasi | Natijalar |
 |---|---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Hamma amaliy ish kuchlanishsiz taxta va stendda bajariladi. O'quv zanjirlari 12 
 | 10 | 2 | Om qonuni bilan hisoblash | aralash | 2 | Uch kattalikdan ikkitasi berilganda uchinchisini formula bilan topadi va birligini to'g'ri yozadi | Darsda berilgan oltita Om qonuni masalasini birliklari bilan yechish va telefon kalkulyatorida tekshirish | N4 |
 | 11 | 2 | Multimetr bilan kuchlanish va qarshilikni o'lchash | amaliy | 2 | Multimetrda rejim va chegarani tanlab, 12 V li manbani va uchta rezistorni o'lchaydi, natijani jadvalga yozadi | Multimetr old panelini xotiradan chizib, har belgining vazifasini va o'lchashdagi uchta xatoni yozish | N5 |
 | 12 | 2 | Ketma-ket va parallel ulangan zanjirlar | amaliy | 2 | Ikki lampani ikki usulda ulab, har biridagi kuchlanishni o'lchaydi va xonadonda nega parallel ulanishini aytadi | Uyda bir chiroq o'chganda boshqasi yonib turishini kuzatib, asboblar parallel ulanganiga uchta dalil yozish | N4, N5 |
-| 13 | 2 | Elektr quvvati va energiya sarfi | aralash | 2 | Asbob yorlig'idagi quvvatdan tokni va bir oylik energiya sarfini hisoblaydi | Hisoblagich ko'rsatkichini ikki kun bir vaqtda ko'z bilan o'qib yozish va bir oylik sarfni taxminlash; hisoblagichga tegilmaydi | N4 |
+| 13 | 2 | Elektr quvvati va energiya sarfi | aralash | 2 | Asbob yorlig'idagi quvvatdan tokni va bir oylik energiya sarfini hisoblaydi | Hisoblagich ko'rsatkichini ikki kun bir vaqtda ko'z bilan o'qib yozish va bir oylik sarfni taxminlash; shchit eshigi ochilmaydi, hisoblagichga tegilmaydi; u ko'rinmasa, kvitansiyadagi oldingi va joriy ko'rsatkich olinadi | N4 |
 | 14 | 2 | O'zgaruvchan tok: faza, nol va himoya simi | nazariy | 2 | Kabel namunasi va sxemada faza, nol va himoya o'tkazgichini harfi hamda rangi bo'yicha topadi va har birining vazifasini aytadi | Elektr transformatordan rozetkagacha qanday yetib kelishini bir sahifada chizib, uch o'tkazgichni uch rangda ko'rsatish | N6, N11 |
 | 15 | 2 | Zanjir butunligi va izolyatsiyani tekshirish | amaliy | 2 | Besh tolali kabelda butun, uzilgan va tutashgan tolalarni multimetr bilan topib, bayonnomaga yozadi | Darsda berilgan o'lchov jadvalini tahlil qilib, qaysi tola yaroqsizligini va buni qaysi raqam ko'rsatganini yozish | N5 |
 | 16 | 2 | Xonadon yuklamasini hisoblash | aralash | 2 | Uch liniyaning yuklama jadvalini to'ldirib, har liniya tokini hisoblaydi; 2-oraliq nazoratni topshiradi | O'z uyingizdagi bitta xona uchun yuklama jadvalini tuzish; quvvat yo'riqnomadan yoki ko'rinib turgan yorliqdan olinadi, asbob burilmaydi va ochilmaydi | N4, N5, N7 |
@@ -49,7 +49,7 @@ Hamma amaliy ish kuchlanishsiz taxta va stendda bajariladi. O'quv zanjirlari 12 
 | 34 | 4 | Yoritish liniyasini yig'ish va tekshirish | amaliy | 2 | Qutidan yoritgichgacha bo'lgan liniyani sxema bo'yicha mustaqil yig'adi va butunligini tekshiradi; 4-oraliq nazoratni topshiradi | 4-modulda qilgan uchta xatoni, har birining sababini va keyin qanday oldini olishni yozish | N9, N5 |
 | 35 | 5 | Taqsimlash shchiti tuzilishi va sxemasi | aralash | 2 | Ochiq o'quv shchitida kirish avtomati, HO'Q, guruh avtomatlari va ikki shinani topib, bir chiziqli sxemada belgilaydi | Shchit sxemasini rangli qalamda chizib, har apparatning vazifasini bir gapda yozish | N10, N6 |
 | 36 | 5 | Avtomat o'chirgichni kabelga moslab tanlash | aralash | 2 | Uch liniya va kirish uchun avtomat tokini hisobiy tok bilan kabelning ruxsat etilgan toki oralig'idan tanlaydi | Darsda berilgan uchta xonadon jadvalida avtomat to'g'ri tanlanganini tekshirish va xatosini tuzatish | N7 |
-| 37 | 5 | Himoya o'chirish qurilmasini (HO'Q) tanlash va ulash | aralash | 2 | HO'Q ni sxemaga to'g'ri joylaydi, undan keyingi nolni alohida shinaga ulaydi va sxemadagi bitta xatoni tuzatadi | Avtomat bilan HO'Q farqini qo'shningizga tushuntiradigan to'rt gaplik matn yozish va aytib berish | N7, N10 |
+| 37 | 5 | Himoya o'chirish qurilmasini (HO'Q) tanlash va ulash | aralash | 2 | HO'Q ni sxemaga to'g'ri joylaydi, undan keyingi nolni sxemada alohida shinaga ulab chizadi va bitta xatoni tuzatadi | Avtomat bilan HO'Q farqini qo'shningizga tushuntiradigan to'rt gaplik matn yozish va aytib berish | N7, N10 |
 | 38 | 5 | Yerga ulash tizimlari: N, PE va PEN | nazariy | 2 | Uch sxemada N, PE va PEN o'tkazgichlarini topadi va korpusga faza tegib qolganda tok yo'lini chizadi | Himoya simi bor va yo'q kir mashinasini ikki rasmda chizib, tok yo'lini va xavfni ko'rsatish | N11 |
 | 39 | 5 | Himoya simini ulash va uzluksizligini tekshirish | amaliy | 2 | Shchit shinasidan har rozetka va yoritgich korpusigacha himoya simi uzluksizligini o'lchab, jadvalga yozadi | Darsda berilgan sakkizta o'lchov natijasidan himoya simi qaysi bo'lakda uzilganini topish va sababini yozish | N11, N5 |
 | 40 | 5 | Shchit qutisi va DIN-reykani o'rnatish | amaliy | 2 | Shchit qutisini shovun bo'yicha mahkamlaydi va apparatlarni sxemadagi tartibda reykaga joylaydi | 12 modulli reyka eskizini chizib, qaysi modulda qaysi apparat turishini va zaxira joylarni yozish | N10 |
@@ -67,12 +67,12 @@ Hamma amaliy ish kuchlanishsiz taxta va stendda bajariladi. O'quv zanjirlari 12 
 | 52 | 7 | Loyiha hujjatlari va materiallar ro'yxati | aralash | 2 | Loyiha papkasidagi olti hujjatni bir-biriga moslab tugatadi va materiallar ro'yxatini tuzadi | Materiallar ro'yxatidagi olti nomning narxini ikki sotuvchidan so'rab yoki internetdan topib, sanasi bilan yozish | N6, N7, N15 |
 | 53 | 7 | Loyiha shchitini stendda yig'ish | amaliy | 2 | Brigada bilan shchitni o'z hujjatlari bo'yicha yig'adi va kuchlanishsiz tekshiradi | Shchit surati yoki eskizini sxema bilan solishtirib, nazorat varag'ini to'ldirish | N10, N2 |
 | 54 | 7 | Uchta liniyani stendda yotqizish va ulash | amaliy | 2 | Yoritish, rozetka va oshxona liniyasini trassa bo'yicha yotqizadi, nuqtalarini o'rnatadi va shchitga ulaydi | Ish kundaligini yozish: nima qilindi, qancha vaqt ketdi, nima qayta qilindi va nega | N8, N9, N11 |
-| 55 | 7 | Loyihani tekshirish, sinash va topshirish | amaliy | 2 | Stendni ko'rik va o'lchov bilan tekshirib, bayonnomani to'ldiradi va ishni o'qituvchiga topshiradi | Uch daqiqalik himoya nutqini tayyorlab, vaqtini o'lchagan holda bir kishiga aytib berish | N5, N11, N13 |
+| 55 | 7 | Loyihani tekshirish, sinash va topshirish | amaliy | 2 | Stendni ko'rik va o'lchov bilan tekshirib, bayonnomani to'ldiradi va ishni o'qituvchiga topshiradi | Brigadaning uch daqiqalik himoya nutqidagi o'z qismini (1 daqiqa) yozish, vaqtini o'lchab bir kishiga aytib berish va ehtimoliy uchta savolga javob tayyorlash | N5, N11, N13 |
 | 56 | 7 | Razryadlar tizimi va attestatsiyaga tayyorgarlik | aralash | 2 | Kurs sertifikati, malaka razryadi va elektr xavfsizligi guruhi farqini uch vaziyatda ko'rsatadi; 40 savollik yakuniy testni topshiradi | O'z malaka rejasini yozish: qaysi guruh va razryad kerak, qayerda olinadi, qanday hujjat so'raladi | N14 |
 | 57 | 7 | Rezyume va ish suhbatiga tayyorgarlik | aralash | 2 | Bir betlik rezyumesini yozadi va juftlikda besh savolli ish suhbatini o'tkazadi | Rezyumeni yakunlab, kasbegasi.uz bazasidagi uchta vakansiya talabi bilan solishtirish va har biriga bittadan o'zgartirish kiritish | N15 |
 | 58 | 7 | Ish narxi, smeta va mijoz bilan kelishuv | aralash | 2 | Material va ish narxidan smeta tuzib, yakuniy summani tekshiradi, mijozga sodda tilda tushuntiradi va mijoz topishning uch yo'lini aytadi | Darsda berilgan ikkinchi mijoz vaziyati uchun smeta tuzish va ishdan oldin so'raladigan yetti savolni yozish | N15 |
 | 59 | 7 | O'zini o'zi band qilish va YaTT | aralash | 2 | Ikki maqom farqini jadvalda ko'rsatadi, elektr montaj ishining ruxsat shartini aytadi va ro'yxatdan o'tish uchun ma'lumotlar ro'yxatini to'ldiradi | Ro'yxatdan o'tish qadamlarini rasmiy sahifada ko'rib chiqib, tayyorgarlik ro'yxatini yozish; ariza yuborilmaydi | N15, N14 |
-| 60 | 7 | Yakuniy imtihon: stend ishi va himoya | amaliy | 2 | Uch stansiyada xavfsizlik va birinchi yordam tartibini, stenddagi ishni va loyiha himoyasini komissiyaga ko'rsatadi | Kursdan keyingi 30 kunlik rejani yozish: ish izlash, malaka guruhi, mashq va hujjatlar | N2, N3, N10, N13 |
+| 60 | 7 | Yakuniy imtihon: stend ishi va himoya | amaliy | 2 | Uch stansiyada xavfsizlik va birinchi yordam tartibini, stenddagi ishni va loyiha himoyasini komissiyaga ko'rsatadi | Kursdan keyingi 30 kunlik rejani yozish: ish izlash, malaka guruhi, mashq va hujjatlar | N2, N3, N6, N10, N13, N15 |
 | Jami | | | | 120 | | | |
 
 ## Modullar

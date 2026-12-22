@@ -1,7 +1,7 @@
 ---
 dastur: A5-elektromontyor
 tur: manbalar
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -70,7 +70,7 @@ E — 74129022, F — 74121002, B — 74110010 kasbining funksiyalari. Kodning o
 | II guruhga staj | o'rta ma'lumotli va maxsus tayyorgarlikli odamga kamida 1 oy, III guruhga yana 2 oy. 120 soatlik kurs shunday tayyorgarlik hisoblanishi aniqlanmagan (06, me'yoriy jadval, 18-qator) | 5: XTQ 1-ilova |
 | Naryad va ijozat, 1000 V gacha | naryad va farmoyishni vakolatli, kamida IV guruhli shaxs beradi; ishga ijozat beruvchi va ish bajaruvchida kamida III guruh bo'ladi | 5: XTQ 58-, 59-, 62-bandlar |
 | Brigada tarkibi | naryad bo'yicha ishda I guruhli har bir xodimga III guruhli bitta brigada a'zosi, I guruhlilar ikki kishidan oshmaydi; farmoyish bo'yicha ishda ikkinchi xodim kamida II guruhli | 5: XTQ 79- va 118-bandlar |
-| Kuchlanishni olish | o'chirish va qayta ulanishdan himoya → taqiqlovchi plakat → kuchlanish yo'qligini tekshirish → zarur bo'lsa yerga ulagich → to'siq va ko'rsatma plakat | 5: XTQ 9-ilova |
+| Kuchlanishni olish | o'chirish va qayta ulanishdan himoya → taqiqlovchi plakat → kuchlanish yo'qligini tekshirish → yerga ulagich → to'siq va ko'rsatma plakat. Yerga ulagich 1000 V gacha shchitning izolyatsiyasiz yig'ma shinalarida majburiy; ulanmalar va ulardan ta'minlanadigan uskunada uni naryad yoki farmoyish beruvchi belgilaydi | 5: XTQ 9-ilova; yerga ulagich — 36-band |
 | Tekshirish asbobi | zavodda yasalgan, oldindan sinalgan ko'rsatkich; nazorat lampasi taqiqlangan; 1000 V gacha qurilmada kamida III guruh | 5: XTQ 9-ilova, 20-, 24-, 26-bandlar; 10: 2.1.44–2.1.45 |
 | Sinash uchun ulash | brigada chiqariladi, doimiy to'siqlar joyiga qo'yiladi; sinovdan keyin ish joyi umumiy tartibda qayta tayyorlanadi | 5: XTQ 94-band |
 | Megaommetr | iste'molchi qurilmasida 1000 V gacha ham farmoyish bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi; ulangan qismga tegilmaydi, keyin qoldiq zaryad olinadi. Elektr tarmog'i tashkilotida III guruhli bir kishi o'lchashi mumkin | 5: XTQ 10-ilova, 113-, 115-, 117-bandlar; 638-son, 410-band |
@@ -165,7 +165,7 @@ WorldSkills tavsifi bilan qisqa solishtirish (ulushlar — manba: 24):
 | 15 | Vazirlar Mahkamasining 2024-yil 29-maydagi 304-son qarori | https://lex.uz/uz/docs/-6945899 | 2026-12-22 | 103 va 112 raqamlari |
 | 16 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori, 2-ilova; O'RQ-410-son Qonun | https://lex.uz/uz/docs/-7942768; https://lex.uz/uz/docs/-3031427 | 2026-12-22 | yo'l-yo'riq turlari, jurnal, guruh soni |
 | 17 | Vazirlar Mahkamasining 2023-yil 14-iyuldagi 290-son qarori; Mehnat kodeksi | https://lex.uz/uz/docs/-6533020; https://lex.uz/uz/docs/-6257288 | 2026-12-22 | 18 yoshgacha taqiqlangan ishlar (ilovaning I va III ro'yxatlari, 34-bob); malaka razryadi (250-modda) |
-| 18 | Vazirlar Mahkamasining 2024-yil 31-maydagi 319-son qarori; «Elektr xavfsizligi oyligi» haqidagi 2026-yil 29-sentabrdagi 523-son qaror | https://lex.uz/uz/docs/-6954979; https://lex.uz/uz/docs/-8516573 | 2026-12-22 | hisoblagich va plomba (65-, 71-, 72-bandlar), qavat shchiti (116-band); aholi uchun tavsiyalar |
+| 18 | Vazirlar Mahkamasining 2024-yil 31-maydagi 319-son qarori; «Elektr xavfsizligi oyligi» haqidagi 2026-yil 29-sentabrdagi 523-son qaror | https://lex.uz/uz/docs/-6954979; https://lex.uz/uz/docs/-8516573 | 2026-12-22 | hisoblagich va plomba (65-, 71-, 72-bandlar), qavat shchiti (116-band), kvitansiyadagi ko'rsatkichlar (122-band); aholi uchun tavsiyalar |
 | 19 | Prezidentning 2020-yil 8-iyundagi PQ-4742-son qarori; Vazirlar Mahkamasining 2020-yil 23-dekabrdagi 806-son qarori | https://lex.uz/uz/docs/-4849607; https://lex.uz/uz/docs/-5182451 | 2026-12-22 | o'zini o'zi band qilish: faoliyat ro'yxati, ro'yxatdan o'tish |
 | 20 | Soliq kodeksi (408-, 461-, 467-moddalar) | https://lex.uz/uz/docs/-4674902 | 2026-12-22 | aylanma va ijtimoiy soliq, 59-mashg'ulot |
 | 21 | Prezidentning 2026-yil 26-maydagi PF-100-son va 2026-yil 23-iyundagi PF-115-son farmonlari; «Davlat boji to'g'risida»gi Qonun, O'RQ-600; Vazirlar Mahkamasining 2017-yil 9-fevraldagi 66-son qarori | https://lex.uz/uz/docs/-8236831; https://lex.uz/uz/docs/-8283656; https://lex.uz/uz/docs/-4680944; https://lex.uz/uz/docs/-3111347 | 2026-12-22 | aylanma soliq chegarasi (PF-100, 2-band), bazaviy hisoblash miqdori, YaTT boji va ro'yxatdan o'tish joyi |
@@ -192,13 +192,13 @@ WorldSkills tavsifi bilan qisqa solishtirish (ulushlar — manba: 24):
 
 1. Eng kichik mis kesim: EQTQ 7.1.1-jadvalda 1 mm², QR 05.06-23 da 1,5 mm². Kursda qattiqrog'i — 1,5 mm² olindi.
 2. Ichki tarmoq simi: ShNQ 12.3-bandda alyumin, QR 54-bandda mis. Yangi montaj mis kabel bilan o'rgatiladi.
-3. Jonlantirish raqamlari va tartibi: 2005-yilgi yo'riqnoma eskirgan, kursda 2020- va 2025-yilgi xorijiy qo'llanmalar olindi (manba: 12, 27). 7-mashg'ulot matnini tibbiyot xodimi ko'radi.
+3. Jonlantirish raqamlari va tartibi: 2005-yilgi yo'riqnoma eskirgan, kursda 2020- va 2025-yilgi xorijiy qo'llanmalar olindi (manba: 12, 27). 7-mashg'ulot matnini tibbiyot xodimi ko'radi. Ko'krak bosish va sun'iy nafasni faqat mulyajda mashq qilish — markaz qoidasi: 2005-yilgi yo'riqnomada bunday band yo'q (manba: 11), buni ham tibbiyot xodimi tasdiqlaydi.
 4. QR 05.06-23 ham, HO'Q bandi ham tavsiya xarakterida: darsda «majburiy» deb emas, «tavsiya etiladi» deb yoziladi.
 5. Mahkamlash oralig'i: QR 66-bandda ochiq kabel uchun 0,5 m va 1 m yonida «kam emas» deb yozilgan, ma'nosi esa eng katta oraliq. Kursda ular eng katta oraliq deb olindi.
 6. O'quv zanjirlari kuchlanishi: 12 V. Kichik kuchlanish chegarasi 42 V (manba: 6, 1.7.30-band); qiymat va manba turini mutaxassis tasdiqlaydi.
 7. Faza tolasi ranglari va sxema belgilari — kurs kelishuvi, amaldagi standart bilan solishtiriladi.
 8. Kirish avtomati: EQTQ 7.1.21-band guruh shchitida avtomatni faqat fazaga qo'yishni aytadi. Shuning uchun kursda u bir qutbli, nolni HO'Q uzadi. Amalda ikki qutbli kirish ham uchraydi.
 9. Yoritgich korpusi: EQTQ 6.1.21-band uni yoritgich ichida noldan tarmoqlashni ko'rsatadi, ShNQ 7.1-band esa alohida N va PE li uch simli liniya talab qiladi. Kursda faqat ikkinchisi: korpus alohida himoya simiga ulanadi.
-10. Stendga 220 V berish tartibi (`06-yozuvchi-yoriqnomasi.md`, «Yakuniy loyiha bosqichlari»): mutaxassis yozma tasdiqlamaguncha namoyish o'tkazilmaydi. Megaommetr bilan o'lchashdan oldin HO'Q zanjirdan ajratiladimi — ishlab chiqaruvchi yo'riqnomasidan aniqlanadi.
+10. Stendga 220 V berish tartibi (`06-yozuvchi-yoriqnomasi.md`, «Yakuniy loyiha bosqichlari»): mutaxassis yozma tasdiqlamaguncha namoyish o'tkazilmaydi. Megaommetr bilan o'lchashdan oldin HO'Q zanjirdan ajratiladimi — ishlab chiqaruvchi yo'riqnomasidan aniqlanadi (06, me'yoriy jadval, 48-qator). Sinov kuchlanishi jadvalda elektr o'tkazgich uchun 1000 V, shchitning o'zi uchun 500–1000 V (manba: 6, 1.8.39-jadval).
 11. Kirish kabeli tartibi: kuchlanishni qavat shchitida uyni boshqaradigan tashkilot elektrigi oladi. Bu 319-son qarorning 116-bandidan chiqarilgan bizning xulosa.
 12. ShNQ 12.27-bandda yuvgich osti va usti haqidagi taqiq plita va konditsioner rozetkalariga yozilgan; kurs uni oshxonadagi hamma rozetkaga qo'llaydi.

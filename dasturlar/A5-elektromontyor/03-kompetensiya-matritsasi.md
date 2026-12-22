@@ -1,7 +1,7 @@
 ---
 dastur: A5-elektromontyor
 tur: kompetensiya-matritsasi
-holat: qoralama
+holat: tekshirildi
 mutaxassis_tekshiruvi: shart
 ---
 
@@ -62,7 +62,7 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 | M-14 | elektr xavfsizligi bo'yicha malaka guruhlari | 1, 7 | 8, 56 | N14 | vaziyat tahlili, yakuniy test |
 | M-15 | tok urganda birinchi yordam | 1, 6, 7 | 7, 8, 51, 60 | N3 | mulyajdagi amaliy topshiriq |
 | M-16 | razryadlar tizimi va attestatsiyaga tayyorgarlik | 7 | 56 | N14 | yakuniy test, malaka rejasi |
-| M-17 | yakuniy loyiha: stendda xonadon shchiti va uchta liniya | 7 | 52, 53, 54, 55, 60 | N8, N9, N10, N11 | loyiha himoyasi |
+| M-17 | yakuniy loyiha: stendda xonadon shchiti va uchta liniya | 7 | 52, 53, 54, 55, 60 | N6, N7, N8, N9, N10, N11, N15 | loyiha himoyasi |
 | M-18 | ishga joylashish, narx, mijoz, o'zini o'zi band qilish | 7 | 57, 58, 59 | N15 | tayyor hujjatlar |
 
 ## O'qitish natijalari qamrovi
@@ -74,7 +74,7 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 | N3 | 7, 8, 51, 60 | 8- va 51-mashg'ulotlar (oraliq nazorat; birinchi marta 7-mashg'ulotda qabul qilinadi), yakuniy amaliy imtihon |
 | N4 | 9, 10, 12, 13, 16 | 16-mashg'ulot (2-oraliq nazorat), yakuniy test |
 | N5 | 11, 12, 15, 16, 19, 28, 34, 39, 44, 46, 55 | 16-, 34- va 44-mashg'ulotlar (oraliq nazorat) |
-| N6 | 14, 21, 22, 26, 30, 31, 32, 35, 47, 52 | 26-mashg'ulot (3-oraliq nazorat), loyiha himoyasi |
+| N6 | 14, 21, 22, 26, 30, 31, 32, 35, 47, 52, 60 | 26-mashg'ulot (3-oraliq nazorat), 60-mashg'ulotda loyiha himoyasi |
 | N7 | 16, 17, 24, 36, 37, 52 | yakuniy test, loyiha himoyasi |
 | N8 | 17, 18, 19, 20, 25, 26, 54 | 26-mashg'ulot (3-oraliq nazorat), loyiha |
 | N9 | 27, 28, 29, 30, 31, 32, 33, 34, 49, 54 | 34-mashg'ulot (4-oraliq nazorat), loyiha |
@@ -83,16 +83,17 @@ Yana ikki asos qo'shildi: elektr xavfsizligi bo'yicha II va III guruh talablari 
 | N12 | 45, 46, 47, 51 | 51-mashg'ulot (6-oraliq nazorat), yakuniy test |
 | N13 | 48, 49, 50, 51, 55, 60 | 51-mashg'ulot (6-oraliq nazorat), yakuniy amaliy imtihon |
 | N14 | 1, 3, 8, 23, 24, 27, 43, 56, 59 | 8-mashg'ulot (1-oraliq nazorat), yakuniy test |
-| N15 | 52, 57, 58, 59 | loyiha himoyasi |
+| N15 | 52, 57, 58, 59, 60 | 60-mashg'ulotda loyiha himoyasi |
 
 ## Bog'lanmagan talablar
 
 | Talab | Nega dasturga kirmadi | Qayerda o'rganiladi |
 |---|---|---|
-| E1.01.3 va E1.02.3 ning tokni va izolyatsiya qarshiligini mustaqil o'lchash qismi | tok ishlab turgan zanjirda o'lchanadi; megaommetr bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi (manba: 5, XTQ 10-ilova, 113-band) | ish joyida, guvohnomali xodim bilan birga |
+| E1.01.3 ning tokni va izolyatsiya qarshiligini mustaqil o'lchash qismi | tok ishlab turgan zanjirda o'lchanadi; megaommetr bilan ikki kishi o'lchaydi, bittasida kamida III guruh bo'ladi (manba: 5, XTQ 10-ilova, 113-band) | ish joyida, guvohnomali xodim bilan birga |
 | E3.02.3 ning yuklama ostida tekshirish qismi | tarmoq kuchlanishi kerak; stendga kuchlanishni faqat o'qituvchi beradi | ish joyida, guvohnomali xodim nazoratida |
 | F1.01.4 ning kundalik va oylik tekshiruvni haqiqiy qurilmada yuritish qismi | ishlab turgan elektr xo'jaligi kerak | ish joyida, ishlab chiqarishda o'rganish davrida |
 | F2.03.4 ning titrash va qizishni asbob bilan o'lchash qismi | maxsus asbob va ishlab turgan jihoz kerak | 4-daraja bo'yicha keyingi kursda |
+| B2.3 ning sozlash va B3.3 ning texnik xizmat vazifasi (loyiha) | ishlab turgan jihoz kerak | ish joyida, guvohnomali xodim nazoratida |
 | G3-4: 1000 V gacha qurilmada ishga ijozat berish qoidalari | III guruh vakolati, kursda faqat tushuncha beriladi | ish joyida, II guruh va stajdan keyin |
 | G3-5: xodim vazifasiga kiradigan maxsus xavfsizlik qoidalari | har korxonada boshqacha | ish joyidagi yo'l-yo'riqda |
 | G3-6: ishlayotganlarni nazorat qilish | III va undan yuqori guruh vazifasi | malaka oshirish kursida |
