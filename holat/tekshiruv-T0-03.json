@@ -1,175 +1,166 @@
 {
   "hukm": "otmadi",
+  "bandlar": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+  },
   "kamchiliklar": [
     {
-      "joy": "8-bo'lim, «Biz uchun muhim talablar», 1-band (57¹-modda); «Hujjatlar ro'yxati»",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "1-bo'lim, «Biz uchun muhim talablar», 2-band; «Rasmiy tarkib va bizning fayllar» jadvali, 3-qator; «Topilmagan yoki noaniq narsalar» jadvali, 2- va 4-qatorlar",
       "ogirlik": "jiddiy",
-      "muammo": "Xabarnoma ikki alohida vazirlikka boradi deyilgan. 2026-yil 5-oktabrdan ular bitta — Ta'lim va ilm-fan vazirligiga birlashtirilgan. Qonunning 57¹-moddasi va 88-son qaror ilovalarida eski nomlar hali almashtirilmagan, shuning uchun faqat shu ikki matnga tayanilsa, dasturlarga eskirgan organ nomi ko'chadi. Birlashtirish haqidagi farmon hujjatlar ro'yxatida yo'q.",
-      "rasmiy_matn": "Prezidentning 2026-yil 3-oktabrdagi PF-213-son farmoni, 1- va 2-bandlar (lex.uz 8519178, ruscha nashr, 05.10.2026 dan kuchda): yangi vazirlik ikki vazirlik negizida tuzilgan va ularning huquqiy vorisi; qo'shimcha ta'lim, qayta tayyorlash va malaka oshirish ham uning sohasiga kiradi.",
-      "tuzatish": "Bolalar va kattalar kursi bo'yicha xabarnoma bitta organga — Ta'lim va ilm-fan vazirligiga boradi (PF-213, 1- va 2-bandlar; 2026-yil 5-oktabrdan). 57¹-moddada va 88-son qaror ilovalarida hali eski nomlar turibdi. Xabarnoma ish boshlashdan oldin yuboriladi (88-son nizom, 4-band). Ro'yxatga yangi qator: PF-213, https://lex.uz/ru/docs/8519178, amalda, A, B, C, D."
+      "muammo": "5-band: B yo'nalishi uchun uch rasmiy talab yo'q, baza esa ularning manbasini «topilmadi» deydi. 1) Institutning «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» qo'llanmasi (2025-yil 26-avgust) ochiq turibdi: test savoliga o'nta talab, amaliy qismning o'nta mezoni va balli. 2) Milliy platforma ishlayapti (uznqf.uz): vosita yagona shablonda, yetti bobda topshiriladi, kasbiy standart reyestrdan tanlanadi. 3) Savol, topshiriq va javob kaliti sir saqlanadi. Faqat bazani o'qigan ishchi mezonni o'zi o'ylab topadi va savolni ochiq repoga yozadi. B1–B3 hujjatlari, SAVOLLAR 32 va QARORLAR 31 qo'llanmaga allaqachon tayangan, baza ularga zid; platforma shablonini esa repodagi hech bir hujjat bilmaydi.",
+      "tuzatish": "Yamoqni qo'llang: hujjatlar ro'yxatiga 37-qator, 1-bo'limga uch band, ikki jadvalga tuzatish. Betlar — qo'llanmada bosilgan raqam (PDF betidan bittaga katta). Keyin B1–B3 ning `00` va `02` fayllarini platforma shabloni bilan solishtiring: har savolga javob manbasi, razryadli kasbda razryad bobi, o'zgarishlar varag'i.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Institut bu ish uchun uslubiy qo'llanma chiqaradi (18-band), chetdan mutaxassis jalb qilish mumkin (19-band).",
+          "yangi": "Institut bu ish uchun uslubiy qo'llanma chiqaradi (18-band), chetdan mutaxassis jalb qilish mumkin (19-band).\n- **Institut qo'llanmasi** (ro'yxatda 37-qator). Test savoliga o'nta talab bor: savol darajaga mos, sodda va kamida to'rt javobli; mehnat xavfsizligi va me'yoriy hujjat haqida savol ham kiradi; faqat yodlangani emas, tahlil ham tekshiriladi (13–14-betlar). Amaliy qism o'nta mezon bilan, 100 ballda baholanadi (20–21-betlar). Kasbga qarab mezonlarning 30 foizigacha o'zgartirish mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Nazariy qism birinchi o'tadi (13-bet). Imtihon shakli va mezonlari internetda oldindan e'lon qilinadi (23-bet).\n- **Platforma shabloni** ([uznqf.uz](https://uznqf.uz/mbm/bv)). Vosita yagona shablonda tuziladi: muqova, yetti bob (umumiy ma'lumotlar, nazariy shakl, amaliy shakl, baholash mezonlari, malaka razryadlari, xavfsizlik va sanitariya, foydalanilgan materiallar) va o'zgarishlar varag'i. Har savolga javob va uning manbasi yoziladi. Kasbiy standart reyestrdan tanlanadi. B1 va B2 standarti hali loyiha, demak vosita standart tasdiqlangach topshiriladi (bizning xulosa). Ekspertiza muddati: kengashda 18, Institutda 18 ish kuni.\n- **Maxfiylik.** Test savoli, topshiriq va javob kaliti sir saqlanadi: elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa maxsus shkaf yoki arxivda turadi (qo'llanma, 31–32-betlar). Ularni ochiq repoga yozmang (`SAVOLLAR.md`, 32-savol)."
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "| Baholash mezonlari | `05-baholash-mezonlari.md` | o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |",
+          "yangi": "| Baholash mezonlari | `05-baholash-mezonlari.md` | amaliy qism mezonlari va ballari — Institut qo'llanmasidan (20–22-betlar); o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "| Baholash vositalari bo'yicha Institut qo'llanmasi va narx metodikasi [TEKSHIRILSIN] | lex.uz, veb-qidiruv | 17-banddagi besh qism |",
+          "yangi": "| Baholash vositasini ishlab chiqish bo'yicha alohida qo'llanma (18-band) va narx metodikasi [TEKSHIRILSIN] | lex.uz; Institut qo'llanmalarining ochiq ro'yxati, to'qqizta hujjat (https://uznqf.uz/uslubiyqollanma): ikkalasi ham yo'q | 17-banddagi besh qism, 37-qatordagi qo'llanma va platforma shabloni; narx hujjatlarda yozilmaydi |"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "| Milliy malaka platformasi ishga tushganmi [TEKSHIRILSIN] | veb-qidiruv | hujjatlar qog'ozda ham tayyorlanadi |",
+          "yangi": "| B1 va B2 kasbiy standarti qachon tasdiqlanadi [TEKSHIRILSIN] | kasbiy standartlar reyestri (https://mmtri.uz/uz/pub-table/): ikkalasi ham «Jarayonda» | vosita loyiha bo'yicha yoziladi, platformaga topshirishdan oldin tasdiqlangan matn bilan solishtiriladi |"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "[6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda | A, B, C, D |",
+          "yangi": "[6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda, o'zgartirilgan (12.09.2026) | A, B, C, D |\n| 37 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi: Milliy malaka tizimini rivojlantirish instituti Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi | [mmtri.uz](https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf) | 22.12.2026 | amalda; uslubiy hujjat, lex.uz da yo'q | B |"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "10-bo'lim, «Biz uchun muhim talablar», «Mehnat shartnomasi bilan ishlaydigan odam…» bandi (PQ-4742, 3-band)",
-      "ogirlik": "jiddiy",
-      "muammo": "Asosiy shart tushib qolgan: o'zini o'zi band qilgan odam o'sha faoliyatning o'zida ish beruvchiga ega bo'lolmaydi. Fayldagi gap bo'yicha salonda shartnoma bilan ishlaydigan sartarosh ham sartarosh sifatida ro'yxatdan o'ta oladi, bu noto'g'ri. Bundan tashqari, jadvalda havola qilingan 806-son nizomning 5-bandi tadbirkorlik subyektiga yollanib ishlashni umuman taqiqlaydi; bandni ochgan o'quvchi ziddiyatni ko'radi, faylda izoh yo'q.",
-      "rasmiy_matn": "PQ-4742, 3-band, 4- va 5-xatboshilar (09.02.2026 tahriri): xodim yollash va shu faoliyat yo'nalishida ish beruvchiga ega bo'lish mumkin emas; mehnat shartnomasi bor odam, davlat fuqarolik xizmatchisidan tashqari, ruxsat berilgan faoliyat bilan qo'shimcha shug'ullanishi mumkin. 806-son nizom, 5-band: tadbirkorlik subyektiga yollanib ishlashga haqli emas (eski qoida).",
-      "tuzatish": "Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi, lekin boshqa faoliyat turi bo'yicha: aynan shu ishda ish beruvchisi bo'lsa, mumkin emas. Davlat fuqarolik xizmatchilariga ham ruxsat yo'q (PQ-4742, 3-band). 806-son nizomning 5-bandida eski, qattiqroq taqiq qolgan, shuning uchun soliq organidan aniqlashni tavsiya qiling."
-    },
-    {
-      "joy": "10-bo'lim, «Biz uchun muhim talablar», PQ-4742 ilovasidagi raqamlar: «A3 — 15»",
-      "ogirlik": "jiddiy",
-      "muammo": "15-raqam — kompyuterni ta'mirlash va sozlash. A3 buni o'rgatmaydi: unda Windows, Word, Excel, internet bor (TZ, 3.1). Fayl xuddi shu mantiq bilan A9 da 68-raqamni taqiqlagan, A3 da esa o'z qoidasini buzgan. A3 pasportida allaqachon 61-raqam yozilgan, ikki hujjat bir-biriga zid. Bog'lash bizning xulosa ekani ham aytilmagan.",
-      "rasmiy_matn": "PQ-4742 ilovasi: 15 — jismoniy shaxslarning kompyuterini ta'mirlash, sozlash va litsenziyali dastur o'rnatish; 61 — matn yaratish va unga ishlov berish; 9 — faqat jismoniy shaxslarning uyi ichidagi elektr montaj ishlari, elektr xavfsizligi ruxsati bilan.",
-      "tuzatish": "A3 — 61 (matn yaratish va ishlov berish); 15-raqam mos emas, chunki kurs kompyuter ta'mirlashni o'rgatmaydi. A5 — 9 (faqat uy ichida, jismoniy shaxslarga, elektr xavfsizligi ruxsati bilan). Raqamlarni dasturga bog'lash — bizning xulosa, rasmiy moslik jadvali yo'q."
-    },
-    {
-      "joy": "2-bo'lim, «Biz uchun muhim talablar», 1-band (3-daraja, B3)",
-      "ogirlik": "jiddiy",
-      "muammo": "Darajaning farqlovchi belgisi tushib qolgan. Yozilgan ta'rif («o'z ishi natijasi uchun javobgarlik») 2-darajaga ham to'g'ri keladi. B3 savollari va topshiriqlari shu ta'rif bilan tuzilsa, kerakli darajadan past chiqadi.",
-      "rasmiy_matn": "PQ-345, 1-ilova, 3-bob jadvali. 3-daraja: o'z ishidan tashqari boshqalarning harakatlari uchun ham javobgarlik; muammoni hal qilishda, zarur bo'lsa, mustaqil qaror. 2-daraja: o'z ishi uchun javobgarlik, nazorat ostida oddiy vazifa.",
-      "tuzatish": "3-daraja (B3) — umumiy amaliy va kasbiy bilim; o'z ishi va boshqalarning harakatlari uchun javobgarlik; muammo chiqqanda, kerak bo'lsa, mustaqil qaror qabul qilish. «Dasturlarga ta'siri» ga: B3 topshiriqlarida mustaqil qaror talab qiladigan vaziyatlar ham bo'lsin."
-    },
-    {
-      "joy": "6-bo'lim, «Biz uchun muhim talablar», oxirgi band («Kasb vaucheri» — PF-126, 8-band)",
-      "ogirlik": "jiddiy",
-      "muammo": "«Qaytariladigan ssuda» degan gap ikki guruhimiz uchun noto'g'ri: nogironligi bo'lgan odam va Ijtimoiy reyestrdagi oila a'zosi uni qaytarmaydi. Bu C ning ikkinchi kursi uchun ham ehtimoliy manba («Egasiga savollar», 3). Shu bandning «v» qismidagi stipendiya ham yozilmagan; C ishchisi 6-bo'limni umuman o'qimaydi.",
-      "rasmiy_matn": "PF-126, 8-band «b» (PF-258 tahriri, 2026-yil 1-fevraldan): ssuda ishga joylashgandan keyin ikki yilda qaytariladi, nogironligi bo'lganlar va Ijtimoiy reyestrdagi oila a'zolari bundan mustasno. «v» (10.06.2026 tahriri): kasb kursidagi nogironligi bo'lgan odamga, uch oydan uzun kursda Ijtimoiy reyestr a'zosiga, shuningdek boshqa hududdan qatnab o'qiydiganga har oy eng kam ish haqi miqdorida stipendiya.",
-      "tuzatish": "«Kasb vaucheri» boshqa narsa: u foizsiz ssuda, ishga joylashgan odam uni ikki yilda qaytaradi. Nogironligi bo'lganlar va Ijtimoiy reyestrdagi oila a'zolari qaytarmaydi (PF-126, 8-band «b»). Kasb kursida o'qiyotgan nogironligi bo'lgan odamga, uch oydan uzun kursda Ijtimoiy reyestr a'zosiga ham oyiga 1 360 000 so'm stipendiya belgilangan (8-band «v»; 2026-yil holatiga). Vaucher guruhiga tatbiqi [TEKSHIRILSIN]. Shu gapni 3-bo'limga ham qo'ying."
-    },
-    {
-      "joy": "8-bo'lim, «Nima haqida» (14- va 13-moddalar bo'yicha xulosa)",
-      "ogirlik": "jiddiy",
-      "muammo": "Kurslarimiz «qayta tayyorlash va malaka oshirish» turiga ham kirishi mumkin deb yozilgan. Bu xulosa matndan chiqmaydi: 13-modda kasbi yoki mutaxassisligi bor odamga qo'shimcha bilim berish haqida, bizning kurslar esa 0 dan o'qitadi. 88-son 7-ilovasining yangi tahriri shu turdagi xabarnoma bilan boshqa ta'lim o'tkazishni qo'pol buzilish deb belgilaydi. Faylda bu ogohlantirish yo'q.",
-      "rasmiy_matn": "«Ta'lim to'g'risida»gi Qonun, 13-modda; 88-son qaror, 7-ilova, 9-band «a1» va 10-band izohi (15.10.2026 tahriri): qayta tayyorlash va malaka oshirishga mos kelmaydigan ta'lim faoliyatini olib bormaslik, buzilsa — qo'pol buzilish. 527-son nizom, 33-band: yo'nalishga tasdiqnoma bo'lmasa, vaucher puli qaytariladi.",
-      "tuzatish": "Bizning xulosa: 0 dan o'qitadigan kurslarimiz qo'shimcha ta'lim turiga kiradi (14-modda). Qayta tayyorlash va malaka oshirish (13-modda) — kasbi bor odam uchun. Faqat shu turdagi xabarnomasi bor markaz 0 dan kurs o'tsa, bu qo'pol buzilish (88-son, 7-ilova, 9-band «a1»), shuning uchun tasdiqnoma turini egasidan aniqlash shart."
-    },
-    {
-      "joy": "2-bo'lim, «Biz uchun muhim talablar», 5-band («10-band» havolasi)",
-      "ogirlik": "jiddiy",
-      "muammo": "PQ-345 ning 10-bandida kasb nomini klassifikatordan olish talabi yo'q. Qoida to'g'ri, lekin rasmiy talab qilib ko'rsatilgan va noto'g'ri bandga bog'langan. 19 pasportga shu havola ko'chsa, hammasida asossiz iqtibos bo'ladi.",
-      "rasmiy_matn": "PQ-345, 10-band: Mashg'ulotlarning milliy klassifikatorini 2025-yil 1-avgustgacha tuzish va tasdiqlash topshirilgan, keyin uni bandlik vazirligi tarmoq kengashlari takliflari asosida yangilab boradi.",
-      "tuzatish": "Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi."
-    },
-    {
-      "joy": "«Bir qarashda» jadvali, D qatori, «Yakuniy hujjat»",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "«Hujjatlar ro'yxati», 24-, 25- va 26-qatorlar",
       "ogirlik": "mayda",
-      "muammo": "21-band umumiy qoida. Til, IT va kasb-hunar to'garaklari uchun 4-ilova faqat sertifikatni aytadi; «ma'lumotnoma» fan to'garaklari va kuni uzaytirilgan guruhlarga tegishli.",
-      "rasmiy_matn": "365-son nizom, 4-ilova, 6-qator: 15–18 yoshli o'quvchi uchun yordam sharti — muntazam qatnashish va to'garakni yakunlagani haqida sertifikat olish. 2- va 3-ilovalarda — ma'lumotnoma yoki sertifikat.",
-      "tuzatish": "sertifikat: 365-son nizom, 21-band va 4-ilova, 6-qator"
+      "muammo": "5-band: PF-213 va PF-100 ning sanasi yozilmagan, PF-100 va 376-son qarorning rasmiy nomi yo'q. PF-100 «amalda» deb turibdi, lex.uz da esa 28.08.2026 tahriri bor. 376-son qarorning tahriri 18.09.2026: 17-sentabr — o'zgartirgan qarorning sanasi. O'RQ-901 ham 12.09.2026 da o'zgargan, uning yamog'i 1-kamchilikda.",
+      "tuzatish": "Uch qatorga sana, rasmiy nom va lex.uz dagi tahrir sanasini yozing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan)",
+          "yangi": "Prezidentning 2026-yil 3-oktabrdagi PF-213-son farmoni — Ta'lim va ilm-fan vazirligini tashkil etish haqida (ikki vazirlik birlashtirildi, 2026-yil 5-oktabrdan kuchda)"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda |",
+          "yangi": "Prezidentning 2026-yil 26-maydagi PF-100-son farmoni «Kichik biznes subyektlarining o'sishi uchun yanada qulay iqtisodiy va ma'muriy shart-sharoitlar yaratish to'g'risida» (umumiy soliq rejimiga o'tish chegarasi) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda, o'zgartirilgan (28.08.2026) |"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "VM 2025-yil 18-iyundagi 376-son qarori («Faol hayotga qadam» davlat dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (17.09.2026)",
+          "yangi": "VM 2025-yil 18-iyundagi 376-son qarori «O'zgalar parvarishiga muhtoj shaxslarga vaucher asosida yangi ijtimoiy xizmatlardan foydalanish tartibini joriy etish chora-tadbirlari to'g'risida» («Faol hayotga qadam» dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (18.09.2026)"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "«Bir qarashda» jadvali (A va C qatorlari) va 3-bo'lim, «Dasturlarga ta'siri», 1-band",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "10-bo'lim, PQ-4742 ilovasidagi faoliyat raqamlari (C1); 2-bo'lim, «Kasb nomi va kodi» bandi",
       "ogirlik": "mayda",
-      "muammo": "C ning yakuniy hujjati jadvalda guvohnoma, 3-bo'limda sertifikat deb atalgan. A da vaucherdan tashqari (pullik) guruhga qaysi hujjat berilishi aytilmagan.",
-      "rasmiy_matn": "88-son qaror, 6-ilova, 9-band «l»: qo'shimcha ta'limdan keyin guvohnoma beriladi. 527-son nizom, 25-band va 1-ilova: vaucher tinglovchisiga belgilangan namunadagi sertifikat.",
-      "tuzatish": "C: guvohnoma (88-son, 6-ilova, 9-band «l»); 341-son qarorda alohida shakl yo'q. A: vaucher guruhida 527-son nizomning 1-ilovasidagi sertifikat, pullik guruhda guvohnoma. 3-bo'limda: «alohida shartnoma va alohida guvohnoma bilan tuzing»."
+      "muammo": "2-band: C1 uchun o'zini o'zi band qilish raqamlari uch hujjatda uch xil: bazada 62, 63; klassifikatorda 61, 62, 63; C1 pasportida (hali qoralama) 61, 62, 63, 65, 66. Ilovada 61 — matn, 65 — ijtimoiy tarmoq, 66 — shaxsiy assistent ishi, kurs shularga ham tayyorlaydi. 2-bo'limda kodni MMK dan olish so'ralgan, lekin rasmiy ro'yxat havolasi yo'q.",
+      "tuzatish": "Raqamlarni pasportga moslang (klassifikatordagi yamoq — tekshiruv-T0-03b.json da), MMK reyestri havolasini qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "C1 — 62, 63; ingliz tili — 1, 64",
+          "yangi": "C1 — 61, 62, 63, 65, 66; ingliz tili — 1, 64"
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling.",
+          "yangi": "- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Rasmiy ro'yxat ochiq: https://uznqf.uz/reestr/kasb."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "«Bir qarashda», jadvaldan keyingi qator (BHM va eng kam ish haqi)",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "3-bo'lim, «Dasturlarga ta'siri», ikkinchi kurs uchun uch yo'l («kasb vaucheri»)",
       "ogirlik": "mayda",
-      "muammo": "«2026-yil holatiga» yetarli emas: miqdorlar yil o'rtasida o'zgargan. A1 da yil boshidagi oylar uchun hisob qilinsa, xato chiqadi.",
-      "rasmiy_matn": "PF-115, 3-band «b»: 440 000 va 1 360 000 so'm 2026-yil 1-sentabrdan belgilangan.",
-      "tuzatish": "BHM — 440 000 so'm, mehnatga haq to'lashning eng kam miqdori — oyiga 1 360 000 so'm (PF-115, 3-band «b»; 2026-yil 1-sentabrdan). Undan oldingi oylar uchun eski miqdor olinadi."
+      "muammo": "5-band: «kasb vaucheri» C da ikkinchi kurs uchun manba qilib ko'rsatilgan, asosiy sharti esa aytilmagan. PF-126, 8-band «a»: u malaka oshirish va kasbga qayta tayyorlash uchun beriladi, xorijiy til kursi tilga olinmagan. Egasi C2–C5 uchun bu yo'lga bekorga umid qilishi mumkin.",
+      "tuzatish": "Shu gapdan keyin shartni yozing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»).",
+          "yangi": "Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»). U malaka oshirish va kasbga qayta tayyorlash uchun beriladi, xorijiy til kursi aytilmagan (8-band «a»)."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "3-bo'lim, «Biz uchun muhim talablar», 2-band",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "3-bo'lim, «Biz uchun muhim talablar», shartnoma va vakolat bandi (16-band)",
       "ogirlik": "mayda",
-      "muammo": "«Har odam uni bir marta oladi» to'liq emas: odam yo o'qish, yo asbob-uskuna subsidiyasini oladi. Ishga joylashish modulida asbob subsidiyasi tavsiya qilinsa, bitiruvchi rad javobini oladi. Ariza boshlanadigan sana, kvota tartibi va «Yoshlar daftari» cheklovi ham yo'q; sana yaqin.",
-      "rasmiy_matn": "341-son qaror, 3-band: ikki ilovadagi subsidiyaning faqat bir turi bir marta; arizalar har yili 10-yanvardan. 1-ilova, 5-band: 500 nafar ariza navbati bilan, to'lsa qabul to'xtaydi; «Yoshlar daftari» jamg'armasidan kursga subsidiya olganlarga ajratilmaydi.",
-      "tuzatish": "Bir odamga subsidiyaning faqat bir turi bir marta beriladi: yo o'qish, yo asbob-uskuna uchun (qaror, 3-band). Ariza har yili 10-yanvardan qabul qilinadi, 500 o'rin to'lgach to'xtaydi. «Yoshlar daftari» hisobidan kursga subsidiya olgan odamga berilmaydi (qaror, 3-band; reglament, 5-band)."
+      "muammo": "5-band: 341-son reglamentning 16-bandidagi bir shart tushib qolgan: ariza beruvchi ruhiy kasalliklar ro'yxatida va narkologiya dispanseri hisobida turmasligi kerak. Qabulda bu aytilmasa, tinglovchi kutilmaganda rad javobini oladi.",
+      "tuzatish": "Shartni yozing va uni markaz emas, Agentlik tekshirishini ayting: markaz tashxis so'ramaydi.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band).",
+          "yangi": "Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band). Ariza beruvchi ruhiy kasalliklarga chalinganlar ro'yxatida va narkologiya dispanseri hisobida turmasligi kerak (16-band «a»). Buni Yoshlar ishlari agentligi tekshiradi: markaz shartni hammaga bir xil aytadi, tashxis so'ramaydi."
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "3-bo'lim, «Dasturlarga ta'siri», 4-band («Ingliz tiliga ikkinchi manba»); 5-bo'lim, sarlavha va «Nima haqida»",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "8-bo'lim, «Dasturning o'ziga doir ikki shart» bandi; «Topilmagan yoki noaniq narsalar» jadvali, «Yangi dastur qo'shilganda xabarnoma yangilanadimi» qatori",
       "ogirlik": "mayda",
-      "muammo": "Vaucher xorijiy til kursiga ham berilishi hech qayerda aytilmagan. Ishsiz C tinglovchisi uchun bu «2+6» dan qulayroq: sertifikat ham, o'z puli ham kerak emas. C ishchisi 5-bo'limni o'qimaydi, shuning uchun bu yo'lni ko'rmaydi.",
-      "rasmiy_matn": "527-son nizom, 1-, 3-, 14-bandlar: vaucher kasb va xorijiy tillarga o'qish xarajatini qoplaydi, ishsiz yoki rasmiy daromadsiz ish qidirayotgan odamga bir marta beriladi.",
-      "tuzatish": "Ikkinchi kurs uchun vaucherni ham tekshiring: u xorijiy tilga ham beriladi, ishsiz yoki ish qidirayotgan deb ro'yxatga olingan odamga bepul (527-son nizom, 1-, 14-bandlar). Unda vazirlik dasturi va bir martalik qoida amal qiladi. 5-bo'lim sarlavhasi: «Kasb va xorijiy tilga o'qitish vaucheri: 527-son qaror»."
+      "muammo": "5-band: 88-son qarorning «a» sharti (dastur davlat talabiga mos bo'lsin) berilgan, Qonundagi istisno esa yo'q. 34-moddaning to'rtinchi va beshinchi qismlari bo'yicha xabarnoma bilan ishlaydigan nodavlat tashkilot o'zi tuzgan, xabarnomada ko'rsatilgan dastur asosida o'qitishi mumkin, davlat talabini bajarish bu holda majburiy emas. «Kattalar uchun talab topilmadi» va «xabarnoma yangilanadimi» degan savollarga javob shu yerda.",
+      "tuzatish": "Istisnoni shart yoniga yozing, jadvaldagi qatorga 34-moddani qo'shing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»).",
+          "yangi": "tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»). Birinchi shartdan Qonunda istisno bor: xabarnoma bilan ishlaydigan nodavlat tashkilot o'zi tuzgan va xabarnomada ko'rsatilgan dastur asosida o'qitishi mumkin, davlat talabi bu holda majburiy emas (34-modda, to'rtinchi va beshinchi qismlar). Shuning uchun har dastur xabarnomaga ilova qilinsin."
+        },
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan | yangi dastur vazirlikka yuboriladi |",
+          "yangi": "| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan; Qonunning 34-moddasida esa dastur xabarnomada ko'rsatilgan bo'lishi aytilgan | yangi dastur vazirlikka yuboriladi |"
+        }
+      ],
+      "yamaldi": true
     },
     {
-      "joy": "8-bo'lim, «Biz uchun muhim talablar», «Qo'shimcha ta'lim shartlari (6-ilova, 9-band)»",
+      "fayl": "umumiy/meyoriy-baza.md",
+      "joy": "11-bo'lim, «Biz uchun muhim talablar», Wi-Fi va quloqchin bandi",
       "ogirlik": "mayda",
-      "muammo": "Dastur yozuvchiga eng kerakli ikki shart tushib qolgan: dasturning davlat talabiga mosligi va jinsga ko'ra ajratib o'qitish taqiqi. Ikkinchisi A6 va A8 da oson buziladi. Ustaxona va studiya maydoni ham yo'q (A2, A5, A8 jihozlari uchun kerak).",
-      "rasmiy_matn": "88-son qaror, 6-ilova, 9-band: «a» — o'quv rejasi va dastur qo'shimcha ta'limga qo'yiladigan davlat talablariga mos; «a1» — tinglovchilarni jinsiga ko'ra ajratib o'qitmaslik (qo'pol buzilish belgisi bilan); «z» — ustaxona 30 m², laboratoriya 25 m², studiya 20 m², agar bo'lsa.",
-      "tuzatish": "Dasturning o'ziga doir ikki shart: reja va dastur qo'shimcha ta'limga qo'yilgan davlat talabiga mos bo'ladi («a»; kattalar uchun bunday talab topilmadi); tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»). A6 va A8 da erkak va ayol guruhini alohida rejalashtirmang. Ustaxona — kamida 30 m², studiya — 20 m², laboratoriya — 25 m² («z»)."
-    },
-    {
-      "joy": "8-bo'lim, «Dasturlarga ta'siri», 3-band (C, 34-modda)",
-      "ogirlik": "mayda",
-      "muammo": "«Talabini shu bilan bajaramiz» — asossiz qat'iy gap. Qonun maxsus o'quv dasturi haqida gapiradi; oddiy dasturdagi bitta bo'lim uning o'rnini bosishi hech qayerda yozilmagan.",
-      "rasmiy_matn": "«Ta'lim to'g'risida»gi Qonun, 34-modda, 11-qism: jismoniy va boshqa nuqsoni bo'lgan shaxslar maxsus o'quv dasturlari asosida o'qitiladi.",
-      "tuzatish": "C dasturlarida moslashtirish alohida bo'lim bo'lsin. Bu 34-moddadagi maxsus dastur talabining bizdagi talqini; alohida maxsus dastur kerakmi — [TEKSHIRILSIN: vazirlikdan aniqlash]."
-    },
-    {
-      "joy": "6-bo'lim, «Biz uchun muhim talablar», oxirgi band; «Hujjatlar ro'yxati», 6-qator (183-son)",
-      "ogirlik": "mayda",
-      "muammo": "Uch bosqichli tizimga o'tish muddati yozilmagan, u esa allaqachon o'tgan. 183-son nizomning 40-bandi PQ-418 bilan yangilangani ham aytilmagan: lex.uz matnida hali eski tahrir turibdi, faqat o'zgartirish kiritilayotgani belgilangan.",
-      "rasmiy_matn": "PF-126, 6-band: muddat — 2026-yil 1-martgacha. PQ-418, 3-ilova, 5-band: o'quv soatining 50 foizidan ko'pini sababsiz qoldirganga stipendiya to'xtatiladi; mast holda kelish va ichki tartibni buzish ham asos.",
-      "tuzatish": "Uch bosqichga o'tish muddati 2026-yil 1-mart edi (PF-126, 6-band); amalda boshlangani [TEKSHIRILSIN]. Sababsiz qoldirilgan soat 50 foizdan oshsa, stipendiya ham to'xtatiladi (183-son nizom, 40-band, PQ-418 tahririda, 2026-yil 12-dekabrdan)."
-    },
-    {
-      "joy": "6-bo'lim, «Biz uchun muhim talablar», 5-band (41-band) va «Dasturlarga ta'siri», 3-band",
-      "ogirlik": "mayda",
-      "muammo": "Qayta imtihon 183-son nizomdan olingan, lekin vaucher nizomida bunday tartib yo'q. Ishchi uni vaucher guruhining rasmiy huquqi deb yozib qo'yishi mumkin.",
-      "rasmiy_matn": "527-son nizom, 28- va 32-bandlar: imtihondan o'ta olmagan tinglovchi uchun birinchi 50 foiz markazda qoladi, ikkinchisi to'lanmaydi; qayta topshirish haqida band yo'q.",
-      "tuzatish": "Vaucher nizomida qayta imtihon tartibi yo'q. Birinchi yarim to'lov markazda qoladi (28-band), ikkinchisi to'lanmaydi (32-band). Qayta topshirishni markazning ichki qoidasi deb yozing, namuna — 183-son nizom, 41-band."
-    },
-    {
-      "joy": "5-bo'lim, «Dasturlarga ta'siri», 5-band; «Biz uchun muhim talablar»",
-      "ogirlik": "mayda",
-      "muammo": "«30 tadan ko'pini qoldirgan odam chiqariladi» gapida «uzrsiz» so'zi tushib qolgan. Markazning reja tuzishga ta'sir qiladigan uch muddati ham yo'q.",
-      "rasmiy_matn": "527-son nizom: 29-band — faqat uzrsiz qoldirilgan soat hisoblanadi; 24-band — shartnoma va guruh ro'yxati kursdan bir kun oldin; 31-band — chetlashtirish xabari 3 kunda; 16-band — dars an'anaviymi yoki qisman onlaynmi, oldindan aytiladi.",
-      "tuzatish": "60 mashg'ulotdan 30 tadan ko'pini uzrsiz qoldirgan odam chiqariladi. Muddatlar: shartnoma va guruh ro'yxati — kursdan bir kun oldin (24-band), chetlashtirish xabari — 3 kun ichida (31-band), dars shakli haqida xabar — vaucher faollashtirilayotganda (16-band)."
-    },
-    {
-      "joy": "1-bo'lim, «Biz uchun muhim talablar» va «Diqqat» bloki",
-      "ogirlik": "mayda",
-      "muammo": "Talabgor qo'llanmasi va jarayon hujjatlariga kiradigan bir necha talab yozilmagan. Yurist savolida markaz yuridik shaxsning bo'linmasi bo'la olishi (Qonun, 81-modda) aytilmagan, egasining 5-savoli esa aynan shu haqda.",
-      "rasmiy_matn": "369-son nizom: 24-band — rad etishga faqat ikki asos (hujjat to'liq emas, ma'lumot noto'g'ri); 29-band — yutuq hujjatlari inobatga olinadi; 7-band — har to'lovning 5 foizi Institutga. Reglament, 30-band — faqat guvohnoma ilovasidagi kasblar. O'RQ-642: 83-modda — ariza va hujjatlar o'n yil saqlanadi; 81-modda — markaz alohida bo'linma bo'lishi ham mumkin.",
-      "tuzatish": "Arizani rad etishga ikki asos bor: hujjat to'liq emas yoki ma'lumot noto'g'ri (24-band). Yutuq hujjatlari imtihonda inobatga olinadi (29-band). Har to'lovning 5 foizi Institutga o'tkaziladi (7-band). Markaz faqat guvohnoma ilovasidagi kasblarni baholaydi (reglament, 30-band). Ariza va hujjatlar o'n yil saqlanadi (Qonun, 83-modda). Yurist savoliga 81-moddani ham qo'shing: unda markaz yuridik shaxs bo'linmasi bo'lishi mumkin."
-    },
-    {
-      "joy": "2-bo'lim, «Dasturlarga ta'siri», 1-band",
-      "ogirlik": "mayda",
-      "muammo": "Faqat B1 aytilgan, B2 ham 5-daraja (umumiy jadval: kasblar-klassifikatori.md). «Ma'lumot talabi» qat'iy chegara bo'lib ko'rinadi, holbuki ramka «asosiy yo'llar»ni sanaydi va markaz ma'lumot sababli arizani rad eta olmaydi.",
-      "rasmiy_matn": "PQ-345, 1-ilova, 5-band va jadval izohining 1-bandi (kasb-hunar kolleji o'rta professional ta'limga tenglashtiriladi); 369-son nizom, 24-band (boshqa asos bilan rad etib bo'lmaydi).",
-      "tuzatish": "B1 va B2 (5-daraja) qo'llanmasida yozing: ramkadagi asosiy yo'llar — o'rta maxsus professional ta'lim yoki boshqa professional ta'lim (kasb-hunar kolleji ham shunga kiradi) va undan keyin kurs yoki tajriba. Ariza faqat hujjat to'liq bo'lmasa yoki ma'lumot noto'g'ri bo'lsa rad etiladi (369-son nizom, 24-band)."
-    },
-    {
-      "joy": "9-bo'lim, «Dasturlarga ta'siri», 1-band",
-      "ogirlik": "mayda",
-      "muammo": "12 kishilik chegara har sinf guruhiga tatbiq etilgandek yozilgan. Rasmiy matnda u kirish yo'l-yo'rig'i guruhiga — ishga kirayotganlar va amaliyot o'tayotganlarga tegishli.",
-      "rasmiy_matn": "819-son qaror, 2-ilova, 8-band: kirish yo'l-yo'rig'i yangi xodim, pudratchi, xizmat safaridagi xodim va amaliyot o'tayotgan talaba hamda o'quvchilar uchun; guruh 12 nafardan oshmaydi.",
-      "tuzatish": "Birinchi mashg'ulotda yo'l-yo'riq va imzo varag'i bo'lsin. Amaliyot stendda yoki korxonada o'tsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi. Oddiy sinf darsida bu — bizning taklif, rasmiy talab emas."
-    },
-    {
-      "joy": "10-bo'lim jadvali («Narxi»); 1-bo'lim (yig'imlar); 8-bo'lim (220 000 so'm)",
-      "ogirlik": "mayda",
-      "muammo": "Summalar markazga borib topshirilgandagi miqdor. Portal orqali mustaqil murojaatda 10 foiz kam olinadi, bu aytilmagan.",
-      "rasmiy_matn": "O'RQ-600, 22¹-modda: YIDXP orqali mustaqil murojaatda davlat boji, yig'im va boshqa to'lovlar 90 foiz miqdorida undiriladi.",
-      "tuzatish": "YIDXP orqali mustaqil topshirilsa, 90 foizi to'lanadi (O'RQ-600, 22¹-modda): YaTT — 396 000, xabarnoma — 198 000, uch kasbli akkreditatsiya — 7 128 000 so'm (2026-yil holatiga)."
-    },
-    {
-      "joy": "10-bo'lim, «Biz uchun muhim talablar», oxirgi band (Kodeksning 2027-yilgi tahriri)",
-      "ogirlik": "mayda",
-      "muammo": "«Yangi imtiyoz faqat elektromobilda…» — «faqat» noto'g'ri: 483-moddada 2027-yil 1-yanvardan kichik biznesga tegadigan yana bir o'zgarish bor va u A1 uchun kerak. Elektromobil imtiyozi nimadan iboratligi ham aytilmagan.",
-      "rasmiy_matn": "Soliq kodeksi, 483-modda, 90-qism (O'RQ-1205, 2027-yil 1-yanvardan): aylanma solig'idan QQS va foyda solig'iga birinchi marta o'tganlar olti oy davomida chegiradigan buxgalteriya xarajati oyiga 3,5 emas, 7 baravar eng kam ish haqigacha; soliq maslahatchisi xizmati ham kiradi. Elektromobil haydovchisi ijtimoiy soliqning 90 foizini to'laydi (2030-yilgacha).",
-      "tuzatish": "O'zini o'zi band qilganlar uchun yangi imtiyoz bitta: elektromobilda yo'lovchi tashuvchi ijtimoiy soliqning 90 foizini to'laydi. A1 uchun alohida: QQS va foyda solig'iga birinchi marta o'tgan korxona olti oy davomida chegiradigan buxgalteriya xarajati 2027-yildan oyiga 7 baravar eng kam ish haqigacha oshadi (483-modda)."
-    },
-    {
-      "joy": "7-bo'lim, «Biz uchun muhim talablar», 4-band",
-      "ogirlik": "mayda",
-      "muammo": "IT dasturlariga (C1, D1) bevosita tegadigan qoplama va reyestrga kirishda o'quv dasturining o'zi ham baholanishi yozilmagan.",
-      "rasmiy_matn": "PQ-418, 13-band «b», iv: IT o'qitish uchun litsenziyali dastur xarajatining 30 foizi, yiliga 200 BHM gacha. 4-band «a»: reyestrga o'quv dasturi, moddiy baza va o'qituvchi malakasi talablarga mos kelsa kiritiladi.",
-      "tuzatish": "IT kurslari uchun litsenziyali dastur xarajatining 30 foizi ham qoplanadi, yiliga 200 BHM gacha (13-band). Reyestrga kirishda o'quv dasturi ham baholanadi (4-band), shuning uchun pasport va o'quv dasturi to'liq bo'lsin."
-    },
-    {
-      "joy": "«Qisqartmalar» qatori; 5- va 6-bo'limlar",
-      "ogirlik": "mayda",
-      "muammo": "«Tinglovchi yiqilsa», «yiqilganga» — so'zlashuv tili, «baxtsiz hodisa» yonida ikki xil tushuniladi. YaTT qisqartmasi 6-bo'limda ishlatilgan, 10-bo'limda ochilgan. Pensioner va o'zini o'zi band qilgan odam «ishsiz emas» deyilgan, lekin ularni o'qitish mumkinligi aytilmagan.",
-      "rasmiy_matn": "183-son nizom, 5- va 46-bandlar: pensiya huquqi bor odam va o'zini o'zi band qilgan odam ishsiz deb tan olinmaydi, ammo kasbga o'qitilishi mumkin.",
-      "tuzatish": "«Imtihondan o'ta olmasa», «o'ta olmaganga» deb yozing; «Qisqartmalar» ga «YaTT — yakka tartibdagi tadbirkor» ni qo'shing. 45-modda qatoriga: «Pensioner va o'zini o'zi band qilgan odam ishsiz hisoblanmaydi, lekin kasbga o'qitilishi mumkin (183-son nizom, 5-, 46-bandlar)»."
+      "muammo": "5-band: 0063-24-son SanQvaN dagi ikki taqiq tushib qolgan: kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band), mashg'ulotda o'quvchi bir vaqtda ikki xildan ortiq vosita bilan ishlamaydi (38-band). D1 va D2 da xona jihozi va dars rejasi shunga bog'liq.",
+      "tuzatish": "Wi-Fi haqidagi gapdan keyin ikkala taqiqni yozing.",
+      "yamoq": [
+        {
+          "fayl": "umumiy/meyoriy-baza.md",
+          "eski": "- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band).",
+          "yangi": "- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band). Mashg'ulotda o'quvchi bir vaqtda ikki xildan ortiq vosita bilan ishlamaydi (38-band)."
+        }
+      ],
+      "yamaldi": true
     }
   ],
-  "tekshirildi": 401,
-  "tekshiruvchi_izohi": "Har raqam, muddat, shart, hujjat rekviziti va havola alohida da'vo deb sanaldi. 23 hujjatning nomi, sanasi va lex.uz dagi tahrir sanasi to'g'ri. 527-, 341-, 365-, 369- va 819-son qarorlar hamda PQ-418 bo'yicha raqamlar, bandlar va barcha ko'paytmalar rasmiy matnga mos: 71 ball, 50 foiz davomat, 12 va 9 oy, 50 BHM, 56 ball, 18 BHM, 12 kishi, 20, 30 va 8 hafta. Xatolar 2-, 6-, 8- va 10-bo'limlarda. Soliq kodeksi, 88-son ilovalari 2027-yil 1-yanvar tahriri bilan ham solishtirildi. 2027-yil BHM bo'yicha yangi hujjatni men ham topmadim. Tekshirib bo'lmadi: yangi Ta'lim va ilm-fan vazirligida xabarnomani qaysi bo'linma qabul qilishi (PF-213 dan keyingi tuzilma qarori ochilmadi); Yoshlar ishlari agentligining hozirgi maqomi; ochilmagan sahifalardagi vaucher namunaviy dasturlari. Veb-qidiruv 8 marta ishlatildi."
+  "tekshiruvchi_izohi": "Avvalgi 24 kamchilikning hammasi yopilgan; 11-bo'lim, 25–27-hujjatlar va kengashlar bo'yicha 15 dan ortiq fakt lex.uz bilan, hujjatning o'zi pasportlar bilan solishtirildi (`tekshir.py` `umumiy/` papkasini tekshirmaydi: 1-band va qo'llanmaydigan boshqa bandlar `true`). Yagona jiddiysi yamoq bilan yopiladi, lekin u B ga yangi rasmiy talab qo'shadi, shuning uchun qayta tekshiruv kerak.",
+  "tekshirildi": "2026-12-22"
 }

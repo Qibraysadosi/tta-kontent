@@ -42,9 +42,9 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 21 | VM 2026-yil 22-sentabrdagi 505-son qarori «Mehnat faoliyati bilan bog'liq baxtsiz hodisalar to'g'risida xabar berish, ularni tekshirish va hisobga olish hamda ularning oqibatida yetkazilgan ziyonning o'rnini qoplash to'g'risida» | [8503049](https://lex.uz/uz/docs/-8503049) | 22.12.2026 | amalda | A, B, C, D |
 | 22 | VM 2026-yil 29-sentabrdagi 526-son qarori «Kasbiy ta'lim tizimini tartibga soluvchi normativ-huquqiy hujjatlarni tasdiqlash to'g'risida» | [8516575](https://lex.uz/uz/docs/-8516575) | 22.12.2026 | amalda | A, C, D |
 | 23 | VM 2024-yil 27-martdagi 157-son qarori «Davlat ta'lim standartlari va davlat ta'lim talablarini ishlab chiqish hamda joriy etish tartibini takomillashtirish chora-tadbirlari to'g'risida» | [6854214](https://lex.uz/uz/docs/-6854214) | 22.12.2026 | amalda, o'zgartirilgan (11.12.2025) | A, C, D |
-| 24 | Prezidentning PF-213-son farmoni (vazirliklarni birlashtirish: Ta'lim va ilm-fan vazirligi 2026-yil 5-oktabrdan) | [8519178](https://lex.uz/ru/docs/8519178) | 22.12.2026 | amalda | A, B, C, D |
-| 25 | Prezidentning PF-100-son farmoni (2026-yil; umumiy soliq rejimiga o'tish chegarasi, kichik biznesga yordam) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda | A, C |
-| 26 | VM 2025-yil 18-iyundagi 376-son qarori («Faol hayotga qadam» davlat dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (17.09.2026) | A9, B3: 3-band «a», xizmat ko'rsatuvchidan kamida 36 soatlik kurs sertifikati so'raladi |
+| 24 | Prezidentning 2026-yil 3-oktabrdagi PF-213-son farmoni — Ta'lim va ilm-fan vazirligini tashkil etish haqida (ikki vazirlik birlashtirildi, 2026-yil 5-oktabrdan kuchda) | [8519178](https://lex.uz/ru/docs/8519178) | 22.12.2026 | amalda | A, B, C, D |
+| 25 | Prezidentning 2026-yil 26-maydagi PF-100-son farmoni «Kichik biznes subyektlarining o'sishi uchun yanada qulay iqtisodiy va ma'muriy shart-sharoitlar yaratish to'g'risida» (umumiy soliq rejimiga o'tish chegarasi) | [8236831](https://lex.uz/uz/docs/-8236831) | 22.12.2026 | amalda, o'zgartirilgan (28.08.2026) | A, C |
+| 26 | VM 2025-yil 18-iyundagi 376-son qarori «O'zgalar parvarishiga muhtoj shaxslarga vaucher asosida yangi ijtimoiy xizmatlardan foydalanish tartibini joriy etish chora-tadbirlari to'g'risida» («Faol hayotga qadam» dasturi) | [7581160](https://lex.uz/uz/docs/-7581160) | 22.12.2026 | amalda, o'zgartirilgan (18.09.2026) | A9, B3: 3-band «a», xizmat ko'rsatuvchidan kamida 36 soatlik kurs sertifikati so'raladi |
 | 27 | Prezidentning 2025-yil 15-sentabrdagi PQ-282-son qarori, 2-ilova (moliyaviy hisobotning milliy standartlariga 2027-yil 1-yanvardan bosqichma-bosqich o'tish) | [7728924](https://lex.uz/uz/docs/-7728924) | 22.12.2026 | amalda | A1, B1 |
 | 28 | Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 19-yanvardagi 34-8/64-son qarori «Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalari, ularning jihozlanishi va axborot-kommunikatsiya texnologiyalaridan foydalanishga qo'yiladigan sanitariya-gigiyena talablarini (0063-24-son SanQvaN) tasdiqlash to'g'risida» | [6787542](https://lex.uz/uz/docs/-6787542) | 22.12.2026 | amalda | D |
 | 29 | 2019-yil 2-iyuldagi O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun | [4396419](https://lex.uz/uz/docs/-4396419) | 22.12.2026 | amalda, o'zgartirilgan (12.09.2026) | D; rozilik va maxfiylik — A, B, C |
@@ -54,7 +54,8 @@ Havoladagi raqam `tools/lexmatn.py` uchun ham yaraydi. Qavsdagi sana — oxirgi 
 | 33 | Mehnat va aholini ijtimoiy muhofaza qilish vazirining 2013-yil 1-martdagi 14-B-son buyrug'i «Ta'lim muassasalarining o'quv xonalarida mashg'ulotlar o'tkazishda mehnatni muhofaza qilish qoidalarini tasdiqlash haqida» (ro'yxat raqami 2446) | [2151165](https://lex.uz/uz/docs/-2151165) | 22.12.2026 | amalda, o'zgartirilgan (14.01.2026) | A, C, D |
 | 34 | VM 2012-yil 21-maydagi 139-son qarori «O'zbekiston Respublikasi ta'lim muassasalarida mobil telefonlardan foydalanishni tartibga solish chora-tadbirlari to'g'risida» | [2013801](https://lex.uz/uz/docs/-2013801) | 22.12.2026 | amalda | D: ixtiyoriy namuna |
 | 35 | Prezidentning 2026-yil 14-oktabrdagi PQ-375-son qarori (bolalarni zo'ravonlikdan himoya qilish; 1246 ishonch telefoni) | [8537977](https://lex.uz/uz/docs/-8537977) | 22.12.2026 | amalda | D |
-| 36 | 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun | [6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda | A, B, C, D |
+| 36 | 2024-yil 1-fevraldagi O'RQ-901-son «Pedagogning maqomi to'g'risida»gi Qonun | [6786401](https://lex.uz/uz/docs/-6786401) | 22.12.2026 | amalda, o'zgartirilgan (12.09.2026) | A, B, C, D |
+| 37 | «Kasbiy imtihonlar bo'yicha asosiy baholash mezonlari» uslubiy qo'llanmasi: Milliy malaka tizimini rivojlantirish instituti Ilmiy kengashining 2025-yil 26-avgustdagi 8-son bayonnomasi | [mmtri.uz](https://mmtri.uz/media/nashr_upload/kasbiy_baholash_mezonlar_qollanma.pdf) | 22.12.2026 | amalda; uslubiy hujjat, lex.uz da yo'q | B |
 
 ## Bir qarashda
 
@@ -77,6 +78,9 @@ Qaror markaz qanday ishlashini (3-ilova, namunaviy nizom) va qanday akkreditatsi
 
 - Har kasbga bitta baholash vositalari to'plami tuziladi. U platformaga joylanadi va besh yil amal qiladi (16-band). Tarkibi besh qismli (17-band), jadval pastda.
 - To'plamni markaz yozadi, tarmoq kengashi ekspertiza qiladi, Institut xulosa beradi, keyin markaz tasdiqlaydi (10-, 11-bandlar). Institut bu ish uchun uslubiy qo'llanma chiqaradi (18-band), chetdan mutaxassis jalb qilish mumkin (19-band).
+- **Institut qo'llanmasi** (ro'yxatda 37-qator). Test savoliga o'nta talab bor: savol darajaga mos, sodda va kamida to'rt javobli; mehnat xavfsizligi va me'yoriy hujjat haqida savol ham kiradi; faqat yodlangani emas, tahlil ham tekshiriladi (13–14-betlar). Amaliy qism o'nta mezon bilan, 100 ballda baholanadi (20–21-betlar). Kasbga qarab mezonlarning 30 foizigacha o'zgartirish mumkin, lekin 2-, 3- va 10-mezon bali kamaytirilmaydi (22-bet). Nazariy qism birinchi o'tadi (13-bet). Imtihon shakli va mezonlari internetda oldindan e'lon qilinadi (23-bet).
+- **Platforma shabloni** ([uznqf.uz](https://uznqf.uz/mbm/bv)). Vosita yagona shablonda tuziladi: muqova, yetti bob (umumiy ma'lumotlar, nazariy shakl, amaliy shakl, baholash mezonlari, malaka razryadlari, xavfsizlik va sanitariya, foydalanilgan materiallar) va o'zgarishlar varag'i. Har savolga javob va uning manbasi yoziladi. Kasbiy standart reyestrdan tanlanadi. B1 va B2 standarti hali loyiha, demak vosita standart tasdiqlangach topshiriladi (bizning xulosa). Ekspertiza muddati: kengashda 18, Institutda 18 ish kuni.
+- **Maxfiylik.** Test savoli, topshiriq va javob kaliti sir saqlanadi: elektron nusxa shifrlanadi va parol bilan himoyalanadi, qog'oz nusxa maxsus shkaf yoki arxivda turadi (qo'llanma, 31–32-betlar). Ularni ochiq repoga yozmang (`SAVOLLAR.md`, 32-savol).
 - Imtihon nazariy (test yoki suhbat) va amaliy qismdan iborat, orasi ko'pi bilan ikki ish kuni (29-band).
 - Natija 100 ballda o'lchanadi. O'tish bali va ikki qism ulushi — tarmoq kengashi qarori; chegara 56 dan past bo'lmaydi (29-band).
 - Imtihon internetda jonli ko'rsatiladi, ovozli videosi besh yil saqlanadi (29-band). Telefon, kitob va shpargalka taqiqlangan (30-band).
@@ -96,7 +100,7 @@ Qaror markaz qanday ishlashini (3-ilova, namunaviy nizom) va qanday akkreditatsi
 |---|---|---|
 | Umumiy ma'lumot: kengash, markaz, kasb, standart, daraja, imtihon shakllari | yo'q | `02-test-spetsifikatsiyasi.md`, 1-bo'lim |
 | Nazariy va amaliy topshiriqlar, ularning tavsifi | `01-kasbiy-standart-tahlili.md`, `02-test-spetsifikatsiyasi.md`, `03-nazariy-test-banki.json`, `04-amaliy-topshiriqlar/` | savol va topshiriq mehnat harakatiga ham bog'lanadi; asbob, material va ko'rsatmalar ro'yxati — `02`, 6-bo'lim |
-| Baholash mezonlari | `05-baholash-mezonlari.md` | o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |
+| Baholash mezonlari | `05-baholash-mezonlari.md` | amaliy qism mezonlari va ballari — Institut qo'llanmasidan (20–22-betlar); o'tish bali va qismlar ulushi — kengash qarorigacha «taklif» |
 | Mehnat muhofazasi, sanoat, texnika va yong'in xavfsizligi, sanitariya, gigiyena | yo'q | `02`, 7-bo'lim |
 | Foydalanilgan materiallar ro'yxati | qisman: `00-meyoriy-asos.md`, faqat me'yoriy hujjatlar | `02`, 8-bo'lim |
 
@@ -122,7 +126,7 @@ Qaror sakkiz darajali milliy malakalar ramkasini (1-ilova) va har soha uchun mas
 - 5-daraja (B1, B2) — ixtisoslashgan nazariy va amaliy bilim, biriktirilgan xodimlar ishini boshqarish va tekshirish. Yo'llari professional ta'limdan boshlanadi; «maktab va kurs» yo'li ko'rsatilmagan (1-ilova, jadval).
 - Kengashlar (4-ilova; kasbiy standartlar reyestri bilan tekshirildi): B1 — №14 (iqtisodiyot, moliya), B2 — №15 (ommaviy axborot vositalari, video), B3 — №17 (ijtimoiy himoya).
 - Kengash baholash vositalarini ekspertiza qiladi va o'quv dasturlarining standartga mosligini baholaydi (5-ilova, «g» va «e»).
-- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi.
+- Kasb nomi va kodini Mashg'ulotlarning milliy klassifikatoridan (MMK-2025) oling. Rasmiy ro'yxat ochiq: https://uznqf.uz/reestr/kasb. Bu — bizning qoida: PQ-345 ning 10-bandi faqat klassifikatorni tuzish va yangilab borishni topshiradi.
 
 ### Dasturlarga ta'siri
 
@@ -143,7 +147,7 @@ Bandlar — 1-ilovadagi reglamentdan.
 - Yosh: 14 dan 30 gacha, 31 ga to'lmagan (2-band).
 - Subsidiya bir turdagi kursga va 12 oygacha beriladi (3-band). Bir odamga subsidiyaning faqat bir turi bir marta beriladi: yo o'qish, yo asbob-uskuna uchun (qaror, 3-band). Ariza har yili 10-yanvardan qabul qilinadi, 500 o'rin to'lgach to'xtaydi; «Yoshlar daftari» hisobidan kursga subsidiya olgan odamga berilmaydi (qaror, 3-band; reglament, 5-band).
 - Eng ko'pi 50 BHM, ya'ni 22 000 000 so'm. Oyiga IT va kasb-hunarga 5 BHM (2 200 000 so'm), xorijiy tilga 3 BHM (1 320 000 so'm) gacha (3-band; 2026-yil holatiga). Yo'l va yashash puli ham shu 50 BHM ichida (7-band).
-- Shartnomada kurs muddati, oylik va umumiy to'lov ko'rsatiladi (2-band). Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band).
+- Shartnomada kurs muddati, oylik va umumiy to'lov ko'rsatiladi (2-band). Markazda shu yo'nalishda o'qitish vakolati bo'lishi shart (16-band). Ariza beruvchi ruhiy kasalliklarga chalinganlar ro'yxatida va narkologiya dispanseri hisobida turmasligi kerak (16-band «a»). Buni Yoshlar ishlari agentligi tekshiradi: markaz shartni hammaga bir xil aytadi, tashxis so'ramaydi.
 - Tasdiq xabari kelgach, 90 kun ichida shartnoma topshiriladi va o'qish boshlanadi (18-band).
 - Markaz har oy hisob-fakturani keyingi oyning 5-kunigacha yuboradi (20-band). Qatnovni mahalladagi yoshlar yetakchisi tekshiradi (17-, 19-bandlar).
 
@@ -152,7 +156,7 @@ Bandlar — 1-ilovadagi reglamentdan.
 - `TZ.md` dagi «har yosh ikkala kursni o'qiydi» sharti bitta subsidiyaga sig'maydi. C1 va C2–C5 ni mustaqil dastur sifatida, alohida shartnoma va alohida guvohnoma bilan tuzing.
 - `TZ.md` dagi 18–30 yosh — egasi tanlovi, qaror 14 yoshdan ruxsat beradi.
 - 10 oylik IT kursi 10 × 5 = 50 BHM chegarani to'ldirishi mumkin: yo'l puliga joy qolmaydi.
-- Ikkinchi kurs uchun uch yo'lni tekshiring. Birinchisi — vaucher: u xorijiy tilga ham beriladi, ishsiz yoki ish qidirayotgan deb ro'yxatga olingan odamga bepul (527-son nizom, 1-, 14-bandlar), unda vazirlik dasturi va bir martalik qoida amal qiladi. Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»). Uchinchisi — «2+6» dasturi: 14–30 yosh, kamida B1 sertifikati, birinchi ikki oy o'z hisobidan (632-son nizom, 2-, 16-bandlar). 341-son subsidiyasi bilan birga olishga taqiq ko'rinmadi (5-band). C2 va C3 ga mos emas, «mutlaqo bepul» shartiga ham zid.
+- Ikkinchi kurs uchun uch yo'lni tekshiring. Birinchisi — vaucher: u xorijiy tilga ham beriladi, ishsiz yoki ish qidirayotgan deb ro'yxatga olingan odamga bepul (527-son nizom, 1-, 14-bandlar), unda vazirlik dasturi va bir martalik qoida amal qiladi. Ikkinchisi — «kasb vaucheri»: foizsiz ssuda, nogironligi bo'lganlar uni qaytarmaydi (PF-126, 8-band «b»). U malaka oshirish va kasbga qayta tayyorlash uchun beriladi, xorijiy til kursi aytilmagan (8-band «a»). Uchinchisi — «2+6» dasturi: 14–30 yosh, kamida B1 sertifikati, birinchi ikki oy o'z hisobidan (632-son nizom, 2-, 16-bandlar). 341-son subsidiyasi bilan birga olishga taqiq ko'rinmadi (5-band). C2 va C3 ga mos emas, «mutlaqo bepul» shartiga ham zid.
 - Haftalik soat, guruh soni va yakuniy hujjat shakli qarorda yo'q: 240 soat — bizning taxmin.
 
 ## 4. Maktab o'quvchilari to'garaklari: 365-son qaror
@@ -257,7 +261,7 @@ Qonunda qisqa muddatli kasbga tayyorlash alohida tur emas. Bizning xulosa: 0 dan
 - Bolalar va kattalar kursi bo'yicha xabarnoma bitta organga — Ta'lim va ilm-fan vazirligiga boradi (PF-213, 1- va 2-bandlar; 2026-yil 5-oktabrdan). Qonunning 57¹-moddasida va 88-son qaror ilovalarida hali eski nomlar turibdi. Xabarnoma ish boshlashdan oldin yuboriladi (88-son nizom, 4-band). Yig'im — BHM ning 50 foizi, 220 000 so'm, YIDXP orqali 198 000 so'm (6-ilova, 8-band; O'RQ-600, 22¹-modda; 2026-yil holatiga).
 - Xabarnomaga kurslar ro'yxati, o'quv rejasi va dastur nusxasi, o'qituvchilar, yong'in va sanitariya xulosalari kiritiladi (6-ilova, 6-band).
 - Qo'shimcha ta'lim shartlari (6-ilova, 9-band): har tinglovchi bilan shartnoma; to'garakda 40 kishigacha; xona kamida 15 m², doska, proyektor, 400 lyuks yorug'lik; dars ovozli videoga olinib, kamida bir oy saqlanadi. Ustaxona — kamida 30 m², studiya — 20 m², laboratoriya — 25 m² («z»).
-- Dasturning o'ziga doir ikki shart: reja va dastur qo'shimcha ta'limga qo'yilgan davlat talabiga mos bo'ladi («a»; kattalar uchun bunday talab topilmadi); tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»).
+- Dasturning o'ziga doir ikki shart: reja va dastur qo'shimcha ta'limga qo'yilgan davlat talabiga mos bo'ladi («a»; kattalar uchun bunday talab topilmadi); tinglovchilar jinsiga ko'ra ajratib o'qitilmaydi, bu qo'pol buzilish sanaladi («a1»). Birinchi shartdan Qonunda istisno bor: xabarnoma bilan ishlaydigan nodavlat tashkilot o'zi tuzgan va xabarnomada ko'rsatilgan dastur asosida o'qitishi mumkin, davlat talabi bu holda majburiy emas (34-modda, to'rtinchi va beshinchi qismlar). Shuning uchun har dastur xabarnomaga ilova qilinsin.
 - O'qituvchilar tarkibi: oliy ma'lumotli — 50 foiz, o'rta maxsus yoki kasbiy — 40 foiz, o'rta — 10 foiz. Chet tili o'qituvchisida kamida B2 sertifikati bo'ladi va u har uch yilda malaka oshiradi (6-ilova, 9-band).
 - Pedagogning ma'lumoti: pedagogik oliy ma'lumoti bo'lmagan odam qayta tayyorlash kursidan o'tgach dars berishi mumkin; Qonun nodavlat tashkilotga ham tegishli (O'RQ-901, 2-, 3-moddalar).
 - Bino nogironligi bo'lgan odamlarga ham mos bo'ladi, bu C uchun muhim (6-ilova, 9-band «k»).
@@ -317,7 +321,7 @@ Bitiruvchi o'z ishini ikki maqomda boshlashi mumkin: o'zini o'zi band qilgan sha
 - O'zini o'zi band qilgan odamga yuridik shaxs pul to'lasa, 1 foizni o'sha tashkilot ushlab qoladi (465-modda). I va II guruh nogironligi bo'lgan odamga ijtimoiy soliqning eng kam miqdori ikki barobar kichik (408-modda).
 - Mehnat shartnomasi bilan ishlaydigan odam ham ro'yxatdan o'ta oladi, lekin boshqa faoliyat turi bo'yicha: aynan shu ishda ish beruvchisi bo'lsa, mumkin emas. Davlat fuqarolik xizmatchilariga ham ruxsat yo'q (PQ-4742, 3-band). 806-son nizomning 5-bandida eski, qattiqroq taqiq qolgan, shuning uchun soliq organidan aniqlashni tavsiya qiling.
 - YaTT bo'lish 16 yoshdan, voyaga yetmaganga ota-ona roziligi bilan (66-son, 6¹-band).
-- PQ-4742 ilovasidagi faoliyat raqamlari: A2 — 49, 62; A3 — 61 (matn yaratish va ishlov berish; 15-raqam mos emas: kurs kompyuter ta'mirlashni o'rgatmaydi); A4 — 61, 65; A5 — 9 (faqat uy ichida, jismoniy shaxslarga, elektr xavfsizligi ruxsati bilan); A7 — 34; A8 — 33; A9 — 3; C1 — 62, 63; ingliz tili — 1, 64. Buxgalteriya va massaj alohida yozilmagan. Raqamlarni dasturga bog'lash — bizning xulosa, rasmiy moslik jadvali yo'q.
+- PQ-4742 ilovasidagi faoliyat raqamlari: A2 — 49, 62; A3 — 61 (matn yaratish va ishlov berish; 15-raqam mos emas: kurs kompyuter ta'mirlashni o'rgatmaydi); A4 — 61, 65; A5 — 9 (faqat uy ichida, jismoniy shaxslarga, elektr xavfsizligi ruxsati bilan); A7 — 34; A8 — 33; A9 — 3; C1 — 61, 62, 63, 65, 66; ingliz tili — 1, 64. Buxgalteriya va massaj alohida yozilmagan. Raqamlarni dasturga bog'lash — bizning xulosa, rasmiy moslik jadvali yo'q.
 - Kodeksning 2027-yil 1-yanvardagi tahririda shu moddalar o'zgarmagan (solishtirildi). O'zini o'zi band qilganlar uchun yangi imtiyoz bitta: elektromobilda yo'lovchi tashuvchi ijtimoiy soliqning 90 foizini to'laydi. A1 uchun alohida: QQS va foyda solig'iga birinchi marta o'tgan korxona olti oy davomida chegiradigan buxgalteriya xarajati 2027-yildan oyiga 7 baravar eng kam ish haqigacha oshadi (483-modda).
 
 ### Dasturlarga ta'siri
@@ -346,7 +350,7 @@ SanQvaN bo'yicha:
 - To'garak maktab darslaridan 50–60 daqiqa keyin boshlanadi (68-band). 18:00 gacha tugatish masofaviy va elektron ta'limga yozilgan (56-band), sinfdagi to'garak uchun soat aytilmagan.
 - Har 15–20 daqiqada ko'z mashqi, har akademik soatdan keyin kamida 15 daqiqa tanaffus va 3–4 daqiqalik jismoniy mashq (73-band) va shamollatish (11-band).
 - Har ish joyiga 4–6 m² va bir kishilik stol (24-, 25-bandlar), stolda 400 lyuks (3-ilova), ekran ko'zdan 0,6–0,7 m, kamida 0,5 m (53-band).
-- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Quloqchin — uzluksiz 1 soatgacha, ovozi 60 foizgacha (74-band).
+- Wi-Fi nuqtasi o'rnatilmaydi, internet kabel orqali keladi (36-band). Kompyuter xonasida faol Wi-Fi li «aqlli» televizor va interfaol doska ishlatilmaydi (35-band). Mashg'ulotda o'quvchi bir vaqtda ikki xildan ortiq vosita bilan ishlamaydi (38-band). Quloqchin — uzluksiz 1 soatgacha, ovozi 60 foizgacha (74-band).
 
 Boshqa hujjatlar:
 
@@ -371,11 +375,11 @@ Boshqa hujjatlar:
 | Nima | Qayerda qidirildi | Hozircha taxmin |
 |---|---|---|
 | Vaucher namunaviy dasturlari, soatlari, narxlari va markazga talablar [TEKSHIRILSIN] | 527-son matni, veb-qidiruv; gov.uz va sertifikat.mehnat.uz ochilmadi | 120 soat, 60 × 2; 88-son shartlari |
-| Baholash vositalari bo'yicha Institut qo'llanmasi va narx metodikasi [TEKSHIRILSIN] | lex.uz, veb-qidiruv | 17-banddagi besh qism |
+| Baholash vositasini ishlab chiqish bo'yicha alohida qo'llanma (18-band) va narx metodikasi [TEKSHIRILSIN] | lex.uz; Institut qo'llanmalarining ochiq ro'yxati, to'qqizta hujjat (https://uznqf.uz/uslubiyqollanma): ikkalasi ham yo'q | 17-banddagi besh qism, 37-qatordagi qo'llanma va platforma shabloni; narx hujjatlarda yozilmaydi |
 | B1–B3 uchun o'tish bali va ulushlar [TEKSHIRILSIN] | 369-son, PQ-345 | o'tish 56; nazariy 40, amaliy 60 — taklif |
-| Milliy malaka platformasi ishga tushganmi [TEKSHIRILSIN] | veb-qidiruv | hujjatlar qog'ozda ham tayyorlanadi |
+| B1 va B2 kasbiy standarti qachon tasdiqlanadi [TEKSHIRILSIN] | kasbiy standartlar reyestri (https://mmtri.uz/uz/pub-table/): ikkalasi ham «Jarayonda» | vosita loyiha bo'yicha yoziladi, platformaga topshirishdan oldin tasdiqlangan matn bilan solishtiriladi |
 | Kattalar qo'shimcha ta'limi uchun davlat talabi | 157-son, 1-ilova: 21-band faqat maktab o'quvchilari haqida | 88-son, 6-ilova shartlari |
-| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan | yangi dastur vazirlikka yuboriladi |
+| Yangi dastur qo'shilganda xabarnoma yangilanadimi | 88-son nizom: 6-bandda faqat nom, manzil va filial aytilgan; Qonunning 34-moddasida esa dastur xabarnomada ko'rsatilgan bo'lishi aytilgan | yangi dastur vazirlikka yuboriladi |
 | C va D uchun soat, guruh soni; kelajak.uzedu.uz nomi | 341- va 365-son matnlari | 240 va 144 soat |
 | Uch bosqichli o'qitish amalda boshlanganmi [TEKSHIRILSIN] | PF-126, 1-ilova | hozirgi vaucher tartibi |
 | 0063-24-son SanQvaN nodavlat o'quv markaziga tatbiq etilishi [TEKSHIRILSIN] | SanQvaN muqaddimasi, O'RQ-1091, 88-son 6-ilova: markaz nomma-nom aytilmagan | majburiy deb olamiz, sanitariya qo'mitasidan yozma javob so'raladi |
