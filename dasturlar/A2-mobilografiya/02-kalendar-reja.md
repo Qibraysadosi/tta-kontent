@@ -1,0 +1,87 @@
+---
+dastur: A2-mobilografiya
+tur: kalendar-reja
+jami_soat: 120
+mashgulotlar_soni: 60
+holat: qoralama
+mutaxassis_tekshiruvi: tavsiya
+---
+
+# Kalendar-mavzu reja: Mobilografiya va videomontaj
+
+| № | Modul | Mavzu | Turi | Soat | Dars oxirida o'quvchi nima qila oladi | Uy vazifasi | Natijalar |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | Kurs bilan tanishuv va birinchi kadr | aralash | 2 | Xavfsizlik yo'l-yo'rig'idan o'tib, telefonida obyekti tiniq, 10 soniyalik qimirlamagan kadr oladi | Mahallangizdagi uchta kichik biznesning videosi yoki e'lonini toping; har biri uchun daftarga ikki gap yozing: nima esda qoldi, nima tushunarsiz | N1, N3, N6 |
+| 2 | 1 | Suratga olishda xavfsizlik | aralash | 2 | Suratga olish joyini 10 bandli nazorat varag'i bilan tekshiradi va topilgan har bir xavfga chora yozadi | Uyingizdagi bitta xonani shu varaq bilan tekshiring; uchta xavf va har birining chorasini daftarga yozing | N1 |
+| 3 | 1 | Suratga olishdan oldin rozilik | aralash | 2 | Odamdan uch gapda rozilik so'raydi va rozilik varaqasini xatosiz to'ldiradi | Oila a'zongiz yoki qo'shningiz bilan rozilik so'rashni mashq qiling, varaqani birga to'ldiring va u bergan savollarni yozib keling | N2 |
+| 4 | 1 | Telefonni suratga olishga tayyorlash | aralash | 2 | Telefonini yetti qadamli ro'yxat bo'yicha tayyorlaydi va loyiha papkalarini ochadi | Telefoningizdagi keraksiz fayllarni ko'rib chiqing, muhimlarini boshqa joyga ko'chirib, kamida 2 GB joy bo'shating; nima o'chirilganini yozing | N3 |
+| 5 | 1 | Kamera sozlamalari: o'lcham va kadr tezligi | aralash | 2 | Uch xil vaziyat uchun o'lcham va kadr tezligini tanlab, telefon kamerasida o'rnatadi | Bitta narsani ikki xil sozlamada 10 soniyadan oling; fayl hajmi va ko'rinishdagi farqni daftarga yozing | N3 |
+| 6 | 1 | Fokus va yorug'likni qulflash | aralash | 2 | Fokus va yorug'likni qulflab, yorqinligi o'zgarib ketmaydigan 10 soniyalik kadr oladi | Deraza oldidagi bir buyumni uch xil yorqinlikda oling; eng yaxshisini tanlab, sababini bir gapda yozing | N3 |
+| 7 | 1 | Barqaror kadr: qo'l, tirgak va stabilizatsiya | amaliy | 2 | Bitta kadrni avval qo'lda, keyin shtativ yoki tirgak bilan titratmasdan oladi | Kitob yoki guruchli xaltachadan tirgak yasang va uchta barqaror kadr oling | N6 |
+| 8 | 1 | 1-modul nazorati: besh kadrli topshiriq | amaliy | 2 | Xavfsizlik va rozilik varaqalarini to'ldirib, topshiriqdagi besh kadrni oladi va nomlab papkaga joylaydi | Nazoratda eng past baho olgan kadringizni uyda qayta oling; nimani o'zgartirganingizni ikki gapda yozing | N1, N2, N3 |
+| 9 | 2 | Kompozitsiya: uchdan bir qoidasi va fon | aralash | 2 | To'r chiziqlari yordamida obyektni uchdan bir nuqtasiga joylab, foni toza beshta kadr oladi | Uydagi bir buyumni besh xil joylashtirib oling; eng yaxshisini belgilab, sababini yozing | N4 |
+| 10 | 2 | Umumiy, o'rta va yirik plan | aralash | 2 | Bitta ishni umumiy, o'rta va yirik planda, harakati uzilmaydigan qilib oladi | Oila a'zongiz roziligi bilan uning bir ishini, masalan, choy damlashini besh kadrda oling: bitta umumiy, ikkita o'rta, ikkita yirik | N4 |
+| 11 | 2 | Rakurs va kadr chuqurligi | amaliy | 2 | Bitta mahsulotni to'rt rakursdan oladi va vazifaga mosini tanlab, sababini aytadi | Sizga yoqqan film yoki reklamadan uchta kadrni daftarga sxema qilib chizing; plan, rakurs va fonini yozing | N4 |
+| 12 | 2 | Deraza yorug'ligi va oq karton | aralash | 2 | Deraza yonidagi yuz yoki mahsulotning soya tomonini oq karton bilan yoritadi | Bitta buyumni ertalab, tushda va kechga yaqin deraza yonida oling; soyasi qanday o'zgarganini yozing | N5 |
+| 13 | 2 | Kechqurun va xonada yoritish | amaliy | 2 | Stol chirog'i va oq karton bilan yuzni ham, fonni ham ko'rinadigan qilib yoritadi | Stol chirog'ini old, yon va orqa tomonga qo'yib uch kadr oling; qaysi biri yaxshi chiqqanini va sababini yozing | N1, N5 |
+| 14 | 2 | Kamera harakati: burilish, yaqinlashish, kuzatish | aralash | 2 | Boshlanishi va oxiri aniq, ravon uch xil harakatli kadr oladi | Xonangizni 10 soniyalik sekin burilish bilan uch marta oling; eng ravonini tanlab, qolganlaridagi xatoni yozing | N1, N6 |
+| 15 | 2 | Mahsulotni suratga olish: non va patir | amaliy | 2 | Mahsulot uchun sakkizta kadrdan iborat to'plam oladi va kadrlar bankiga nomlab joylaydi | Uydagi taom yoki mevani olti kadrda oling: ikkita yirik, ikkita o'rta, bitta yuqoridan, bitta harakatli | N3, N4, N5 |
+| 16 | 2 | Ovoz yozish: petlichka, masofa va xona | aralash | 2 | Bir matnni telefon mikrofoni va petlichka bilan yozib, aniqroq chiqqanini tanlaydi va sababini aytadi | 20 soniyalik matnni uyning uch joyida yozing; eng aniq eshitilgan joyni va sababini belgilang | N7 |
+| 17 | 2 | Kamera oldida intervyu olish | amaliy | 2 | Rozilik olib, uch savolli, ovozi aniq bir daqiqalik intervyuni suratga oladi | Qo'shni yoki qarindoshingiz uchun beshta ochiq savol tuzing; bittasini og'zaki so'rab, javobini yozib keling | N2, N4, N7 |
+| 18 | 2 | 2-modul nazorati: novvoyxona haqida sakkiz kadr | amaliy | 2 | Ro'yxatdagi sakkiz kadrni, shu jumladan bitta 20 soniyalik nutqli kadrni, fokus, yorug'lik va ovoz xatosisiz oladi | Sakkiz kadringizni sifat varag'i bilan o'zingiz baholang: uchta kuchli va ikkita qayta olinadigan kadrni belgilang | N4, N5, N7 |
+| 19 | 3 | CapCut yoki VN: birinchi montaj loyihasi | aralash | 2 | Telefonida yangi loyiha ochib, beshta kadrni vertikal nisbatda ketma-ket joylaydi | Shu besh kadrni boshqa tartibda ham joylab ko'ring; qaysi tartib tushunarliroq ekanini yaqiningizdan so'rab, javobini yozing | N9 |
+| 20 | 3 | Kesish va kadrlarni ulash | amaliy | 2 | Beshta xom kadrning ortiqcha joyini kesib, 20 soniyalik ravon ketma-ketlik tuzadi | Uyda besh kadrda olgan ishingizdan (masalan, choy damlash) 20 soniyalik video yig'ing | N9 |
+| 21 | 3 | Ritm: 40 soniyadan 15 soniyaga | amaliy | 2 | 40 soniyalik videoni ma'nosini saqlagan holda 15 soniyaga qisqartiradi | 15–30 soniyalik bitta reklama videosini ko'ring: kadrlar sonini sanang, eng uzun va eng qisqa kadrni yozing | N9 |
+| 22 | 3 | Tezlik, kattalashtirish va o'tishlar | aralash | 2 | Videoga bitta sekinlashtirish va bitta o'tish qo'yib, ularni nima uchun qo'yganini aytadi | Videongizdan bitta ortiqcha effektni olib tashlang, bitta kadrni sekinlashtiring; ikki variantni yaqiningizga ko'rsatib, fikrini yozing | N6, N9 |
+| 23 | 3 | Telefonda rang va yorug'likni tuzatish | aralash | 2 | Turli yorug'likda olingan uch kadrning rangini bir-biriga yaqinlashtiradi | Kunduzgi va kechki ikki kadringiz rangini bir-biriga yaqinlashtiring; qaysi sozlamani o'zgartirganingizni yozing | N9 |
+| 24 | 3 | Ekrandagi matn va narx yozuvi | amaliy | 2 | Videoga telefon ekranida oson o'qiladigan sarlavha va narx yozuvini xatosiz qo'yadi | Ko'cha yoki do'kondagi uchta reklama yozuvini toping; qaysi biri uzoqdan o'qiladi va nega — yozib keling | N9, N11 |
+| 25 | 3 | Subtitr yozish va tekshirish | aralash | 2 | 20 soniyalik nutqqa subtitr qo'yib, imlosi va vaqtini tekshirib tuzatadi | Uyda ovoz mashqi uchun yozgan nutqingizni daftarga qisqa subtitr qatorlariga bo'lib yozing va imlosini tekshiring | N9 |
+| 26 | 3 | Musiqa va mualliflik huquqi | nazariy | 2 | Musiqa manbasining shartini o'qib, uni reklama videosida ishlatish mumkin yoki mumkin emasligini asoslaydi | Telefoningizdagi uchta videoda qanday musiqa borligini yozing; har biri uchun ruxsat kimdan olinishini aniqlashga harakat qiling | N11 |
+| 27 | 3 | Ovozlar balansi va sifatli eksport | amaliy | 2 | Nutqi musiqadan aniq eshitiladigan videoni eksport qilib, sifatini yo'qotmasdan yuboradi | Videongizni telefon karnayida, quloqchinda va shovqinli joyda eshitib ko'ring; nutq qayerda yo'qolganini yozing | N7, N9 |
+| 28 | 3 | 3-modul nazorati: mahsulot videosi | amaliy | 2 | «Iliq non» uchun musiqasi ruxsatli, narxi yozilgan 15 soniyalik mahsulot videosini tayyorlaydi | Videoni ikki kishiga ko'rsatib so'rang: nima haqida, narxi qancha, qayerga murojaat qilinadi; javoblarini yozing | N9, N11 |
+| 29 | 4 | Vertikal formatlar: Reels, Shorts, Telegram | aralash | 2 | Bitta videoni uch platforma talabi bilan solishtirib, har birida nimani o'zgartirishni jadvalga yozadi | Ikki platformada bittadan biznes videosini ko'ring; matn, tugmalar va yuz ekranning qayerida turganini chizib keling | N12 |
+| 30 | 4 | G'oya topish va birinchi uch soniya | aralash | 2 | Biznes uchun beshta g'oya va har biriga uch soniyalik boshlanish yozadi | Bugun ko'rgan beshta videongizning birinchi uch soniyasini yozing: qaysi birida to'xtab qoldingiz va nega | N8 |
+| 31 | 4 | Qisqa video ssenariysini yozish | aralash | 2 | 30 soniyalik video uchun ikki ustunli ssenariy yozadi: nima ko'rinadi va nima eshitiladi | O'zingiz yaxshi biladigan ish haqida 30 soniyalik ssenariy yozing; ovoz chiqarib o'qib, vaqtini o'lchang | N8 |
+| 32 | 4 | Raskadrovka va kadrlar ro'yxati | aralash | 2 | Ssenariyni sakkiz katakli raskadrovkaga chizadi va undan kadrlar ro'yxatini tuzadi | Uyda yozgan ssenariyingizga sakkiz katakli raskadrovka chizing; cho'p odamchalar va o'qlar yetarli | N4, N8 |
+| 33 | 4 | Suratga olish kuni rejasi | amaliy | 2 | Vaqt, joy, kadrlar tartibi, jihoz, rozilik va xavfsizlik bandlari bor bir sahifalik reja tuzadi | Rejangizdagi jihozlar ro'yxatini uyda tekshiring: nima bor, nima yo'q, yo'g'ini nima bilan almashtirish mumkin | N1, N2, N8 |
+| 34 | 4 | Jarayon videosi: to'plam qanday yig'iladi | amaliy | 2 | Jamoada raskadrovkadagi sakkiz kadrning hammasini oladi va ro'yxatda belgilab chiqadi | Kadrlaringizni ko'rib chiqing: har kadrning eng yaxshi urinishini belgilang, yaroqsizini ajrating | N4, N6 |
+| 35 | 4 | Odam hikoyasi: novvoy gapiradi | amaliy | 2 | Rozilik olib, kadrda erkin gapirayotgan odam va unga mos to'rtta qo'shimcha kadrni oladi | Intervyu yozuvini eshiting, eng kuchli ikki gapni aynan yozib oling va ularning vaqtini belgilang | N2, N7 |
+| 36 | 4 | Ikki videoni mustaqil montaj qilish | amaliy | 2 | Jarayon va hikoya videolarining 30 soniyalik xomaki variantini mustaqil yig'adi | Xomaki variantlarni ertasi kuni qayta ko'ring va har biri uchun uchta aniq tuzatish yozing | N9 |
+| 37 | 4 | Muqova, tavsif va reklama belgisi | aralash | 2 | Video uchun muqova kadri, uch gaplik tavsif va «Reklama» belgisini tayyorlaydi | Bitta videoga uch xil sarlavha yozing; uch kishidan qaysi birini ochishini so'rab, natijani yozing | N11, N12 |
+| 38 | 4 | 4-modul nazorati: ikki vertikal video | amaliy | 2 | Ssenariy, raskadrovka va muqovasi bilan ikkita 30 soniyalik vertikal videoni topshiradi | Sherigingizning videosini sifat varag'i bo'yicha baholang: ikkita kuchli tomoni va bitta aniq tavsiya yozing | N8, N9, N12 |
+| 39 | 5 | Kompyuterda montaj: fayl ko'chirish va loyiha | aralash | 2 | Kadrlarini kompyuterga ko'chirib, papkalarga ajratadi va dasturda to'g'ri sozlangan loyiha ochadi | Loyihangiz kadrlarini daftarga jadval qiling: fayl nomi, plani, davomiyligi, yaroqli yoki yo'q | N3, N10 |
+| 40 | 5 | Taymlayn va tezkor tugmalar | amaliy | 2 | O'nta kadrni kesib, tezkor tugmalar yordamida 40 soniyalik ketma-ketlik yig'adi | Darsda ishlatgan sakkizta tezkor tugmani kartochkalarga yozing; yaqiningiz sizdan so'rab tekshirsin | N10 |
+| 41 | 5 | Bir daqiqalik rolik ssenariysi | aralash | 2 | 60 soniyalik reklama roligini sakkiz qismga bo'lib yozadi va yetishmaydigan kadrlarni belgilaydi | Bitta reklama rolikni tanlang; muammo, yechim, dalil va chaqiriq qaysi soniyada kelganini yozing | N8 |
+| 42 | 5 | Rolik uchun gorizontal kadrlar | amaliy | 2 | Ro'yxatdagi yetishmayotgan beshta kadrni gorizontal holatda, bir xil yorug'likda oladi | Bugun olgan kadrlaringizni ko'rib, har biriga «yaroqli» yoki «qayta» deb belgi qo'ying va sababini yozing | N4, N5, N6 |
+| 43 | 5 | Rolikning xomaki montaji | amaliy | 2 | Ovozi ulangan 60 soniyalik xomaki variantni yig'adi | Xomaki variantni telefonda uch marta ko'ring: ovozsiz, faqat eshitib va to'liq; har safar bittadan tuzatish yozing | N10 |
+| 44 | 5 | Oq rang va kontrastni tuzatish | aralash | 2 | Kompyuterda uch kadrning oq rangi va yorug'ligini grafik ko'rsatkichga qarab to'g'rilaydi | Oq qog'ozni deraza yonida, lampa ostida va soyada telefonda oling; qaysi kadrda u sarg'ish yoki ko'kimtir ekanini yozing | N10 |
+| 45 | 5 | Kadrlar rangini bir-biriga moslash | amaliy | 2 | Rolikdagi hamma kadrni bitta namuna kadr rangiga yaqinlashtiradi | Sizga yoqqan film yoki reklamada qaysi ranglar ko'p ishlatilganini kuzating; uch rangni va uyg'otgan kayfiyatini yozing | N10 |
+| 46 | 5 | Ovozni tozalash va tenglashtirish | aralash | 2 | Rolikdagi nutqdan fon shovqinini kamaytiradi va nutq, musiqa, tovush balandligini moslaydi | Besh daqiqa jim o'tirib, xonangizda eshitilgan hamma tovushni yozing; suratga olishda qaysi birini o'chirish mumkinligini belgilang | N7, N10 |
+| 47 | 5 | Titr, logotip va yakuniy eksport | aralash | 2 | Rolikka titr va logotip qo'yib, uni topshiruv talabi bo'yicha eksport qiladi | Mijozga topshiriladigan fayllar ro'yxatini tuzing: nomi, o'lchami, nisbati, qayerga yuboriladi | N10, N11 |
+| 48 | 5 | 5-modul nazorati: bir daqiqalik rolik | amaliy | 2 | Rang va ovozi tuzatilgan 60 soniyalik reklama roligini topshiradi va qarorlarini ikki daqiqada tushuntiradi | Rolikni uch kishiga ko'rsatib, bitta savol bering: «Ko'rib bo'lgach nima qilgingiz keldi?» Javoblarini yozing | N8, N10 |
+| 49 | 6 | Mijoz bilan suhbat va brif | aralash | 2 | Mijoz rolidagi sherigidan o'n ikki savolli brifni to'liq to'ldirib oladi | Mahallangizdagi bir biznes egasi bilan ruxsat so'rab suhbatlashing va brifning beshta savoliga javob oling | N13 |
+| 50 | 6 | Bir oylik kontent-reja | aralash | 2 | Biznes uchun to'rt haftaga o'n ikkita videodan iborat kontent-reja tuzadi | O'zingiz suhbatlashgan biznes uchun bir haftalik reja yozing: uchta video, har birining maqsadi va birinchi kadri | N12 |
+| 51 | 6 | Ish narxini hisoblash | aralash | 2 | Soat, xarajat va soliqni qo'shib, buyurtma narxini qadam-baqadam hisoblaydi | O'zingizning bitta 15 soniyalik videongizga ketgan vaqtni bosqichlar bo'yicha yozing va shu usulda narxini hisoblang | N13 |
+| 52 | 6 | Shartnoma, huquqlar va topshirish | aralash | 2 | Buyurtma shartnomasini to'ldiradi: ish hajmi, muddat, tuzatishlar soni, to'lov va videoga huquqlar | Shartnoma namunasini yaqiningizga o'qib bering; u tushunmagan uch joyni sodda qilib qayta yozing | N11, N13 |
+| 53 | 6 | Portfolio va mijoz topish | aralash | 2 | Eng yaxshi uch ishidan bir sahifalik portfolio va mijozga birinchi xabar matnini tayyorlaydi | Yaqin atrofdagi beshta biznes ro'yxatini tuzing; har biriga qanday video foyda berishini bir gapda yozing | N14 |
+| 54 | 6 | 6-modul nazorati: mijozga taklif | amaliy | 2 | Brif, kontent-reja va narxdan iborat taklifni besh daqiqada himoya qiladi | Himoyada berilgan uchta savolga yaxshiroq javob yozing va ovoz chiqarib mashq qiling | N12, N13 |
+| 55 | 7 | Loyiha ko'rigi va qayta suratga olish | amaliy | 2 | To'rt videoni sifat varag'i bilan tekshirib, kamchilik ro'yxatidagi kadrlarni qayta oladi | Loyihangizda qolgan ishlar ro'yxatini muhimlik tartibida yozing; har biriga ketadigan vaqtni belgilang | N4, N5, N8 |
+| 56 | 7 | Loyihaning yakuniy montaji | amaliy | 2 | Uchta qisqa video va bir daqiqalik rolikning yakuniy fayllarini sifat varag'idan o'tkazadi | To'rt videoni boshqa telefonda va ovozsiz ko'ring; topilgan xatolarni yozing va imkon bo'lsa tuzating | N9, N10, N11 |
+| 57 | 7 | Rezyume va ish suhbati | aralash | 2 | Bir sahifalik rezyume yozadi va suhbatdagi uchta savolga o'z ishlaridan misol keltirib javob beradi | Vakansiyalar saytidan o'zingizga mos ikkita e'lon toping; talablardan qaysi biri sizda bor, qaysi biri yo'qligini yozing | N14 |
+| 58 | 7 | O'zini o'zi band qilish va YaTT | nazariy | 2 | Ikki maqomni solishtirib, o'z holatiga mosini tanlaydi va ro'yxatdan o'tish uchun kerakli ma'lumotlarni sanaydi | Ikki maqom farqini oila a'zongizga tushuntiring; javob bera olmagan savolingizni keyingi darsga yozib keling | N14 |
+| 59 | 7 | Yakuniy sinov: test va tezkor video | aralash | 2 | Notanish topshiriq bo'yicha 35 daqiqada 15 soniyalik video tayyorlaydi va 40 savolli testni yechadi | Himoya nutqingizni bir yarim daqiqaga sig'dirib, ovoz chiqarib uch marta mashq qiling | N4, N9, N11 |
+| 60 | 7 | Yakuniy imtihon: loyiha himoyasi | amaliy | 2 | To'rt videodan iborat loyihani mijoz rolidagi komissiyaga taqdim etadi va topshirish dalolatnomasini to'ldiradi | Keyingi 30 kun uchun reja yozing: qaysi ishga ariza, qaysi biznesga taklif, qaysi ko'nikma ustida mashq | N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14 |
+| Jami | | | | 120 | | | |
+
+## Modullar
+
+| Modul | Nomi | Mashg'ulotlar | Hajmi | Nazariy | Amaliy | Oraliq nazorat |
+|---|---|---|---|---|---|---|
+| 1 | Kirish, xavfsizlik va telefon kamerasi | 1–8 | 16 | 6 | 10 | 8-mashg'ulot, 60 daqiqa (test 10, amaliy 50) |
+| 2 | Kadr, yorug'lik, harakat va ovoz | 9–18 | 20 | 5 | 15 | 18-mashg'ulot, 60 daqiqa (test 10, amaliy 50) |
+| 3 | Telefonda montaj | 19–28 | 20 | 6 | 14 | 28-mashg'ulot, 60 daqiqa (test 10, amaliy 50) |
+| 4 | Ssenariy, raskadrovka va vertikal video | 29–38 | 20 | 5 | 15 | 38-mashg'ulot, 60 daqiqa (test 10, amaliy 50) |
+| 5 | Kompyuterda montaj, rang va ovoz | 39–48 | 20 | 5 | 15 | 48-mashg'ulot, 60 daqiqa (test 10, amaliy 50) |
+| 6 | Kontent-reja va mijoz bilan ishlash | 49–54 | 12 | 5 | 7 | 54-mashg'ulot, 60 daqiqa (test 10, himoya 50) |
+| 7 | Yakuniy loyiha, ish topish va imtihon | 55–60 | 12 | 4 | 8 | 59-mashg'ulot — yakuniy sinov, 60-mashg'ulot — yakuniy imtihon |
+| Jami | | 1–60 | 120 | 36 | 84 | |

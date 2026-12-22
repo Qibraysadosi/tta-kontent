@@ -1,0 +1,357 @@
+{
+  "hukm": "otmadi",
+  "kamchiliklar": [
+    {
+      "fayl": "umumiy/shablonlar/dars/konspekt.md; umumiy/shablonlar/dars/video-ssenariy.md; umumiy/topshiriqlar/dars-yozish.md",
+      "joy": "konspekt: bosh ko'rsatma va «Qadam-baqadam»; video: «Umumiy ma'lumot» ko'rsatmasi va «Yakun va amaliy chaqiriq»; dars-yozish: «Sifat mezoni»",
+      "ogirlik": "jiddiy",
+      "muammo": "A5–A9 da o'quvchini uyda xavfli ishga chorlaydi. Konspekt «uyda, o'qituvchisiz» o'qiladi va birinchi marta qilayotgan odamga qadam-baqadam yo'l beradi. Video «darsga kelmagan odam ham shuni takrorlay oladigan» bo'lishi va «hoziroq qilib ko'riladigan bitta ish» bilan tugashi so'raladi. TZ 5.4 esa elektr amaliyotini faqat o'quv stendida ruxsat etadi, parvarishda xavfli belgilar va «darhol shifokorga» qoidasini, kimyoviy vositada allergiya sinovi va shamollatishni talab qiladi. Ikkala shablonda bunday blok yo'q, skript ham so'ramaydi. A5 ishchisi bo'shliqni o'zi yopgan (`06`, X2 bloki), lekin u videoga tegmaydi; A6–A9 uchun bunday qoida yo'q.",
+      "tuzatish": "1) konspekt.md, «Qadam-baqadam» sarlavhasidan keyin:\n> **Xavfsizlik.** <Faqat A5–A9 da, majburiy, qadamlardan oldin turadi. A5: bu qadamlar faqat o'quv stendida, kuchlanish o'chirilgan va yo'qligi tekshirilgan holatda, o'qituvchi nazoratida bajariladi; uyda rozetka, shchit va simga tegilmaydi. A6, A9: qachon qilinmaydi, xavfli belgilar, «darhol shifokorga» qoidasi; uyda birovda nazoratsiz mashq qilinmaydi. A7, A8: ishlab chiqaruvchi yo'riqnomasi, allergiya sinovi, qo'lqop, shamollatish.>\n2) video-ssenariy.md, «Yakun va amaliy chaqiriq» ko'rsatmasi oxiriga: «A5–A9 da chaqiriq xavfsiz bo'ladi: kuzatish, sanash, chizish yoki savolga javob. Namuna (A5): “Shchitingizga tegmasdan qarang: nechta avtomat bor? Daftarga yozing”. Rozetka ochishga, birovga massaj qilishga yoki vosita surtishga chaqirilmaydi.»\n3) dars-yozish.md, «Sifat mezoni» ga: «A5–A9: konspekt, uy vazifasi va video o'quvchini uyda xavfli ishga chorlamaydi. Konspektda “Xavfsizlik” bloki qadamlardan oldin turadi.»\n4) tools/tekshir.py, dars_fayli_tekshiruvi ichiga, `kod = dastur_kodi(fayl)` qatoridan keyin (/tmp dagi nusxada sinaldi):\n    if fayl.name == \"konspekt.md\" and \"**Xavfsizlik\" not in tanasi:\n        if kod in (\"A5\", \"A6\", \"A9\"):\n            h.xato(fayl, \"«Xavfsizlik» bloki yo'q (5.4-band)\")\n        elif kod in (\"A7\", \"A8\"):\n            h.ogoh(fayl, \"«Xavfsizlik» bloki yo'q: kimyoviy vosita yoki sanitariya bo'lsa, shart (5.4-band)\")"
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md; umumiy/topshiriqlar/dars-yozish.md; umumiy/tekshiruv-royxati.md",
+      "joy": "dars-ishlanma: «Xavfsizlik» dagi A5–A9 ko'rsatmasi; dars-yozish: «Sifat mezoni», xavfsizlik bandi; ro'yxat: 2-bo'lim, 6-band",
+      "ogirlik": "jiddiy",
+      "muammo": "TZ 3.1 (A9) vakolat chegarasini «har bir tegishli darsda aniq» yozishni talab qiladi. Bu talab faqat T1 ishchisi uchun `dasturga-xos.md` da turibdi. Dars shablonida, dars yozuvchining topshirig'ida va dars tekshiruvchining ro'yxatida u yo'q. A9 dagi «Har darsda “Xavfli belgilar: darhol 103” bloki» ham dars bosqichiga o'tmagan. Shablondagi «dori va muolaja faqat shifokor tayinlovi bilan» gapi TZ 5.4 dan va kerak, lekin yolg'iz tursa, tayinlov bo'lsa bitiruvchi muolaja qila oladi degandek o'qiladi.",
+      "tuzatish": "1) dars-ishlanma.md, A6 va A9 qismini almashtiring: «A6, A9: “Xavfli belgilar: darhol 103” ro'yxati — shu mavzu bo'yicha 3–5 belgi; yonida “darhol shifokorga” qoidasi; “Vakolat chegarasi” — ikki gap: shu mavzuda bitiruvchi nimani qiladi va nimani qilmaydi (`06-yozuvchi-yoriqnomasi.md` dagi ro'yxatdan); dori va muolaja faqat shifokor tayinlovi bilan. A9 da davomi: “tayinlov bo'lsa ham, muolajani bitiruvchi emas, tibbiyot xodimi bajaradi”. A6 da: “kurs davolash massajini o'rgatmaydi”. Tashxis qo'yish, dori tanlash, doza va inyeksiya o'rgatilmaydi.»\n2) dars-yozish.md, xavfsizlik bandi oxiriga: «A6 va A9 ning har darsida “Vakolat chegarasi” va “Xavfli belgilar” ham bor.»\n3) tekshiruv-royxati.md, 2-bo'lim, 6-band, oxirgi ustunga: «A6 yoki A9 darsida vakolat chegarasi yoki xavfli belgilar yo'q»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash/baholash-mezonlari.md; umumiy/shablonlar/hujjatlar/00-pasport.md; umumiy/shablonlar/baholash/yakuniy-amaliy.md",
+      "joy": "baholash-mezonlari: «Daraja shkalasi» (0–70 — «o'tmadi») va «Imtihonga kirish va o'tish sharti»; pasport: «Baholash tizimi» ko'rsatmasi; yakuniy-amaliy: «O'tish chegarasi»",
+      "ogirlik": "jiddiy",
+      "muammo": "A-dasturlarda rasmiy qoidaga zid. 527-son nizomning 25-bandi: yakuniy testdan kamida 71 ball olgan odam imtihondan o'tgan hisoblanadi va sertifikat oladi. Shablonda esa uch chegara bor: test, amaliy imtihon va umumiy yakuniy ball, har biri 71. Misol: test 75, oraliq 60, amaliy 60 → 15 + 18 + 30 = 63: shkala «o'tmadi» deydi, nizom sertifikat beradi. Teskarisi: test 60, oraliq 90, amaliy 90 → 12 + 27 + 45 = 84, «yaxshi», rasman esa o'tmagan. Qoida aniq yozilmagani uchun besh T1 ishchisi besh xil shart yozdi: A1 — oraliq va amaliy ham 71; A2 — umumiy ball 71; A3 — umumiy ball 56; A4 — amaliy 71, oraliq 56; A5 — amaliy 71 (2026-12-22, 08:20 holatiga).",
+      "tuzatish": "1) Uch shablonga bitta tayyor matn (A uchun): «Sertifikat uchun rasmiy shart bitta: yakuniy testdan 100 dan kamida 71 ball (527-son qaror nizomi, 25-band). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi.»\nIchki chegara hamma nazoratda bir xil: 71 ball.\n2) baholash-mezonlari.md, shkalaning oxirgi qatori: «| 0–70 | yetarli emas | qo'shimcha mashq va qayta topshirish; A da sertifikat faqat testga bog'liq |». «Qayta topshirish» bo'limiga: «A da bu markazning ichki qoidasi: vaucher nizomida qayta imtihon tartibi yo'q».\n3) Shu faylda «Markaz qo'shadigan shart» bandi: «A da imtihonga qo'shimcha shart qo'yilmaydi, shart faqat amaliyotga ruxsatga tegishli: masalan, 1-oraliq nazoratdan o'tmagan tinglovchi stendda ishlamaydi».\n4) yakuniy-amaliy.md: «| O'tish chegarasi | 71 ball, ichki baho; A da sertifikatga ta'sir qilmaydi |».\n5) A1–A5 ning pasporti va o'quv dasturidagi qatorlar shu matnga keltirilsin."
+    },
+    {
+      "fayl": "umumiy/tekshiruv-royxati.md",
+      "joy": "4-bo'lim, «Baholash vositalari (B) uchun 12 band»",
+      "ogirlik": "jiddiy",
+      "muammo": "Ro'yxat faqat tugagan to'plamga mos, tekshiruv esa bosqichma-bosqich o'tadi. T1 da faqat `00`, `01`, `02` bor, 1–5-bloklarda `05`–`08` hali yozilmagan. Shunda 1-band («fayl yetishmaydi») doim `false`, 8-, 9- va 12-bandlar esa tekshirib bo'lmaydi. Hukmda 12 kalitning hammasi shart, «qo'llanmaydi» degan qiymat yo'q. Natijada tekshiruvchi yo har T1-B va blokni «otmadi» qiladi, yo o'zicha `true` qo'yadi. `b-tekshirish.md` da ham buning qoidasi yo'q.",
+      "tuzatish": "4-bo'lim jadvalidan keyin qo'shing:\n**Bosqichga qarab.** Shu bosqichda yozilishi kerak bo'lmagan narsa bandni `false` qilmaydi. Qo'llanmaydigan bandga `true` qo'yiladi va `tekshiruvchi_izohi` da aytiladi: «8, 9 — T1 da qo'llanmaydi».\n\n| Band | T1 hujjatlari | 1–5-blok | 6-blok va yakun |\n|---|---|---|---|\n| 1 | `00`, `01`, `02` bor | `bank/blok-<K>.json` va 3 ta topshiriq bor | hamma fayl; jami kamida 300 savol va 15 topshiriq |\n| 2 | 17-banddagi 1-, 2-, 4-, 5-elementlar | qo'llanmaydi | beshala element |\n| 3 | hamma funksiya rejada bor | blokdagi har savol va topshiriq bog'langan | hamma funksiya qamralgan |\n| 4 | spetsifikatsiya yig'indilari to'g'ri | blok `02` dagi songa mos | to'liq bank `02` ga mos |\n| 8, 9 | qo'llanmaydi | shu blok bo'yicha | hammasi bo'yicha |\n| 12 | blok yozuvchi savol bermasdan ishlay oladi | ekspert topshiriqni izohsiz baholay oladi | ekspert imtihonni o'tkaza oladi |"
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/dars-yozish.md; umumiy/topshiriqlar/til-darsi-yozish.md; umumiy/topshiriqlar/hujjatlar-yozish.md; umumiy/shablonlar/README.md",
+      "joy": "uch topshiriqdagi «Avval o'qing»; README 8-bo'lim, «Oraliq nazorat bor mashg'ulot»",
+      "ogirlik": "jiddiy",
+      "muammo": "Shablonlar README si (dars turi va vaqti, JSON qoidalari, nazorat va imtihon darslari) A, C va D yozuvchilarining o'qish ro'yxatida yo'q, uni faqat B topshiriqlari aytadi (ishlanma shablonida 5-bo'limga bitta ishora bor). Oqibati ko'rindi: README va oraliq.md da nazorat 30 daqiqa, T1 ishchilari esa A1 da 30–50, A2 da 60, A3 da 55, A4 da 30, A5 da 35 daqiqa yozdi. Imtihon darsini olgan yozuvchi haqiqiy topshiriqni `amaliy.md` ga qo'yib yuborishi mumkin: taqiq faqat README da. 8-bo'limning o'zi ham ziddiyatli: nazorat «Amaliy ish» vaqtini to'liq oladi, `amaliy.md` esa shu vaqtga teng alohida mashq bo'lishi kerak (6-bo'lim; amaliy.md, «Vaqt»).",
+      "tuzatish": "1) dars-yozish.md, 7-band: «`umumiy/shablonlar/README.md` 3–8-bo'limlar (nazorat yoki imtihon mashg'uloti bo'lsa, 8-bo'lim albatta) va `umumiy/shablonlar/dars/` — shu yozayotgan faylingiz shabloni». hujjatlar-yozish.md, 3-band: «`umumiy/shablonlar/README.md` va `umumiy/shablonlar/hujjatlar/` — hamma shablonlar».\n2) README 8-bo'lim, birinchi band o'rniga:\n**Oraliq nazorat bor mashg'ulot** — oddiy to'plam, vaqti boshqacha:\n\n| Turi | Tashkiliy qism | Takrorlash: tayyorlov mashqi (`amaliy.md`) | Yangi mavzu | Amaliy ish: oraliq nazorat | Mustahkamlash: xatolar tahlili | Yakun |\n|---|---|---|---|---|---|---|\n| aralash | 5 | 10 | 20 | 35 (savollar 10, topshiriq 25) | 5 | 5 |\n| amaliy | 5 | 10 | — | 50 (savollar 10, topshiriq 40) | 10 | 5 |\n\n`amaliy.md` — nazoratga o'xshash qisqa mashq, «Vaqt» jadvali 10 daqiqaga tuziladi. Haqiqiy varaq faqat `baholash/oraliq-N.md` da.\n3) oraliq.md: «Vaqti | 35 daqiqa: savollar — 10, amaliy topshiriq — 25 (amaliy mashg'ulotda 50: 10 + 40)»; 02-kalendar-reja.md namunasi: «6-mashg'ulot, 35 daqiqa».\n4) A1–A5 rejalaridagi nazorat vaqti shu jadvalga keltirilsin yoki farqining sababi yozilsin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/til-darsi/oquvchi-varagi.md; umumiy/shablonlar/til-darsi/dars-ishlanma.md; umumiy/shablonlar/til-darsi/slaydlar.md",
+      "joy": "oquvchi-varagi: «7. Writing»; dars-ishlanma: «Darsning borishi», «Erkin nutq» qatori; slaydlar: «Slayd 11», «Time: 8 minutes»",
+      "ogirlik": "jiddiy",
+      "muammo": "Yozma ish B1–C1 da darsga sig'maydi. Shablon hajmi: B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z, slaydda esa tayyor matn: «Time: 8 minutes». Taqqoslash: B2 First imtihonida 140–190 so'zlik ikki ishga 80 daqiqa, ya'ni har biriga 40 daqiqa beriladi (https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/, tekshirilgan: 2026-12-22). Tinglovchilarning bir qismida qo'l harakati cheklangan (TZ 2.6: qo'l yoki oyoq), ularga yozish yana ham sekin. C3–C5 dagi 360 darsda tekshiruvning 4- va 9-bandlari `false` bo'ladi yoki vazifa qog'ozda qoladi.",
+      "tuzatish": "1) oquvchi-varagi.md, «7. Writing» ko'rsatmasi: «<Janri, kimga yozilishi va hajmi. A2 — 40–60 so'z, darsda yoziladi. B1 — 80–120, B2 — 140–190, C1 — 200–260 so'z: darsda reja va 40–60 so'zlik birinchi qism, to'liq matn uy vazifasida tugatiladi. Reja 3–4 bandda. Namunaviy javob bu yerda emas, dars ishlanmasida.>»\n2) dars-ishlanma.md, «Erkin nutq» qatori: «… keyin 8 daqiqada A2 da to'liq matnni, B1–C1 da reja va birinchi qismni yozadi».\n3) slaydlar.md, 11-slayd: «- Time: 8 minutes (A2: full text; B1–C1: plan and first part)».\n4) dasturga-xos.md, C2–C5 ga: «B1–C1 da “Writing” bor darsning uy vazifasi — shu matnni tugatish (30–40 daqiqa)». Shunda kalendar-reja bilan zid chiqmaydi."
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md; umumiy/shablonlar/til-darsi/dars-ishlanma.md; umumiy/shablonlar/hujjatlar/00-pasport.md",
+      "joy": "ikki ishlanma: «Baholash» ko'rsatmasi («test.json qachon yechiladi, 10 savoldan nechtasi yetarli»); pasport: «Baholash tizimi», «Joriy» qatori",
+      "ogirlik": "jiddiy",
+      "muammo": "Pasport «har mashg'ulotda … 10 savollik test» deydi, besh T1 ishchisi ham shuni ko'chirgan. Dars jadvalida esa testga vaqt yo'q: «Mustahkamlash» 5 daqiqa va unda 2–3 savol bor. Shablon qachon yechilishini va nechtasi yetarli ekanini har yozuvchining o'ziga qoldiradi: bitta kursda darslar har xil qoida bilan chiqadi. Rahbar imzolaydigan 01 esa darsda bajarib bo'lmaydigan narsani va'da qiladi. TZ 1.1 va README bo'yicha test — o'quvchining o'zini tekshirishi.",
+      "tuzatish": "1) pasport, «Joriy» qatori: «| Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |». 01-oquv-dasturi.md, 1.5-band ham shunday; A1–A5 da tuzatilsin.\n2) Ikki ishlanmadagi ko'rsatmaning oxirgi gapi o'rniga tayyor matn (ko'rsatma emas, faylda qoladi): «`test.json` darsda yechilmaydi: o'quvchi uni uyda, darsni takrorlab bo'lgach, 10 daqiqada yechadi. 7 ta to'g'ri javob yetarli. Kam bo'lsa, shu mavzuni qayta o'qiydi. Keyingi darsning “Takrorlash” bosqichida eng ko'p xato qilingan 1–2 savol ko'riladi.»\n3) README 5-bo'limga: «Dars testi 80 daqiqaga kirmaydi.»"
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/01-oquv-dasturi.md; umumiy/shablonlar/hujjatlar/00-pasport.md; umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
+      "joy": "C-dasturlar uchun bo'limlar; pasport: «Yakuniy hujjat | sertifikat»",
+      "ogirlik": "jiddiy",
+      "muammo": "C uchun ikki rasmiy talab shablonga tushmagan. a) «Ta'lim to'g'risida»gi Qonunning 34-moddasi jismoniy nuqsoni bo'lgan odamlarni maxsus o'quv dasturi asosida o'qitishni belgilaydi. Rahbar imzolaydigan 01 da moslashtirish haqida joy yo'q. `dasturga-xos.md` uni pasport va `06` da so'raydi, lekin u yerda ham bo'lim yo'q, README esa sarlavhalar o'zgarmasin deydi. b) Pasportda yakuniy hujjat hamma uchun «sertifikat», `dasturga-xos.md` ham C2–C5 da «markaz sertifikati» deydi. Qo'shimcha ta'lim shartlarida esa ta'lim olganlik to'g'risidagi guvohnoma berilishi yozilgan (88-son qaror, 6-ilova, 9-band, «l»). `meyoriy-baza.md` ham C ga va A ning pullik guruhiga guvohnomani ko'rsatadi.",
+      "tuzatish": "1) 01-oquv-dasturi.md, 1.6 dan keyin: «### 1.7. Moslashtirish» va ko'rsatma: <Faqat C-dasturlarda qoladi. 4–6 gap: dastur nogironligi bo'lgan yoshlar uchun maxsus tuzilgan («Ta'lim to'g'risida»gi Qonun, 34-modda); xona va ish o'rni, dasturlarning maxsus imkoniyatlari, ish tezligi, tanaffus. Talab o'sha, bajarish yo'li moslanadi. Tashxis so'ralmaydi.>\n2) 00-pasport.md («Xona, jihoz va sarf materiallari» dan keyin) va 06 («Xavfsizlik chegaralari» dan oldin): «## Moslashtirish» va ko'rsatma: <Faqat C-dasturlarda qoladi. Xona, stol, jihoz, Windows va telefondagi maxsus imkoniyatlar, ish tezligi, tanaffus — 5–8 band. «Nima qulay?» deb so'raladi, tashxis so'ralmaydi.>\n3) Pasport qatori: «| Yakuniy hujjat | <A — vaucher guruhida sertifikat (527-son nizom, 1-ilova), pullik guruhda guvohnoma; C — guvohnoma (88-son qaror, 6-ilova, 9-band, “l”); D — sertifikat (365-son nizom, 21-band)> |». dasturga-xos.md, C2–C5: «bu markaz guvohnomasi».\n4) tekshiruv-royxati.md, 3-bo'lim, 12-bandga: «C da uch hujjatda “Moslashtirish” bo'limi bor». TZ 2.6 «sertifikat» degani uchun SAVOLLAR.md ga savol qo'shilsin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash-markazi/04-amaliy-topshiriq.md",
+      "joy": "«Xavfsizlik» ko'rsatmasi: «B3: muolaja manekenda»",
+      "ogirlik": "jiddiy",
+      "muammo": "Shablon B3 ga muolaja topshirig'ini taklif qiladi. `b-hujjatlar-yozish.md` da esa «tashxis, dori va muolaja baholanmaydi» deyilgan, `dasturga-xos.md` da ham shunday. Klassifikatorga ko'ra bu xodim inyeksiya, infuziya va kateter qo'yishga haqli emas. Blok yozuvchisi shablonga qarab ishlaydi va vakolatdan tashqari topshiriq tuzib qo'yadi (TZ 5.4).",
+      "tuzatish": "Oxirgi gap o'rniga: «B3: parvarish harakatlari (ag'darish, ko'chirish, gigiyena, ovqatlantirish) manekenda yoki roldagi yordamchida bajariladi. Tashxis, dori, inyeksiya va boshqa muolaja topshiriqqa kirmaydi. “Darhol shifokorga yoki 103” qarori alohida mezon bo'ladi. Bemorga xavfli harakat ko'rilsa, ekspert topshiriqni to'xtatadi.»"
+    },
+    {
+      "fayl": "tools/tekshir.py; umumiy/shablonlar/README.md; umumiy/tekshiruv-royxati.md",
+      "joy": "tekshir.py: markaz_tekshir va MUTAXASSIS_SHART; README 1-bo'lim, 3-band («tekshir.py qolganini XATO deb belgilaydi»); ro'yxat 4-bo'lim, 1-band",
+      "ogirlik": "jiddiy",
+      "muammo": "B uchun skript yolg'on «O'TDI» beradi. /tmp da sinadim: B3 to'plamida `05`, `07`, `08` yo'q, hamma faylda `mutaxassis_tekshiruvi: tavsiya`, `06-jarayon-hujjatlari/` da shablon ko'rsatmasi qolgan, bankda 5 savol, topshiriq 1 ta. Natija: «XULOSA: 0 xato, 0 ogohlantirish, 0 ta [TEKSHIRILSIN]. O'TDI». Sababi: yetishmagan fayl aytilmaydi, `06-…` va `bank/` papkalari o'qilmaydi, `MUTAXASSIS_SHART` dagi B3 esa faqat dars fayllarida ishlaydi. A5, A6 va A9 ning T1 hujjatlarida ham `tavsiya` o'tib ketadi (TZ 4.10, 5.4 va 8-bo'lim, 10-band).",
+      "tuzatish": "Quyidagi o'zgarish /tmp dagi nusxada sinaldi: yuqoridagi holatda 9 xato va 4 ogohlantirish chiqdi, A1–A5 to'plamlarida natija o'zgarmadi (soxta xato yo'q).\nMARKAZ_FAYLLARI = (\"00-meyoriy-asos.md\", \"01-kasbiy-standart-tahlili.md\", \"02-test-spetsifikatsiyasi.md\", \"03-nazariy-test-banki.json\", \"05-baholash-mezonlari.md\", \"07-talabgor-qollanmasi.md\", \"08-ekspert-qollanmasi.md\", \"06-jarayon-hujjatlari/ariza.md\", \"06-jarayon-hujjatlari/bayonnoma.md\", \"06-jarayon-hujjatlari/baholash-varagi.md\", \"06-jarayon-hujjatlari/ekspert-yoriqnomasi.md\")\n# markaz_tekshir ichida, hukm_tekshiruvi dan keyin:\n    for nom in MARKAZ_FAYLLARI:\n        if not (papka / nom).exists():\n            (h.xato if nom[:2] in (\"00\", \"01\", \"02\") else h.ogoh)(papka, f\"«{nom}» yo'q\")\n    for f in sorted((papka / \"06-jarayon-hujjatlari\").glob(\"*.md\")):\n        md_tekshir(f, HUJJAT_SARLAVHA_MAYDONLARI, h)\n        if \"LOYIHA\" not in f.read_text(encoding=\"utf-8\"):\n            h.xato(f, \"«LOYIHA» belgisi yo'q\")\n# markaz_tekshir oxirida, return dan oldin:\n    if natija[\"savollar\"] < 300 or natija[\"amaliy\"] < 15:\n        h.ogoh(papka, f\"to'liq emas: {natija['savollar']}/300 savol, {natija['amaliy']}/15 amaliy topshiriq\")\n# md_tekshir ichida, mt tekshiruvidan keyin:\n    if dastur_kodi(fayl) in MUTAXASSIS_SHART and mt != \"shart\" and not re.match(r\"^M\\d{2,3}-\", fayl.parent.name):\n        h.xato(fayl, \"bu dasturda mutaxassis_tekshiruvi: shart bo'lishi kerak (5.4-band)\")\nBloklar yozilayotganda `bank/blok-*.json` ham test_tekshir dan o'tsin (`03` yig'ilgach, id takrori sanalmasligi uchun faqat bittasi o'qiladi)."
+    },
+    {
+      "fayl": "umumiy/tekshiruv-royxati.md",
+      "joy": "1-bo'lim («Og'irlik darajasi») va 5-, 6-bo'limlar",
+      "ogirlik": "mayda",
+      "muammo": "Hukm qoidasida uch bo'shliq. a) 7-band beshtadan ko'p `mayda` xato bilan ham `false` bo'ladi, 5-bo'lim esa har `false` bandga `jiddiy` kamchilik so'raydi. b) Kamchilik qaysi bandga tegishli ekani formatda aytilmagan, faqat tekshiruv.json namunasida ko'rinadi. c) «Otdi» hukmida qolgan mayda xatolarni kim tuzatishi va qayta tekshiruv kerakmi — yozilmagan.",
+      "tuzatish": "5-bo'limga: «“Otmadi” bo'lsa, `false` bo'lgan har band uchun kamida bitta `jiddiy` kamchilik yoziladi; 7-band uchun beshtadan ko'p `mayda` ham yetadi. `muammo` band raqamidan boshlanadi: “5-band: …”. Blok hukmi `bank/tekshiruv-blok-<K>.json` ga yoziladi.»\n6-bo'limga: «“Otdi” hukmida qolgan mayda kamchiliklar `tuzatish.md` bo'yicha tuzatiladi. Qayta tekshiruv shart emas, faqat `tekshir.py` yana ishga tushiriladi.»"
+    },
+    {
+      "fayl": "umumiy/tekshiruv-royxati.md; umumiy/topshiriqlar/dars-yozish.md",
+      "joy": "ro'yxat 2-bo'lim, 4-, 8-, 9- va 12-bandlar",
+      "ogirlik": "mayda",
+      "muammo": "TZ 5.6 talablari tekshiruvchiga yetib bormagan: kamida bitta faol usul, uy vazifasining vaqti va uyda bajarilishi. «Kattalar ta'limi tamoyillari» (tajribaga tayanish, darhol qo'llash) yozuvchi topshirig'ida ham yo'q. 8-band javob «konspektdan topiladi» deydi, ingliz tili to'plamida esa konspekt yo'q.",
+      "tuzatish": "9-band, «Nimaga qaraladi» ga: «uy vazifasi uyda bor narsa bilan 30–40 daqiqada bajariladi (D da 20–30)». 12-bandga: «kamida bitta faol usul bor va qanday o'tkazilishi yozilgan». 8-bandga: «javob konspektdan (ingliz tilida — o'quvchi varag'i yoki tinglash matnidan) topiladi». Ingliz tili qo'shimchasiga: «mashq va erkin nutq birga kamida 35 daqiqa».\ndars-yozish.md, «Sifat mezoni» ga: «Yangi mavzu o'quvchining tajribasidan boshlanadi: “Buni uyda yoki ishda qanday qilasiz?” Yangi ko'nikma shu darsning o'zida qo'llanadi»."
+    },
+    {
+      "fayl": "umumiy/tekshiruv-royxati.md",
+      "joy": "3-bo'lim (T1), 8-band",
+      "ogirlik": "mayda",
+      "muammo": "TZ 4.4 dagi tuzilma qoidalari ro'yxatda yo'q: 5–8 modul, oxirgi modulda yakuniy loyiha, ishga joylashish va imtihon. Oraliq nazorat haqida ham band yo'q. Tekshiruvchi ularni ko'rmay o'tkazib yuborishi mumkin.",
+      "tuzatish": "8-bandga qo'shing: «Modullar 5–8 ta; birinchisi — kirish va xavfsizlik, oxirgisi — yakuniy loyiha, ishga joylashish va imtihon; oxirgisidan boshqa har modul oraliq nazorat bilan tugaydi». `false` ustuniga: «modul soni yoki o'rni boshqacha, nazorat yo'q»."
+    },
+    {
+      "fayl": "umumiy/uslub-qollanma.md; umumiy/tekshiruv-royxati.md",
+      "joy": "uslub 11-bo'lim, «To'g'ri javob indeksi» bandi; ro'yxat 1-bo'lim, 3-band",
+      "ogirlik": "mayda",
+      "muammo": "`togri` 0 dan sanalishi faqat TZ ning B-ilovasida aytilgan. Dars tekshiruvchi TZ ni o'qimaydi: `\"togri\": 2` ni ikkinchi variant deb o'qib, to'g'ri kalitni «xato» deb yozib qo'yishi mumkin.",
+      "tuzatish": "Ikkala joyga: «`togri` 0 dan sanaladi: 0 — birinchi variant, 1 — ikkinchi, 2 — uchinchi, 3 — to'rtinchi»."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/dars-tekshirish.md",
+      "joy": "«O'qing», 3-band",
+      "ogirlik": "mayda",
+      "muammo": "Tekshiruvchiga uslub qo'llanmasining 9-, 10-, 12- va 13-bo'limlari berilmagan. Video qoidalari 12-da, hajm 10-da, C uchun hurmatli til 13-da: bularsiz video va C darsini to'liq tekshirib bo'lmaydi.",
+      "tuzatish": "«3. `umumiy/uslub-qollanma.md` — to'liq (1 500 so'z).»"
+    },
+    {
+      "fayl": "umumiy/ishchi-yoriqnoma.md",
+      "joy": "7-bo'lim, «Qaytarish» (150 so'z)",
+      "ogirlik": "mayda",
+      "muammo": "Javob hajmi zid: bu yerda 150 so'z, dars-yozish va b-blok-yozish da 100, tuzatish da 80.",
+      "tuzatish": "Birinchi gapga qo'shing: «Topshiriqda boshqa hajm aytilgan bo'lsa, o'sha amal qiladi». Uchinchi bandga: «noaniq joyda tanlangan variant — bir qatorda»."
+    },
+    {
+      "fayl": "umumiy/ishchi-yoriqnoma.md",
+      "joy": "2-bo'lim, «Har yili o'zgaradigan raqam…» bandi",
+      "ogirlik": "mayda",
+      "muammo": "«Raqam … `05-yangilanadigan-raqamlar.md` fayliga kiritiladi» deyilgan, kim kiritishi aytilmagan. Parallel ishlayotgan sakkiz dars yozuvchisi bitta faylni tahrirlab qo'yadi. dars-yozish va `05` shablonida bu ish boshqaruvchiniki.",
+      "tuzatish": "Gap oxirini almashtiring: «… raqam yangi bo'lsa, dars yozuvchi uni xulosasida aytadi, `05-…` ga boshqaruvchi kiritadi. T1 ishchisi `05-…` ni o'zi to'ldiradi»."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/hujjatlar-yozish.md; umumiy/topshiriqlar/b-hujjatlar-yozish.md; umumiy/topshiriqlar/dasturga-xos.md",
+      "joy": "«Avval o'qing» ro'yxatlari; dasturga-xos: kirish gapi",
+      "ogirlik": "mayda",
+      "muammo": "`dasturga-xos.md` o'zini ikki topshiriqqa qo'shimcha deydi, lekin hech bir fayl unga havola bermaydi: soatlik ishchi uni ko'rmay qoladi. hujjatlar-yozish 4-bandida «faqat o'z dasturingiz bandi» deyilgan: C uchun hajm, 24-hafta va «Moslashtirish» talabi TZ 3.3 ning umumiy qismida, C1 yoki C2 bandidan tashqarida turibdi. dasturga-xos faqat T1 uchun, undagi dars talablari (A9, A6, D) dars yozuvchiga yetishi uchun `06` ga ko'chishi kerak, bu ham aytilmagan.",
+      "tuzatish": "hujjatlar-yozish.md, 4-band: «`umumiy/topshiriqlar/dasturga-xos.md` — yo'nalish umumiy qismi va o'z dasturingiz bo'limi; `TZ.md` 3-bo'limdan o'z dasturingiz bandi va yo'nalishning umumiy gaplari (C — 3.3, D — 3.4 to'liq); 4.3–4.6 va 5.6-bandlar; E-ilova». b-hujjatlar-yozish.md, 2-bandga: «`umumiy/topshiriqlar/dasturga-xos.md` dan o'z kasbingiz bo'limi».\ndasturga-xos.md, kirishga: «Bu yerdagi dars talablarini `06-yozuvchi-yoriqnomasi.md` ga ko'chiring: dars yozuvchi shu faylni o'qimaydi»."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/hujjatlar-tekshirish.md",
+      "joy": "«O'qing», 2- va 5-bandlar",
+      "ogirlik": "mayda",
+      "muammo": "B uchun alohida `b-tekshirish.md` paydo bo'ldi, bu faylda esa «B kasblari uchun 4-» va «B uchun `baholash-markazi/…`» qolib ketgan. Boshqaruvchi qaysi birini berishni bilmaydi.",
+      "tuzatish": "Sarlavha: «… hujjatlari to'plamini tekshirish (T1; A, C, D)». Qavsdagi ikki B izohini olib tashlang va qo'shing: «B uchun — `b-tekshirish.md`»."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/ (yetishmaydi); umumiy/tekshiruv-royxati.md",
+      "joy": "T4, 5.9-band va T5 uchun topshiriq; T4 uchun mezonlar",
+      "ogirlik": "mayda",
+      "muammo": "T4 (yakuniy bank, oraliq nazorat, glossariy, eksport …), bosh metodist (TZ 5.9) va ruscha tarjima (T5) uchun topshiriq yo'q. Tekshiruv ro'yxatida T4 natijalari uchun band ham yo'q, TZ 5.8 esa har natijani ro'yxat bo'yicha ko'rishni so'raydi.",
+      "tuzatish": "T2 tugaguncha uch fayl qo'shilsin: `yakuniy-yozish.md`, `bosh-metodist.md`, `tarjima.md`. tekshiruv-royxati.md ga «T4 materiallari» bo'limi:\n1) bank kamida 200 savol, modul ulushi soatiga mutanosib, daraja 40/40/20 foiz; 2) har `N` kodi yakuniy test yoki amaliy imtihonda tekshiriladi; 3) ballar yig'indisi 100, vaqt kalendar-rejadagidek; 4) savollar dars testidan so'zma-so'z olinmagan; 5) glossariy, jihoz va xavfsizlik darslardagi bilan bir xil; 6) eksport maydonlari TZ 4.9 dagidek, faqat birinchi ikki dars ochiq."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/til-darsi-yozish.md",
+      "joy": "«Avval o'qing» va «Sifat mezoni»",
+      "ogirlik": "mayda",
+      "muammo": "Bu fayl dars-yozish dan faqat o'qish ro'yxati va qaytarish tartibini oladi. Umumiy sifat talablari o'tmay qolgan: tayyor tayanch matn, uy vazifasi rejadagidan chetlashmasligi, testda 4/4/2 va vaziyatli savollar, haqiqiy xavfsizlik. O'qish ro'yxatidagi `konspekt.md` va `amaliy.md` ingliz tili to'plamida yo'q.",
+      "tuzatish": "«Sifat mezoni» boshiga: «`dars-yozish.md` dagi mezonlar ham amal qiladi (konspekt va video bandlaridan tashqari). Qo'shimcha:». «Avval o'qing» ga: «Oldingi mashg'ulotdan `oquvchi-varagi.md` va `gapirish-kartochkalari.md` ko'riladi»."
+    },
+    {
+      "fayl": "umumiy/uslub-qollanma.md; umumiy/shablonlar/dars/video-ssenariy.md",
+      "joy": "uslub 10-bo'lim, `video-ssenariy.md` qatori; video: «Umumiy ma'lumot» ko'rsatmasi, «Kirish», «Kadrlar jadvali»",
+      "ogirlik": "mayda",
+      "muammo": "Hajm o'ziga zid. TZ dagi 600–900 so'z — 5–8 daqiqalik nutq hajmi, uslub va shablon esa uni «butun fayl» deb olgan. Shablon qatorlarida 690–760 so'z ovoz matni bor, butun fayl hisobimcha 890–960 so'z chiqadi. Kirish, reja va yakun gaplari ikki marta yoziladi: alohida bo'limda ham, jadvalda ham.",
+      "tuzatish": "Uslub: «ovoz matni 600–900 so'z, butun fayl 1 100 so'zgacha». Video ko'rsatmasi: «Video 5–8 daqiqa, “Ovoz matni” ustunida jami 600–900 so'z. To'liq matn faqat jadvalda; “Kirish”, “Reja” va “Yakun” bo'limlarida bittadan gap — g'oyasi»."
+    },
+    {
+      "fayl": "umumiy/uslub-qollanma.md",
+      "joy": "10-bo'lim, ingliz tili fayllari",
+      "ogirlik": "mayda",
+      "muammo": "Yuqori daraja uchun chegaralar tor. Shablondagi hajmlar bo'yicha hisobim: o'quvchi varag'i B2 da 890, C1 da 1 010 so'z (chegara 900); til darsi ishlanmasi 1 700–2 100 so'z (chegara 1 800), chunki unda hamma javob va namunaviy yozma ish ham turadi. `tinglash-matni.md` qatorida «Kimga» ustuniga «o'quvchi» yozilgan, faylda esa skript va javoblar bor.",
+      "tuzatish": "`oquvchi-varagi.md` — «400–900 so'z, B2 va C1 da 1 200 gacha»; `dars-ishlanma.md` — «900–1800 so'z, C-dasturlar va ingliz tilida 2 200 gacha»; `tinglash-matni.md` — «o'qituvchi; o'quvchiga topshiriqdan keyin»."
+    },
+    {
+      "fayl": "umumiy/uslub-qollanma.md",
+      "joy": "1-bo'lim, «Kimga yozamiz»",
+      "ogirlik": "mayda",
+      "muammo": "Faqat ishsiz kattalar tasvirlangan, fayl esa 19 dasturga yagona qoida. C (18–30 yoshli, nogironligi bo'lgan yoshlar) va D (15–18 yoshli maktab o'quvchilari) yozuvchisi ohangni o'zi o'ylab topadi.",
+      "tuzatish": "Qo'shing: «C-dasturlarda o'quvchi — kasb egallayotgan 18–30 yoshli bo'lajak mutaxassis. Uning nogironligi haqida emas, ishi haqida gapiramiz. D-dasturlarda — 15–18 yoshli maktab o'quvchisi: misollar maktab, sport, do'stlar va kasb tanlashdan. Unga ham “siz” deymiz, bolalarcha ohang yo'q»."
+    },
+    {
+      "fayl": "umumiy/uslub-qollanma.md; umumiy/shablonlar/dars/test.json; umumiy/topshiriqlar/dasturga-xos.md",
+      "joy": "uslub 6-bo'lim (atamalar); test.json, A3-M01-Q08 izohi; dasturga-xos, A9 va B3",
+      "ogirlik": "mayda",
+      "muammo": "a) Ruschasini qavsda berish ingliz tili dasturlarida ortiqcha, istisno yozilmagan. b) «Yorliq» ikki ma'noda: ish stolidagi belgi va «klaviatura yorliqlari». c) «Belgi» yorliq o'rniga taqiqlangan, namunaviy testda esa «kerakli belgini bir marta bosish kifoya». d) Bitta tushuncha uch xil yozilgan: «ukol» (dasturga-xos), «inyeksiya» (pasport shabloni), «in'eksiya» (klassifikator).",
+      "tuzatish": "Jadvalga ikki qator: «| tugmalar birikmasi | klaviaturada (Ctrl+C) | klaviatura yorlig'i |», «| inyeksiya (укол) | A9, B3 | ukol, in'eksiya |». 6-bo'limga: «C2–C5 va D2 da atamaning ruschasi emas, inglizchasi beriladi». Test izohi: «kerakli oynaning tugmasini bir marta bosish kifoya»."
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/hujjatlar-yozish.md; umumiy/uslub-qollanma.md; umumiy/shablonlar/baholash/baholash-mezonlari.md",
+      "joy": "hujjatlar-yozish: «06-… ga talablar»; uslub 7-bo'lim, oxirgi band; baholash-mezonlari: «Yozish va gapirishni baholash»",
+      "ogirlik": "mayda",
+      "muammo": "Noqulay gaplar. a) «60 yoki 120 ta dars turli ishchilar tomonidan yoziladi» — uslubning o'zi taqiqlagan «tomonidan». b) «Ayol elektromontyor o'quvchisi, erkak sartarosh o'quvchisi» — elektromontyorning o'quvchisidek o'qiladi. c) «O'quvchi maqsadiga yetgan» — matnni o'qigan odammi yoki tinglovchimi, noaniq.",
+      "tuzatish": "a) «Bu fayl sifatni belgilaydi: 60 yoki 120 ta darsni turli ishchilar yozadi, natija esa bir kursdek o'qilishi kerak». b) «elektromontyorlik kursida ayol o'quvchi, sartaroshlikda erkak o'quvchi — oddiy hol». c) «hamma band ochilgan, matnni o'qigan odam kerakli ma'lumotni oladi»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/02-kalendar-reja.md; umumiy/topshiriqlar/hujjatlar-yozish.md",
+      "joy": "reja: «Mavzu …» va «Ketma-ketlik …» ko'rsatmalari; topshiriq: «Kalendar-rejaga talablar»",
+      "ogirlik": "mayda",
+      "muammo": "a) Yakuniy imtihon qatorida shablon «hammasi» kodini so'raydi, topshiriq esa har mashg'ulotga 1–3 ta kod. Natija: A2 da 14 ta, A1, A3, A4 va A5 da uchtadan kod yozilgan. b) «Hammasi» yozilsa, bitta darsda o'rgatilgan kod ham ikki marta uchragan hisoblanadi va skript ogohlantirmaydi (sinadim). c) «Har modulning oxirgi mashg'ulotida oraliq nazorat bor» — oxirgi modul imtihon bilan tugaydi.",
+      "tuzatish": "Shablon: «Natijalar — 1–3 ta kod; yakuniy imtihonda u yerda haqiqatan tekshiriladigan 3–6 ta asosiy kod. Har kod yakuniy test va imtihondan tashqari kamida ikki mashg'ulotda uchraydi. Oraliq nazorat oxirgi moduldan boshqa har modul oxirida bor». Topshiriqdagi ikki band ham shunday."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/02-kalendar-reja.md",
+      "joy": "«Uy vazifasi» ustuni",
+      "ogirlik": "mayda",
+      "muammo": "Shakli aytilmagan, dasturlar ikki xil chiqyapti: A2 va A3 da buyruq («yozing»), A1, A4 va A5 da ish nomi («yozish»).",
+      "tuzatish": "Ko'rsatmaga: «Uy vazifasi ish nomi bilan yoziladi: “… yozish”, “… kuzatish”; “siz” ga murojaat dars materialida bo'ladi». A2 va A3 moslansin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/00-pasport.md",
+      "joy": "bosh ko'rsatma: «Hajmi 1–2 bet»",
+      "ogirlik": "mayda",
+      "muammo": "Shablon tarkibi 1–2 betga sig'maydi. T1 pasportlari 1 240–1 590 so'z, ya'ni 3–4 bet chiqdi (A3 — 1 238, A5 — 1 592; 08:20 holatiga). TZ 4.3 esa bir-ikki betlik hujjat so'raydi.",
+      "tuzatish": "Ko'rsatma: «Hajmi 900 so'zgacha, A5–A9 da 1 200 gacha: jihozning to'liq ro'yxati `01` ning 5-bo'limida, vakolat jadvalining to'lig'i `06` da, bu yerda eng muhim 3–4 qator». Yoki 3–4 bet qoldirilsa, qaror QARORLAR.md ga yozilsin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md; umumiy/shablonlar/til-darsi/dars-ishlanma.md; umumiy/shablonlar/hujjatlar/02-kalendar-reja.md",
+      "joy": "D-dasturlar: «Yosh guruhlari» bandi va uy vazifasi vaqti",
+      "ogirlik": "mayda",
+      "muammo": "Ishlanma «pasportdagi yosh guruhlari» ga havola qiladi, pasport shablonida bunday qator yo'q, `dasturga-xos.md` esa moslashtirishni `06` ga joylaydi. Uy vazifasi hamma shablonda 30–40 daqiqa, dasturga-xos da D uchun 20–30.",
+      "tuzatish": "Ishlanmalarda: «`06-yozuvchi-yoriqnomasi.md` dagi yosh guruhlari». Uy vazifasi ko'rsatmalariga (reja, ikki ishlanma, dars-yozish): «30–40 daqiqa, D da 20–30». Pasport jadvaliga: «| Yosh guruhlari | <Faqat D: asosiy 15–18; kichik guruh uchun moslashtirish `06` da> |»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/01-oquv-dasturi.md; umumiy/topshiriqlar/dasturga-xos.md",
+      "joy": "«TASDIQLAYMAN» bloki va «Toshkent, 2026-yil»; dasturga-xos, A, 1-band",
+      "ogirlik": "mayda",
+      "muammo": "a) Sana 2026-yil deb qotirilgan, ish oynasi esa 29-dekabrda tugaydi: rahbar 2027-yilda imzolaydi. b) dasturga-xos vazirlik dasturi «hali qo'limizda yo'q»ligini 01 da ochiq aytishni so'raydi, 01 shabloni esa ichki izoh qolmasin deydi. A5 da «U hali olinmagan» degan gap imzolanadigan hujjatga tushib qolgan.",
+      "tuzatish": "a) «20____-yil “____” ________________» va «Toshkent, 2027-yil». b) 01 uchun rasmiy gap: «Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar)». «Hali olinmagan» degan izoh faqat pasport va `04-manbalar.md` da qoladi."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/03-kompetensiya-matritsasi.md; umumiy/shablonlar/baholash-markazi/01-kasbiy-standart-tahlili.md; umumiy/shablonlar/baholash-markazi/02-test-spetsifikatsiyasi.md; umumiy/shablonlar/baholash-markazi/03-nazariy-test-banki.json; umumiy/shablonlar/baholash-markazi/04-amaliy-topshiriq.md",
+      "joy": "namunaviy kodlar: `A.01.4`, `A.01.5`; matritsa: «N1 | 1, 2, 5»",
+      "ogirlik": "mayda",
+      "muammo": "Yangi standartlarda kod boshqacha: funksiya `A4.3`, vazifa `B1.04.5` (klassifikator). Namunadagi `A.01.5` shakli ishchini eski ko'rinishga boshlaydi va buxgalterning haqiqiy funksiyalariga (B1.5–B5.5) to'g'ri kelmaydi. Matritsada N1 2-mashg'ulotda ham bor, kalendar shablonida esa 2-mashg'ulotda faqat N3: namuna o'z qoidasini buzyapti.",
+      "tuzatish": "Matritsa: «| A4.3 | elektron ma'lumotlar va fayllarni boshqarish | 1, 2 | 2, 3, 9 | N3 | …», «| N1 | 1, 5 | …». B1 namunalari: 01, 02 va 04 da `B1.02.5` (pul va kassa intizomi); bankda, masalan, 1-savol — `B1.02.5`, 2-savol — `B1.04.5` (zaxiralar), 5-savol — `B1.05.5` (asosiy vositalar); qolganlari ham klassifikatordagi vazifalarga bog'lansin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
+      "joy": "ingliz tili dasturlari uchun joy",
+      "ogirlik": "mayda",
+      "muammo": "`dasturga-xos.md` C2–C5 da har mashg'ulot uchun jadval so'raydi (grammatika, leksik mavzu, ko'nikma, matn turi va uzunligi), shablonda bunday bo'lim yo'q, README esa ustun va sarlavhani o'zgartirmaslikni aytadi.",
+      "tuzatish": "Shablonga: «## Darslar xaritasi», ko'rsatma <Faqat C2–C5 va D2 da qoladi, har mashg'ulotga bitta qator> va jadval: | Mashg'ulot | Grammatika | Leksik mavzu, 8–12 so'z | Asosiy ko'nikma | Matn turi va uzunligi |."
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
+      "joy": "«Baholash»: «Bajardi» deyiladi, agar",
+      "ogirlik": "mayda",
+      "muammo": "Ishlanmada natija ikki holatli: «Bajardi» yoki yo'q. amaliy.md da esa to'rt daraja bor. Qaysi darajadan boshlab «bajardi» hisoblanishi aytilmagan, o'qituvchi ham, yozuvchi ham so'raydi.",
+      "tuzatish": "Ko'rsatmaga: «“Bajardi” — `amaliy.md` mezonida kamida “qoniqarli” daraja»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md; umumiy/shablonlar/til-darsi/dars-ishlanma.md; umumiy/shablonlar/README.md",
+      "joy": "C-dasturlar: «Darsning borishi» va «Moslashtirish»",
+      "ogirlik": "mayda",
+      "muammo": "TZ 3.3 tez-tez tanaffusni so'raydi, `dasturga-xos.md` uni dars vaqtiga kiritishni aytadi. Ikkala vaqt jadvalida esa tanaffus qatori yo'q, 80 daqiqa to'liq band. Yozuvchi tanaffusni matnda aytib, vaqtini hisobga olmay qoladi.",
+      "tuzatish": "README 5-bo'limga ikki qator. C1 (aralash): tashkiliy 5, takrorlash 8, yangi mavzu 20, tanaffus 5, amaliy ish 32, mustahkamlash 5, yakun 5 — jami 80. C2–C5: chigilyozdi 7, takrorlash 6, yangi mavzu 15, boshqariladigan mashq 18, tanaffus 5, erkin nutq 19, xatolar 5, yakun 5 — jami 80. «Moslashtirish» ko'rsatmasiga: «tanaffus jadvalda alohida qator»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/dars/dars-ishlanma.md",
+      "joy": "«Darsning borishi» ko'rsatmasi: «1-mashg'ulotda …»",
+      "ogirlik": "mayda",
+      "muammo": "Birinchi mashg'ulot uchun faqat tanishuv va bilim so'rovi aytilgan. Xavfsizlik yo'l-yo'rig'i va imzo varag'i (meyoriy-baza, 9-bo'lim; dasturga-xos, A, 4-band) dars yozuvchiga aytilmagan. 12 kishi qoidasi ham ikki xil: meyoriy-baza uni stend va korxona amaliyotiga, dasturga-xos har guruhga qo'llaydi.",
+      "tuzatish": "Qo'shing: «1-mashg'ulotda “Takrorlash” o'rnida tanishuv, boshlang'ich bilim so'rovi va xavfsizlik yo'l-yo'rig'i bo'ladi: o'quvchi imzo varag'iga qo'l qo'yadi (`qoshimcha/xavfsizlik.md`). Amaliyot stendda yoki korxonada bo'lsa, 12 kishidan katta guruh yo'l-yo'riqda ikkiga bo'linadi (819-son qaror, 2-ilova, 8-band)». dasturga-xos dagi 4-band ham shunday yozilsin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/README.md",
+      "joy": "2-bo'lim, «Qachon ishlatiladi»: `oraliq.md` va `xavfsizlik.md` — T4",
+      "ogirlik": "mayda",
+      "muammo": "Kurs 1-modul tayyor bo'lgach boshlanishi mumkin (TZ 6.3). Birinchi darsga esa xavfsizlik.md dagi yo'l-yo'riq va imzo varag'i, 1-modul oxiriga oraliq-1.md kerak. Ikkalasi ham T4 da, ya'ni hamma darsdan keyin yoziladi.",
+      "tuzatish": "Jadvalda: `xavfsizlik.md` — «1-modul darslari bilan birga, T4 da to'ldiriladi»; `oraliq.md` — «o'z modulining darslari bilan birga». Navbatga har modul oxirida `T2-<kod>-OR<N>` bandi qo'shilsin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/til-darsi/ (hamma fayl); umumiy/topshiriqlar/til-darsi-yozish.md",
+      "joy": "daraja nomlari: «C1 da 15 gacha», «B2–C1 da …»; front matter `mavzu`",
+      "ogirlik": "mayda",
+      "muammo": "a) A2, B1, B2, C1 bu yerda CEFR darajasi, repoda esa B1, B2 va C1 — dastur kodlari: C1 — sun'iy intellekt kursi, C5 — «Ingliz tili, C1». Yozuvchi kodini daraja bilan adashtirishi oson. b) D2 qaysi hajmni olishi aytilmagan. c) Namunada `mavzu` o'zbekcha, `dasturga-xos.md` da «Mavzu ustuni inglizcha».",
+      "tuzatish": "til-darsi-yozish.md boshiga: «Bu yerda A2, B1, B2, C1 — CEFR darajasi, dastur kodi emas: C2 — A2, C3 — B1, C4 — B2, C5 — C1 darajasi. D2 — birinchi yarmida A2, ikkinchi yarmida B1 hajmlari». Olti shablonda: `mavzu: \"Meeting people: jobs and Present Simple\"`, dars ishlanma sarlavhasi ham shunday."
+    },
+    {
+      "fayl": "umumiy/shablonlar/til-darsi/dars-ishlanma.md; umumiy/shablonlar/README.md",
+      "joy": "«Takrorlash» (7 daqiqa) — 1-mashg'ulot; joylashtirish testi",
+      "ogirlik": "mayda",
+      "muammo": "Birinchi darsda takrorlanadigan dars va uy vazifasi yo'q, til shablonida bu holat aytilmagan (oddiy dars shablonida bor). Kirish (joylashtirish) testi qachon o'tishi ham hech qayerda yozilmagan.",
+      "tuzatish": "Ko'rsatmaga: «1-mashg'ulotda “Takrorlash” o'rnini tanishuv, kurs tartibi va daraja uchun 5 ta og'zaki savol egallaydi». README da `joylashtirish-testi.json` yoniga: «ariza kuni, guruh tuzilishidan oldin o'tkaziladi, dars soatiga kirmaydi»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/til-darsi/gapirish-kartochkalari.md; umumiy/shablonlar/til-darsi/dars-ishlanma.md",
+      "joy": "6–10 kartochka va «Erkin nutq» 20 daqiqa",
+      "ogirlik": "mayda",
+      "muammo": "20 daqiqaning 8 tasi yozishga ketadi, gapirishga 12 daqiqa qoladi. Olti kartochka bu vaqtga sig'maydi, qaysi biri darsda ishlatilishi aytilmagan.",
+      "tuzatish": "Kartochkalar ko'rsatmasiga: «Darsda 2–3 kartochka ishlatiladi, sarlavhasiga (in class) yoziladi. Qolgani zaxira: tez tugatgan juftlik va keyingi darsdagi takrorlash uchun»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash/oraliq.md; umumiy/shablonlar/baholash/yakuniy-amaliy.md; umumiy/shablonlar/README.md",
+      "joy": "ingliz tili uchun ko'rsatmalar; README 7-bo'lim, `yakuniy-test-banki.json`",
+      "ogirlik": "mayda",
+      "muammo": "a) Ingliz tili bo'lim testida besh qism bor, namunaviy vaqt esa 30 daqiqa; README nazoratni «Amaliy ish» bosqichiga qo'yadi, til darsida bunday bosqich yo'q. b) yakuniy-amaliy.md da ingliz tili varianti umuman yo'q. c) Yakuniy bankda daraja taqsimoti aytilmagan: TZ uni test spetsifikatsiyasiga qoldiradi, A, C va D da bunday hujjat yo'q.",
+      "tuzatish": "a) oraliq.md: «Ingliz tilida bo'lim testi to'liq mashg'ulot: kirish 5, tinglash 10, o'qish 15, grammatika va leksika 10, yozish 20, gapirish 15 (juftlikda), yakun 5 — jami 80 daqiqa».\nb) yakuniy-amaliy.md: «Ingliz tilida: yozma ish (ikki topshiriq) va juftlikda gapirish; tinglash, o'qish va grammatika yakuniy testda. Mezon — baholash-mezonlari.md, “Yozish va gapirishni baholash”».\nc) README: «daraja: 40 foiz oson, 40 foiz o'rta, 20 foiz qiyin»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash-markazi/02-test-spetsifikatsiyasi.md",
+      "joy": "3-bo'lim, savollar taqsimoti",
+      "ogirlik": "mayda",
+      "muammo": "b-hujjatlar-yozish har 50 talik blokka qaysi funksiyadan nechta savol tushishini jadvalda berishni, b-blok-yozish esa shu jadvalga qarab ishlashni so'raydi. Shablonda blok bo'yicha jadval yo'q.",
+      "tuzatish": "3-bo'lim oxiriga:\n### Bloklar bo'yicha taqsimot\n\n| Blok | Savollar | Mehnat funksiyalari va soni | Oson | O'rta | Qiyin | Amaliy topshiriqlar |\n|---|---|---|---|---|---|---|\n| 1 | 001–050 | B1.01.5 — 20, B1.02.5 — 30 | 15 | 25 | 10 | B1-AT-01 – B1-AT-03 |\n\n<Olti qator. Ustunlar yig'indisi yuqoridagi jadvalga teng.>"
+    },
+    {
+      "fayl": "umumiy/shablonlar/README.md; umumiy/topshiriqlar/b-blok-yozish.md; tools/boshqaruv.py",
+      "joy": "README 2-bo'lim, `03-nazariy-test-banki.json` qatori",
+      "ogirlik": "mayda",
+      "muammo": "README savollarni to'g'ridan-to'g'ri `03-…json` ga yozdiradi, b-blok-yozish esa `bank/blok-<K>.json` ga yozib, `03` ga tegmaslikni aytadi. Bankni yig'adigan buyruq hali yo'q.",
+      "tuzatish": "README qatori: «`bank/blok-<K>.json` → `03-nazariy-test-banki.json` | T2, har blokda 50 savol; yig'ma faylni boshqaruvchi tuzadi».\nboshqaruv.py ga: def bank_yig(kod): p = dastur_yoli(kod); s = [q for f in sorted((p / \"bank\").glob(\"blok-*.json\")) for q in json.loads(f.read_text(encoding=\"utf-8\"))[\"savollar\"]]; (p / \"03-nazariy-test-banki.json\").write_text(json.dumps({\"dastur\": p.name, \"savollar\": s}, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")"
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash-markazi/06-jarayon-hujjatlari/ (ariza, baholash-varagi, bayonnoma); umumiy/shablonlar/qoshimcha/ishga-joylashish.md",
+      "joy": "front matter, `mutaxassis_tekshiruvi: tavsiya`",
+      "ogirlik": "mayda",
+      "muammo": "Boshqa shablonlarda «# B3 — shart» yoki «# A5–A9 — shart» izohi bor, shu to'rttasida yo'q. README esa A5, A6, A9 va B3 ning hamma faylida `shart` bo'lishini aytadi.",
+      "tuzatish": "Uch shaklda: `mutaxassis_tekshiruvi: tavsiya   # B3 — shart`. ishga-joylashish.md da: `mutaxassis_tekshiruvi: tavsiya   # A5–A9 — shart, qolganida tavsiya`."
+    },
+    {
+      "fayl": "umumiy/shablonlar/baholash-markazi/06-jarayon-hujjatlari/ekspert-yoriqnomasi.md; umumiy/shablonlar/README.md; umumiy/meyoriy-baza.md",
+      "joy": "ekspert-yoriqnomasi: «begona odam kirdi» qatori; README: «(4 shakl)»; meyoriy-baza: 1-bo'lim, «Rasmiy tarkib va bizning fayllar»",
+      "ogirlik": "mayda",
+      "muammo": "a) «Bayonnomaga izoh yoziladi (Nizom, 31-band)»: bandda faqat begonani kiritmaslik bor, bayonnoma shaklida izoh uchun joy yo'q. b) meyoriy-baza `06-…` da sertifikat, pasport va imtihon sxemasi ham bo'ladi deydi, README va b-blok-yozish da faqat to'rt shakl.",
+      "tuzatish": "a) «chiqarib yuboriladi (Nizom, 31-band); holat baholash varag'ining 3-bo'limiga yoziladi (markaz tartibi)». b) README izohi: «Sertifikat, pasport va imtihon sxemasi Nizomning 1–3-ilovalarida tasdiqlangan: ular qayta tuzilmaydi, `00-meyoriy-asos.md` da havola beriladi»; meyoriy-baza dagi gap shunga moslansin."
+    },
+    {
+      "fayl": "umumiy/shablonlar/qoshimcha/ishga-joylashish.md",
+      "joy": "bosh ko'rsatma, D-dasturlar",
+      "ogirlik": "mayda",
+      "muammo": "«1-, 4-bo'limlar qoladi, 7- va 9-bo'limlar o'chiriladi» — 2-, 3-, 5-, 6-, 8- va 10-bo'limlar haqida hech narsa aytilmagan.",
+      "tuzatish": "«D-dasturlarda fayl kasb tanlash haqida bo'ladi: 1-, 3-, 4-, 5-, 6- va 10-bo'limlar 15–18 yoshga moslanadi, 2-, 7-, 8- va 9-bo'limlar o'chiriladi»."
+    },
+    {
+      "fayl": "umumiy/shablonlar/hujjatlar/metodist-xulosasi.md",
+      "joy": "«Soatlar» ko'rsatmasi: amaliy bosqichlarning haqiqiy ulushi",
+      "ogirlik": "mayda",
+      "muammo": "O'lchov berilmagan. README taqsimotida (4 nazariy, 28 aralash, 28 amaliy) amaliy ish 2 160–2 440 daqiqa, ya'ni 4 800 daqiqaning 45–51 foizi. Metodist uni 70 foizlik soat ulushi bilan solishtirib, bo'lmagan kamchilik yozadi.",
+      "tuzatish": "Ko'rsatmaga: «Soat bo'yicha ulush 70 foiz, daqiqa bo'yicha 45–51 foiz normal: tashkiliy qism, takrorlash va yakun ham amaliy soat ichida. 45 foizdan past bo'lsa — kamchilik»."
+    },
+    {
+      "fayl": "QARORLAR.md",
+      "joy": "yangi qaror kerak",
+      "ogirlik": "mayda",
+      "muammo": "TZ 4.7 dars vaqtini bir xil bergan. README nazariy va amaliy dars uchun, til shabloni ingliz tili uchun boshqa taqsimot kiritgan, bu tanlov QARORLAR.md da yo'q (TZ 7.1, 2-band).",
+      "tuzatish": "«18. 2026-12-22 · ishchi (asosiy). Dars vaqti turga qarab taqsimlanadi (umumiy/shablonlar/README.md, 5-bo'lim), ingliz tilida bosqichlar boshqa: chigilyozdi, boshqariladigan mashq, erkin nutq. Nega: 30/70 nisbat va til darsining tabiiy tartibi shuni talab qiladi. Muqobili — hamma darsda TZ 4.7 taqsimoti.»"
+    },
+    {
+      "fayl": "umumiy/topshiriqlar/dars-yozish.md; umumiy/shablonlar/hujjatlar/06-yozuvchi-yoriqnomasi.md",
+      "joy": "«Avval o'qing», 3–5-bandlar",
+      "ogirlik": "mayda",
+      "muammo": "O'qish hajmi og'ir: A5 da `06` qariyb 8 000 so'z, jami ro'yxat 20 000 so'zdan ortiq, namuna dars va oldingi darsdan tashqari. Bitta darsga buning ozgina qismi kerak, o'qish esa mingdan ortiq darsda takrorlanadi.",
+      "tuzatish": "dars-yozish.md: «3. `06-…` — o'quv misoli, “Xavfsizlik chegaralari” va o'z modulingiz bo'limi; qolganini jadvaldan mashg'ulot raqami bo'yicha qidiring. 4. `04-manbalar.md` — “Manbalar jadvali” va mavzuga oid bo'lim. 5. Glossariydan faqat shu mavzu atamalari». 06 shabloniga: «Hajmi 5 000 so'zgacha; mashg'ulotga xos ma'lumot modul bo'limida turadi»."
+    },
+    {
+      "fayl": "tools/tekshir.py",
+      "joy": "NATIJA_KODI; pasport_kodlari",
+      "ogirlik": "mayda",
+      "muammo": "`N95` niqob natija kodi deb olinadi. Sinadim: A9 pasportida «N95 niqob» bo'lsa, «pasportdagi N95 natijasi hech bir mashg'ulotda yo'q» degan XATO chiqadi. A7–A9 da bu so'z ko'p uchraydi, ishchi sababini topolmaydi.",
+      "tuzatish": "NATIJA_KODI = re.compile(r\"\\bN(?:[1-9]|1\\d)\\b\") — pasportda natija 15 tadan oshmaydi. /tmp dagi nusxada sinaldi: N95 xatosi yo'qoldi, A1–A5 to'plamlarida natija o'zgarmadi."
+    }
+  ],
+  "tekshiruvchi_izohi": "T0-01 ham, T0-02 ham «otmadi»: har birida jiddiy kamchilik bor. Tekshirilgan holat — b8e91bd commiti (08:16): tekshiruv paytida qo'shilgan dasturga-xos.md, yangilangan meyoriy-baza va ishchi yo'riqnomasi ham hisobga olindi. To'g'ri chiqqani: tashkilot.yaml, TZ 8-bo'limi va 5.4-band so'zma-so'z ko'chirilgan; olti JSON shablon yaroqli, namunaviy testlardagi kalitlar, taqsimot va hisoblar to'g'ri; skript 602 ta shablon ko'rsatmasining hammasini taniydi; sun'iy matn bilan to'ldirilgan A3 va C2 dars nusxasi majburiy bo'lim, ustun va daqiqa bo'yicha xatosiz o'tdi. lex.uz dan solishtirildi va mos keldi: 369-son (3-ilova, 8–38-bandlar va bayonnoma shakli; reglament, 17-band), 527-son (9-, 18-, 25-, 29-, 33-bandlar), 304-son (3-ilova, 2-band), 819-son (2-ilova, 8-band), PF-115 (3-band), O'RQ-637 (34-, 35-moddalar), O'RQ-642 (82-, 84-moddalar), 88-son (6-ilova, 9-band). Ishchi o'rnida ko'rib chiqildi: A5 ning 8- va 28-darslari (reja, topshiriq va `06` bilan), C2 ning 1-darsi (shablondan yig'ilgan nusxa bilan). Kamchiliklar asosan uch joyda: xavfsizlik uyga beriladigan materialga yetmagan, nazorat va o'tish qoidalari tarqoq, B tekshiruvi bosqichga moslanmagan. A1–A5 hujjatlari shu bo'shliqlar sababli allaqachon har xil chiqyapti, shuning uchun avval 3-, 5- va 7-jiddiy kamchilikni tuzatib, keyin beshala to'plamni moslash ma'qul. Cheklovlar: haqiqiy dars hali yozilmagan, shuning uchun hajm va vaqt bahosi shablondagi oraliqlardan olingan taxminiy hisob. `dasturlar/` dagi misollar 08:19–08:23 oralig'idagi holatga oid: bu fayllar tekshiruv paytida ham yangilanib turdi. Skript uchun taklif qilingan kod /tmp dagi nusxada sinaldi, repoga kiritilmagan.",
+  "tekshirildi": "2026-12-22"
+}
