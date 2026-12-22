@@ -1091,6 +1091,10 @@ def jurnal(ishchi: str, matn: str) -> None:
     JURNAL.write_text(f"{eski}\n\n## {hozir():%Y-%m-%d %H:%M} UTC · {ishchi}\n{qatorlar}\n", encoding="utf-8")
 
 
+# TZ 6-bo'lim: A — 9 × 60, C — 5 × 120, D — 2 × 72 mashg'ulot; T4 — har dasturga va kasbga bittadan
+REJA = {"A": 540, "CD": 744, "T4": 19}
+
+
 def holat(ishchi: str, joriy: str | None) -> None:
     bandlar = [(m.group(1), m.group(2)) for m in BAND.finditer(NAVBAT.read_text(encoding="utf-8"))]
     tayyor = sum(b == "x" for b, _ in bandlar)
@@ -1107,11 +1111,20 @@ def holat(ishchi: str, joriy: str | None) -> None:
     if joriy is None:
         m = re.search(r"^- Hozir: (.*)$", matn, flags=re.MULTILINE)
         joriy = m.group(1) if m else "—"
-    foiz = round(100 * tayyor / len(bandlar)) if bandlar else 0
+    # Navbatga hali qo'shilmagan bosqichlar ham hisobga olinadi, aks holda foiz aldaydi.
+    dars_id = re.compile(r"^T[23]-[A-D]\d-M\d+$")
+    darslar = [b for b, i in bandlar if dars_id.match(i)]
+    t2_dars = sum(1 for _, i in bandlar if re.match(r"^T2-A\d-M\d+$", i))
+    t3_dars = sum(1 for _, i in bandlar if re.match(r"^T3-[CD]\d-M\d+$", i))
+    t4_soni = sum(1 for _, i in bandlar if i.startswith("T4-"))
+    jami = len(bandlar) + (REJA["A"] - t2_dars) + (REJA["CD"] - t3_dars) + max(0, REJA["T4"] - t4_soni)
+    foiz = 100 * tayyor / jami if jami else 0
+    oxirgi_dars = sum(1 for i in songgi if dars_id.match(i))
     qarash = [
         "## Bir qarashda",
-        f"- Bajarildi: {tayyor} / {len(bandlar)} band ({foiz}%)" + (f", chiqmagani: {chiqmadi}" if chiqmadi else ""),
-        f"- Oxirgi 12 soatda: {len(songgi)} band",
+        f"- Bajarildi: {tayyor} / {jami} band ({foiz:.1f}%)".replace(".", ",") + (f", chiqmagani: {chiqmadi}" if chiqmadi else ""),
+        f"- Shundan darslar: {sum(b == 'x' for b in darslar)} / {REJA['A'] + REJA['CD']}",
+        f"- Oxirgi 12 soatda: {len(songgi)} band, shundan {oxirgi_dars} dars",
         f"- Hozir: {joriy}", "",
     ]
     jadval = ["## Bosqichlar", "| Bosqich | Jami | Tayyor |", "|---|---|---|"]
@@ -1122,7 +1135,7 @@ def holat(ishchi: str, joriy: str | None) -> None:
     matn = re.sub(r"^## Bir qarashda\n.*?(?=^## )", lambda _: "\n".join(qarash) + "\n", matn, count=1, flags=re.MULTILINE | re.DOTALL)
     matn = re.sub(r"^## Bosqichlar\n.*\Z", lambda _: "\n".join(jadval) + "\n", matn, count=1, flags=re.MULTILINE | re.DOTALL)
     HOLAT.write_text(matn, encoding="utf-8")
-    print("\n".join(qarash[1:4]))
+    print("\n".join(qarash[1:5]))
 
 
 def main() -> int:
