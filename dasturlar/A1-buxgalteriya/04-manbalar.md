@@ -50,6 +50,8 @@ A harfli funksiyalar 33130002 ga, B harflilari 33130001 ga tegishli. Ichki vazif
 
 **Imtihon va davomat.** Yakuniy test ecosys.mehnat.uz ga joylangan savollar bilan o'tadi, o'tish chegarasi — 71 ball (25-band). Soatlarning yarmidan ko'pini uzrsiz qoldirgan tinglovchi chetlashtiriladi (29-band). 120 soatda bu 60 soat.
 
+**Yakuniy hujjat.** Vaucher guruhida sertifikat beriladi, namunasi nizomning 1-ilovasida (manba: 2). Pullik guruh — qo'shimcha ta'lim, unda ta'lim olganlik to'g'risidagi guvohnoma beriladi (manba: 38, 6-ilova, 9-band, «l»).
+
 **Video dars.** Nazariy qismda video ishlatilsa yoki dars onlayn bo'lsa, o'sha soatlar uchun haq 50 foizga kamayadi (20-, 21-bandlar). Shuning uchun video darslarimiz uyda ko'riladigan qo'shimcha: ular sinf soatiga kirmaydi.
 
 **Kurs turi.** 5 haftadan 25 haftagacha davom etadigan o'qitish o'rta muddatli hisoblanadi, guruh odatda 5–20 kishi (manba: 37, 3-ilova, 16-, 22-bandlar). Haftasiga 3 mashg'ulot bilan kurs 20 hafta, intensiv shaklda 8 hafta davom etadi: ikkalasi ham shu oraliqda.
@@ -60,14 +62,17 @@ A harfli funksiyalar 33130002 ga, B harflilari 33130001 ga tegishli. Ichki vazif
 
 **Yo'l-yo'riq.** Kirish yo'l-yo'rig'i guruhi 12 kishidan oshmaydi va jurnalda qayd etiladi (manba: 29, 2-ilova, 8-band). Birinchi mashg'ulotda katta guruh ikkiga bo'linadi, har tinglovchi imzo varag'iga imzo chekadi.
 
-**Kompyuterda ishlash** (manba: 30; hujjat ruscha, kasbiy foydalanuvchilar uchun yozilgan):
+**Kompyuterda ishlash.** Asosiy hujjat — 0113-26-son sanitariya qoidasi, 2027-yil 15-martdan kuchga kiradi (manba: 46). Darsda shu talablar o'rgatiladi:
 
-- ekran ko'zdan 500 mm dan yaqin turmaydi, eng qulayi — 600–700 mm (4.14-band);
-- tabiiy yorug'lik yon tomondan, afzali chapdan tushadi (4.7-band);
+- ekran ko'zdan 600–700 mm masofada turadi, belgi o'lchamiga qarab 500 mm gacha yaqinlashtirish mumkin (28-band);
+- yorug'lik ko'zni qamashtirmaydi va ekranda aks etmaydi (18-band);
+- har ish joyiga kamida 6 m² maydon to'g'ri keladi (2-band), 16 ish joyli xona uchun bu 96 m²;
+- kompyuter himoya yerga ulash kontakti bor tarmoqqa ulanadi (38-band).
+
+2027-yil 14-martgacha 0224-07-son qoida amal qiladi (manba: 30, ruscha). Yangi hujjatda tanaffus va kuyindi hidi haqida band yo'q. Shuning uchun eski qoidadan olingan ikki talab kursda markaz qoidasi bo'lib qoladi:
+
 - tanaffussiz ish 2 soatdan oshmaydi, tanaffus — 15 daqiqa (7.5-, 7.6-bandlar);
 - kuyindi hidi chiqsa, ish darhol to'xtatiladi, jihoz o'chiriladi va rahbarga aytiladi (3.5.5-band).
-
-Shu mavzuda yangi qoida ham tasdiqlangan: ish joylari va kompyuter zallari haqidagi 0113-26-son sanitariya qoidasi 2027-yil 15-martdan kuchga kiradi (Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori, https://lex.uz/uz/docs/-8667602). Matni lex.uz da hali ochilmagan: [TEKSHIRILSIN: 0113-26 dagi ekran masofasi, tanaffus va xona talablari].
 
 **Maxfiylik.** Buxgalteriya registrlarini faqat rahbar ruxsati bilan yoki qonunda aytilgan holda ko'rish mumkin; ko'rgan odam sirni saqlaydi (manba: 5, 28-modda). Xodimning shaxsiy ma'lumoti uning roziligisiz tarqatilmaydi (manba: 31, 28-modda). Elektron raqamli imzoning yopiq kaliti faqat egasiga ma'lum bo'ladi (manba: 24, 3-modda).
 
@@ -88,7 +93,7 @@ Hisobni yuritishni rahbar o'zi bajaradi, xodimga topshiradi, shartnoma asosida b
 | Elektron jadval | Microsoft Excel (Microsoft 365) | LibreOffice Calc 26.8 | 35 |
 | Buxgalteriya dasturi | 1C:Buxgalteriya 8, O'zbekiston uchun konfiguratsiya, 3.0-tahrir | tayyor formulali `Moviy_ip_dastur.xlsx` jadvali (tuzilishi `06-yozuvchi-yoriqnomasi.md` da) | 34 |
 | Soliq hisoboti shakllari | 3221-son buyruq bilan tasdiqlangan shakllar, oxirgi o'zgarish — 2026-yil 5-noyabr | qog'oz nusxasi | 15 |
-| Moliyaviy hisobot shakllari | 1-ilova (balans), 2-ilova (moliyaviy natijalar) | qog'oz nusxasi | 13 |
+| Moliyaviy hisobot shakllari | 1-ilova (balans), 2-ilova (moliyaviy natijalar): 2026-yil hisoboti uchun; 2027-yildan MHMS amalda | qog'oz nusxasi | 13, 40 |
 | Hisobvaraqlar rejasi | 21-sonli BHMS, 2025-yil 1-yanvardan amalda | qog'oz nusxasi | 6 |
 
 1C dasturining O'zbekiston konfiguratsiyasi bo'yicha ishlab chiqaruvchining o'zbekcha imtihon to'plami ham bor (2025-yil sentabr). Aniq reliz raqami har markazda boshqacha: [TEKSHIRILSIN: sinf kompyuterlariga o'rnatilgan 1C relizi va interfeys tili].
@@ -141,10 +146,10 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 3 | «Iqtisodiyot, moliya va audit» tarmoq malaka ramkasi, UZ-TMR-2026-T1.0-031 | https://mmtri.uz/uz/pdf-opke-tmr/23/ | 2026-12-22 | kasb kodlari va darajalari |
 | 4 | «Buxgalterlar» kasbiy standarti, yakuniy loyiha, 2026-yil | https://mmtri.uz/media/ks/2._KS_Buxgalterlar_yakuniy_3.pdf | 2026-12-22 | mehnat funksiyalari, ta'lim va staj talabi |
 | 5 | O'RQ-404-son «Buxgalteriya hisobi to'g'risida»gi Qonun, 2016-yil 13-aprel | https://lex.uz/uz/docs/-2931253 | 2026-12-22 | hamma modul: hujjat rekvizitlari, ikkiyoqlama yozuv, inventarizatsiya, hisobot, maxfiylik |
-| 6 | 21-sonli BHMS: hisobvaraqlar rejasi va uni qo'llash yo'riqnomasi, ro'yxat raqami 3593, 2024-yil 27-dekabr | https://lex.uz/uz/docs/-7282737 | 2026-12-22 | hisobvaraq raqamlari va provodkalar: 6-mashg'ulotdan boshlab |
-| 7 | 1-sonli BHMS «Moliyaviy hisobotni taqdim etish va hisob siyosati», ro'yxat raqami 3544 | https://lex.uz/uz/docs/-7050497 | 2026-12-22 | hisob siyosati: 22- va 49-mashg'ulotlar |
+| 6 | 21-sonli BHMS: hisobvaraqlar rejasi va uni qo'llash yo'riqnomasi, ro'yxat raqami 3593, 2024-yil 27-dekabr; oxirgi o'zgarish — 3593-2, 2026-yil 13-mart | https://lex.uz/uz/docs/-7282737 | 2026-12-22 | hisobvaraq raqamlari va provodkalar: 6-mashg'ulotdan boshlab |
+| 7 | 1-sonli BHMS «Moliyaviy hisobotni taqdim etish va hisob siyosati», ro'yxat raqami 3544; 2026-yil 31-dekabrgacha amalda | https://lex.uz/uz/docs/-7050497 | 2026-12-22 | 2026-yil hisob siyosati va hisoboti: 22-, 37–39-, 49- va 55-mashg'ulotlar |
 | 8 | 4-sonli BHMS «Tovar-moddiy zaxiralar», ro'yxat raqami 3259 | https://lex.uz/uz/docs/-4890446 | 2026-12-22 | AVECO, FIFO, inventar chegarasi, ishonchnoma: 16–20-mashg'ulotlar |
-| 9 | 5-sonli BHMS «Asosiy vositalar», ro'yxat raqami 3546 | https://lex.uz/uz/docs/-7058293 | 2026-12-22 | boshlang'ich qiymat, amortizatsiya: 21–23-mashg'ulotlar |
+| 9 | 5-sonli BHMS «Asosiy vositalar», ro'yxat raqami 3546; 2028-yil 1-yanvargacha amalda | https://lex.uz/uz/docs/-7058293 | 2026-12-22 | boshlang'ich qiymat, amortizatsiya: 21–23-mashg'ulotlar |
 | 10 | 19-sonli BHMS «Inventarizatsiyani tashkil etish va o'tkazish», ro'yxat raqami 3548 | https://lex.uz/uz/docs/-7058433 | 2026-12-22 | 24-mashg'ulot |
 | 11 | 20-sonli BHMS: kichik tadbirkorlikda soddalashtirilgan hisob, ro'yxat raqami 2501 | https://lex.uz/uz/docs/-2222824 | 2026-12-22 | kichik korxona uchun jurnal va kitob; YaTT ga tatbiq etilmasligi (2-band) |
 | 12 | Buxgalteriya hisobida hujjatlar va hujjatlar aylanishi to'g'risidagi nizom, ro'yxat raqami 3538 | https://lex.uz/uz/docs/-7041901 | 2026-12-22 | hujjatni tuzish, tekshirish, tuzatish, saqlash: 10- va 11-mashg'ulotlar |
@@ -155,7 +160,7 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 17 | Prezidentning 2026-yil 23-iyundagi PF-115-son farmoni | https://lex.uz/uz/docs/-8283656 | 2026-12-22 | eng kam ish haqi va bazaviy hisoblash miqdori (3-band) |
 | 18 | Jamg'arib boriladigan pensiya badallari nizomi, ro'yxat raqami 3577 | https://lex.uz/uz/docs/-7231786 | 2026-12-22 | badalni hisoblash va to'lash: 30-mashg'ulot |
 | 19 | Prezidentning 2018-yil 26-dekabrdagi PQ-4086-son qarori, 5-band | https://lex.uz/uz/docs/-4131684 | 2026-12-22 | badal miqdori — 0,1 foiz |
-| 20 | Markaziy bankning naqd pul bo'yicha yo'riqnomasi, ro'yxat raqami 3977, 2026-yil 17-noyabr | https://lex.uz/uz/docs/-8602667 | 2026-12-22 | kassadagi pul chegarasini rahbar belgilaydi (32-band): 13-mashg'ulot |
+| 20 | Markaziy bankning naqd pul bo'yicha yo'riqnomasi, ro'yxat raqami 3977; 2027-yil 19-fevraldan amalda | https://lex.uz/uz/docs/-8602667 | 2026-12-22 | kassadagi pul chegarasini rahbar belgilaydi (32-band): 12- va 13-mashg'ulotlar |
 | 21 | Naqd pulsiz hisob-kitoblar to'g'risidagi nizom, ro'yxat raqami 3229 | https://lex.uz/uz/docs/-4790646 | 2026-12-22 | to'lov hujjatlari: 14-mashg'ulot |
 | 22 | Vazirlar Mahkamasining 2020-yil 14-avgustdagi 489-son qarori, hisobvaraq-faktura nizomi | https://lex.uz/uz/docs/-4948595 | 2026-12-22 | elektron hisobvaraq-faktura: 26-mashg'ulot |
 | 23 | Vazirlar Mahkamasining 2021-yil 28-apreldagi 249-son qarori | https://lex.uz/uz/docs/-5394977 | 2026-12-22 | mahsulot kodi (MXIK), elektron ishonchnoma: 26- va 27-mashg'ulotlar |
@@ -165,7 +170,7 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 27 | O'RQ-677-son «Auditorlik faoliyati to'g'risida»gi Qonun | https://lex.uz/uz/docs/-5307886 | 2026-12-22 | vakolat chegarasi |
 | 28 | O'RQ-787-son «Soliq maslahatiga oid faoliyat to'g'risida»gi Qonun | https://lex.uz/uz/docs/-6141486 | 2026-12-22 | vakolat chegarasi |
 | 29 | Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori | https://lex.uz/uz/docs/-7942768 | 2026-12-22 | xavfsizlik yo'l-yo'rig'i va jurnal: 1-mashg'ulot |
-| 30 | Sanitariya qoidalari 0224-07: kompyuter bilan ishlash, 2007-yil 29-mart (ruscha) | https://lex.uz/docs/1886332 | 2026-12-22 | ekran masofasi, yorug'lik, tanaffus: 1-, 4-mashg'ulotlar |
+| 30 | Sanitariya qoidalari 0224-07: kompyuter bilan ishlash, 2007-yil 29-mart (ruscha); 2027-yil 14-martgacha amalda | https://lex.uz/docs/1886332 | 2026-12-22 | tanaffus va kuyindi hidi (endi markaz qoidasi): 1-, 4-mashg'ulotlar |
 | 31 | O'RQ-547-son «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun | https://lex.uz/uz/docs/-4396419 | 2026-12-22 | xodim ma'lumotlari maxfiyligi: 1-, 29-mashg'ulotlar |
 | 32 | O'RQ-637-son «Ta'lim to'g'risida»gi Qonun | https://lex.uz/uz/docs/-5013007 | 2026-12-22 | o'quv rejasi tarkibi (35-modda) |
 | 33 | IFAC va AAT: An Illustrative Competency Framework for Accounting Technicians, 2019 | https://www.ifac.org/system/files/publications/files/IFAC-AAT-An-Illustrative-Competency-Framework-for-Accounting-Technicians.pdf | 2026-12-22 | xorijiy dastur bilan solishtirish |
@@ -173,8 +178,18 @@ Farqi: bizda ish haqi soliqlari, YaTT hisobi va soliq hisobotini elektron topshi
 | 35 | The Document Foundation: LibreOffice 26.8.3, 2026-yil 12-noyabr | https://blog.documentfoundation.org/blog/2026/11/12/announcement-of-libreoffice-26-8-3/ | 2026-12-22 | bepul jadval dasturi, Windows 10 va undan yangisi |
 | 36 | kasbegasi.uz: Toshkent bo'yicha vakansiyalar bazasi | https://kasbegasi.uz/vakansiyalar?q=buxgalter | 2026-12-22 | lavozim nomlari: 56-mashg'ulot |
 | 37 | Vazirlar Mahkamasining 2021-yil 5-apreldagi 183-son qarori | https://lex.uz/uz/docs/-5354947 | 2026-12-22 | kurs muddati va guruh hajmi |
+| 38 | Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band | https://lex.uz/uz/docs/-5877863 | 2026-12-22 | xona yorug'ligi 400 lyuks; pullik guruhda beriladigan guvohnoma («l») |
+| 39 | Prezidentning 2026-yil 26-maydagi PF-100-son farmoni | https://lex.uz/uz/docs/-8236831 | 2026-12-22 | umumiy rejim chegarasi (2-band), soddalashtirilgan QQS tartibi (5–7-bandlar): 40-mashg'ulot |
+| 40 | 1-sonli MHMS «Moliyaviy hisobotlarda axborotlarni taqdim etish va yoritib berish», ro'yxat raqami 3923; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8405084 | 2026-12-22 | moliyaviy hisobotning yangi qoidasi: 37–39-, 55-mashg'ulotlar |
+| 41 | 2-sonli MHMS «Moliyaviy hisobotlarni tayyorlash asoslari: hisob siyosati va hisob baholari», ro'yxat raqami 3810; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8130039 | 2026-12-22 | hisob siyosatining yangi qoidasi: 22-, 49-mashg'ulotlar |
+| 42 | Moliyaviy hisobotni tuzish va taqdim etishning konseptual asoslari, ro'yxat raqami 3854; 2027-yil 1-yanvardan amalda | https://lex.uz/uz/docs/-8261487 | 2026-12-22 | yangi standartlarning umumiy tushunchalari, dars yozuvchi uchun |
+| 43 | Prezidentning 2025-yil 15-sentabrdagi PQ-282-son qarori, 2-ilova | https://lex.uz/uz/docs/-7728924 | 2026-12-22 | MHMSga 2027-yil 1-yanvardan bosqichma-bosqich o'tish |
+| 44 | Markaziy bankning naqd pul bo'yicha avvalgi yo'riqnomasi, ro'yxat raqami 3003; 2027-yil 18-fevralgacha amalda | https://lex.uz/uz/docs/-3716827 | 2026-12-22 | kassadagi pul chegarasini bank korxona bilan kelishib belgilaydi (17-, 21-bandlar): 12- va 13-mashg'ulotlar |
+| 45 | Vazirlar Mahkamasining 2025-yil 26-dekabrdagi 830-son qarori, hisobvaraq-fakturaning xavf darajasi nizomi | https://lex.uz/uz/docs/-7962143 | 2026-12-22 | yuqori xavfli hisobvaraq-faktura bo'yicha QQS (14-band): 41-mashg'ulot |
+| 46 | Sanitariya qo'mitasining 2026-yil 1-dekabrdagi 10-son qarori: 0113-26-son sanitariya qoidasi; 2027-yil 15-martdan amalda | https://lex.uz/uz/docs/-8667602 | 2026-12-22 | ekran masofasi, yorug'lik, ish joyi maydoni: 1-, 4-mashg'ulotlar |
+| 47 | Markaziy bankning 2026-yil 16-dekabrdagi press-relizi: asosiy stavka 14 foiz | https://cbu.uz/uz/monetary-policy/publications/press-releases/5204267/ | 2026-12-22 | penya hisobi: 46-mashg'ulot |
 
-lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — havola oxiridagi son. 30-manba faqat ruscha: `python3 tools/lexmatn.py 1886332 --kirill`. Hisobvaraqlar rejasining eski matni (ro'yxat raqami 1181, 2002-yil) 2025-yil 1-yanvardan kuchini yo'qotgan, internetdagi eski darsliklar o'shanga tayanadi.
+lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — havola oxiridagi son. 30-manba faqat ruscha: `python3 tools/lexmatn.py 1886332 --kirill`. 46-manbaning matni alohida faylda: https://lex.uz/pdffile/-8667602. Hisobvaraqlar rejasining eski matni (ro'yxat raqami 1181, 2002-yil) 2025-yil 1-yanvardan kuchini yo'qotgan, internetdagi eski darsliklar o'shanga tayanadi.
 
 ## Topilmagan ma'lumotlar
 
@@ -186,3 +201,6 @@ lex.uz hujjatlari `python3 tools/lexmatn.py <raqam>` bilan o'qiladi, raqam — h
 | 2027-yil uchun yangi stavka, eng kam ish haqi va bazaviy hisoblash miqdori | Soliq kodeksining 2027-yil 1-yanvardagi tahriri, lex.uz | 2026-12-22 | asosiy stavkalar o'zgarmagan; `05-yangilanadigan-raqamlar.md` da alohida jadval |
 | Sinfdagi 1C relizi | markazdan so'raladi | 2026-12-22 | 7-modul umumiy tamoyil bilan yoziladi, menyu nomi taxminiy deb belgilanadi |
 | Buxgalterlar daromadi bo'yicha rasmiy statistika | qidirilmadi | 2026-12-22 | raqam yozilmaydi |
+| 2026-yil hisoboti uchun MHMSga o'tish tartibi, yangi hisobot shakllari, kichik korxona hisoboti tarkibi | lex.uz, 1- va 2-sonli MHMS, 3567-son nizom matni; buxgalter.uz sharhi, 2026-yil 15-oktabr: alohida standart kutilmoqda (https://buxgalter.uz/publish/doc/text217811_nsbu_i_nsfo_kakie_standarty_budut_deystvovat_ichtoizmenitsya) | 2026-12-22 | 2026-yil hisoboti 3567-son shakllarda tuziladi; `05-yangilanadigan-raqamlar.md` da belgi qo'yilgan |
+| Soliq organi hisobotni shakllantirish tartibi (Vazirlar Mahkamasi qarori) | lex.uz, veb-qidiruv | 2026-12-22 | Soliq kodeksining 81-moddasidagi qoidaning o'zi o'rgatiladi |
+| Birinchi yarim oy bo'nagi va 50 foizlik chegara haqida rasmiy tushuntirish | lex.uz, Mehnat kodeksiga tushuntirishlar | 2026-12-22 | bo'nak ish haqining birinchi qismi deb olindi (`06-yozuvchi-yoriqnomasi.md`, 15-kelishuv) |

@@ -11,7 +11,7 @@ mutaxassis_tekshiruvi: tavsiya
 
 Raqamlar dastur bilan hisoblab tekshirilgan: har jadvalda debet kreditga, aktiv passivga teng. Bitta sonni ham o'zgartirmang, chunki u keyingi o'nlab darsga o'tadi.
 
-Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval, «O'quv kelishuvlari», «Yozish qoidalari», «Atamalar» va «Xavfsizlik chegaralari». Keyin «Mashg'ulotlar bo'yicha raqamlar» jadvalidan o'z mashg'ulotingiz qatorini, fayl oxiridan modulingiz eslatmasini toping. Qolgan jadvallarga shu qator ishora qilganda qaraysiz.
+Hamma yozuvchi o'qiydigan joylar: «Doimiy o'quv misoli» boshidagi ikki jadval, «Qaysi yilning qoidasi», «O'quv kelishuvlari», «Yozish qoidalari», «Atamalar» va «Xavfsizlik chegaralari». Keyin «Mashg'ulotlar bo'yicha raqamlar» jadvalidan o'z mashg'ulotingiz qatorini, fayl oxiridan modulingiz eslatmasini toping. Qolgan jadvallarga shu qator ishora qilganda qaraysiz.
 
 ## Doimiy o'quv misoli
 
@@ -25,7 +25,7 @@ Hamma nom o'ylab topilgan, narxlar esa o'quv raqami, bozor narxi emas. Darsda ko
 | Manzili va aloqasi | Toshkent shahri, Namuna ko'chasi, 1-uy; +998 00 123-45-67; moviyip@example.com |
 | STIR va bank rekvizitlari | faqat nollar bilan yoziladi: STIR 000000000, hisobvaraq raqami va bank kodi ham nollardan iborat; banki — «Namuna bank» |
 | Xodimlar | 6 kishi |
-| Soliq rejimi | QQS va foyda solig'i to'lovchisi. Yillik tushumi 1 mlrd so'mdan kam, lekin umumiy rejimni o'zi tanlagan: xaridorlari QQSni hisobga oladi |
+| Soliq rejimi | QQS va foyda solig'i to'lovchisi. Yillik tushumi 5 280 000 000 so'mlik chegaradan past, lekin umumiy rejimni o'zi tanlagan: xaridorlari QQSni hisobga oladi |
 | Sotish narxlari | xalat — 160 000 so'm, QQS bilan 179 200 so'm; qo'lqop (jufti) — 9 000 so'm, QQS bilan 10 080 so'm |
 | Ishlab chiqarish | oyiga 500 dona xalat; bittasiga 2 m mato va 1 to'plam furnitura (ip, tugma, yorliq) ketadi |
 | Sex va ofis | ijarada: sex — 3 500 000 so'm, ofis — 1 500 000 so'm, jami oyiga 5 000 000 so'm |
@@ -48,9 +48,9 @@ Hujjatda familiya kerak bo'lsa: Malika Rahimova, Sardor Yo'ldoshev, Nodira Qosim
 | Sana | Nima bo'ladi | Mashg'ulotlar |
 |---|---|---|
 | 2026-yil 1-noyabr | boshlang'ich balans, 99 500 000 so'm | 2–4, 9, 50 |
-| 2026-yil 2–30-noyabr | 35 ta operatsiya, o'qituvchi bilan birga | 5–34, 49–52 |
+| 2026-yil 2–30-noyabr | 35 ta operatsiya, o'qituvchi bilan birga; `noy-14` ga provodka berilmaydi | 5–34, 49–52 |
 | 2026-yil 30-noyabr | oy yopiladi, balans va moliyaviy natijalar hisoboti tuziladi | 35–39, 53, 54 |
-| 2026-yil 1–31-dekabr | 25 ta operatsiya: yakuniy loyiha, o'quvchi o'zi bajaradi | 15, 24, 33, 39, 48, 55, 58–60 |
+| 2026-yil 1–31-dekabr | 26 ta operatsiya: yakuniy loyiha, o'quvchi o'zi bajaradi | 15, 24, 33, 39, 48, 55, 58–60 |
 | 2026-yil 15- va 21-dekabr | noyabr soliqlari bo'yicha hisobot va to'lov muddati | 41–47 |
 | 2027-yil 11–31-yanvar | Nodiraning yillik ta'tili | 32 |
 | 2027-yil 15- va 20-yanvar | dekabr soliqlari bo'yicha hisobot va to'lov muddati | 46, 48 |
@@ -64,10 +64,27 @@ Dars qaysi oyda o'tilsa ham, sanalar o'zgarmaydi. Noyabrda 21, dekabrda 22 ish k
 |---|---|
 | Zaxiralarni baholash | AVECO, oylik o'rtacha narx; FIFO faqat 17-mashg'ulotda solishtiriladi |
 | Asosiy vosita chegarasi | 5 000 000 so'mdan qimmat va bir yildan ko'p ishlaydigan buyum; qolgani — inventar |
-| Amortizatsiya | to'g'ri chiziqli usul, tugatish qiymati nol; tikuv mashinalari — 5 yil, kompyuter — 4 yil; topshirilgan oydan keyingi oyda boshlanadi |
+| Amortizatsiya | to'g'ri chiziqli usul, tugatish qiymati nol; tikuv mashinalari — 5 yil, kompyuter — 4 yil; foydalanishga topshirilgan sanadan boshlanadi (5-sonli BHMS, 33-band) |
 | Tayyor mahsulot | oy oxirida haqiqiy tannarx bo'yicha kirim qilinadi |
 | Umumiy ishlab chiqarish xarajatlari | har oy to'liq xalat tannarxiga qo'shiladi |
-| Kassada qoladigan eng ko'p pul | 2 000 000 so'm, rahbar buyrug'i bilan |
+| Kassada qoladigan eng ko'p pul | 2 000 000 so'm, bank bilan kelishilgan; 2027-yil 19-fevraldan rahbar buyrug'i yetadi |
+
+### Qaysi yilning qoidasi
+
+Kurs 2027-yilda ham o'qitiladi, «Moviy ip» misoli esa 2026-yil noyabr va dekabrida kechadi. Shuning uchun yondashuv bitta:
+
+- **Qoida** 2027-yilda amal qiladigan holatida o'rgatiladi. Eskisi bir qator eslatma bo'ladi: «2026-yil oxirigacha — …», aniq sanasi pastdagi jadvalda.
+- **«Moviy ip»ning raqami, hujjati va hisobot shakli** 2026-yil qoidasi bo'yicha qoladi: yopilgan davr yangi tartibda qayta tuzilmaydi.
+
+| Mavzu | Darsdagi asosiy qoida | Eslatma: avvalgi tartib | Mashg'ulotlar |
+|---|---|---|---|
+| Hisob siyosati | 2-sonli moliyaviy hisobotning milliy standarti (MHMS), 2027-yil 1-yanvardan | 2026-yil oxirigacha — 1-sonli BHMS: «Moviy ip»ning 2026-yilgi varag'i shu bo'yicha, 2027-yil uchun qayta tasdiqlanadi | 22, 49 |
+| Moliyaviy hisobot | 1-sonli MHMS, 2027-yil 1-yanvardan: balansda majburiy moddalar bor, qat'iy shakl yo'q (44-, 46-bandlar); daromad va xarajat besh toifaga ajraladi (49-band) | 2026-yil oxirigacha — 1-sonli BHMS; 2026-yil hisoboti 3567-son nizom shakllarida to'ldiriladi | 37–39, 55 |
+| Kassadagi pul chegarasi | korxona rahbari belgilaydi, 2027-yil 19-fevraldan (3977-son yo'riqnoma, 32-band) | 2027-yil 18-fevralgacha — bank korxona bilan kelishib, har yili (3003-son yo'riqnoma, 17-band) | 12, 13 |
+| Kompyuterda ishlash | 0113-26-son sanitariya qoidasi, 2027-yil 15-martdan: ekran ko'zdan 600–700 mm, har ish joyiga kamida 6 m² | 2027-yil 14-martgacha — 0224-07-son qoida. Yangisida tanaffus haqida band yo'q: 15 daqiqalik tanaffus markaz qoidasi bo'lib qoladi | 1, 4 |
+| Umumiy rejimga birinchi marta o'tgan korxonaga chegirma | oyiga MHEKMning 7 baravarigacha, 2027-yil 1-yanvardan (Soliq kodeksi, 483-modda) | 2026-yil oxirigacha — 3,5 baravarigacha | 40 (faqat eslatma) |
+
+Amaliy ishda 2026-yil hisoboti to'ldiriladi, shuning uchun 37–39- va 55-mashg'ulotlarda 3567-son shaklning satr kodlari kerak. Yangi qoidaga 22-, 38- va 55-mashg'ulotlarda besh daqiqalik «2027-yildan nima o'zgaradi» bo'lagi ajratiladi. 5-sonli BHMS «Asosiy vositalar» 2027-yilda ham amal qiladi, uning o'rniga 2028-yil 1-yanvardan 22-sonli MHMS keladi.
 
 ### O'quv kelishuvlari
 
@@ -84,9 +101,10 @@ Haqiqiy hisobda bu joylar boshqacharoq bo'lishi mumkin. Hamma dars bitta yo'ldan
 9. Ijtimoiy soliq va pensiya badali o'quv ko'chirmasida bitta qatorda to'lanadi. Haqiqiy hayotda badal alohida topshiriqnoma bilan Xalq bankiga o'tkaziladi (3577-son nizom, 6- va 7-bandlar).
 10. Olingan bo'nakka QQS hisoblanmaydi: soliq mahsulot jo'natilganda paydo bo'ladi (Soliq kodeksi, 242-modda).
 11. Mahsulot jo'natilsa, hisobvaraq-faktura yuk xati bilan birlashtirilgan shaklda yoziladi (489-son qaror nizomi, 14¹-band).
-12. Soliq hisobidagi amortizatsiya buxgalteriyadagiga teng deb olinadi.
+12. Soliq hisobidagi amortizatsiya buxgalteriyadagiga teng deb olinadi. Korxona soliq hisob siyosatida ham 5 000 000 so'mlik chegarani belgilagan (Soliq kodeksi, 306-modda).
 13. Bank xizmati va ijara QQSsiz: ijaraga beruvchi — aylanmadan soliq to'lovchi.
 14. Amallar butun so'mda, balans va moliyaviy natijalar hisoboti ming so'mda. Sonlar tiyin chiqmaydigan qilib tanlangan.
+15. Birinchi yarim oy uchun berilgan bo'nak — ish haqining birinchi qismi (Mehnat kodeksi, 253-modda). U 50 foizlik chegaraga qo'shib hisoblanmaydi: chegara soliq, zarar, ijro hujjati kabi ushlanmalarga qo'llanadi (269- va 270-moddalar). Lekin 269-moddada ish haqi hisobiga berilgan bo'nak ham sanalgan, shuning uchun bu talqin tasdiqlanishi kerak [TEKSHIRILSIN: mehnat inspeksiyasining tushuntirishi].
 
 ### Kontragentlar va qarzlar
 
@@ -147,7 +165,7 @@ Belgilar: `noy-1` … `noy-35` — operatsiya, `noy-y1` … `noy-y6` — oyni yo
 | noy-11 | 06.11 | Umida (YaTT) kelgusi xarid uchun bo'nak o'tkazdi | bank ko'chirmasi | Dt 5110 Kt 6310 — 10 000 000 | 8 |
 | noy-12 | 06.11 | «Himoya Plyus» MCHJdan 1 000 juft ish qo'lqopi olindi, jufti QQSsiz 6 000 so'm | EHF, kirim orderi | Dt 2910 Kt 6010 — 6 000 000; Dt 4410 Kt 6010 — 720 000 | 19 |
 | noy-13 | 09.11 | «Tikuv Texnika» MCHJdan overlok mashinasi olindi, QQSsiz 12 000 000 so'm (mashina 11 400 000, yetkazish 350 000, o'rnatish 250 000) | EHF (yuk xati bilan birga) | Dt 0820 Kt 6010 — 12 000 000; Dt 4410 Kt 6010 — 1 440 000 | 21 |
-| noy-14 | 10.11 | Overlok foydalanishga topshirildi | asosiy vositani qabul qilish-topshirish dalolatnomasi | Dt 0130 Kt 0820 — 12 000 000 | 21 |
+| noy-14 | 10.11 | Overlok sexga o'rnatildi, lekin sozlash va sinov tikuvi 1-dekabrga qoldi: hali foydalanishga topshirilmagan | dalolatnoma 1-dekabrda imzolanadi (`dek-26`) | provodka yo'q: mashina 0820 da turadi | 21 |
 | noy-15 | 11.11 | To'landi: «Gazlama Ulgurji»ga 30 000 000 so'm, oktabr ijarasi 5 000 000 so'm | to'lov topshiriqnomalari | Dt 6010 Kt 5110 — 30 000 000; Dt 6910 Kt 5110 — 5 000 000 | 8 (ijara), 14 |
 | noy-16 | 13.11 | «Toza Oshxona» MCHJga 250 dona xalat sotildi, donasi QQSsiz 160 000 so'm | EHF (yuk xati bilan birga), ishonchnoma | Dt 4010 Kt 9010 — 40 000 000; Dt 4010 Kt 6410 — 4 800 000 | 27 |
 | noy-17 | 17.11 | «Toza Oshxona» MCHJdan to'lov keldi | bank ko'chirmasi | Dt 5110 Kt 4010 — 30 000 000 | 28 |
@@ -165,7 +183,7 @@ Belgilar: `noy-1` … `noy-35` — operatsiya, `noy-y1` … `noy-y6` — oyni yo
 | noy-29 | 30.11 | Internet va aloqa, QQSsiz 300 000 so'm | EHF | Dt 9420 Kt 6010 — 300 000; Dt 4410 Kt 6010 — 36 000 | 25 |
 | noy-30 | 30.11 | Bank xizmati haqi hisoblandi va hisobvaraqdan yechildi | bank ko'chirmasi | Dt 9430 Kt 6990 — 198 000; Dt 6990 Kt 5110 — 198 000 | 14 |
 | noy-31 | 30.11 | Noyabr ish haqi hisoblandi: tikuvchilar, omborchi-sotuvchi, direktor va buxgalter | tabel, ishbay naryad, hisob-kitob qaydnomasi | Dt 2010 Kt 6710 — 12 000 000; Dt 9410 Kt 6710 — 3 600 000; Dt 9420 Kt 6710 — 10 500 000 | 31 |
-| noy-32 | 30.11 | Ish haqidan ushlandi: JShDS, jamg'arib boriladigan pensiya badali, berilgan bo'nak | hisob-kitob qaydnomasi | Dt 6710 Kt 6410 — 3 105 900; Dt 6710 Kt 6520 — 26 100; Dt 6710 Kt 4210 — 12 000 000 | 31 |
+| noy-32 | 30.11 | Ish haqidan JShDS va jamg'arib boriladigan pensiya badali ushlandi, 20-noyabrda berilgan bo'nak hisobga olindi | hisob-kitob qaydnomasi | Dt 6710 Kt 6410 — 3 105 900; Dt 6710 Kt 6520 — 26 100; Dt 6710 Kt 4210 — 12 000 000 | 31 |
 | noy-33 | 30.11 | Ijtimoiy soliq hisoblandi (ish haqining 12 foizi) | buxgalteriya ma'lumotnomasi | Dt 2010 Kt 6520 — 1 440 000; Dt 9410 Kt 6520 — 432 000; Dt 9420 Kt 6520 — 1 260 000 | 31 |
 | noy-34 | 30.11 | Noyabr amortizatsiyasi: tikuv mashinalari, kompyuter | amortizatsiya qaydnomasi | Dt 2510 Kt 0230 — 600 000; Dt 9420 Kt 0250 — 200 000 | 22 |
 | noy-35 | 30.11 | Inventarizatsiyada hisobga olinmagan 2 dona ofis papkasi topildi, jami 30 000 so'm | inventarizatsiya ro'yxati, solishtirish qaydnomasi | Dt 1090 Kt 9390 — 30 000 | 24 |
@@ -181,22 +199,23 @@ Yopish yozuvlari, 30-noyabr. `noy-y6` o'quvchiga tayyor beriladi, hisobi 43-mash
 | noy-y5 | 30.11 | Daromad va xarajat hisobvaraqlari yopildi | buxgalteriya ma'lumotnomasi | Dt 9010 Kt 9910 — 76 800 000; Dt 9020 Kt 9910 — 7 200 000; Dt 9390 Kt 9910 — 30 000; Dt 9910 Kt 9110 — 48 000 000; Dt 9910 Kt 9120 — 4 800 000; Dt 9910 Kt 9410 — 5 332 000; Dt 9910 Kt 9420 — 14 000 000; Dt 9910 Kt 9430 — 198 000 | 36 |
 | noy-y6 | 30.11 | Noyabr foydasidan foyda solig'i hisoblandi (15 foiz) | soliq hisob-kitobi | Dt 9810 Kt 6410 — 1 755 000 | 36 |
 
-Hammasi yozilganda `Jurnal` varag'ida 78 qator bo'ladi: 64 tasi operatsiya, 14 tasi yopish. Aylanma jami — 718 557 000 so'm.
+Hammasi yozilganda `Jurnal` varag'ida 77 qator bo'ladi: 63 tasi operatsiya, 14 tasi yopish. Aylanma jami — 706 557 000 so'm.
 
 ### Dekabr operatsiyalari: yakuniy loyiha
 
-O'quvchiga faqat sana, operatsiya va hujjat ustunlari tarqatiladi. Provodka ustuni — o'qituvchi uchun javob, u o'quvchi varag'ida ko'rinmaydi. Oxirgi ustun loyiha qismini bildiradi. «Tayyor» qatorlar loyiha faylida oldindan yozilgan: o'quvchi ularni tekshiradi, shunda mashg'ulot vaqtiga sig'adi.
+O'quvchiga faqat sana, operatsiya va hujjat ustunlari tarqatiladi. Provodka ustuni — o'qituvchi uchun javob, u o'quvchi varag'ida ko'rinmaydi. Oxirgi ustun loyiha qismini bildiradi. «Tayyor» qatorlar loyiha faylida oldindan yozilgan: o'quvchi ularni tekshiradi, shunda mashg'ulot vaqtiga sig'adi. `dek-26` sanasi bo'yicha jadval boshida turadi, raqami esa oxirgi.
 
 | № | Sana | Operatsiya | Hujjat | Provodka va summa, so'm | Qism |
 |---|---|---|---|---|---|
 | dek-1 | 01.12 | «Gazlama Ulgurji» MCHJdan 1 000 m mato olindi, metri QQSsiz 31 200 so'm | EHF, kirim orderi | Dt 1010 Kt 6010 — 31 200 000; Dt 4410 Kt 6010 — 3 744 000 | 2 |
 | dek-2 | 01.12 | «Furnitura Olami» MCHJdan 500 to'plam furnitura olindi, to'plami QQSsiz 2 600 so'm | EHF, kirim orderi | Dt 1010 Kt 6010 — 1 300 000; Dt 4410 Kt 6010 — 156 000 | 2 |
+| dek-26 | 01.12 | Overlok sozlandi, sinov tikuvidan o'tdi va foydalanishga topshirildi | asosiy vositani qabul qilish-topshirish dalolatnomasi (21-mashg'ulotda to'ldirilgan) | Dt 0130 Kt 0820 — 12 000 000 | tayyor |
 | dek-3 | 02.12 | Ishlab chiqarishga 1 000 m mato va 500 to'plam furnitura berildi (500 xalat uchun) | talabnoma, ichki yuk xati, ombor kartochkasi | Dt 2010 Kt 1010 — 32 250 000 | 2 |
 | dek-4 | 03.12 | «Toza Oshxona» MCHJ noyabr qarzini to'ladi | bank ko'chirmasi | Dt 5110 Kt 4010 — 14 800 000 | 1 |
 | dek-5 | 04.12 | Noyabr ish haqining qolgan qismi va ish haqi soliqlari to'landi | to'lov topshiriqnomalari | Dt 6710 Kt 5110 — 10 968 000; Dt 6410 Kt 5110 — 3 105 900; Dt 6520 Kt 5110 — 3 158 100 | 1 |
 | dek-6 | 07.12 | «Himoya Plyus» MCHJdan 800 juft qo'lqop olindi, jufti QQSsiz 6 500 so'm | EHF, kirim orderi | Dt 2910 Kt 6010 — 5 200 000; Dt 4410 Kt 6010 — 624 000 | 2 |
 | dek-7 | 09.12 | Bankdan kassaga 500 000 so'm olindi, hammasi Jasurga hisobdorlikka berildi | kassa kirim va chiqim orderlari | Dt 5010 Kt 5110 — 500 000; Dt 4230 Kt 5010 — 500 000 | 1 |
-| dek-8 | 10.12 | Jasur avans hisoboti topshirdi: 4 pachka ofis qog'ozi 240 000 so'm; qolgan pul kassaga qaytdi; qog'oz noyabrda topilgan papkalar bilan birga ofisga berildi | avans hisoboti, chek, kassa kirim orderi, talabnoma | Dt 1090 Kt 4230 — 240 000; Dt 5010 Kt 4230 — 260 000; Dt 9420 Kt 1090 — 270 000 | 1 (kassa), 2 |
+| dek-8 | 10.12 | Jasur avans hisoboti topshirdi: 4 pachka ofis qog'ozi 240 000 so'm; qolgan pul kassaga qaytdi; qog'oz noyabrda topilgan papkalar bilan birga ofisga berildi | avans hisoboti, chek, kassa kirim orderi, talabnoma | Dt 1090 Kt 4230 — 240 000; Dt 5010 Kt 4230 — 260 000; Dt 9420 Kt 1090 — 270 000 | 1 (kassa); qog'oz — tayyor |
 | dek-9 | 10.12 | «Toza Oshxona» MCHJga 300 dona xalat sotildi, donasi QQSsiz 160 000 so'm | EHF (yuk xati bilan birga), ishonchnoma | Dt 4010 Kt 9010 — 48 000 000; Dt 4010 Kt 6410 — 5 760 000 | 3 |
 | dek-10 | 11.12 | To'landi: mato, elektr va internet bo'yicha noyabr qarzi, noyabr ijarasi | to'lov topshiriqnomalari | Dt 6010 Kt 5110 — 16 368 000; Dt 6910 Kt 5110 — 5 000 000 | 1 |
 | dek-11 | 15.12 | Umidaga (YaTT) 150 dona xalat va 600 juft qo'lqop sotildi, narxlar noyabrdagidek | EHF | Dt 4010 Kt 9010 — 24 000 000; Dt 4010 Kt 9020 — 5 400 000; Dt 4010 Kt 6410 — 3 528 000 | 3 |
@@ -211,9 +230,9 @@ O'quvchiga faqat sana, operatsiya va hujjat ustunlari tarqatiladi. Provodka ustu
 | dek-20 | 31.12 | Internet va aloqa, QQSsiz 300 000 so'm | EHF | Dt 9420 Kt 6010 — 300 000; Dt 4410 Kt 6010 — 36 000 | tayyor |
 | dek-21 | 31.12 | Bank xizmati haqi hisoblandi va yechildi | bank ko'chirmasi | Dt 9430 Kt 6990 — 158 000; Dt 6990 Kt 5110 — 158 000 | 1 |
 | dek-22 | 31.12 | Dekabr ish haqi va Nodiraga yil yakuni bo'yicha bir martalik mukofot (1 000 000 so'm) hisoblandi | tabel, ishbay naryad, buyruq, hisob-kitob qaydnomasi | Dt 2010 Kt 6710 — 12 000 000; Dt 9410 Kt 6710 — 3 600 000; Dt 9420 Kt 6710 — 10 500 000; Dt 9430 Kt 6710 — 1 000 000 | 3 |
-| dek-23 | 31.12 | Ish haqidan ushlandi: JShDS, jamg'arib boriladigan pensiya badali, bo'nak | hisob-kitob qaydnomasi | Dt 6710 Kt 6410 — 3 224 900; Dt 6710 Kt 6520 — 27 100; Dt 6710 Kt 4210 — 12 000 000 | 3 |
+| dek-23 | 31.12 | Ish haqidan JShDS va jamg'arib boriladigan pensiya badali ushlandi, 18-dekabrda berilgan bo'nak hisobga olindi | hisob-kitob qaydnomasi | Dt 6710 Kt 6410 — 3 224 900; Dt 6710 Kt 6520 — 27 100; Dt 6710 Kt 4210 — 12 000 000 | 3 |
 | dek-24 | 31.12 | Ijtimoiy soliq hisoblandi | buxgalteriya ma'lumotnomasi | Dt 2010 Kt 6520 — 1 440 000; Dt 9410 Kt 6520 — 432 000; Dt 9420 Kt 6520 — 1 260 000; Dt 9430 Kt 6520 — 120 000 | 3 |
-| dek-25 | 31.12 | Dekabr amortizatsiyasi: mashinalar 600 000, overlok 200 000, kompyuter 200 000 so'm | amortizatsiya qaydnomasi | Dt 2510 Kt 0230 — 800 000; Dt 9420 Kt 0250 — 200 000 | 2 |
+| dek-25 | 31.12 | Dekabr amortizatsiyasi: mashinalar 600 000, overlok 200 000, kompyuter 200 000 so'm | amortizatsiya qaydnomasi | Dt 2510 Kt 0230 — 800 000; Dt 9420 Kt 0250 — 200 000 | tayyor |
 
 Yopish yozuvlari, 31-dekabr:
 
@@ -234,11 +253,11 @@ Oy boshi va oxiridagi qoldiqda D — debet, K — kredit. Kurs davomida ishlatil
 
 | Hisobvaraq | Nomi | 01.11 | Noyabr Dt | Noyabr Kt | 30.11 | Dekabr Dt | Dekabr Kt | 31.12 |
 |---|---|---|---|---|---|---|---|---|
-| 0130 | Mashina va asbob-uskunalar | 36 000 000 D | 12 000 000 | 0 | 48 000 000 D | 0 | 0 | 48 000 000 D |
+| 0130 | Mashina va asbob-uskunalar | 36 000 000 D | 0 | 0 | 36 000 000 D | 12 000 000 | 0 | 48 000 000 D |
 | 0150 | Kompyuter jihozlari va hisoblash texnikasi | 9 600 000 D | 0 | 0 | 9 600 000 D | 0 | 0 | 9 600 000 D |
 | 0230 | Mashina va asbob-uskunalarning eskirishi | 13 200 000 K | 0 | 600 000 | 13 800 000 K | 0 | 800 000 | 14 600 000 K |
 | 0250 | Kompyuter jihozlari va hisoblash texnikasining eskirishi | 4 400 000 K | 0 | 200 000 | 4 600 000 K | 0 | 200 000 | 4 800 000 K |
-| 0820 | Asosiy vositalarni xarid qilish | 0 | 12 000 000 | 12 000 000 | 0 | 0 | 0 | 0 |
+| 0820 | Asosiy vositalarni xarid qilish | 0 | 12 000 000 | 0 | 12 000 000 D | 0 | 12 000 000 | 0 |
 | 1010 | Xom ashyo va materiallar | 8 500 000 D | 28 700 000 | 31 000 000 | 6 200 000 D | 32 500 000 | 32 250 000 | 6 450 000 D |
 | 1080 | Inventar va xo'jalik jihozlari | 0 | 260 000 | 260 000 | 0 | 0 | 0 | 0 |
 | 1090 | Boshqa materiallar | 0 | 270 000 | 240 000 | 30 000 D | 240 000 | 270 000 | 0 |
@@ -272,7 +291,7 @@ Oy boshi va oxiridagi qoldiqda D — debet, K — kredit. Kurs davomida ishlatil
 | 9430 | Boshqa operatsion xarajatlar | 0 | 198 000 | 198 000 | 0 | 1 278 000 | 1 278 000 | 0 |
 | 9810 | Foyda solig'i bo'yicha xarajatlar | 3 000 000 D | 1 755 000 | 0 | 4 755 000 D | 2 100 000 | 6 855 000 | 0 |
 | 9910 | Yakuniy moliyaviy natija | 20 000 000 K | 72 330 000 | 84 030 000 | 31 700 000 K | 127 800 000 | 96 100 000 | 0 |
-| Jami | debet = kredit | 120 100 000 | 718 557 000 | 718 557 000 | 138 795 000 | 799 644 000 | 799 644 000 | 148 046 000 |
+| Jami | debet = kredit | 120 100 000 | 706 557 000 | 706 557 000 | 138 795 000 | 811 644 000 | 811 644 000 | 148 046 000 |
 
 ### Buxgalteriya balansi, ming so'm
 
@@ -280,9 +299,10 @@ Rasmiy shakldagi faqat to'ldiriladigan satrlar berilgan. Bo'sh satrlar darsda ch
 
 | Satr | Ko'rsatkich | 01.01.2026 | 01.11.2026 | 30.11.2026 | 31.12.2026 |
 |---|---|---|---|---|---|
-| 010 | Asosiy vositalar: boshlang'ich qiymati | 45 600 | 45 600 | 57 600 | 57 600 |
+| 010 | Asosiy vositalar: boshlang'ich qiymati | 45 600 | 45 600 | 45 600 | 57 600 |
 | 011 | eskirish summasi | 9 600 | 17 600 | 18 400 | 19 400 |
-| 012 | qoldiq qiymati | 36 000 | 28 000 | 39 200 | 38 200 |
+| 012 | qoldiq qiymati | 36 000 | 28 000 | 27 200 | 38 200 |
+| 100 | Kapital qo'yilmalar (0800): hali ishga tushmagan overlok | 0 | 0 | 12 000 | 0 |
 | 130 | I bo'lim jami | 36 000 | 28 000 | 39 200 | 38 200 |
 | 140 | Tovar-moddiy zaxiralar, jami | 11 000 | 18 500 | 19 430 | 14 230 |
 | 150 | ishlab chiqarish zaxiralari | 6 000 | 8 500 | 6 230 | 6 450 |
@@ -299,6 +319,7 @@ Rasmiy shakldagi faqat to'ldiriladigan satrlar berilgan. Bo'sh satrlar darsda ch
 | 450 | Taqsimlanmagan foyda | 13 600 | 30 600 | 40 545 | 52 445 |
 | 480 | I bo'lim jami | 43 600 | 60 600 | 70 545 | 82 445 |
 | 600 | Joriy majburiyatlar, jami | 26 400 | 38 900 | 45 095 | 46 201 |
+| 601 | shu jumladan, joriy kreditorlik qarzlari | 26 400 | 38 900 | 45 095 | 46 201 |
 | 610 | yetkazib beruvchilarga qarz | 8 900 | 13 440 | 16 368 | 11 680 |
 | 680 | budjetga qarz | 3 500 | 6 935 | 9 601 | 14 394 |
 | 700 | davlat maqsadli jamg'armalariga qarz | 2 500 | 3 025 | 3 158 | 3 279 |
@@ -320,11 +341,21 @@ Rasmiy shakldagi faqat to'ldiriladigan satrlar berilgan. Bo'sh satrlar darsda ch
 | 070 | boshqa operatsion xarajatlar | 5 000 | 5 000 | 198 | 1 278 | 6 476 |
 | 090 | Asosiy faoliyatning boshqa daromadlari | 0 | 0 | 30 | 0 | 30 |
 | 100 | Asosiy faoliyat foydasi | 16 000 | 20 000 | 11 700 | 14 000 | 45 700 |
+| 220 | Umumxo'jalik faoliyatining foydasi | 16 000 | 20 000 | 11 700 | 14 000 | 45 700 |
 | 240 | Soliqqacha foyda | 16 000 | 20 000 | 11 700 | 14 000 | 45 700 |
 | 250 | Foyda solig'i | 2 400 | 3 000 | 1 755 | 2 100 | 6 855 |
 | 270 | **Sof foyda** | 13 600 | 17 000 | 9 945 | 11 900 | 38 845 |
 
-Tengliklar: 010 − 020 = 030; 030 − 040 + 090 = 100; 240 − 250 = 270. Noyabr sof foydasi balansdagi 450-satr o'sishiga teng: 40 545 − 30 600 = 9 945. Dekabrda ham shunday: 52 445 − 40 545 = 11 900.
+Tengliklar: 010 − 020 = 030; 030 − 040 + 090 = 100; 100 + 110 − 170 = 220; 220 ± 230 = 240; 240 − 250 = 270. 110-, 170- va 230-satrlar bo'sh. Noyabr sof foydasi balansdagi 450-satr o'sishiga teng: 40 545 − 30 600 = 9 945. Dekabrda ham shunday: 52 445 − 40 545 = 11 900.
+
+2027-yildan natija 1-sonli MHMS bo'yicha uch oraliq yig'indi bilan ko'rsatiladi (68-band), yonida o'tgan yil raqami turadi (24-band). Demak, 2026-yil hisobi yangi toifalarda ham kerak bo'ladi. «Moviy ip»da kredit ham, investitsiya ham yo'q: hamma daromad va xarajat operatsion toifaga tushadi. Jadval 38- va 55-mashg'ulotlardagi besh daqiqalik izoh uchun:
+
+| 1-sonli MHMS bo'yicha, ming so'm | Noyabr | Dekabr | 2026-yil |
+|---|---|---|---|
+| Operatsion foyda | 11 700 | 14 000 | 45 700 |
+| Moliyalashtirish va foyda solig'idan oldingi foyda | 11 700 | 14 000 | 45 700 |
+| Foyda solig'i toifasi | 1 755 | 2 100 | 6 855 |
+| Foyda | 9 945 | 11 900 | 38 845 |
 
 ### Ish haqi
 
@@ -414,7 +445,7 @@ Tekshiruv: naqd 15 000 000 + karta orqali 26 000 000 = 41 000 000 so'm.
 | Ijtimoiy soliq | 1 BHM | 440 000 |
 | O'zida qoladi | | 5 610 000 |
 
-Umida QQS to'lovchisi emas: «Moviy ip»ga to'lagan QQS uning uchun tovar narxining bir qismi. Yillik tushumi taxminan 492 000 000 so'm, ya'ni 1 mlrd so'mlik chegaradan past.
+Umida QQS to'lovchisi emas: «Moviy ip»ga to'lagan QQS uning uchun tovar narxining bir qismi. Yillik tushumi taxminan 492 000 000 so'm, ya'ni 5 280 000 000 so'mlik chegaradan ancha past.
 
 ### Hujjat raqamlari
 
@@ -429,6 +460,7 @@ Bir hujjat bir nechta darsda uchraydi, shuning uchun raqami ham bir xil bo'ladi.
 | Bizga kelgan EHF | № 312 (`noy-1`), № 88 (`noy-2`), № 145 (`noy-12`), № 37 (`noy-13`) | № 340 (`dek-1`), № 97 (`dek-2`), № 163 (`dek-6`) |
 | Biz yozgan EHF | № 57 (`noy-16`), № 58 (`noy-18`) | № 59 (`dek-9`), № 60 (`dek-11`) |
 | Talabnoma | № 8 (`noy-6`), № 9 (`noy-10`) | № 10 (`dek-3`), № 11 (`dek-8`) |
+| Qabul qilish-topshirish dalolatnomasi | — | № 1 (`dek-26`) |
 
 ### Mashg'ulotlar bo'yicha raqamlar
 
@@ -447,55 +479,55 @@ Har mashg'ulotning misoli va nazorat javobi. «Mashq» deb yozilgani jurnalga ki
 | 9 | jurnaldagi sakkiz qator va 1-noyabr qoldiqlari | boshi 120 100 000, aylanma 42 160 000, oxiri 111 240 000; bank 42 740 000, kassa 900 000, Jasurda qolgan hisobdorlik puli 500 000 |
 | 10 | uch hujjat: EHF № 312 (to'liq), kirim orderi № 21 (sanasi yo'q), chiqim orderi № 14 (Jasurning imzosi yo'q) | ikkala order hozircha hisobga olinmaydi: sanasizi qaytadan yoziladi, ikkinchisiga Jasur imzo qo'yadi |
 | 11 | ombordan sexga ichki yuk xati (`noy-6`): 1 000 m o'rniga 100 m yozilgan. Ikkinchi hujjat: kirim orderi № 21 da 1 000 000 o'rniga 100 000 | yuk xati: xato bitta chiziq bilan chiziladi, ustiga to'g'risi, «tuzatildi» izohi, imzolar va sana. Order tuzatilmaydi, bekor qilinib, yangisi yoziladi |
-| 12 | `noy-4`: 1 000 000, bankdan; `noy-5`: 800 000, Jasurga | Dt 5010 Kt 5110; Dt 4230 Kt 5010; kun oxirida kassada 600 000 |
+| 12 | `noy-4`: 1 000 000, bankdan; `noy-5`: 800 000, Jasurga. Savol: kassada qancha pul qoldirsa bo'ladi, buni kim belgilaydi | Dt 5010 Kt 5110; Dt 4230 Kt 5010; kun oxirida kassada 600 000. Chegara 2 000 000 so'm, kim belgilashi — «Qaysi yilning qoidasi» jadvalida |
 | 13 | `noy-9`: olgan puli 800 000; qaychi 2 × 130 000, qog'oz 4 × 60 000. Vaziyat: qog'oz cheki yo'q | sarf 500 000, qaytim 300 000; kassada 5-noyabr oxirida 900 000. Chek nusxasi olinmaguncha hisobot qabul qilinmaydi |
 | 14 | 3–11-noyabr bank ko'chirmasi, boshi 41 400 000. Kirim: 11 200 000; 10 000 000. Chiqim: 1 000 000; 10 500 000; 2 975 000; 3 025 000; 30 000 000; 5 000 000. To'ldiriladi: topshiriqnoma № 204, «Gazlama Ulgurji»ga 30 000 000 | oxiri 10 100 000. Alohida misol: oy oxiridagi bank haqi 198 000 (`noy-30`) |
-| 15 | noyabrning tayyor kassa va bank varag'i, keyin loyihaning 1-qismi | noyabr: kassa +18 660 000 −17 800 000 = 1 260 000; bank +83 200 000 −90 570 000 = 34 030 000. Dekabr: kassa +21 704 000 −21 444 000 = 1 520 000; bank +102 664 000 −88 686 000 = 48 008 000 |
+| 15 | noyabrning tayyor kassa va bank varag'i, keyin loyihaning 1-qismi. `dek-15` uchun 4210 (ish haqi bo'nagi) tayyor varaqdagi `noy-20` dan ko'rsatiladi, 30-mashg'ulotda batafsil | noyabr: kassa +18 660 000 −17 800 000 = 1 260 000; bank +83 200 000 −90 570 000 = 34 030 000. Dekabr: kassa +21 704 000 −21 444 000 = 1 520 000; bank +102 664 000 −88 686 000 = 48 008 000 |
 | 16 | `noy-1`: 900 m × 31 000; `noy-2`: 400 × 2 000 | 27 900 000 + QQS 3 348 000 = 31 248 000; 800 000 + 96 000 = 896 000. Ichidan ajratish: 31 248 000 ÷ 112 × 12 = 3 348 000 |
 | 17 | mato: 300 m × 27 000 va 900 m × 31 000, sarf 1 000 m | AVECO: 36 000 000 ÷ 1 200 = 30 000; sarf 30 000 000, qoldiq 6 000 000. FIFO: 8 100 000 + 21 700 000 = 29 800 000, qoldiq 6 200 000. Farq 200 000 |
 | 18 | `noy-6`: 1 000 m × 30 000 va 500 to'plam × 2 000 | 30 000 000 + 1 000 000 = 31 000 000; qoldi: mato 200 m, furnitura 100 to'plam, jami 6 200 000 |
 | 19 | `noy-12`: 1 000 juft × 6 000, QQS 720 000 | ustama 3 000 so'm, ya'ni 50 foiz; sotish narxi 9 000, QQS bilan 10 080 |
 | 20 | besh buyum: overlok 12 000 000 (5 yil), kompyuter 9 600 000 (4 yil), dazmol 4 500 000 (3 yil), bichish stoli 3 200 000 (5 yil), qaychi 130 000 (2 yil). Keyin `noy-10` | overlok va kompyuter — asosiy vosita, qolgan uchtasi — inventar |
-| 21 | `noy-13`, `noy-14`: mashina 11 400 000, yetkazish 350 000, o'rnatish 250 000 | boshlang'ich qiymat 12 000 000; QQS 1 440 000 unga kirmaydi; EHF jami 13 440 000 |
-| 22 | mashinalar 36 000 000 ÷ 60 oy; kompyuter 9 600 000 ÷ 48 oy; overlok 12 000 000 ÷ 60 oy, dekabrdan | oyiga 600 000; 200 000; 200 000. `noy-34` — 800 000. 30-noyabrda jami qoldiq qiymat 39 200 000 |
+| 21 | `noy-13`, `noy-14`: mashina 11 400 000, yetkazish 350 000, o'rnatish 250 000. Qabul dalolatnomasi 1-dekabr sanasi bilan to'ldiriladi (`dek-26`) | boshlang'ich qiymat 12 000 000; QQS 1 440 000 unga kirmaydi; EHF jami 13 440 000. Noyabrda mashina 0820 da turadi, Dt 0130 Kt 0820 — 12 000 000 yozuvi 1-dekabrda paydo bo'ladi |
+| 22 | mashinalar 36 000 000 ÷ 60 oy; kompyuter 9 600 000 ÷ 48 oy; overlok 12 000 000 ÷ 60 oy, 1-dekabrdan. Mashq: u 10-noyabrda ishga tushirilganida noyabrga qancha tushardi | oyiga 600 000; 200 000; 200 000. `noy-34` — 800 000. 30-noyabrda qoldiq qiymat 27 200 000, 0820 da yana 12 000 000. Mashq: 21 kun, 200 000 × 21 ÷ 30 = 140 000 |
 | 23 | Mashq: eski mashina 10 000 000, eskirishi 7 500 000, sotildi 3 200 000 + QQS 384 000 | qoldiq qiymat 2 500 000, foyda 700 000. Dt 9210 Kt 0130 — 10 000 000; Dt 0230 Kt 9210 — 7 500 000; Dt 4010 Kt 9210 — 3 584 000; Dt 9210 Kt 6410 — 384 000; Dt 9210 Kt 9310 — 700 000 |
-| 24 | `noy-35`. Sanoq: mato 200 m, furnitura 100 to'plam, xalat 120 dona, qo'lqop 200 juft. O'quv ombori: hisobda 40 ruchka (3 000 so'mdan), 12 papka (15 000), 5 pachka qog'oz (60 000); sanoqda 38, 13 va 5. Mashq: 3 m mato kam chiqdi. Loyihaning 2-qismi | O'quv ombori: 2 ruchka kamomad (6 000), 1 papka ortiqcha (15 000), qog'oz teng. Mashq: 3 × 30 000 = 90 000; Dt 5910 Kt 1010, aybdor to'lasa Dt 4730 Kt 5910; me'yordan ortiq kamomadda 10 800 so'm QQS ham tuzatiladi (Soliq kodeksi, 269-modda) |
+| 24 | `noy-35`. Sanoq: mato 200 m, furnitura 100 to'plam, xalat 120 dona, qo'lqop 200 juft. O'quv ombori: hisobda 40 ruchka (3 000 so'mdan), 12 papka (15 000), 5 pachka qog'oz (60 000); sanoqda 38, 13 va 5. Mashq: 3 m mato kam chiqdi. Loyihaning 2-qismi: `dek-1`, `dek-2`, `dek-3`, `dek-6` | O'quv ombori: 2 ruchka kamomad (6 000), 1 papka ortiqcha (15 000), qog'oz teng. Mashq: 3 × 30 000 = 90 000; Dt 5910 Kt 1010, aybdor to'lasa Dt 4730 Kt 5910; me'yordan ortiq kamomadda 10 800 so'm QQS ham tuzatiladi (Soliq kodeksi, 269-modda) |
 | 25 | «Gazlama Ulgurji»: 13 440 000 + 31 248 000 − 30 000 000. Xizmatlar: `noy-23`, `noy-24`, `noy-27`–`noy-29`. Mashq: 5 000 000 bo'nak berildi, 11 200 000 so'mlik mato keldi | 14 688 000; hamma yetkazib beruvchi — 16 368 000. Mashq: Dt 4310 Kt 5110 — 5 000 000; Dt 6010 Kt 4310 — 5 000 000; qarz 6 200 000 |
 | 26 | EHF № 57 (`noy-16`): xalat, 250 dona × 160 000; mahsulot kodi (MXIK) o'quv nusxasida faqat nollar | 40 000 000 + 4 800 000 = 44 800 000 |
 | 27 | `noy-16`, `noy-18`, `noy-21`, `noy-22` | QQSsiz: 40 000 000; 28 500 000; 15 500 000. QQS bilan: 44 800 000; 31 920 000; 17 360 000. Jami 84 000 000 + 10 080 000 = 94 080 000 |
 | 28 | `noy-17`, `noy-26` va bo'nak (`noy-11`): ikkita dalolatnoma | «Toza Oshxona»: 11 200 000 + 44 800 000 − 41 200 000 = 14 800 000. Umida: 31 920 000 − 25 000 000 = 6 920 000 |
 | 29 | tabel: 21 kun × 8 soat = 168 soat; Malika va Jasur — oklad, Nodira — 200 dona × 24 000. Mashq: Jasur 14 kun ishlagan bo'lsa; soatiga 20 000 so'mdan 3 soat ish vaqtidan tashqari ish | 4 500 000; 3 600 000; 4 800 000. Mashq: 3 600 000 ÷ 21 × 14 = 2 400 000; 2 × 30 000 + 1 × 40 000 = 100 000 |
-| 30 | Nodira: 4 800 000, bo'nak 2 200 000. `noy-20` jurnalga yoziladi | JShDS 576 000 (budjetga 571 200, pensiya badali 4 800); qo'lga tegadi 2 024 000 |
-| 31 | `noy-31`, `noy-32`, `noy-33` | ijtimoiy soliq 1 440 000 + 432 000 + 1 260 000 = 3 132 000; uni xodim emas, korxona to'laydi |
+| 30 | Nodira: 4 800 000, bo'nak 2 200 000. `noy-20` jurnalga yoziladi. Savol: bo'nak 50 foizlik chegaraga kiradimi | JShDS 576 000 (budjetga 571 200, pensiya badali 4 800); qo'lga tegadi 2 024 000. Yo'q: bo'nak — ish haqining birinchi qismi. Bu yerda ushlanma faqat soliq, 12 foiz (15-kelishuv) |
+| 31 | `noy-31`, `noy-32`, `noy-33`. Mashq: tikuvchiga 500 000 so'm bir martalik mukofot yozildi | ijtimoiy soliq 1 440 000 + 432 000 + 1 260 000 = 3 132 000; uni xodim emas, korxona to'laydi. Mashq: Dt 9430 Kt 6710 — 500 000; Dt 9430 Kt 6520 — 60 000 (21-sonli BHMS yo'riqnomasi, 290-band jadvali, 10-qator) |
 | 32 | Nodiraning 2026-yil yanvar–dekabr ish haqi jami 60 720 000 (tayyor beriladi); ta'til 2027-yil 11–31-yanvar, ichida uch yakshanba | 60 720 000 ÷ 12 = 5 060 000; ÷ 25,3 = 200 000; 18 kun × 200 000 = 3 600 000 |
 | 33 | noyabr qaydnomasi — namuna; loyihaning 3-qismi | noyabr: 26 100 000 hisoblandi, 10 968 000 qo'lga. Dekabr: sotuv 96 100 000 + QQS 11 532 000 = 107 632 000; ish haqi 27 100 000, qo'lga 11 848 000 |
 | 34 | o'n besh satr: xalat sotuvi 76 800 000; qo'lqop sotuvi 7 200 000; sotilganlar tannarxi 52 800 000; yetkazish 800 000; banner 500 000; Jasurning ish haqi 3 600 000 va ijtimoiy solig'i 432 000; ofis qog'ozi 240 000; ofis ijarasi 1 500 000; internet 300 000; Sardor va Malikaning ish haqi 10 500 000 va ijtimoiy solig'i 1 260 000; kompyuter amortizatsiyasi 200 000; bank haqi 198 000; topilgan papkalar 30 000 | daromad 84 000 000; tannarx 52 800 000; sotish xarajatlari 5 332 000; ma'muriy xarajatlar 14 000 000; boshqa xarajat 198 000; boshqa daromad 30 000 |
 | 35 | bitta xalat: mato 60 000, furnitura 2 000, ish haqi 24 000, ijtimoiy soliq 2 880, umumiy xarajat 5 560 000 ÷ 500 = 11 120 | 100 000 so'm; 500 donasi 50 000 000 |
 | 36 | `noy-y3`, `noy-y4`, `noy-y5` | 84 000 000 − 52 800 000 − 19 530 000 + 30 000 = 11 700 000 |
-| 37 | `Qaydnoma` varag'idan balans, ming so'm | 39 200 + 76 440 = 115 640; 70 545 + 45 095 = 115 640 |
-| 38 | moliyaviy natijalar hisoboti, ming so'm | yalpi foyda 31 200; soliqqacha 11 700; foyda solig'i 1 755; sof foyda 9 945 |
-| 39 | loyihaning 4-qismi | tannarx 102 480, o'rtacha narx 102 000; soliqqacha foyda 14 000 000; sof foyda 11 900 000; balans 128 646 ming |
-| 40 | uch tadbirkor: «Moviy ip»; Umida — yiliga 492 000 000 so'm tushum; «Toza Oshxona» — yiliga 1 800 000 000 so'm tushum | Umida — aylanmadan 1 foiz. «Toza Oshxona» — umumiy rejim majburiy. «Moviy ip»: umumiy rejimda 4 140 000 + 1 755 000 = 5 895 000, aylanmadan 4 foiz esa 3 360 000. Lekin ikkinchi holda xariddagi 5 940 000 so'm QQS qaytmaydi, xaridorlar ham QQSni hisobga ola olmaydi |
-| 41 | sotuv QQSi: 4 800 000 + 3 420 000 + 1 860 000. Xarid QQSi: 3 348 000; 96 000; 720 000; 1 440 000; 96 000; 60 000; 144 000; 36 000 | 10 080 000 − 5 940 000 = 4 140 000 |
-| 42 | hisobotning o'quv shakli, noyabr | sotuv 84 000 000 va 10 080 000; xarid 49 500 000 va 5 940 000; to'lanadi 4 140 000; muddat — 21-dekabr, chunki 20-dekabr yakshanba |
+| 37 | `Qaydnoma` varag'idan balans, ming so'm; overlok 012-satrda emas, 100-satrda | 27 200 + 12 000 = 39 200; 39 200 + 76 440 = 115 640; 70 545 + 45 095 = 115 640 |
+| 38 | moliyaviy natijalar hisoboti, ming so'm; 2027-yildan nima o'zgaradi (5 daqiqa) | yalpi foyda 31 200; soliqqacha 11 700; foyda solig'i 1 755; sof foyda 9 945. 1-sonli MHMS bo'yicha operatsion foyda ham 11 700 |
+| 39 | loyihaning 4-qismi; `dek-y6` summasi (2 100 000 so'm) tayyor beriladi | tannarx 102 480, o'rtacha narx 102 000; soliqqacha foyda 14 000 000; sof foyda 11 900 000; balans 128 646 ming |
+| 40 | uch tadbirkor: «Moviy ip»; Umida — yiliga 492 000 000 so'm tushum; «Toza Oshxona» — yiliga 6 000 000 000 so'm tushum | chegara: 12 000 × 440 000 = 5 280 000 000 so'm. Umida — aylanmadan 1 foiz. «Toza Oshxona» aylanmadan soliqda qola olmaydi: umumiy rejim yoki ovqatlanish sohasiga berilgan ixtiyoriy tartib (QQS 6 foiz, foyda solig'i 0 foiz). Hozir u umumiy rejimda. «Moviy ip»: umumiy rejimda 4 140 000 + 1 755 000 = 5 895 000, aylanmadan 4 foiz esa 3 360 000. Lekin ikkinchi holda xariddagi 5 940 000 so'm QQS qaytmaydi, xaridorlar ham QQSni hisobga ola olmaydi |
+| 41 | sotuv QQSi: 4 800 000 + 3 420 000 + 1 860 000. Xarid QQSi: 3 348 000; 96 000; 720 000; 1 440 000; 96 000; 60 000; 144 000; 36 000. Savol: xarid hisobvaraq-fakturasi yuqori xavf toifasida bo'lsa-chi | 10 080 000 − 5 940 000 = 4 140 000. Overlok QQSi (1 440 000) mashina hali ishga tushmagan bo'lsa ham xarid oyida to'liq olinadi (Soliq kodeksi, 266-modda). Yuqori xavfli hisobvaraq-faktura bo'yicha QQS budjetga to'lanmaguncha hisobga olinmaydi (Soliq kodeksi, 267-modda; 830-son qaror nizomi, 14-band) |
+| 42 | hisobotning o'quv shakli, noyabr: qo'lda to'ldiriladi, keyin soliq organi shakllantirgan namuna bilan solishtiriladi | sotuv 84 000 000 va 10 080 000; xarid 49 500 000 va 5 940 000; to'lanadi 4 140 000; muddat — 21-dekabr, chunki 20-dekabr yakshanba. Farq besh kun ichida, hisobot muddatidan kechikmay tuzatiladi (Soliq kodeksi, 81-modda) |
 | 43 | 11 700 000 × 15 %. Mashq: xarajatlar ichida 300 000 so'm soliq jarimasi bor, u soliqni kamaytirmaydi (Soliq kodeksi, 317-modda) | 1 755 000. Mashq: 12 000 000 × 15 % = 1 800 000 |
 | 44 | Umidaning noyabr daftari (yuqoridagi jadval) | aylanma solig'i 410 000; ijtimoiy soliq 440 000; o'zida qoladi 5 610 000 |
-| 45 | noyabr qaydnomasi: 6 xodim, 26 100 000 | JShDS 3 132 000, shundan pensiya badali 26 100; ijtimoiy soliq 3 132 000; muddat — 15-dekabr |
-| 46 | uch oylik kalendar: dekabr, yanvar, fevral. Mashq: Toshkentda 100 m² bino, yillik o'rtacha qoldiq qiymati 400 000 000. Penya mashqi: 4 140 000 so'm 10 kun kechikdi, yillik stavka shartli — 9 foiz | 2026-yil 15- va 21-dekabr; 2027-yil 15- va 20-yanvar, 15- va 22-fevral (20-fevral — shanba), 1-mart. Mashq: eng kam qiymat 100 × 3 530 000 = 353 000 000, baza kattasi — 400 000 000; yillik soliq 6 000 000, oylik bo'nak 500 000. Penya: 4 140 000 × 9 % ÷ 300 × 10 = 12 420 so'm |
-| 47 | noyabr QQS hisoboti, 4 140 000: kirish → shaklni tanlash → to'ldirish → tekshirish → imzolash → yuborish → javobni saqlash | hamma qadam bosma namunada yoki o'qituvchi ekranidagi rasmda; haqiqiy kabinet ochilmaydi |
+| 45 | noyabr qaydnomasi: 6 xodim, 26 100 000. Hisob-kitob qo'lda chiqariladi va soliq organi shakllantirgan hisobotning o'quv nusxasi bilan solishtiriladi | JShDS 3 132 000, shundan pensiya badali 26 100; ijtimoiy soliq 3 132 000; muddat — 15-dekabr. Farq tuzatilmasa, korxona rozi hisoblanadi (Soliq kodeksi, 81-modda) |
+| 46 | uch oylik kalendar: dekabr, yanvar, fevral. Mashq: Toshkentda 100 m² bino, yillik o'rtacha qoldiq qiymati 400 000 000. Penya mashqi: 4 140 000 so'm 10 kun kechikdi, qayta moliyalash stavkasi — yillik 14 foiz (2026-yil 16-dekabr holatiga) | 2026-yil 15- va 21-dekabr; 2027-yil 15- va 20-yanvar, 15- va 22-fevral (20-fevral — shanba), 1-mart. Mashq: eng kam qiymat 100 × 3 530 000 = 353 000 000, baza kattasi — 400 000 000; yillik soliq 6 000 000, oylik bo'nak 500 000. Penya: 4 140 000 × 14 % ÷ 300 × 10 = 19 320 so'm |
+| 47 | noyabr QQS hisoboti, 4 140 000: kirish → soliq organi shakllantirgan hisobotni ochish → o'z hisobi bilan solishtirish → farqni tuzatish → imzolash → yuborish → javobni saqlash | hamma qadam bosma namunada yoki o'qituvchi ekranidagi rasmda; haqiqiy kabinet ochilmaydi |
 | 48 | loyihaning 5-qismi | QQS 11 532 000 − 4 818 000 = 6 714 000; JShDS 3 252 000 (pensiya badali 27 100); ijtimoiy soliq 3 252 000; foyda solig'i 2 100 000, yil bo'yicha 6 855 000 |
-| 49 | «Moviy ip» rekvizitlari va hisob siyosati; kontragentlar: «Gazlama Ulgurji», «Toza Oshxona», Umida; nomenklatura: mato, furnitura, ish xalati, ish qo'lqopi | uch kontragent va to'rt nomenklatura ro'yxatda, baholash usuli — o'rtacha |
+| 49 | «Moviy ip» rekvizitlari va 2026-yilgi hisob siyosati (2027-yilga 2-sonli MHMS bo'yicha yangisi tuziladi); kontragentlar: «Gazlama Ulgurji», «Toza Oshxona», Umida; nomenklatura: mato, furnitura, ish xalati, ish qo'lqopi | uch kontragent va to'rt nomenklatura ro'yxatda, baholash usuli — o'rtacha |
 | 50 | 1-noyabr qoldiqlari, 18 satr; `noy-3`, `noy-4`, `noy-5` | 120 100 000 = 120 100 000; bank 51 600 000, kassa 600 000 |
 | 51 | `noy-1`, `noy-2`, `noy-6`, `noy-16` | omborda mato 200 m, furnitura 100 to'plam; «Toza Oshxona» qarzi 44 800 000 (`noy-17` hali kiritilmagan) |
 | 52 | `noy-31`–`noy-34` | ish haqi 26 100 000, qo'lga 10 968 000, amortizatsiya 800 000 |
-| 53 | o'qituvchi bazasi: 35 operatsiya kiritilgan, oy yopilmagan | soliqqacha foyda 11 700 000; balans 115 640 ming |
+| 53 | o'qituvchi bazasi: noyabrning hamma operatsiyasi kiritilgan, oy yopilmagan | soliqqacha foyda 11 700 000; balans 115 640 ming |
 | 54 | loyihaning 6-qismi: ikki xatosi bor nusxa | pastdagi «Ataylab qilingan ikki xato» |
-| 55 | loyihaning 7-qismi: `dek-y7`, `dek-y8` | 2026-yil: tushum 800 100; soliqqacha 45 700; foyda solig'i 6 855; sof foyda 38 845; balans 70 000 → 128 646 (ming so'm). Muddat — 2027-yil 1-mart |
+| 55 | loyihaning 7-qismi: `dek-y7`, `dek-y8`; 2027-yil hisobotida nima o'zgaradi (5 daqiqa) | 2026-yil: tushum 800 100; soliqqacha 45 700; foyda solig'i 6 855; sof foyda 38 845; balans 70 000 → 128 646 (ming so'm). Muddat — 2027-yil 1-mart. 1-sonli MHMS bo'yicha operatsion foyda 45 700; yangi shakl hali e'lon qilinmagan (`05-yangilanadigan-raqamlar.md`) |
 | 56 | «Toza Oshxona» e'loni va uch savol (pastda) | bir betli rezyume, uch javob |
 | 57 | kichik mijoz: oyiga 10 soat × 50 000 so'm (shartli). Oylik majburiy xarajat: ijtimoiy soliq 440 000 + dastur va internet 200 000, to'rt mijozga bo'linadi | 500 000 + 160 000 = 660 000; 1 foiz soliq bilan 660 000 ÷ 0,99 ≈ 667 000, yaxlitlab 670 000 so'm |
 | 58 | loyihaning yetti qismi va nazorat varag'i | 12 raqam yuqoridagi jadvalda |
 | 59 | 40 savolli test, 40 daqiqa; variant varaqchasi (80, 90, 110 yoki 120 xalat), 30 daqiqa | «Loyiha variantlari» jadvali |
-| 60 | himoya: har o'quvchiga 5 daqiqa, 15 kishiga 75 daqiqa | savollar pastda |
+| 60 | himoya ikki stolda parallel: komissiya ikkiga bo'linadi, mezon varag'i bir xil. Har o'quvchiga 3 daqiqa hisobot, 2 daqiqa savol, 1 daqiqa almashinish | 15 kishi — 8 navbat × 6 = 48 daqiqa. Ochilish 10, ball va natija 15, yakun 7 daqiqa: jami 80. Savollar pastda |
 
 ### 1-oraliq nazorat uchun kichik misol (9-mashg'ulot)
 
@@ -547,7 +579,7 @@ Rolli suhbatdagi uch savol va kutilgan javob:
 | Xalat tannarxi nega 100 000 dan 102 480 so'mga chiqdi? | Mato va furnitura qimmatlashdi: +2 500 so'm; umumiy xarajat 20 so'mga kamaydi |
 | Budjetga nega 6 714 000 so'm QQS to'lanadi? | Sotuvdagi 11 532 000 dan xariddagi 4 818 000 so'm ayirildi |
 | Nodiraning mukofoti qayerga yozildi? | Bir martalik mukofot — 9430, u xalat tannarxiga kirmaydi |
-| Overlok noyabrda olindi, amortizatsiyasi nega dekabrdan boshlandi? | Amortizatsiya topshirilgan oydan keyingi oyda boshlanadi |
+| Overlok noyabrda olindi, amortizatsiyasi nega dekabrdan boshlandi? | U 1-dekabrda foydalanishga topshirilgan, amortizatsiya shu sanadan boshlanadi (5-sonli BHMS, 33-band). Noyabrda 0820 da, balansning 100-satrida turgan |
 | Yil oxiridagi 52 445 ming so'm taqsimlanmagan foyda nimadan iborat? | 2025-yildan 13 600 va 2026-yildan 38 845 ming so'm |
 | Umidaning 12 928 000 so'm qarzini nima bilan isbotlaysiz? | Hisobvaraq-faktura, bank ko'chirmasi va solishtirma dalolatnoma bilan |
 | Dekabr soliqlari qachongacha to'lanadi? | JShDS va ijtimoiy soliq — 15-yanvargacha, QQS — 20-yanvargacha, foyda solig'i — yillik hisobot bilan 1-martgacha |
@@ -561,7 +593,7 @@ Rolli suhbatdagi uch savol va kutilgan javob:
 | Hisobvaraqlar varag'i | shu kursdagi 44 ta hisobvaraq, A4, bir bet | — | 6–60 |
 | Hujjat shakllari to'plami | kassa orderlari, avans hisoboti, to'lov topshiriqnomasi, talabnoma, ichki yuk xati, ombor kartochkasi, hisobvaraq-faktura, tabel, qaydnoma, dalolatnoma | — | 10–33 |
 | Moliyaviy hisobot shakllari | 3567-son nizomning 1- va 2-ilovalari, qog'oz nusxa | — | 37–39, 55 |
-| Soliq hisoboti shakllari | 3221-son shakllarning o'quv nusxasi, qog'oz | — | 42, 45, 47, 48 |
+| Soliq hisoboti shakllari | 3221-son shakllarning o'quv nusxasi, qog'oz: bo'sh nusxa va soliq organi shakllantirgandek to'ldirilgan namuna | — | 42, 45, 47, 48 |
 | Kalkulyator | 12 xonali, foiz tugmasi bilan | telefondagi kalkulyator | 1–60 |
 | Daftar, ruchka, ikkita papka-tikgich | biri «Noyabr hujjatlari», ikkinchisi «Dekabr hujjatlari» | — | 1–60 |
 | Ko'rsatish ekrani | proyektor yoki katta ekran, 1 dona | doska | 1–60 |
@@ -570,7 +602,7 @@ Rolli suhbatdagi uch savol va kutilgan javob:
 
 - **Provodka** hamma joyda bir xil yoziladi: `Dt 1010 Kt 6010 — 27 900 000 so'm`. Hisobvaraq darsda birinchi marta nomi bilan beriladi: 1010 «Xom ashyo va materiallar».
 - **Menyu nomi** o'zbekcha va qalin, ruschasi qavsda: **Saqlash** (Сохранить). Formula ruscha nomi bilan, birinchi marta inglizchasi ham aytiladi: `СУММ` (SUM). Formulada ajratgich — nuqtali vergul.
-- **Stavka va muddat** faqat `05-yangilanadigan-raqamlar.md` dan olinadi, yoniga «(2026-yil holatiga)» qo'shiladi.
+- **Stavka va muddat** faqat `05-yangilanadigan-raqamlar.md` dan olinadi, yoniga «(2026-yil holatiga)» qo'shiladi. 2027-yildan o'zgaradigan qoida «Qaysi yilning qoidasi» jadvali bo'yicha yoziladi.
 - **O'rtadagi mashg'ulotlar** — 2, 5, 8 va shunday har uchinchisi, 59 gacha — ikki teng yarmiga bo'linadigan qilib yoziladi. Intensiv shaklda ular ikki darsga taqsimlanadi, shuning uchun 40-daqiqada o'quvchida tugallangan oraliq natija bo'lsin.
 
 ### `Moviy_ip_hisob.xlsx` tuzilishi
@@ -627,7 +659,7 @@ Hisobvaraq yoziladigan ustunlar oldindan matn formatiga o'tkaziladi (Текст�
 O'qituvchiga eslatma, 49- va 51-darslarga yoziladi:
 
 - 51-darsda dastur `noy-16` ni o'tkazmasligi mumkin: omborda 100 ta xalat bor, sotuv esa 250 ta. O'quv bazasida qoldiq nazorati o'chirib qo'yiladi yoki 11-noyabrdagi 180 dona kirim oldindan kiritiladi.
-- 1C yopish paytida qo'shimcha provodkalar yozadi, shuning uchun aylanma jami 718 557 000 dan farq qilishi mumkin. Solishtirish qoldiq va foyda bo'yicha boradi.
+- 1C yopish paytida qo'shimcha provodkalar yozadi, shuning uchun aylanma jami 706 557 000 dan farq qilishi mumkin. Solishtirish qoldiq va foyda bo'yicha boradi.
 - Ishbay haq summasi 1C ga qo'lda kiritiladi.
 
 ## Atamalar
@@ -663,6 +695,7 @@ O'qituvchining papkasida har darsdan keyingi to'g'ri nusxa turadi: `Moviy_ip_his
 | 10–14 | «Noyabr hujjatlari» papkasi: orderlar, avans hisoboti, topshiriqnoma, ko'chirma | 15, 28, 33, 50 | to'ldirilgan nusxalar to'plami |
 | 15 | `Dekabr_loyiha.xlsx`, 1-qism; «Dekabr hujjatlari» papkasi | 24, 33, 39, 48, 55, 58 | bo'sh loyiha fayli; 1-qismni keyingi dars oldidan bajaradi |
 | 17–18 | `Ombor` varag'i | 19, 24, 35, 51 | `Moviy_ip_hisob_18.xlsx` |
+| 21 | overlokni qabul qilish-topshirish dalolatnomasi № 1 (qog'oz, sanasi 1-dekabr), «Dekabr hujjatlari» papkasida | 22, 24, 58 | to'ldirilgan nusxa |
 | 22 | `Asosiy_vosita` varag'i; qog'oz «Hisob siyosati» varag'i | 24, 43, 49, 52 | `Moviy_ip_hisob_22.xlsx` va to'ldirilgan varaq |
 | 25–28 | `Qarzlar` varag'i; EHF № 57; ikki solishtirma dalolatnoma | 33, 39, 41, 51 | `Moviy_ip_hisob_28.xlsx` va hujjat nusxalari |
 | 29–31 | tabel (qog'oz), `Ish_haqi` varag'i | 33, 45, 52 | `Moviy_ip_hisob_31.xlsx` |
@@ -679,14 +712,14 @@ O'qituvchining papkasida har darsdan keyingi to'g'ri nusxa turadi: `Moviy_ip_his
 
 ## Yakuniy loyiha bosqichlari
 
-Loyiha — «Moviy ip»ning dekabr oyi hisobi: 25 ta operatsiya, yetti qism. Buyurtmachi — Sardor, u yil qanday yakunlanganini ko'rmoqchi. Himoyada o'quvchi papkani va yillik balansni ko'rsatadi, ikki savolga javob beradi.
+Loyiha — «Moviy ip»ning dekabr oyi hisobi: 26 ta operatsiya, yetti qism. Buyurtmachi — Sardor, u yil qanday yakunlanganini ko'rmoqchi. Himoyada o'quvchi papkani va yillik balansni ko'rsatadi, ikki savolga javob beradi.
 
 1-qism hujjatlarida (bank ko'chirmasi, orderlar, avans hisoboti) summalar yozilgan bo'ladi. 2–5-qismlarda summani o'quvchi o'zi hisoblaydi. Har qismdan keyingi darsda o'qituvchi nazorat raqamini aytadi: xato topgan o'quvchi avval tuzatadi, keyin davom etadi.
 
 | Mashg'ulot | Loyihaning qaysi qismi tayyorlanadi | Natija qanday ko'rinadi |
 |---|---|---|
 | 15 | 1-qism: kassa va bank | kassa daftari va bank yozuvlari; qoldiqlar 1 520 000 va 48 008 000 so'm |
-| 24 | 2-qism: materiallar, qo'lqop, amortizatsiya | sarf 32 250 000, material qoldig'i 6 450 000, qo'lqopning o'rtacha narxi 6 400, amortizatsiya 1 000 000, asosiy vositalarning qoldiq qiymati 38 200 000 so'm |
+| 24 | 2-qism: materiallar va qo'lqop (`dek-1`, `dek-2`, `dek-3`, `dek-6`); overlok, qog'oz va amortizatsiya yozuvlari tayyor | sarf 32 250 000, material qoldig'i 6 450 000, qo'lqopning o'rtacha narxi 6 400 so'm. Tayyor yozuvlardan tekshiriladi: amortizatsiya 1 000 000, asosiy vositalarning qoldiq qiymati 38 200 000 so'm |
 | 33 | 3-qism: sotuvlar va ish haqi | sotuv 96 100 000 + QQS 11 532 000, xaridorlar qarzi 26 688 000; olti xodim qaydnomasi: 27 100 000 hisoblandi, 11 848 000 qo'lga |
 | 39 | 4-qism: oyni yopish, balans va natijalar | bitta xalat tannarxi 102 480, soliqqacha foyda 14 000 000 so'm, balans jami 128 646 ming so'm |
 | 48 | 5-qism: to'rt soliq hisob-kitobi | QQS 6 714 000, JShDS 3 252 000, ijtimoiy soliq 3 252 000, foyda solig'i 2 100 000 so'm |
@@ -694,7 +727,7 @@ Loyiha — «Moviy ip»ning dekabr oyi hisobi: 25 ta operatsiya, yetti qism. Buy
 | 55 | 7-qism: yillik hisobot | 2026-yil balansi (128 646) va natijalar hisoboti: tushum 800 100, sof foyda 38 845 ming so'm |
 | 58 | yig'ish va tekshirish | `Loyiha_Ism` papkasi, nazorat varag'ida 12 belgi |
 | 59 | variant bo'yicha qayta hisob | bitta varaq: o'zgargan besh raqam va qisqa izoh |
-| 60 | himoya | 5 daqiqalik og'zaki hisobot va ikki savolga javob |
+| 60 | himoya | 3 daqiqalik og'zaki hisobot va ikki savolga javob (2 daqiqa) |
 
 ## Xavfsizlik chegaralari
 
@@ -718,7 +751,23 @@ Darsda aynan shunday turadigan ogohlantirishlar. Oxiridagi qavs matnga kirmaydi:
 
 > **Diqqat.** Stavka va muddatlar 2026-yil holatiga berilgan. Ishda hisoblashdan oldin amaldagi raqamni lex.uz saytidan tekshiring. (16-, 30-, 31-, 40–48-, 57-darslar)
 
+## Vakolat chegarasi
+
+56- va 57-mashg'ulotlar shu jadvalga tayanadi. Manba raqamlari — `04-manbalar.md` bo'yicha.
+
+| Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
+|---|---|---|---|
+| kichik korxona hisobini rahbar topshirig'i yoki shartnoma bilan yuritadi, hisobot tayyorlaydi | auditorlik tekshiruvi o'tkazmaydi, auditorlik xulosasini imzolamaydi | malaka sertifikati bor auditor ishlaydigan auditorlik tashkiloti | 27, 17-, 19-moddalar |
+| Soliq kodeksidagi stavka bilan soliqni hisoblaydi, hisobot shaklini to'ldiradi | soliq maslahati xizmatini ko'rsatmaydi, soliq maslahatiga oid xulosa bermaydi | soliq maslahatchilari tashkiloti | 28, 3-, 16-, 23-moddalar |
+| ish haqi va ushlanmalarni hujjat asosida hisoblaydi | mehnat nizosida huquqiy xulosa bermaydi | yurist, davlat mehnat inspeksiyasi | markaz qoidasi |
+| kichik korxonada hisobni yakka o'zi yuritadi | majburiy auditdan o'tadigan korxonada hisob xizmatiga rahbarlik qilmaydi: oliy ma'lumot va staj kerak | shu talabga javob beradigan bosh buxgalter | 5, 12-modda |
+| hisobotni rahbarga imzoga tayyorlaydi | rahbarning elektron imzo kaliti va parolini o'zida saqlamaydi, uning nomidan imzolamaydi | korxona rahbari | 24, 3-modda; 5, 13-modda |
+
+Noaniq soliq masalasida bitiruvchi taxmin bilan ish qilmaydi: soliq organidan yozma tushuntirish so'raydi yoki soliq maslahatchisiga murojaat qilishni taklif etadi.
+
 ## Har modul bo'yicha eslatma
+
+Nazorat mashg'ulotida vaqt taqsimoti — `umumiy/shablonlar/README.md`, 8-bo'lim. `amaliy.md` da nazoratga o'xshash mashq turadi: sinfda «Takrorlash» daqiqasiga sig'adigan qismi, davomi — qayta topshiradigan o'quvchi uchun uyda. Haqiqiy varaq faqat `baholash/` papkasida.
 
 ### 1-modul. Kirish, xavfsizlik va hisob asoslari (1–9-mashg'ulotlar)
 
@@ -729,35 +778,35 @@ Darsda aynan shunday turadigan ogohlantirishlar. Oxiridagi qavs matnga kirmaydi:
 
 ### 2-modul. Boshlang'ich hujjatlar, kassa va bank (10–15-mashg'ulotlar)
 
-- **Albatta kiradi:** hujjatning majburiy rekvizitlari (10); bitta chiziq, «tuzatildi» izohi, imzo va sana (11); kassa va bank hujjatini tuzatib bo'lmasligi (11, 12); kassa daftari va avans hisoboti (13); to'lov topshiriqnomasi, bank haqi (14); hujjatni kamida besh yil saqlash (11).
+- **Albatta kiradi:** hujjatning majburiy rekvizitlari (10); bitta chiziq, «tuzatildi» izohi, imzo va sana (11); kassa va bank hujjatini tuzatib bo'lmasligi (11, 12); kassadagi pul chegarasi va uni kim belgilashi (12); kassa daftari va avans hisoboti (13); to'lov topshiriqnomasi, bank haqi (14); hujjatni kamida besh yil saqlash (11).
 - **Boshqa modulga qoldiriladi:** elektron hisobvaraq-faktura — 26-mashg'ulotga; tabel va ish haqi qaydnomasi — 4-modulga; naqd savdo cheki — 27-mashg'ulotga; 1C dagi kassa va bank hujjatlari — 50-mashg'ulotga.
 - **Ko'p qiynaladigan joy:** bankdan kassaga pul olish. O'quvchi uni «chiqim» deb bitta hisobvaraqqa yozadi. Yordam: pul yo'lini strelka bilan chizish, keyin ikki hisobvaraqni strelkaning ikki uchiga yozish. Ko'chirmada bank «kredit» degani bizda debet ekanini 14-darsda alohida aytish kerak.
 - **Oraliq nazorat:** 15-mashg'ulot, 45 daqiqa: test va loyihaning 1-qismi.
 
 ### 3-modul. Zaxiralar va asosiy vositalar (16–24-mashg'ulotlar)
 
-- **Albatta kiradi:** QQSni ustiga qo'shish va ichidan ajratish (16); AVECO va FIFO (17); talabnoma va ombor kartochkasi (18); ustama (19); inventar chegarasi, 014-hisobvaraq (20); boshlang'ich qiymat tarkibi (21); amortizatsiya keyingi oydan boshlanishi, hisob siyosati varag'i (22); sotishdagi foyda yoki zarar (23); sanoq va solishtirish (24).
+- **Albatta kiradi:** QQSni ustiga qo'shish va ichidan ajratish (16); AVECO va FIFO (17); talabnoma va ombor kartochkasi (18); ustama (19); inventar chegarasi, 014-hisobvaraq (20); boshlang'ich qiymat tarkibi (21); amortizatsiya ishga tushirilgan sanadan boshlanishi, hisob siyosati varag'i (22); sotishdagi foyda yoki zarar (23); sanoq va solishtirish (24).
 - **Boshqa modulga qoldiriladi:** budjetga to'lanadigan QQS — 41-mashg'ulotga; xalat tannarxi — 35-mashg'ulotga; yetkazib beruvchining umumiy qarzi — 25-mashg'ulotga; soliq hisobidagi amortizatsiya normalari — 43-mashg'ulotga, faqat eslatma sifatida.
 - **Ko'p qiynaladigan joy:** QQSni material narxiga qo'shib yuborish va 12 foizni jami summadan olish. Yordam: «jami — 112 qism, narx — 100, soliq — 12» chizmasi. 23-darsda 9210 ikki tomonlama ishlashi qiyin: avval oddiy hisob (sotuv narxi − qoldiq qiymat), keyin provodka.
-- **Oraliq nazorat:** 24-mashg'ulot, 45 daqiqa: test va loyihaning 2-qismi. Sanoq uchun o'quv ombori kerak: raqamlangan qutilarda ruchka, papka, qog'oz.
+- **Oraliq nazorat:** 24-mashg'ulot, 30 daqiqa: savollar 10, loyihaning 2-qismi 20 daqiqa. Shunda yangi mavzuga 25 daqiqa qoladi. Loyihada amortizatsiya tayyor yozilgan, shuning uchun kamida uch savol amortizatsiyadan bo'ladi (N7). Sanoq uchun o'quv ombori kerak: raqamlangan qutilarda ruchka, papka, qog'oz.
 
 ### 4-modul. Hisob-kitoblar va ish haqi (25–33-mashg'ulotlar)
 
-- **Albatta kiradi:** shartnomadagi narx, muddat, to'lov sharti (25); hisobvaraq-faktura rekvizitlari, mahsulot kodi, tasdiqlash muddati (26); naqd savdo cheki (27); bo'nakni hisobga olish, dalolatnoma (28); tabel, oklad, ishbay haq (29); JShDS va pensiya badali (30); ijtimoiy soliq korxona hisobidan (31); ta'til puli (32).
+- **Albatta kiradi:** shartnomadagi narx, muddat, to'lov sharti (25); hisobvaraq-faktura rekvizitlari, mahsulot kodi, tasdiqlash muddati (26); naqd savdo cheki (27); bo'nakni hisobga olish, dalolatnoma (28); tabel, oklad, ishbay haq (29); JShDS, pensiya badali va ushlanmalarning 50 foizlik chegarasi (30); ijtimoiy soliq korxona hisobidan, bir martalik mukofot (31); ta'til puli (32).
 - **Boshqa modulga qoldiriladi:** QQS va ish haqi soliqlari hisoboti — 6-modulga; ish haqini mahsulot tannarxiga qo'shish — 35-mashg'ulotga; 1C dagi kadrlar bo'limi — 52-mashg'ulotga.
 - **Ko'p qiynaladigan joy:** ijtimoiy soliqni xodimning ish haqidan ayirib yuborish. Yordam: ikki rangli chizma — chapda xodim to'laydi (JShDS), o'ngda korxona to'laydi (ijtimoiy soliq). Bo'nakda «bizga berishdi» (6310) va «biz berdik» (4310) almashib ketadi: pul kimning qo'lidan chiqqanini so'rang.
 - **Oraliq nazorat:** 33-mashg'ulot, 45 daqiqa: test va loyihaning 3-qismi.
 
 ### 5-modul. Daromad, xarajat va moliyaviy natija (34–39-mashg'ulotlar)
 
-- **Albatta kiradi:** daromad pul kelganda emas, mahsulot jo'natilganda tan olinishi (34); bevosita va umumiy ishlab chiqarish xarajatlari (35); yopish ketma-ketligi (36); balansning satr kodlari va ming so'mga yaxlitlash (37); yalpi foyda, soliqqacha foyda, sof foyda (38); nazorat tengliklari (39).
-- **Boshqa modulga qoldiriladi:** foyda solig'ini hisoblash — 43-mashg'ulotga, bu yerda 1 755 000 so'm tayyor beriladi; yillik yopish (`dek-y7`, `dek-y8`) — 55-mashg'ulotga.
+- **Albatta kiradi:** daromad pul kelganda emas, mahsulot jo'natilganda tan olinishi (34); bevosita va umumiy ishlab chiqarish xarajatlari (35); yopish ketma-ketligi (36); balansning satr kodlari, 100- va 601-satrlar, ming so'mga yaxlitlash (37); yalpi foyda, soliqqacha foyda, sof foyda, 220-satr (38); 1-sonli MHMS: besh toifa va uch yig'indi (38); nazorat tengliklari (39).
+- **Boshqa modulga qoldiriladi:** foyda solig'ini hisoblash — 43-mashg'ulotga, bu yerda 1 755 000 (36) va 2 100 000 so'm (39) tayyor beriladi; yillik yopish (`dek-y7`, `dek-y8`) — 55-mashg'ulotga.
 - **Ko'p qiynaladigan joy:** foyda bilan pulni bir narsa deb o'ylash. Yordam: noyabrda sof foyda 9 945 000, bankdagi pul esa 41 400 000 dan 34 030 000 ga kamaydi — sababini birga topish. 36-darsda yopish tartibini doskada olti qadam qilib qoldiring.
 - **Oraliq nazorat:** 39-mashg'ulot, 50 daqiqa: test va loyihaning 4-qismi.
 
 ### 6-modul. Soliqlar va soliq hisobotlari (40–48-mashg'ulotlar)
 
-- **Albatta kiradi:** umumiy rejim va aylanmadan olinadigan soliq, 1 mlrd so'mlik chegara (40); sotuv va xarid QQSi (41, 42); chegirilmaydigan xarajat (43); YaTT daftari (44); ish haqi soliqlari hisoboti (45); mol-mulk solig'i, kalendar, penya (46); elektron topshirish va qabul xabari (47).
+- **Albatta kiradi:** umumiy rejim va aylanmadan olinadigan soliq, 5 280 000 000 so'mlik chegara, 6 foizlik ixtiyoriy tartib (40); sotuv va xarid QQSi, yuqori xavfli hisobvaraq-faktura (41, 42); chegirilmaydigan xarajat (43); YaTT daftari (44); ish haqi soliqlari hisoboti (45); mol-mulk solig'i, kalendar, penya (46); elektron topshirish va qabul xabari (47); soliq organi shakllantirgan hisobotni tekshirish va tuzatish (42, 45, 47). Foyda solig'i hisobotini korxona o'zi tuzadi: u Soliq kodeksining 81-moddasidagi ro'yxatda yo'q.
 - **Boshqa modulga qoldiriladi:** yillik hisobot — 55-mashg'ulotga; YaTT ochish va xizmat narxi — 57-mashg'ulotga; aksiz, yer va suv soliqlari, eksport QQSi — faqat nomi aytiladi.
 - **Ko'p qiynaladigan joy:** uch xil 12 foiz: QQS, JShDS va ijtimoiy soliq. Yordam: har darsda bitta jadval — «kim to'laydi, nimadan, qachon». QQSni foydadan to'lanadi deb o'ylash ham ko'p uchraydi: u sotuv va xarid farqidan chiqadi.
 - **Oraliq nazorat:** 48-mashg'ulot, 50 daqiqa: test va loyihaning 5-qismi.
@@ -772,6 +821,6 @@ Darsda aynan shunday turadigan ogohlantirishlar. Oxiridagi qavs matnga kirmaydi:
 ### 8-modul. Yillik hisobot, yakuniy loyiha va ishga joylashish (55–60-mashg'ulotlar)
 
 - **Albatta kiradi:** yillik yopish va hisobot muddati (55); bir betli rezyume, uch kasbiy savol (56); YaTT ochish qadamlari, xizmat narxi, shartnoma, vakolat chegarasi (57); yetti qismni yig'ish (58); test va variant (59); himoya (60).
-- **Boshqa modulga qoldiriladi:** bu oxirgi modul, yangi hisob mavzusi berilmaydi. Pul oqimlari hisoboti faqat nomi bilan aytiladi: kichik korxona balans va moliyaviy natijalar hisobotini topshiradi (3567-son nizom, 10-band).
+- **Boshqa modulga qoldiriladi:** bu oxirgi modul, yangi hisob mavzusi berilmaydi. Pul oqimlari hisoboti faqat nomi bilan aytiladi: 2026-yil uchun kichik korxona balans va moliyaviy natijalar hisobotini topshiradi (3567-son nizom, 10-band). 1-sonli MHMS bo'yicha to'liq to'plam kengroq (6-band), bu 55-darsda bir gap bilan aytiladi.
 - **Ko'p qiynaladigan joy:** himoyada raqamlarni birma-bir o'qib berish. Yordam: uch gaplik qolip — «nima bo'ldi, nega bo'ldi, endi nima qilish kerak». 58-darsda yetishmagan qismi bor o'quvchiga nazorat raqamlari berilmaydi, avval o'sha qism tugatiladi.
-- **Oraliq nazorat:** o'rnida yakuniy imtihon: 59-mashg'ulotda 40 savolli test (o'tish chegarasi — 71 ball) va variant, 60-mashg'ulotda himoya.
+- **Oraliq nazorat:** o'rnida yakuniy imtihon: 59-mashg'ulotda 40 savolli test (o'tish chegarasi — 71 ball) va variant, 60-mashg'ulotda himoya (ikki stolda, 48 daqiqa).

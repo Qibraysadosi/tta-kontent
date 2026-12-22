@@ -13,11 +13,11 @@ mutaxassis_tekshiruvi: tavsiya
 
 ________________ M. K. Karimbekova
 
-2026-yil «____» ________________
+20____-yil «____» ________________
 
 # Buxgalteriya hisobi (0 dan) kursining o'quv dasturi
 
-Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2026-yil.
+Hajmi — 120 akademik soat. O'qitish shakli — kunduzgi. O'qitish tili — o'zbek tili. Toshkent, 2027-yil.
 
 ## 1. Tushuntirish xati
 
@@ -51,10 +51,6 @@ Vazifalar:
 7. O'zbekiston Respublikasining Soliq kodeksi — https://lex.uz/uz/docs/-4674902
 8. Vazirlar Mahkamasining 2025-yil 24-dekabrdagi 819-son qarori: mehnat muhofazasi bo'yicha yo'l-yo'riq tartibi — https://lex.uz/uz/docs/-7942768
 
-Kasbiy standart hali tasdiqlanmagan. U reyestrga kiritilgach, dastur mazmuni qayta solishtiriladi.
-
-Vaucher guruhida bandlik vazirligi tasdiqlagan namunaviy dastur majburiy. Namunaviy dastur olingach, mavzu va soatlar solishtiriladi va farq bo'lsa, o'zgartirish kiritiladi.
-
 ### 1.4. Hajmi, o'qitish shakli va usullari
 
 Kurs 60 mashg'ulotdan iborat, har mashg'ulot 2 akademik soat (80 daqiqa) davom etadi. Haftasiga 3 mashg'ulot o'tilsa, kurs 20 hafta davom etadi. Shu 120 soatni intensiv shaklda ham o'tish mumkin: haftasiga 5 kun, kuniga 3 akademik soat, 8 hafta.
@@ -63,15 +59,17 @@ Guruhda 10–15 kishi bo'ladi, har tinglovchi alohida kompyuterda ishlaydi. Vaqt
 
 Hamma mavzu bitta o'quv korxonasi — kichik tikuv sexi misolida o'tiladi. Noyabr oyi hisobini tinglovchi o'qituvchi bilan birga yuritadi, dekabr oyini esa yakuniy loyiha sifatida mustaqil bajaradi. Video darslar uyda ko'riladigan qo'shimcha material: ular sinf soatiga kirmaydi.
 
+Vaucher guruhlarida mavzu, soat va dars shakli vazirlik tasdiqlagan namunaviy dasturga moslanadi (527-son qaror nizomi, 3- va 18-bandlar).
+
 ### 1.5. Baholash va yakuniy hujjat
 
-Joriy nazorat har mashg'ulotda o'tkaziladi va yakuniy ballga qo'shilmaydi. Oraliq nazorat 1–7-modullar oxirida bo'ladi, ulushi — 30 foiz. Yakuniy test 40 savoldan iborat, ulushi — 20 foiz. Yakuniy amaliy imtihon — loyiha varianti va himoya, ulushi — 50 foiz.
+Joriy nazoratda amaliy ish mashg'ulotda bajariladi, 10 savollik testni tinglovchi uyda, o'zini tekshirish uchun yechadi. Ular yakuniy ballga qo'shilmaydi. Oraliq nazorat 1–7-modullar oxirida bo'ladi, ulushi — 30 foiz. Yakuniy test 40 savoldan iborat, ulushi — 20 foiz. Yakuniy amaliy imtihon — loyiha varianti va himoya, ulushi — 50 foiz.
 
-Yakuniy testda o'tish chegarasi — 100 dan 71 ball, ya'ni kamida 29 ta to'g'ri javob. Oraliq nazorat va amaliy imtihonda ham 71 ball talab qilinadi: bu markazning ichki qoidasi. Vaucher guruhida yakuniy test bandlik vazirligining dasturiy ta'minotida o'tkaziladi.
+Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball. Vaucher guruhida yakuniy test bandlik vazirligining dasturiy ta'minotida o'tkaziladi.
 
 Imtihonga kamida 60 soat qatnashgan tinglovchi qo'yiladi. Soatlarning yarmidan ko'pini uzrsiz qoldirgan tinglovchi o'qishdan chetlashtiriladi.
 
-Kursni tugatgan tinglovchiga markaz sertifikati beriladi, vaucher guruhida — vaucher nizomida belgilangan namunada. Sertifikat malaka darajasini tasdiqlamaydi. U soliq maslahatchisi yoki auditor sifatida ishlash huquqini ham bermaydi.
+Yakuniy testdan kamida 71 ball olgan tinglovchiga vaucher guruhida sertifikat (vaucher nizomining 1-ilovasidagi namunada), pullik guruhda qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma beriladi. Bu hujjat malaka darajasini bermaydi. U soliq maslahatchisi yoki auditor sifatida ishlash huquqini ham bermaydi.
 
 ## 2. O'quv-mavzu rejasi
 
@@ -81,8 +79,8 @@ Kursni tugatgan tinglovchiga markaz sertifikati beriladi, vaucher guruhida — v
 | 1.1 | Buxgalter ishi, xavfsizlik va maxfiylik | 2 | 2 | 0 |
 | 1.2 | Aktiv va passiv | 4 | 2 | 2 |
 | 1.3 | Buxgalteriya balansi | 2 | 0 | 2 |
-| 1.4 | Hisobvaraq va hisobvaraqlar rejasi | 4 | 2 | 2 |
-| 1.5 | Ikkiyoqlama yozuv | 2 | 0 | 2 |
+| 1.4 | Hisobvaraq va hisobvaraqlar rejasi | 4 | 1 | 3 |
+| 1.5 | Ikkiyoqlama yozuv | 2 | 1 | 1 |
 | 1.6 | Operatsiyalar jurnali va aylanma-saldo qaydnomasi | 4 | 0 | 4 |
 | 2 | **2-modul. Boshlang'ich hujjatlar, kassa va bank** | 12 | 4 | 8 |
 | 2.1 | Boshlang'ich (birlamchi) hujjatlar | 4 | 2 | 2 |
@@ -135,6 +133,15 @@ Kursni tugatgan tinglovchiga markaz sertifikati beriladi, vaucher guruhida — v
 | 8.5 | Yakuniy imtihon | 4 | 0 | 4 |
 | Jami | | 120 | 36 | 84 |
 
+### O'quv jadvali
+
+| Ko'rsatkich | Qiymati |
+|---|---|
+| Boshlanishi va tugashi | guruh ochilganda buyruq bilan belgilanadi |
+| Davomiyligi | 20 hafta, haftasiga 3 mashg'ulot, bir mashg'ulot — 2 akademik soat. Intensiv shakl: 8 hafta, haftasiga 5 kun, kuniga 3 akademik soat |
+| Amaliyot | 84 soat, kompyuter xonasida |
+| Attestatsiya | 1–7-modullar oxirida oraliq nazorat, 59- va 60-mashg'ulotlarda yakuniy imtihon |
+
 ## 3. Modullar mazmuni
 
 ### 1-modul. Kirish, xavfsizlik va hisob asoslari (18 soat)
@@ -157,7 +164,7 @@ Oraliq nazorat: 9-mashg'ulotda, 30 daqiqa: qisqa test va berilgan operatsiyalard
 
 **2.1. Boshlang'ich (birlamchi) hujjatlar** (4 soat, 10–11-mashg'ulotlar). Hujjatning majburiy rekvizitlari, qog'oz va elektron hujjat. Hujjatni shakli va mazmuni bo'yicha tekshirish. Xatoni chizib, to'g'risini, sana va imzoni yozish tartibi. Kassa va bank hujjatida tuzatish taqiqlangani. Hujjatlar aylanishi grafigi va kamida besh yil saqlash qoidasi. Tinglovchi hujjatdagi kamchilikni topadi va tuzatadi.
 
-**2.2. Kassa operatsiyalari va hisobdor shaxslar** (4 soat, 12–13-mashg'ulotlar). Kassa kirim va chiqim orderi, kassa daftari, kassadagi naqd pul chegarasini rahbar belgilashi. Hisobdor shaxsga pul berish, avans hisoboti, cheklarni tekshirish, ortgan pulni qaytarish. Tinglovchi orderlarni to'ldiradi, avans hisobotini tekshiradi va kun oxiridagi qoldiqni chiqaradi.
+**2.2. Kassa operatsiyalari va hisobdor shaxslar** (4 soat, 12–13-mashg'ulotlar). Kassa kirim va chiqim orderi, kassa daftari, kassadagi naqd pul chegarasi va uni kim belgilashi. Hisobdor shaxsga pul berish, avans hisoboti, cheklarni tekshirish, ortgan pulni qaytarish. Tinglovchi orderlarni to'ldiradi, avans hisobotini tekshiradi va kun oxiridagi qoldiqni chiqaradi.
 
 **2.3. Bank operatsiyalari** (2 soat, 14-mashg'ulot). Hisob-kitob hisobvarag'i, to'lov topshiriqnomasi rekvizitlari, boshqa to'lov hujjatlari bilan tanishuv. Bank ko'chirmasini o'qish, bank xizmati haqini yozish. Tinglovchi to'lov topshiriqnomasini to'ldiradi va ko'chirmadagi harakatlarga provodka tuzadi.
 
@@ -175,13 +182,13 @@ Oraliq nazorat: 15-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 1-qismi.
 
 **3.4. Inventar va xo'jalik jihozlari** (2 soat, 20-mashg'ulot). Inventar va asosiy vosita o'rtasidagi chegara: xizmat muddati va qiymat, korxona uni hisob siyosatida belgilaydi. Inventarni foydalanishga berish va balansdan tashqari hisob. Tinglovchi beshta buyumni guruhlaydi va provodka tuzadi.
 
-**3.5. Asosiy vositalar va amortizatsiya** (4 soat, 21–22-mashg'ulotlar). Boshlang'ich qiymat tarkibi, qabul qilish-topshirish dalolatnomasi, foydali xizmat muddati. To'g'ri chiziqli usul, boshqa usullar bilan qisqa tanishuv. Amortizatsiya foydalanishga topshirilgandan keyingi oydan boshlanadi. Tinglovchi mashina kirimini yozadi, amortizatsiyani hisoblaydi va tanlangan usullarni hisob siyosati varag'iga kiritadi.
+**3.5. Asosiy vositalar va amortizatsiya** (4 soat, 21–22-mashg'ulotlar). Boshlang'ich qiymat tarkibi, qabul qilish-topshirish dalolatnomasi, foydali xizmat muddati. To'g'ri chiziqli usul, boshqa usullar bilan qisqa tanishuv. Amortizatsiya obyekt ishga tushirilgan sanadan boshlanadi (5-sonli BHMS, 33-band). Tinglovchi mashina kirimini yozadi, amortizatsiyani hisoblaydi va tanlangan usullarni hisob siyosati varag'iga kiritadi.
 
 **3.6. Asosiy vositaning chiqib ketishi** (2 soat, 23-mashg'ulot). Sotish va hisobdan chiqarish tartibi, qoldiq qiymat, foyda yoki zarar. Tinglovchi eski mashina sotuvi bo'yicha natijani hisoblaydi va provodkalarini tuzadi.
 
 **3.7. Inventarizatsiya** (2 soat, 24-mashg'ulot). Inventarizatsiya qachon majburiy, komissiya tarkibi, inventarizatsiya ro'yxati va solishtirish qaydnomasi. Ortiqcha va kamomadni yozish, kamomadda soliqni tuzatish zarurligi. Tinglovchi o'quv omborida sanoq o'tkazadi va loyihaning ikkinchi qismini bajaradi.
 
-Oraliq nazorat: 24-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 2-qismi.
+Oraliq nazorat: 24-mashg'ulotda, 30 daqiqa: qisqa test va loyihaning 2-qismi.
 
 ### 4-modul. Hisob-kitoblar va ish haqi (18 soat)
 
@@ -193,7 +200,7 @@ Oraliq nazorat: 24-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 2-qismi.
 
 **4.4. Ish haqini hisoblash** (2 soat, 29-mashg'ulot). Ish vaqti tabeli, oklad va ishbay haq. Ish vaqtidan tashqari, bayram va tungi ishga oshirilgan haq. Ish haqi oyda kamida ikki marta to'lanishi. Xodimning shaxsiy ma'lumotlari maxfiyligi. Tinglovchi uch xodimning ish haqini hisoblaydi.
 
-**4.5. Ish haqidan ushlanmalar va ijtimoiy soliq** (4 soat, 30–31-mashg'ulotlar). Jismoniy shaxslardan olinadigan daromad solig'i, jamg'arib boriladigan pensiya badali, bo'nak va boshqa ushlanmalar, ularning chegarasi. Ijtimoiy soliq korxona hisobidan to'lanishi. Tinglovchi qo'lga tegadigan summani hisoblaydi va ish haqini xarajatlarga taqsimlaydi.
+**4.5. Ish haqidan ushlanmalar va ijtimoiy soliq** (4 soat, 30–31-mashg'ulotlar). Jismoniy shaxslardan olinadigan daromad solig'i, jamg'arib boriladigan pensiya badali va boshqa ushlanmalar, ularning 50 foizlik chegarasi. Birinchi yarim oy uchun berilgan bo'nakni hisobga olish. Ijtimoiy soliq korxona hisobidan to'lanishi, bir martalik mukofot. Tinglovchi qo'lga tegadigan summani hisoblaydi va ish haqini xarajatlarga taqsimlaydi.
 
 **4.6. Ta'til puli va o'rtacha ish haqi** (2 soat, 32-mashg'ulot). O'rtacha ish haqini oxirgi o'n ikki oy bo'yicha hisoblash, o'rtacha kunlik haq, yakshanbalarni chiqarib tashlash, ta'til pulini to'lash muddati. Tinglovchi 21 kunlik ta'til pulini hisoblaydi.
 
@@ -209,9 +216,9 @@ Oraliq nazorat: 33-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 3-qismi.
 
 **5.3. Oyni yopish va moliyaviy natija** (2 soat, 36-mashg'ulot). Yopish tartibi: tannarx, soliqni hisobga olish, daromad va xarajat hisobvaraqlarini yakuniy natijaga o'tkazish. Tinglovchi oyning soliqqacha foydasini chiqaradi.
 
-**5.4. Buxgalteriya balansini tuzish** (2 soat, 37-mashg'ulot). Rasmiy shakl, satr kodlari, qaysi hisobvaraq qaysi satrga tushishi, ming so'mda yaxlitlash. Tinglovchi aylanma-saldo qaydnomasidan balansni to'ldiradi va ikki tomonni tekshiradi.
+**5.4. Buxgalteriya balansini tuzish** (2 soat, 37-mashg'ulot). Rasmiy shakl, satr kodlari, qaysi hisobvaraq qaysi satrga tushishi, ming so'mda yaxlitlash. 2027-yil 1-yanvardan amaldagi 1-sonli moliyaviy hisobotning milliy standarti (MHMS) bo'yicha balansning majburiy moddalari. Tinglovchi aylanma-saldo qaydnomasidan balansni to'ldiradi va ikki tomonni tekshiradi.
 
-**5.5. Moliyaviy natijalar to'g'risidagi hisobot** (2 soat, 38-mashg'ulot). Yalpi foyda, asosiy faoliyat foydasi, soliqqacha foyda va sof foyda. Tinglovchi hisobot shaklini to'ldiradi va foyda qayerdan chiqqanini izohlaydi.
+**5.5. Moliyaviy natijalar to'g'risidagi hisobot** (2 soat, 38-mashg'ulot). Yalpi foyda, asosiy faoliyat foydasi, soliqqacha foyda va sof foyda. 1-sonli MHMS bo'yicha daromad va xarajat toifalari, operatsion foyda. Tinglovchi hisobot shaklini to'ldiradi va foyda qayerdan chiqqanini izohlaydi.
 
 **5.6. Hisobotlarni o'zaro tekshirish** (2 soat, 39-mashg'ulot). Balans, moliyaviy natijalar hisoboti va jurnal o'rtasidagi nazorat tengliklari. Tinglovchi loyihaning to'rtinchi qismini bajaradi: oyni yopadi va ikki hisobotni tuzadi.
 
@@ -219,19 +226,19 @@ Oraliq nazorat: 39-mashg'ulotda, 50 daqiqa: qisqa test va loyihaning 4-qismi.
 
 ### 6-modul. Soliqlar va soliq hisobotlari (18 soat)
 
-**6.1. Soliq turlari va soliq rejimlari** (2 soat, 40-mashg'ulot). Kichik biznes to'laydigan asosiy soliqlar. Umumiy rejim va aylanmadan olinadigan soliq: kimga ruxsat, bir milliard so'mlik chegara, rejimni o'zgartirish muddati. Yakka tartibdagi tadbirkor (YaTT) va o'zini o'zi band qilgan shaxs. Tinglovchi uch tadbirkorga mos rejimni tanlaydi.
+**6.1. Soliq turlari va soliq rejimlari** (2 soat, 40-mashg'ulot). Kichik biznes to'laydigan asosiy soliqlar. Umumiy rejim va aylanmadan olinadigan soliq: kimga ruxsat, umumiy rejimga majburiy o'tish chegarasi, rejimni o'zgartirish muddati. Soddalashtirilgan QQS tartibi: savdo, ovqatlanish va xizmat sohasi uchun. Yakka tartibdagi tadbirkor (YaTT) va o'zini o'zi band qilgan shaxs. Tinglovchi uch tadbirkorga mos rejimni tanlaydi.
 
-**6.2. Qo'shilgan qiymat solig'i va uning hisoboti** (4 soat, 41–42-mashg'ulotlar). Sotuv va xarid bo'yicha soliq, hisobga olish shartlari, to'lanadigan summa. Hisobot shakli va muddati. Tinglovchi bir oylik soliqni hisoblaydi va hisobotning o'quv shaklini to'ldiradi.
+**6.2. Qo'shilgan qiymat solig'i va uning hisoboti** (4 soat, 41–42-mashg'ulotlar). Sotuv va xarid bo'yicha soliq, hisobga olish shartlari, xavf darajasi yuqori hisobvaraq-faktura, to'lanadigan summa. Hisobot shakli va muddati. Tinglovchi bir oylik soliqni hisoblaydi va hisobotning o'quv shaklini to'ldiradi.
 
 **6.3. Foyda solig'i** (2 soat, 43-mashg'ulot). Soliqqacha foydadan soliq bazasiga o'tish, chegirilmaydigan xarajatlar, stavka, choraklik va yillik hisobot. Tinglovchi soliqni hisoblaydi va jurnalga yozadi.
 
 **6.4. Aylanmadan olinadigan soliq va YaTT hisobi** (2 soat, 44-mashg'ulot). Stavkalar, oylik hisobot, YaTT ning ijtimoiy solig'i. Daromad va xarajatlar daftari, nazorat-kassa cheklari bilan solishtirish. Tinglovchi YaTT daftarini to'ldiradi va bir oylik soliqlarini chiqaradi.
 
-**6.5. Ish haqi soliqlari hisoboti** (2 soat, 45-mashg'ulot). Daromad solig'i va ijtimoiy soliq hisoboti, xodimlar bo'yicha ilova. Tinglovchi hisob-kitob qaydnomasidan hisobotning o'quv shaklini to'ldiradi.
+**6.5. Ish haqi soliqlari hisoboti** (2 soat, 45-mashg'ulot). Daromad solig'i va ijtimoiy soliq hisoboti, xodimlar bo'yicha ilova. Soliq organi shakllantirgan hisobotni o'z hisobi bilan solishtirish, farqni besh kun ichida tuzatish. Tinglovchi hisob-kitob qaydnomasidan hisobotning o'quv shaklini to'ldiradi.
 
 **6.6. Mol-mulk solig'i va soliq kalendari** (2 soat, 46-mashg'ulot). Bino uchun soliq bazasi va eng kam qiymat, bo'nak to'lovlari, yillik hisobot. Hisobot va to'lov muddatlari, dam olish kuniga tushgan muddat, kechikkan kun uchun penya. Tinglovchi uch oylik soliq kalendarini tuzadi.
 
-**6.7. Soliq hisobotini elektron topshirish** (2 soat, 47-mashg'ulot). Shaxsiy kabinet, elektron raqamli imzo, hisobotni yuborish va qabul qilinganini tekshirish, xatoni aniqlashtirilgan hisobot bilan tuzatish. Imzo kaliti va parol xavfsizligi. Tinglovchi qadamlarni o'quv namunasida bajaradi; haqiqiy hisobot yuborilmaydi.
+**6.7. Soliq hisobotini elektron topshirish** (2 soat, 47-mashg'ulot). Shaxsiy kabinet, elektron raqamli imzo, soliq organi shakllantirgan hisobotni tekshirish, yuborish va qabul qilinganini ko'rish, xatoni aniqlashtirilgan hisobot bilan tuzatish. Imzo kaliti va parol xavfsizligi. Tinglovchi qadamlarni o'quv namunasida bajaradi; haqiqiy hisobot yuborilmaydi.
 
 **6.8. Soliq hisobotlari to'plami** (2 soat, 48-mashg'ulot). Oylik soliq hisob-kitoblarini buxgalteriya hisobi bilan solishtirish. Tinglovchi loyihaning beshinchi qismini bajaradi: to'rt soliq bo'yicha hisob-kitob va to'lov jadvali.
 
@@ -253,7 +260,7 @@ Oraliq nazorat: 54-mashg'ulotda, 45 daqiqa: qisqa test va loyihaning 6-qismi.
 
 ### 8-modul. Yillik hisobot, yakuniy loyiha va ishga joylashish (12 soat)
 
-**8.1. Yillik moliyaviy hisobot** (2 soat, 55-mashg'ulot). Kichik korxona yillik hisoboti: balans va moliyaviy natijalar to'g'risidagi hisobot. Yil oxiridagi yopish yozuvlari, inventarizatsiya, topshirish muddati. Tinglovchi loyihaning yettinchi qismini bajaradi: yillik hisobotni tuzadi.
+**8.1. Yillik moliyaviy hisobot** (2 soat, 55-mashg'ulot). Kichik korxona yillik hisoboti: balans va moliyaviy natijalar to'g'risidagi hisobot. Yil oxiridagi yopish yozuvlari, inventarizatsiya, topshirish muddati. 2027-yil hisobotidan qo'llanadigan 1-sonli MHMS talablari. Tinglovchi loyihaning yettinchi qismini bajaradi: yillik hisobotni tuzadi.
 
 **8.2. Rezyume va ish suhbati** (2 soat, 56-mashg'ulot). Buxgalter yordamchisi vakansiyalari, rezyume tuzilishi, kasbiy savollarga javob. Tinglovchi bir betli rezyume yozadi va rolli suhbatda qatnashadi.
 
@@ -289,7 +296,7 @@ Bu modulda oraliq nazorat o'rniga yakuniy imtihon o'tkaziladi: 59- va 60-mashg'u
 
 | Nomi | Talab | 15 kishilik guruhga |
 |---|---|---|
-| O'quv xonasi | 16 ish joyi, yorug'lik 400 lyuks, shamollatish, internet | 1 ta |
+| O'quv xonasi | 16 ish joyi, har biriga kamida 6 m², yorug'lik 400 lyuks, shamollatish, internet | 1 ta |
 | Kompyuter | Windows 10 yoki 11, klaviatura va sichqoncha bilan | 16 dona |
 | Proyektor yoki katta ekran | orqa qatordan raqamlar o'qiladigan o'lchamda | 1 dona |
 | Doska | oq yoki elektron, marker bilan | 1 dona |
@@ -312,14 +319,14 @@ Bu modulda oraliq nazorat o'rniga yakuniy imtihon o'tkaziladi: 59- va 60-mashg'u
 2. O'zbekiston Respublikasi. Soliq kodeksi, 2026-yil 14-dekabrdagi tahrir. https://lex.uz/uz/docs/-4674902 (tekshirilgan: 2026-12-22)
 3. O'zbekiston Respublikasi. Mehnat kodeksi. 2022. https://lex.uz/uz/docs/-6257288 (tekshirilgan: 2026-12-22)
 4. Iqtisodiyot va moliya vazirligi. 21-sonli BHMS: hisobvaraqlar rejasi va yo'riqnoma. 2024. https://lex.uz/uz/docs/-7282737 (tekshirilgan: 2026-12-22)
-5. Iqtisodiyot va moliya vazirligi. 1-sonli BHMS: moliyaviy hisobot va hisob siyosati. 2024. https://lex.uz/uz/docs/-7050497 (tekshirilgan: 2026-12-22)
-6. Moliya vazirligi. 4-sonli BHMS «Tovar-moddiy zaxiralar». 2020. https://lex.uz/uz/docs/-4890446 (tekshirilgan: 2026-12-22)
-7. Iqtisodiyot va moliya vazirligi. 5-sonli BHMS «Asosiy vositalar». 2024. https://lex.uz/uz/docs/-7058293 (tekshirilgan: 2026-12-22)
-8. Iqtisodiyot va moliya vazirligi. 19-sonli BHMS «Inventarizatsiyani tashkil etish va o'tkazish». 2024. https://lex.uz/uz/docs/-7058433 (tekshirilgan: 2026-12-22)
-9. Iqtisodiyot va moliya vazirligi. Buxgalteriya hisobida hujjatlar va hujjatlar aylanishi to'g'risidagi nizom. 2024. https://lex.uz/uz/docs/-7041901 (tekshirilgan: 2026-12-22)
-10. Iqtisodiyot va moliya vazirligi. Moliyaviy hisobot muddatlari, tarkibi va shakllari to'g'risidagi nizom. 2024. https://lex.uz/uz/docs/-7194594 (tekshirilgan: 2026-12-22)
-11. Vazirlar Mahkamasi. Hisobvaraq-faktura shakllari va tartibi, 489-son qaror. 2020. https://lex.uz/uz/docs/-4948595 (tekshirilgan: 2026-12-22)
-12. Markaziy bank. Naqd pulsiz hisob-kitoblar to'g'risidagi nizom, ro'yxat raqami 3229. 2020. https://lex.uz/uz/docs/-4790646 (tekshirilgan: 2026-12-22)
+5. Iqtisodiyot va moliya vazirligi. 1-sonli BHMS: moliyaviy hisobot va hisob siyosati (2026-yil 31-dekabrgacha amalda). 2024. https://lex.uz/uz/docs/-7050497 (tekshirilgan: 2026-12-22)
+6. Iqtisodiyot va moliya vazirligi. 1-sonli MHMS: moliyaviy hisobotda axborotni taqdim etish; 2-sonli MHMS: hisob siyosati va hisob baholari (2027-yil 1-yanvardan amalda). 2026. https://lex.uz/uz/docs/-8405084, https://lex.uz/uz/docs/-8130039 (tekshirilgan: 2026-12-22)
+7. Moliya vazirligi. 4-sonli BHMS «Tovar-moddiy zaxiralar». 2020. https://lex.uz/uz/docs/-4890446 (tekshirilgan: 2026-12-22)
+8. Iqtisodiyot va moliya vazirligi. 5-sonli BHMS «Asosiy vositalar» (2028-yil 1-yanvargacha amalda). 2024. https://lex.uz/uz/docs/-7058293 (tekshirilgan: 2026-12-22)
+9. Iqtisodiyot va moliya vazirligi. 19-sonli BHMS «Inventarizatsiyani tashkil etish va o'tkazish». 2024. https://lex.uz/uz/docs/-7058433 (tekshirilgan: 2026-12-22)
+10. Iqtisodiyot va moliya vazirligi. Buxgalteriya hisobida hujjatlar va hujjatlar aylanishi to'g'risidagi nizom. 2024. https://lex.uz/uz/docs/-7041901 (tekshirilgan: 2026-12-22)
+11. Iqtisodiyot va moliya vazirligi. Moliyaviy hisobot muddatlari, tarkibi va shakllari to'g'risidagi nizom. 2024. https://lex.uz/uz/docs/-7194594 (tekshirilgan: 2026-12-22)
+12. Vazirlar Mahkamasi. Hisobvaraq-faktura shakllari va tartibi, 489-son qaror. 2020. https://lex.uz/uz/docs/-4948595 (tekshirilgan: 2026-12-22)
 13. Vazirlar Mahkamasi. YaTT ning daromad va xarajatlari hisobi, 707-son qaror. 2021. https://lex.uz/uz/docs/-5739505 (tekshirilgan: 2026-12-22)
 14. IFAC, AAT. An Illustrative Competency Framework for Accounting Technicians. 2019. https://www.ifac.org/system/files/publications/files/IFAC-AAT-An-Illustrative-Competency-Framework-for-Accounting-Technicians.pdf (tekshirilgan: 2026-12-22)
 15. 1C. «1C:Buxgalteriya 8, O'zbekiston uchun» dasturi bo'yicha imtihon savollari to'plami. 2025. https://buh.ru/books/206993.html (tekshirilgan: 2026-12-22)

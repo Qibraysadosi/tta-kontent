@@ -25,7 +25,7 @@ mutaxassis_tekshiruvi: tavsiya
 | Vaucher guruhi | vazirlikning namunaviy dasturi majburiy (manba: 2, nizom, 3- va 18-bandlar). U hali qo'limizda yo'q: namunaviy dastur olingach, mavzu va soatlar solishtiriladi |
 | Ish beruvchi ishtiroki | hamkor ish beruvchi: [EGASI TO'LDIRADI]. U modullar ro'yxati, yakuniy loyiha topshirig'i va baholash mezonlarini ko'rib chiqib tasdiqlaydi; yakuniy imtihon komissiyasida bir o'rin unga beriladi |
 | Video darslar | uyda ko'riladigan qo'shimcha material, sinf soatiga kirmaydi |
-| Yakuniy hujjat | markaz sertifikati; vaucher guruhida — vaucher nizomining 1-ilovasidagi namunada (manba: 2). Bu davlat namunasidagi hujjat emas |
+| Yakuniy hujjat | vaucher guruhida — sertifikat, vaucher nizomining 1-ilovasidagi namunada (manba: 2); pullik guruhda — qo'shimcha ta'lim olganlik to'g'risidagi guvohnoma (manba: 38, 6-ilova, 9-band, «l»). Bu davlat namunasidagi hujjat emas |
 
 ## Tinglovchilar va kirish talablari
 
@@ -73,18 +73,18 @@ Dasturni tugatgan tinglovchi:
 
 | Nazorat | Qachon | Shakli | Yakuniy balldagi ulushi |
 |---|---|---|---|
-| Joriy | har mashg'ulotda | amaliy ish, 10 savollik test | ulushi yo'q, o'rganish uchun |
-| Oraliq | 1–7-modullar oxirida, jami 7 marta | qisqa test va amaliy topshiriq | 30 % |
-| Yakuniy test | 59-mashg'ulotda | 40 savol | 20 % |
+| Joriy | har mashg'ulotda | amaliy ish — darsda; 10 savollik test — uyda, o'zini tekshirish uchun | ulushi yo'q, o'rganish uchun |
+| Oraliq | 1–7-modullar oxirida, jami 7 marta | qisqa test va amaliy topshiriq, 30–50 daqiqa (kalendar-rejadagidek) | 30 % |
+| Yakuniy test | 59-mashg'ulotda | 40 savol; vaucher guruhida ecosys.mehnat.uz da | 20 % |
 | Yakuniy amaliy imtihon | 59- va 60-mashg'ulotlarda | loyiha varianti va himoya | 50 % |
 
-Har nazorat 100 ballda baholanadi. Yakuniy testda o'tish chegarasi — 71 ball (manba: 2, nizom, 25-band), ya'ni 40 savoldan kamida 29 ta to'g'ri javob. Oraliq nazorat va amaliy imtihonda ham chegara 71 ball: bu markazning ichki qoidasi.
+Har nazorat 100 ballik shkalada baholanadi. Sertifikat uchun rasmiy shart bitta: yakuniy testdan kamida 71 ball, ya'ni 40 savoldan kamida 29 tasi to'g'ri (527-son qaror nizomi, 25-band). Pullik guruhda guvohnoma ham shu shart bilan beriladi (markaz qoidasi). Oraliq nazorat, amaliy imtihon va yakuniy ball — markazning ichki bahosi: ular tayyorgarlikni ko'rsatadi, sertifikatga ta'sir qilmaydi. Ichki chegara hamma nazoratda bir xil: 71 ball.
 
 Yakuniy imtihonga kamida 60 soat qatnashgan tinglovchi qo'yiladi. Soatlarning yarmidan ko'pini, ya'ni 60 soatdan ortig'ini uzrsiz qoldirgan tinglovchi chetlashtiriladi (manba: 2, nizom, 29-band). Davomat 15- va 25-mashg'ulotlarda jamlanadi, xavf ostidagi tinglovchi ogohlantiriladi.
 
 ## Xona, jihoz va sarf materiallari
 
-- **Xona:** 16 ish joyi (15 tinglovchi va o'qituvchi), internet, shamollatish. Doska, proyektor va 400 lyuks yorug'lik qo'shimcha ta'lim xonasi uchun shart (Vazirlar Mahkamasining 2022-yil 25-fevraldagi 88-son qarori, 6-ilova, 9-band: https://lex.uz/uz/docs/-5877863).
+- **Xona:** 16 ish joyi (15 tinglovchi va o'qituvchi), har biriga kamida 6 m² (manba: 46, 2-band, 2027-yil 15-martdan), internet, shamollatish. Qo'shimcha ta'lim xonasida doska, proyektor va 400 lyuks yorug'lik ham shart (manba: 38, 6-ilova, 9-band).
 - **Jihoz:** 16 ta kompyuter, 1 ta proyektor yoki katta ekran, 1 ta ko'p vazifali printer, 16 ta kalkulyator, hujjat tikish uchun 2 ta deshirkol va stepler.
 - **Dasturlar:** Microsoft Excel (Microsoft 365), bepul muqobili — LibreOffice Calc 26.8 (manba: 35); 1C:Buxgalteriya 8 ning O'zbekiston uchun 3.0-tahriri (manba: 34). 1C bo'lmasa, 7-modul elektron jadvalda o'tiladi.
 - **Sarf materiallari:** bir tinglovchiga 80 varaq A4 qog'oz, 2 ta papka-tikgich, ruchka va bitta katak daftar; guruhga 2 ta kartrij.
@@ -93,7 +93,7 @@ Yakuniy imtihonga kamida 60 soat qatnashgan tinglovchi qo'yiladi. Soatlarning ya
 
 - Buxgalteriya, moliya yoki soliq bo'yicha o'rta maxsus yoki oliy ma'lumotli (markaz talabi).
 - Oxirgi besh yilda kamida ikki yil korxona hisobini yuritgan yoki soliq hisoboti topshirgan (markaz talabi).
-- 2025-yil 1-yanvardan amaldagi hisobvaraqlar rejasi va 2026-yilgi soliq stavkalari bilan ishlaydi (markaz talabi).
+- Amaldagi hisobvaraqlar rejasi va soliq stavkalari bilan ishlaydi, 2027-yildan qo'llanadigan moliyaviy hisobot standartlarini biladi (markaz talabi).
 - Kattalar bilan ishlagan, hisob-kitobni sodda misol bilan tushuntira oladi (markaz talabi).
 - Birinchi mashg'ulotda xavfsizlik yo'l-yo'rig'ini o'tkazadi va imzo varag'ini yuritadi (manba: 29, 2-ilova, 8-band).
 
@@ -109,14 +109,4 @@ Mustaqil bosh buxgalterlikka staj va qo'shimcha ta'lim kerak: buni tinglovchiga 
 
 ## Vakolat chegarasi
 
-Kurs rasmiy ma'lumot, malaka darajasi yoki sertifikat talab qiladigan kasb huquqini bermaydi. Bitiruvchi — buxgalter yordamchisi: u soliq maslahatchisi ham, auditor ham emas.
-
-| Bitiruvchi bajaradi | Bitiruvchi bajarmaydi | Kimga murojaat qiladi | Manba |
-|---|---|---|---|
-| kichik korxona hisobini rahbar topshirig'i yoki shartnoma bilan yuritadi, hisobot tayyorlaydi | auditorlik tekshiruvi o'tkazmaydi, auditorlik xulosasini imzolamaydi | malaka sertifikati bor auditor ishlaydigan auditorlik tashkiloti | 27, 17-, 19-moddalar |
-| Soliq kodeksidagi stavka bilan soliqni hisoblaydi, hisobot shaklini to'ldiradi | soliq maslahati xizmatini ko'rsatmaydi, soliq maslahatiga oid xulosa bermaydi | soliq maslahatchilari tashkiloti | 28, 3-, 16-, 23-moddalar |
-| ish haqi va ushlanmalarni hujjat asosida hisoblaydi | mehnat nizosida huquqiy xulosa bermaydi | yurist, davlat mehnat inspeksiyasi | markaz qoidasi |
-| kichik korxonada hisobni yakka o'zi yuritadi | majburiy auditdan o'tadigan korxonada hisob xizmatiga rahbarlik qilmaydi: oliy ma'lumot va staj kerak | shu talabga javob beradigan bosh buxgalter | 5, 12-modda |
-| hisobotni rahbarga imzoga tayyorlaydi | rahbarning elektron imzo kaliti va parolini o'zida saqlamaydi, uning nomidan imzolamaydi | korxona rahbari | 24, 3-modda; 5, 13-modda |
-
-Noaniq soliq masalasida bitiruvchi taxmin bilan ish qilmaydi: soliq organidan yozma tushuntirish so'raydi yoki soliq maslahatchisiga murojaat qilishni taklif etadi.
+Kurs rasmiy ma'lumot, malaka darajasi yoki sertifikat talab qiladigan kasb huquqini bermaydi. Bitiruvchi — buxgalter yordamchisi: u soliq maslahatchisi ham, auditor ham emas. Aniq chegaralar jadvali — `06-yozuvchi-yoriqnomasi.md`, «Vakolat chegarasi».

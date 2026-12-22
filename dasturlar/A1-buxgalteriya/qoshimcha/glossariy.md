@@ -54,6 +54,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | jismoniy shaxslardan olinadigan daromad solig'i | налог на доходы физических лиц | xodimning ish haqidan ushlab qolinadigan soliq | podoxodniy | 30 |
 | joriy aktiv | текущий актив | bir yil ichida sarflanadigan yoki pulga aylanadigan mulk | — | 2 |
 | kamomad | недостача | sanoqda hisobdagidan kam chiqqan mulk | — | 24 |
+| kapital qo'yilma | капитальные вложения | asosiy vositani olish va o'rnatishga ketgan, u ishga tushguncha alohida turadigan xarajat | — | 21 |
 | kassa daftari | кассовая книга | naqd pul kirimi va chiqimi kunma-kun yoziladigan daftar | — | 13 |
 | kassa kirim orderi | приходный кассовый ордер | kassaga pul tushganini tasdiqlaydigan hujjat | prixodnik | 12 |
 | kassa chiqim orderi | расходный кассовый ордер | kassadan pul berilganini tasdiqlaydigan hujjat | rasxodnik | 12 |
@@ -63,8 +64,10 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | majburiyat | обязательство | korxona to'lashi kerak bo'lgan qarz: yetkazib beruvchiga, xodimga, budjetga | — | 3 |
 | ma'muriy xarajatlar | административные расходы | boshqaruvga ketgan xarajat: ofis, direktor va buxgalter ish haqi | — | 34 |
 | moliyaviy natijalar to'g'risidagi hisobot | отчёт о финансовых результатах | foyda qanday chiqqanini satrma-satr ko'rsatadigan rasmiy shakl | ikkinchi forma | 38 |
+| mukofot (bir martalik) | единовременная премия | ish haqidan tashqari bir marta beriladigan pul, tannarxga kirmaydi | — | 31 |
 | nomenklatura | номенклатура | dasturdagi mahsulot, material va xizmatlar ro'yxati | — | 49 |
 | ombor kartochkasi | карточка складского учёта | bitta materialning kirimi, sarfi va qoldig'i yoziladigan varaq | — | 18 |
+| operatsion foyda | операционная прибыль | asosiy ishdan qolgan foyda; 2027-yildan hisobotda alohida yig'indi | — | 38 |
 | operatsiyalar jurnali | журнал операций | hamma operatsiya sanasi, hujjati, provodkasi va summasi bilan yoziladigan jadval | — | 8 |
 | ortiqcha | излишек | sanoqda hisobdagidan ko'p chiqqan mulk | — | 24 |
 | oyni yopish | закрытие месяца | oy oxirida xarajat va daromadni yig'ib, foydani chiqarish | — | 36 |
@@ -95,7 +98,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | ustama | торговая наценка | olish narxi ustiga qo'shiladigan summa | natsenka | 19 |
 | ustav kapitali | уставный капитал | ta'sischilar korxona ochishda qo'shgan mablag' | — | 3 |
 | uzoq muddatli aktiv | долгосрочный актив | bir yildan ko'p xizmat qiladigan mulk | — | 2 |
-| ushlanma | удержание | ish haqidan ayirib qolinadigan summa: soliq, bo'nak | — | 30 |
+| ushlanma | удержание | ish haqidan ayirib qolinadigan summa: soliq, yetkazilgan zarar, ijro hujjati bo'yicha qarz | — | 30 |
 | xarajat | расход | faoliyat uchun sarflangan va foydani kamaytiradigan summa | chiqim, rasxod | 34 |
 | xo'jalik operatsiyasi | хозяйственная операция | korxona mulki yoki qarzini o'zgartiradigan har bir ish | — | 7 |
 | yakka tartibdagi tadbirkor | индивидуальный предприниматель | korxona ochmasdan, davlat ro'yxatidan o'tib ishlaydigan odam | — | 40 |
@@ -121,6 +124,7 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | JShShIR | jismoniy shaxsning shaxsiy identifikatsiya raqami | ruscha ПИНФЛ; darsda faqat nollar bilan yoziladi |
 | MCHJ | mas'uliyati cheklangan jamiyat | ruscha ООО; «Moviy ip» ham shu shakldagi korxona |
 | MHEKM | mehnatga haq to'lashning eng kam miqdori | 1 360 000 so'm (2026-yil 1-sentabrdan) |
+| MHMS | moliyaviy hisobotning milliy standarti | ruscha НСФО; 2027-yil 1-yanvardan BHMS o'rniga birin-ketin kiritiladi |
 | MMK | Mashg'ulotlar milliy klassifikatori | kasb kodi va malaka darajasi yozilgan ro'yxat |
 | MXIK | mahsulot va xizmatlar identifikatsiya kodi | ruscha ИКПУ; hisobvaraq-faktura va chekda yoziladi |
 | NKT | nazorat-kassa texnikasi | ruscha ККТ; xaridorga chek beradi |
@@ -145,8 +149,9 @@ Dasturning yagona atamalar ro'yxati. Rasmiy hujjatdagi atama ustun: hisobvaraq n
 | tayyor mahsulot | tovar | xalatni o'zimiz tikamiz — tayyor mahsulot; qo'lqopni olib sotamiz — tovar |
 | material | inventar | mato xalatga aylanadi, qaychi esa ish quroli bo'lib qoladi |
 | berilgan bo'nak | olingan bo'nak | 4310 da pul bizdan ketgan, 6310 da pul bizga kelgan |
+| ish haqi bo'nagi | ushlanma | bo'nak — ish haqining oldin berilgan birinchi qismi, ushlanma — undan ayirib qolinadigan soliq yoki qarz |
 | JShDS | ijtimoiy soliq | birinchisi xodimning ish haqidan ushlanadi, ikkinchisini korxona o'z hisobidan to'laydi |
 | QQSni qo'shish | QQSni ajratish | 100 so'mga qo'shilsa, 112 chiqadi; 112 dan ajratilsa, soliq 12 so'm |
 | soliqqacha foyda | sof foyda | noyabrda 11 700 000 va 9 945 000 so'm: farqi — foyda solig'i |
 | solishtirma dalolatnoma | inventarizatsiya | birinchisida qarz xaridor bilan, ikkinchisida mulk sanoq bilan solishtiriladi |
-| kurs sertifikati | malaka sertifikati | birini o'quv markazi, ikkinchisini imtihondan keyin baholash markazi beradi |
+| kurs sertifikati yoki guvohnomasi | malaka sertifikati | birini o'quv markazi, ikkinchisini imtihondan keyin baholash markazi beradi |
